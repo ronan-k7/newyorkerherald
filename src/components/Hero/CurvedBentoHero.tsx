@@ -4,6 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import { 
   LEAD_ARTICLE,
+  CATEGORY_ARTICLES,
   getArticleUrl, 
   SECONDARY_LEAD_STORIES, 
   WIRE_STORIES, 
@@ -24,13 +25,16 @@ export default function CurvedBentoHero() {
   
 
   const allArts = getAllArticles();
+
+  // Main homepage banner highlights the latest US breaking news (not Mark Rossini pardon)
+  const heroLead = CATEGORY_ARTICLES['US']?.[0] || LEAD_ARTICLE;
   
   // Secondary stories (2 items with good height & spacing)
   const secondaryStories = [
-    allArts.find(a => a.id === 'tsa-screens-record-3-million-thanksgiving-return-travelers-amid-eastern-storms'),
+    CATEGORY_ARTICLES['Investigation']?.[0],
     allArts.find(a => a.id === 'the-vanity-of-alina-habba-mildon'),
     ...SECONDARY_LEAD_STORIES
-  ].filter(Boolean) as typeof allArts;
+  ].filter((a): a is typeof heroLead => Boolean(a) && a!.id !== heroLead.id);
 
   // Sub-lead companion stories below lead (2 items)
   const subLeadStories = [
@@ -61,21 +65,21 @@ export default function CurvedBentoHero() {
             {/* Lead Kicker */}
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '10px' }}>
               <span className="aura-pill">
-                {LEAD_ARTICLE.category}
+                {heroLead.category}
               </span>
 
               
             </div>
 
             {/* Enlarged Prominent Hero Image */}
-            <Link href={getArticleUrl(LEAD_ARTICLE)} style={{ display: 'block', textDecoration: 'none' }}>
+            <Link href={getArticleUrl(heroLead)} style={{ display: 'block', textDecoration: 'none' }}>
               <div className="aura-img-wrap hero-lead-image" style={{ width: '100%', marginBottom: '14px' }}>
-                <img src={LEAD_ARTICLE.imageUrl} alt={LEAD_ARTICLE.title} className="aura-card-img" />
+                <img src={heroLead.imageUrl} alt={heroLead.title} className="aura-card-img" />
               </div>
             </Link>
 
             {/* Lead Headline */}
-            <Link href={getArticleUrl(LEAD_ARTICLE)} style={{ textDecoration: 'none', marginBottom: '8px' }}>
+            <Link href={getArticleUrl(heroLead)} style={{ textDecoration: 'none', marginBottom: '8px' }}>
               <h2 className="font-heading" style={{
                 fontSize: 'clamp(1.4rem, 2.2vw, 1.85rem)',
                 fontWeight: 900,
@@ -83,7 +87,7 @@ export default function CurvedBentoHero() {
                 color: 'var(--text-primary)',
                 letterSpacing: '-0.035em'
               }}>
-                {LEAD_ARTICLE.title}
+                {heroLead.title}
               </h2>
             </Link>
 
@@ -94,7 +98,7 @@ export default function CurvedBentoHero() {
               lineHeight: 1.5,
               marginBottom: '12px'
             }}>
-              {LEAD_ARTICLE.summary}
+              {heroLead.summary}
             </p>
 
             <div style={{
@@ -106,10 +110,10 @@ export default function CurvedBentoHero() {
               fontSize: '0.72rem',
               color: 'var(--text-muted)'
             }}>
-              <Link href={`/author/${getAuthorSlugFromName(LEAD_ARTICLE.author.name)}`} style={{ fontWeight: 700, color: 'var(--text-primary)', textDecoration: 'none' }}>
-                By {LEAD_ARTICLE.author.name}
+              <Link href={`/author/${getAuthorSlugFromName(heroLead.author.name)}`} style={{ fontWeight: 700, color: 'var(--text-primary)', textDecoration: 'none' }}>
+                By {heroLead.author.name}
               </Link>
-              <span>{LEAD_ARTICLE.publishedAt} • {LEAD_ARTICLE.readTime}</span>
+              <span>{heroLead.publishedAt} • {heroLead.readTime}</span>
             </div>
           </div>
 
