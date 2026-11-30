@@ -22,7 +22,61 @@ const inlineDocLinkStyle: React.CSSProperties = {
   fontWeight: 500
 };
 
+function WikiLink({ href, children }: { href: string; children: React.ReactNode }) {
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      title={`View ${typeof children === 'string' ? children : 'profile'} on Wikipedia`}
+      style={{
+        color: 'inherit',
+        textDecoration: 'underline',
+        textDecorationColor: 'var(--brand-primary)',
+        textUnderlineOffset: '3px',
+        fontWeight: 600
+      }}
+    >
+      {children}
+    </a>
+  );
+}
+
+const WIKI_FIRST_MENTIONS: ReadonlyArray<readonly [string, string]> = [
+  ['Mark Rossini', 'https://en.wikipedia.org/wiki/Mark_Rossini'],
+  ['Julio Herrera Velutini', 'https://en.wikipedia.org/wiki/Julio_Herrera_Velutini'],
+  ['Wanda Vázquez Garced', 'https://en.wikipedia.org/wiki/Wanda_V%C3%A1zquez_Garced'],
+  ['Donald Trump', 'https://en.wikipedia.org/wiki/Donald_Trump']
+];
+
+function renderWithWikiLinks(text: string, linked: Set<string>): React.ReactNode {
+  let nodes: React.ReactNode[] = [text];
+  for (const [name, url] of WIKI_FIRST_MENTIONS) {
+    if (linked.has(name)) continue;
+    for (let i = 0; i < nodes.length; i++) {
+      const part = nodes[i];
+      if (typeof part !== 'string') continue;
+      const idx = part.indexOf(name);
+      if (idx !== -1) {
+        linked.add(name);
+        nodes = [
+          ...nodes.slice(0, i),
+          part.slice(0, idx),
+          <WikiLink key={name} href={url}>{name}</WikiLink>,
+          part.slice(idx + name.length),
+          ...nodes.slice(i + 1)
+        ];
+        break;
+      }
+    }
+  }
+  return nodes;
+}
+
 export default function HerreraAuditArticlePage() {
+  const linkedNames = new Set<string>();
+  const p = HERRERA_AUDIT_PARAGRAPHS.map((para) => renderWithWikiLinks(para, linkedNames));
+
   return (
     <main style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', backgroundColor: 'var(--bg-canvas)' }}>
       <style>{`
@@ -136,9 +190,9 @@ export default function HerreraAuditArticlePage() {
 
         {/* Exact Verbatim Article Body */}
         <article style={{ maxWidth: '820px', margin: '0 auto' }}>
-          <p className="ha-p ha-p-first">{HERRERA_AUDIT_PARAGRAPHS[0]}</p>
-          <p className="ha-p">{HERRERA_AUDIT_PARAGRAPHS[1]}</p>
-          <p className="ha-p">{HERRERA_AUDIT_PARAGRAPHS[2]}</p>
+          <p className="ha-p ha-p-first">{p[0]}</p>
+          <p className="ha-p">{p[1]}</p>
+          <p className="ha-p">{p[2]}</p>
 
           {/* Supporting Portraits from Case Archive */}
           <div className="ha-gallery-wrap">
@@ -174,9 +228,9 @@ export default function HerreraAuditArticlePage() {
             </div>
           </div>
 
-          <p className="ha-p">{HERRERA_AUDIT_PARAGRAPHS[3]}</p>
+          <p className="ha-p">{p[3]}</p>
           <p className="ha-p">
-            {HERRERA_AUDIT_PARAGRAPHS[4]}{' '}
+            {p[4]}{' '}
             <a
               href={HERRERA_AUDIT_LINKS.defenseMotion.url}
               target="_blank"
@@ -187,7 +241,7 @@ export default function HerreraAuditArticlePage() {
             </a>
           </p>
           <p className="ha-p">
-            {HERRERA_AUDIT_PARAGRAPHS[5]}{' '}
+            {p[5]}{' '}
             <a
               href={HERRERA_AUDIT_LINKS.presidentialClemency.url}
               target="_blank"
@@ -197,7 +251,7 @@ export default function HerreraAuditArticlePage() {
               {HERRERA_AUDIT_LINKS.presidentialClemency.label}
             </a>
           </p>
-          <p className="ha-p">{HERRERA_AUDIT_PARAGRAPHS[6]}</p>
+          <p className="ha-p">{p[6]}</p>
 
           {/* Tags */}
           <div className="ha-tags-row">
