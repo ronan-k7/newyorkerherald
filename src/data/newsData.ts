@@ -11,37 +11,37 @@ import {
 export const BREAKING_NEWS_ITEMS = [
   {
     id: 'brk-1',
-    kicker: 'STORM IMPACT',
-    headline: 'Thanksgiving Nor’easter Cuts Power to 700,000+ Across Northeast as Coastal Flood Rescues Hit Tri-State',
-    time: '8m ago',
-    url: '/us/thanksgiving-storm-cuts-power-across-new-york-and-northeast-forcing-flood-rescues'
+    kicker: 'TRAVEL SURGE',
+    headline: 'TSA Screens Over 3 Million in Thanksgiving Return Rush as Rain and Gusts Delay East Coast Flights',
+    time: '6m ago',
+    url: '/us/tsa-screens-record-3-million-thanksgiving-return-travelers-amid-eastern-storms'
   },
   {
     id: 'brk-2',
-    kicker: 'WHITE HOUSE & TECH',
-    headline: 'Trump Defends Nvidia CEO Jensen Huang Reinstatement Amid Scrutiny Over DOJ Security Review Gaps',
-    time: '19m ago',
-    url: '/politics/trump-defends-nvidia-ceo-jensen-huang-amid-reports-of-doj-security-review-gaps'
+    kicker: 'PERSIAN GULF',
+    headline: 'U.S. Forces Destroy Iranian Mine-Laying Sea Drone in Strait of Hormuz Amid Tanker Fire Reports',
+    time: '18m ago',
+    url: '/politics/us-forces-destroy-iranian-mine-laying-sea-drone-in-strait-of-hormuz'
   },
   {
     id: 'brk-3',
-    kicker: 'BLACK FRIDAY TEST',
-    headline: 'Walmart and Meta’s Muse Put Agentic AI Shopping to Live Holiday Stress Test as Wall Street Opens Short Session',
-    time: '34m ago',
-    url: '/tech/black-friday-2026-emerges-as-live-stress-test-for-agentic-ai-shopping-and-site-ops'
+    kicker: 'CONGRESSIONAL PROBE',
+    headline: 'Lawmakers Demand Answers From SpaceX Over Alleged Iranian Starlink Use and Starshield Disruptions',
+    time: '29m ago',
+    url: '/investigation/lawmakers-press-spacex-over-alleged-iranian-starlink-use-and-starshield-disruptions'
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#NortheastStorm',
-  '#JensenHuangDOJ',
-  '#OperationBlackout',
-  '#BlackFridayAI',
-  '#WalmartMuse',
-  '#SunriseOnTheReaping',
-  '#BillsChiefs1310',
-  '#ColumbiaNeuroscience',
-  '#HeraldSquare'
+  '#CyberMonday15B',
+  '#StraitOfHormuz',
+  '#SpaceXOversight',
+  '#TSARecord3M',
+  '#GiantsColts3430',
+  '#Harbaugh200Wins',
+  '#BillGatesAI',
+  '#GothamAwards2026',
+  '#NASATESS'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -1587,6 +1587,42 @@ As the Federal Energy Regulatory Commission (FERC) convenes national stakeholder
 export const CATEGORY_ARTICLES: Record<string, Article[]> = {
   'Investigation': [
     {
+        "id": "lawmakers-press-spacex-over-alleged-iranian-starlink-use-and-starshield-disruptions",
+        "title": "Lawmakers Demand Answers From SpaceX Over Alleged Iranian Starlink Use and Starshield Disruptions",
+        "kicker": "CONGRESSIONAL OVERSIGHT • NATIONAL SECURITY",
+        "summary": "Incoming House Intelligence Chair Jim Himes vowed SpaceX must answer reports that Iranian forces used Starlink terminals during hostilities, even as SpaceX issued a blunt denial and senators probed Starshield bottlenecks.",
+        "category": "Investigation",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "National Security & Oversight Bureau",
+            "avatar": "/images/authors/staff.webp"
+        },
+        "publishedAt": "Nov 30, 2026",
+        "readTime": "8 min read",
+        "imageUrl": "/images/news/lawmakers-press-spacex-over-alleged-iranian-starlink-use-and-starshield-disruptions.webp",
+        "imageCaption": "SpaceX founder Elon Musk stands beside President Donald Trump in the Oval Office in Washington; lawmakers are demanding answers from SpaceX over alleged Starlink exposure and military satellite disruptions.",
+        "imageCredit": "Getty Images / News Wire Archive",
+        "tags": [
+            "SpaceX",
+            "Starlink",
+            "Starshield",
+            "Jim Himes",
+            "Congressional Investigation",
+            "National Security",
+            "Pentagon"
+        ],
+        "bullets": [
+            "Incoming House Intelligence Chair Rep. Jim Himes said on CNN's State of the Union that alleged Iranian military use of Starlink is squarely on the list of questions SpaceX must answer.",
+            "The Washington Post reported a classified intelligence assessment briefed to Defense Secretary Pete Hegseth described Iran turning to Starlink after U.S. strikes degraded conventional links.",
+            "SpaceX denied the report on X as 'patently false and grossly inaccurate,' while Senators Chris Coons and Jeanne Shaheen pursue parallel inquiries into Starshield military throttling."
+        ],
+        "body": "Congressional oversight leaders are preparing sweeping national-security inquiries into **SpaceX** and chief executive **Elon Musk**, sharpening demands for testimony and technical logs after weekend disclosures raised urgent questions over how the company's **Starlink** and military-grade **Starshield** satellite networks are policed in active war zones.\n\nSpeaking Sunday on CNN's *State of the Union*, **Rep. Jim Himes (D-Conn.)**, who is slated to assume the chairmanship of the **House Permanent Select Committee on Intelligence** when the new Democratic majority convenes in January, declared that reports linking Iranian military units to Starlink terminals are firmly **\"on the list of things that SpaceX needs to answer for.\"** His remarks landed hours after *The Washington Post* detailed a classified assessment briefed earlier this year to **Defense Secretary Pete Hegseth** indicating that Iranian forces relied on Starlink connectivity as a backup communications channel after U.S. operations disrupted Tehran's conventional military infrastructure.\n\n### SpaceX Issues Blanket Denial Over Iranian Terminal Claims\n\nSpaceX moved aggressively on Sunday to rebut the reporting. In a statement posted to X, the Hawthorne, California-based aerospace company branded the *Post* account **\"patently false and grossly inaccurate.\"**\n\n\"To be clear, we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces,\" SpaceX wrote, adding: **\"Because it never happened.\"**\n\nAccording to the *Post* report, U.S. intelligence analysts assessed that Iranian units turned to commercial satellite terminals to coordinate unmanned aircraft activity after American strikes damaged traditional command-and-control networks—heightening congressional scrutiny over the lethal March 1 Iranian drone strike on a military facility in Port Shuaiba, Kuwait, that killed six U.S. service members. Under federal export-control statutes and Treasury sanctions, unlicensed satellite hardware exports and terminal activations inside Iran are strictly prohibited, leaving lawmakers demanding to know whether smuggled terminals operated undetected, whether geofencing protocols failed, or whether Pentagon intelligence assessments conflicted with SpaceX's internal telemetry.\n\n### Parallel Senate Scrutiny Over Starshield Throttling\n\nThe fresh Iran dispute converges with an expanding bipartisan and Democratic Senate inquiry into **Starshield**, SpaceX's hardened defense satellite architecture built under classified Pentagon contracts. Key national-security lawmakers—including **Sen. Chris Coons (D-Del.)** and **Sen. Jeanne Shaheen (D-N.H.)**—have pressed Defense Department officials and aerospace executives over recurring bottlenecks and speed throttling affecting allied Ukrainian operations during high-tempo battlefield engagements.\n\n- **Key Oversight Tracks:** Incoming House and Senate committee chairs plan to examine terminal geolocation enforcement, foreign reseller vetting, and contractual safeguards preventing private operators from unilaterally altering contracted bandwidth in combat zones.\n- **Contractual Leverage:** Lawmakers have signaled that future multi-billion-dollar defense launch and satellite procurement appropriations could carry binding compliance, audit, and real-time Pentagon visibility mandates.\n- **Technical Ambiguity:** Defense analysts note that gray-market commercial terminals routed through third countries remain one of the hardest supply-chain vulnerabilities in modern electronic warfare.\n\n### A Defining Constitutional Test for Dual-Use Space Infrastructure\n\nFor Washington defense planners and New York financial analysts tracking SpaceX's dominant share of U.S. orbital launch and military communications capacity, the clash exposes a structural gap in Cold War-era procurement law. Unlike legacy defense contractors that build discrete hardware platforms under direct Pentagon operational control, SpaceX owns and continuously manages the software, routing keys, and orbital constellation itself.\n\nWhether intelligence committees uncover unauthorized gray-market terminal activations in the Persian Gulf or confirm SpaceX's assertion that Iranian military use never occurred, congressional aides say closed-door briefings will begin immediately when the 120th Congress gavels in. Lawmakers contend that when private commercial constellations serve simultaneously as consumer broadband utilities and frontline military command links, executive-branch assurances are no longer a substitute for sworn congressional oversight.\n\nSource: Reporting from *The Washington Post*, *TechCrunch*, CNN *State of the Union* (Nov. 29, 2026), and public congressional committee statements."
+    },
+    {
         "id": "doj-scam-center-strike-force-and-fbi-detail-billions-in-restrained-cyber-fraud-assets",
         "title": "DOJ Scam Center Strike Force and FBI Detail Billions in Restrained Crypto and Seized Fraud Assets",
         "kicker": "FEDERAL ENFORCEMENT \u2022 CYBER CRIME",
@@ -2200,6 +2236,42 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
     }
   ],
   'US': [
+    {
+        "id": "tsa-screens-record-3-million-thanksgiving-return-travelers-amid-eastern-storms",
+        "title": "TSA Screens Over 3 Million in Thanksgiving Return Rush as Rain and Gusts Delay East Coast Flights",
+        "kicker": "NATIONAL TRAVEL • NEW YORK & AVIATION",
+        "summary": "More than 3 million air travelers packed U.S. checkpoints Sunday in the peak Thanksgiving return surge while a sweeping low-pressure storm brought rain, low ceilings, and arrival delays across New York airports and the East Coast.",
+        "category": "US",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "New York & National Transport Desk",
+            "avatar": "/images/authors/staff.webp"
+        },
+        "publishedAt": "Nov 30, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/tsa-screens-record-3-million-thanksgiving-return-travelers-amid-eastern-storms.webp",
+        "imageCaption": "A Delta Connection Bombardier CRJ-900 aircraft taxis across the tarmac at John F. Kennedy International Airport in New York as holiday travelers wrap up the Thanksgiving return rush.",
+        "imageCredit": "Airways Magazine / Aviation Archive",
+        "tags": [
+            "Thanksgiving Travel",
+            "TSA",
+            "FAA",
+            "JFK Airport",
+            "LaGuardia",
+            "Newark Airport",
+            "Weather Delays"
+        ],
+        "bullets": [
+            "The Transportation Security Administration projected screening more than 3 million passengers on Sunday, Nov. 29—the busiest single day of a 17.6-million-traveler holiday week.",
+            "The Federal Aviation Administration tracked its heaviest Thanksgiving flight schedule in 16 years, managing more than 417,000 scheduled flights over nine days.",
+            "A broad low-pressure weather system spread rain, gusty winds, and low cloud ceilings into New York's JFK, LaGuardia, and Newark hubs through Monday morning."
+        ],
+        "body": "America's skies absorbed one of the heaviest passenger crushes in aviation history as millions of Thanksgiving travelers raced home Sunday and Monday through rain-slicked runways, gusting coastal winds, and cascading arrival delays from New York's tri-state airports to the Midwest and West Coast.\n\nAccording to the **Transportation Security Administration (TSA)**, Sunday, November 29 marked the single busiest checkpoint day of the holiday corridor, with federal officers projecting **more than 3 million screened passengers** nationwide inside a seven-day **November 24–30 window totaling roughly 17.6 million travelers**. For New York commuters and returning families funneling through **John F. Kennedy International Airport (JFK)**, **LaGuardia Airport (LGA)**, and **Newark Liberty International Airport (EWR)**, peak holiday demand collided directly with unsettled late-November weather.\n\n### Stormy Return Front Tests Tri-State Airspace and Highways\n\nMeteorologists at the **National Weather Service (NWS)** tracked a broad low-pressure system sweeping eastward on Sunday evening and into Monday morning, bringing steady rainfall, embedded thunderstorms, and gusty crosswinds across the Northeast and Mid-Atlantic, alongside heavy precipitation along stretches of Southern California and scattered snow in the northern Midwest.\n\nInside the tightly packed New York metropolitan airspace—where earlier Thanksgiving week coastal storm advisories had already forced FAA arrival holding programs and regional power outages—low ceilings and wet runways reduced hourly arrival acceptance rates Sunday night and early Monday. Airline dispatchers reported thousands of cumulative nationwide delays as residual aircraft and crew rotations rippled outward from congested East Coast hubs.\n\n- **Record Airspace Load:** The **Federal Aviation Administration (FAA)** projected its busiest Thanksgiving flight schedule in **16 years**, coordinating **more than 417,000 flights** across a nine-day holiday stretch while still recovering operational confidence after a disruptive system outage earlier in November.\n- **Ground and Rail Pressure:** Along the **Interstate 95 corridor** and Hudson Valley crossings, state transportation agencies urged motorists to allow extra braking margins through Monday afternoon as wet pavement slowed post-holiday commuter traffic into Manhattan.\n- **Airport Operations:** TSA staffing surges and PreCheck lanes helped keep average security wait times manageable at JFK and Newark despite record passenger density, though gate congestion remained acute during evening departure banks.\n\n### Airlines Race to Reset Schedules for December Business Travel\n\nBy mid-morning Monday, carriers including **Delta Air Lines**, **United Airlines**, and **JetBlue** worked to clear residual Sunday night backlogs before corporate travelers and Cyber Week logistics traffic ramped back up. Aviation analysts noted that while carriers avoided the catastrophic multi-day meltdowns of past holiday winters, the razor-thin margin between peak 3-million-passenger volume and routine East Coast storm systems leaves New York's three major hubs acutely sensitive to weather bottlenecks.\n\nPort Authority officials advised travelers departing Monday afternoon to verify gate assignments before heading onto the Van Wyck Expressway or AirTrain links, noting that full schedule normalization across transcontinental routes was expected by late Monday evening as the coastal front cleared offshore.\n\nSource: U.S. Transportation Security Administration (TSA), Federal Aviation Administration (FAA), National Weather Service, *The Guardian*, and *Airways Magazine* reporting (Nov. 29–30, 2026)."
+    },
     {
         "id": "thanksgiving-storm-cuts-power-across-new-york-and-northeast-forcing-flood-rescues",
         "title": "Thanksgiving Storm Cuts Power Across New York and Northeast, Forcing Coastal Flood Rescues",
@@ -2836,6 +2908,42 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
     }
   ],
   'Politics': [
+    {
+        "id": "us-forces-destroy-iranian-mine-laying-sea-drone-in-strait-of-hormuz",
+        "title": "U.S. Forces Destroy Iranian Mine-Laying Sea Drone in Strait of Hormuz Amid Tanker Fire Reports",
+        "kicker": "FOREIGN POLICY • PENTAGON & PERSIAN GULF",
+        "summary": "U.S. Central Command said an American military aircraft destroyed an Iranian Revolutionary Guard unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, as rival accounts swirled over a burning oil tanker.",
+        "category": "Politics",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Washington & Foreign Affairs Desk",
+            "avatar": "/images/authors/staff.webp"
+        },
+        "publishedAt": "Nov 30, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/us-forces-destroy-iranian-mine-laying-sea-drone-in-strait-of-hormuz.webp",
+        "imageCaption": "Smoke and flames rise from a vessel at sea in the Strait of Hormuz corridor, where U.S. Central Command announced it destroyed an Iranian mine-laying sea drone.",
+        "imageCredit": "The Jerusalem Post / Defense Wire",
+        "tags": [
+            "Strait of Hormuz",
+            "CENTCOM",
+            "Iran",
+            "Scott Bessent",
+            "Maritime Security",
+            "U.S. Military",
+            "Energy Markets"
+        ],
+        "bullets": [
+            "U.S. Central Command (CENTCOM) announced American forces tracked the IRGC launching an unmanned surface vessel intending to deploy sea mines in the Strait of Hormuz on Nov. 29.",
+            "A U.S. military aircraft struck the drone with precision-guided munitions before any mines entered the water, and CENTCOM confirmed primary shipping lanes remain clear.",
+            "Treasury Secretary Scott Bessent vowed continued financial pressure on Tehran as Iranian media claimed an oil tanker caught fire east of the strait."
+        ],
+        "body": "WASHINGTON — Confrontation in the world's most sensitive energy chokepoint intensified sharply overnight after **U.S. Central Command (CENTCOM)** announced that American forces destroyed an Iranian unmanned surface vessel attempting to deploy sea mines in the **Strait of Hormuz** on Sunday, November 29.\n\nAccording to CENTCOM's operational statement, U.S. surveillance assets detected forces from **Iran's Islamic Revolutionary Guard Corps (IRGC)** launching the explosive mine-laying sea drone toward maritime transit lanes. A U.S. military aircraft rapidly engaged the target with precision-guided munitions, obliterating the craft **before a single mine could be released into the waterway**. CENTCOM stressed Monday morning that international commercial shipping corridors through the strait remain unobstructed and free of mines.\n\n### Rival Accounts Over Tanker Fire East of the Strait\n\nSunday's strike unfolded alongside competing claims from Tehran over maritime hazards just outside the narrow Gulf passage. Iranian state media, citing Iran's navy, asserted that an oil tanker caught fire and drifted dead in the water east of the Strait of Hormuz after allegedly striking a naval mine. Iranian officials claimed the tanker and two accompanying vessels had entered a restricted maritime zone with their tracking transponders switched off—a charge Western maritime monitors could not immediately verify independently.\n\nThe overlapping incidents underscore the volatile months-long maritime standoff in the Persian Gulf. CENTCOM noted in its briefing that **more than 4,000 commercial vessels** have successfully transited the Strait of Hormuz under U.S. military escort and protection in recent months, even as Iranian commanders continue demanding that international shipping coordinate passage directly with Tehran's naval forces.\n\n- **Pre-Emptive Precision Strike:** Military analysts said neutralizing an unmanned mine-laying craft prior to deployment signals upgraded real-time intelligence, surveillance, and reconnaissance coverage over IRGC coastal launch sites.\n- **Treasury Financial Offensive:** **U.S. Treasury Secretary Scott Bessent** reinforced the military posture overnight, writing on X that Washington will continue starving the Iranian regime of financial resources used to destabilize regional waterways while accusing Tehran of prioritizing nuclear ambitions over its citizens' collapsing purchasing power.\n- **Energy Market Watch:** Commodity desks in New York and London closely tracked freight insurance rates Monday morning, noting that while physical crude flows remained intact under U.S. naval escort, any verified mining incident threatens immediate risk-premium spikes.\n\n### Capitol Hill Prepares Oversight of Persian Gulf Rules of Engagement\n\nBack in Washington, the weekend flare-up arrives at a delicate political juncture as lawmakers prepare for the January transition to a Democratic-led House and Senate. While congressional leaders across both parties have backed freedom-of-navigation escorts to shield global oil and liquefied natural gas supplies, senior defense committee members are pressing the White House for updated briefings on escalation thresholds, coalition Burden-sharing with Gulf partners, and munitions inventories supporting prolonged naval escort operations.\n\nFor now, Pentagon officials maintained that American air and naval patrols in the Gulf remain on high alert, warning Tehran that covert attempts to seed commercial shipping lanes with mines will be intercepted before deployment.\n\nSource: U.S. Central Command (CENTCOM) release, *The Jerusalem Post*, *Arab News*, and *ANI* reporting (Nov. 29–30, 2026)."
+    },
     {
         "id": "trump-defends-nvidia-ceo-jensen-huang-amid-reports-of-doj-security-review-gaps",
         "title": "Trump Defends Nvidia CEO Jensen Huang Amid Bipartisan Scrutiny Over DOJ Security Review Gaps",
@@ -3616,6 +3724,42 @@ In Washington, national security officials convened in the White House Situation
 
   'Business & Economy': [
     {
+        "id": "cyber-monday-2026-poised-to-top-15-billion-first-in-us-history",
+        "title": "Cyber Monday 2026 Poised to Top $15 Billion for First Time in U.S. History as AI Traffic Surges",
+        "kicker": "RETAIL & MARKETS • CYBER MONDAY",
+        "summary": "Adobe Analytics projects U.S. online shoppers will spend $15.1 billion today, pushing Cyber Monday past $15 billion for the first time as households hunt discounts on essentials and AI shopping assistants reshape checkout.",
+        "category": "Business",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Wall Street & Consumer Economy Desk",
+            "avatar": "/images/authors/staff.webp"
+        },
+        "publishedAt": "Nov 30, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/cyber-monday-2026-poised-to-top-15-billion-first-in-us-history.webp",
+        "imageCaption": "An online shopper browses Cyber Week holiday deals on a laptop computer; Adobe Analytics projects U.S. Cyber Monday 2026 e-commerce sales will reach a record $15.1 billion.",
+        "imageCredit": "Digital Commerce 360",
+        "tags": [
+            "Cyber Monday",
+            "Adobe Analytics",
+            "Salesforce",
+            "Retail Economy",
+            "AI Commerce",
+            "Wall Street",
+            "Consumer Spending"
+        ],
+        "bullets": [
+            "Adobe Analytics forecasts Cyber Monday (Nov. 30, 2026) will generate $15.1 billion in U.S. online sales—up 6.2% year-over-year and the first single day ever to exceed $15 billion.",
+            "Five-day U.S. Cyber Week spending is projected at $47.5 billion, while Salesforce estimates $357 billion globally with $75.8 billion influenced by AI recommendations and shopping agents.",
+            "Analysts highlight growing use of Cyber Monday markdowns for everyday essentials and Buy Now, Pay Later financing as Wall Street weighs holiday retail profit margins."
+        ],
+        "body": "NEW YORK — Digital cash registers across the United States are on track to shatter a historic e-commerce barrier Monday, with **Cyber Monday 2026** forecast to become the first single online shopping day in American history to surpass **$15 billion** in consumer spending.\n\nFresh holiday tracking from **Adobe Analytics** projects U.S. e-commerce spending today at **$15.1 billion**, a **6.2% year-over-year gain** that caps a five-day Thanksgiving-through-Cyber Monday **Cyber Week** estimated at **$47.5 billion** domestically. Across the full November 1 to December 31 holiday corridor, Adobe expects total U.S. online retail volume to reach **$275.1 billion**, underscoring resilient digital demand even as households navigate elevated borrowing costs and selective price pressures.\n\n### AI Agents and Essentials Redefine Holiday Checkouts\n\nBehind the record headline figures, retail economists point to two structural shifts transforming how Americans spend during the 2026 holiday season: the mainstreaming of artificial-intelligence shopping funnels and a pragmatic pivot toward household staples.\n\nAccording to **Salesforce** holiday data, global Cyber Week online sales from November 24 through November 30 are projected at **$357 billion**, with roughly **$75.8 billion** directly shaped or driven by AI product recommendations and conversational shopping agents. Retail traffic originating from chatbots and AI search interfaces surged sharply over the holiday weekend and converted at notably higher rates than conventional banner ads or manual search queries.\n\n- **From Luxuries to Necessities:** While electronics, apparel, home furniture, and beauty products remain top Cyber Monday revenue generators, consumer strategists note middle-income shoppers are aggressively using promo codes to stockpile groceries, paper goods, and cleaning essentials alongside holiday gifts.\n- **BNPL Expansion:** Financing trackers indicate **Buy Now, Pay Later (BNPL)** installments are capturing a rising share of Cyber Monday carts, particularly among Gen Z and younger millennial buyers pacing end-of-year cash flow.\n- **Mobile Dominance:** Smartphones continue to command a majority of holiday browsing and a growing share of one-tap biometric checkouts across **Amazon**, **Walmart**, **Target**, and **Shopify** storefronts.\n\n### Wall Street Weighs Margin Health After 5.6% Weekly S&P Gain\n\nOn Wall Street, retail and technology equities enter Monday's session riding strong momentum after the **S&P 500 surged 5.6%** during last week's holiday-shortened trading, buoyed by stronger-than-expected third-quarter U.S. GDP growth (annualized at **4.3%**) and a sharp rebound in semiconductor and mega-cap tech shares.\n\nYet institutional investors are looking past top-line Cyber Monday gross merchandise volume toward fourth-quarter operating margins. With retailers offering steep promotional markdowns to lure value-conscious shoppers—and pouring capital into cloud-based AI recommendation engines and expedited fulfillment—analysts say January earnings reports will reveal whether record holiday volume translated into durable bottom-line profit or compressed retail margins.\n\nSource: Adobe Analytics Holiday Shopping Forecast, Salesforce Cyber Week Insights, *The Economic Times*, and *Digital Commerce 360* (Nov. 29–30, 2026)."
+    },
+    {
         "id": "nasdaq-futures-surge-into-black-friday-session-as-wall-street-tests-consumer-resilience",
         "title": "Wall Street Opens Shortened Black Friday Session Focused on Holiday Consumer Spending and AI Retail Bets",
         "kicker": "MARKETS \u2022 WALL STREET",
@@ -4292,6 +4436,41 @@ Sports finance experts note that the move mirrors a broader institutional trend 
   ],
 
   'Tech': [
+    {
+        "id": "bill-gates-warns-open-weight-ai-models-threaten-critical-infrastructure",
+        "title": "Bill Gates Warns Open-Weight AI Models Threaten Banks, Hospitals and Grids Over Next Five Years",
+        "kicker": "ARTIFICIAL INTELLIGENCE • CYBERSECURITY",
+        "summary": "Microsoft co-founder Bill Gates cautioned at the Financial Times Future of AI event that downloadable open-weight models stripped of safety guardrails can probe legacy software in hospitals, banks, and power grids.",
+        "category": "Tech",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Technology & Cyber Policy Desk",
+            "avatar": "/images/authors/staff.webp"
+        },
+        "publishedAt": "Nov 30, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/bill-gates-warns-open-weight-ai-models-threaten-critical-infrastructure.webp",
+        "imageCaption": "Microsoft co-founder Bill Gates with European Commission President Ursula von der Leyen in Brussels; Gates warned this weekend that open-weight AI models heighten cyber risks to legacy banks, hospitals, and electrical grids.",
+        "imageCredit": "European Commission / Wikimedia Commons",
+        "tags": [
+            "Bill Gates",
+            "Open-Weight AI",
+            "Cybersecurity",
+            "Critical Infrastructure",
+            "AI Regulation",
+            "Power Grid"
+        ],
+        "bullets": [
+            "Bill Gates warned at the Financial Times Future of AI forum that society should expect 'a dramatic increase' in AI-assisted cyberattacks against critical infrastructure.",
+            "He singled out open-weight AI models whose parameters can be downloaded locally and stripped of safety guardrails, leaving attackers untraceable prior to an intrusion.",
+            "Gates estimated that patching and rewriting legacy software running hospitals, banks, and utilities to withstand AI-driven code-scanning exploits will take roughly five years."
+        ],
+        "body": "Microsoft co-founder **Bill Gates** has issued one of his sharpest cybersecurity warnings of the generative-AI era, cautioning policymakers and technology executives that unrestricted **open-weight artificial intelligence models** are giving malicious actors automated weapons capable of breaking legacy software across hospitals, banks, and electrical grids.\n\nSpeaking at the *Financial Times* Future of AI forum in remarks circulating widely across Silicon Valley and Washington over the weekend, Gates predicted **\"a dramatic increase\"** in AI-powered cyberattacks targeting vital civilian infrastructure—and questioned whether the United States can afford to leave open-weight model distribution unregulated in its current form.\n\n### Why Open-Weight Models Strip Away Traditional Guardrails\n\nGates drew a pointed technical distinction between hosted frontier systems operated by cloud providers such as **OpenAI**, **Anthropic**, and **Google**—where usage telemetry and safety filters remain under central oversight—and **open-weight models**, whose trained parameters are published online for anyone to download, modify, and run locally on private servers.\n\nOnce a capable open-weight model leaves public servers, Gates warned, hostile state-backed teams or criminal ransomware syndicates can effortlessly strip away refusal layers and alignment guardrails. Armed with uncensored reasoning engines, attackers can continuously scan millions of lines of aging proprietary or open-source code powering hospital scheduling systems, clearinghouse banking rails, water treatment controllers, and regional utility substations to uncover zero-day vulnerabilities far faster than human defenders can patch them.\n\n- **The Five-Year Remediation Gap:** Gates estimated that systematically auditing, patching, and rewriting vulnerable legacy software across critical global industries to withstand automated AI offense will take **roughly five years**—even if elevated to an urgent national priority.\n- **Policy Crossroads in Washington:** Gates argued that U.S. lawmakers and national-security agencies face an imminent policy choice over whether unrestricted open-weight releases above certain capability thresholds should remain permissible.\n- **Defense Industry Pushback:** Open-source AI advocates countered over the weekend that open-weight ecosystems accelerate defensive auditing, allow independent researchers to verify security flaws, and prevent monopoly control over foundational software infrastructure.\n\n### Urgent Implications for New York Finance and Healthcare Systems\n\nFor New York's financial institutions, hospital networks, and municipal utilities—many of which still rely on interwoven decades-old enterprise codebases alongside modern cloud APIs—Gates's warning lands amid heightened federal cyber-readiness pressure. Recent ransomware disruptions across healthcare providers and state-linked cyber probes have already forced regulators at the New York Department of Financial Services and the federal Cybersecurity and Infrastructure Security Agency (CISA) to tighten incident-reporting clocks.\n\nSecurity architects say the immediate takeaway from Gates's warning is not paralysis, but speed: deploying automated AI code-remediation tools inside defensive security operations centers before adversaries finish weaponizing open-weight vulnerability scanners at scale.\n\nSource: *Financial Times* Future of AI remarks, *Billionaires.Africa*, *Windows Latest*, and *Times of India* reporting (Nov. 28–30, 2026)."
+    },
     {
         "id": "black-friday-2026-emerges-as-live-stress-test-for-agentic-ai-shopping-and-site-ops",
         "title": "Black Friday 2026 Becomes Live Stress Test for Agentic AI Shopping Led by Walmart and Meta\u2019s Muse",
@@ -5005,6 +5184,41 @@ Aerospace financial analysts estimate that SpaceX's commercial launch and satell
 
   'Entertainment': [
     {
+        "id": "gotham-film-awards-2026-open-awards-season-at-cipriani-wall-street",
+        "title": "36th Annual Gotham Film Awards Open Awards Season at Cipriani Wall Street Tonight",
+        "kicker": "FILM & CULTURE • NEW YORK CITY",
+        "summary": "Independent cinema's top contenders gather in Lower Manhattan tonight for the 36th Gotham Film Awards, capping a bustling New York holiday weekend marked by the rescheduled 100th Macy's Parade and a $217M box office frame.",
+        "category": "Entertainment",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Arts, Film & Culture Desk",
+            "avatar": "/images/authors/staff.webp"
+        },
+        "publishedAt": "Nov 30, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/gotham-film-awards-2026-open-awards-season-at-cipriani-wall-street.webp",
+        "imageCaption": "Olivia Wilde, Seth Rogen, Penélope Cruz, and Edward Norton in 'The Invite,' one of five films tied with four nominations at tonight's 36th Annual Gotham Film Awards at Cipriani Wall Street.",
+        "imageCredit": "TheWrap / A24",
+        "tags": [
+            "Gotham Awards",
+            "Cipriani Wall Street",
+            "Independent Film",
+            "New York Culture",
+            "Thanksgiving Box Office",
+            "Awards Season"
+        ],
+        "bullets": [
+            "The 36th Annual Gotham Film Awards take place tonight, Nov. 30, at Cipriani Wall Street in Lower Manhattan, launching the 2026–27 prestige awards calendar.",
+            "Five films—'The Invite,' 'Clarissa,' 'All of a Sudden,' 'La Gradiva,' and 'Tender Loving Care'—enter tied atop the field with four nominations each, alongside acting contenders Mahershala Ali, Julianne Moore, and John Turturro.",
+            "The ceremony follows a memorable NYC holiday weekend featuring Saturday's historic rescheduled 100th Macy's Parade and 'The Hunger Games: Sunrise on the Reaping' leading a $217 million five-day box office."
+        ],
+        "body": "NEW YORK — Hollywood and independent cinema's prestige corridor turns its spotlight onto Lower Manhattan tonight as the **36th Annual Gotham Film Awards** convene at **Cipriani Wall Street**, formally opening the 2026–27 film awards race after a whirlwind New York City Thanksgiving weekend.\n\nPresented by the **Gotham Film & Media Institute**, tonight's black-tie ceremony brings together independent directors, studio campaigners, and marquee performers across an unusually wide-open field. Five titles enter tied for the most nominations with **four nods apiece**: A24's relationship comedy-drama ***The Invite*** (directed by Olivia Wilde and starring Seth Rogen, Penélope Cruz, and Edward Norton), NEON's ***Clarissa***, ***All of a Sudden***, ***La Gradiva***, and ***Tender Loving Care***.\n\n### Competitive Acting Fields and Return of the Audience Award\n\nThis year's 11-film **Best Feature** slate reflects aggressive acquisitions by independent distributors including A24 (*Club Kid*, *The Debut*, *The Invite*, *Primetime*), NEON (*Clarissa*, *Paper Tiger*), MUBI (*Teenage Sex and Death at Camp Miasma*), and Amazon MGM Studios (*Your Mother Your Mother Your Mother*), alongside *Dreams in Nightmares*, *Josephine*, and *Mouse*.\n\nIn the competitive acting races, voters face stacked lineups: **Outstanding Lead Performance** pits **Mahershala Ali** (*Your Mother Your Mother Your Mother*), **Julianne Moore** (*The Debut*), **Ian McKellen** (*The Christophers*), **John Turturro** (*The Only Living Pickpocket in New York*), **Andrew Scott** (*Elsinore*), **Sophie Okonedo** (*Clarissa*), **Gillian Anderson**, **Jeon Do-yeon**, **John Early**, and **John Malkovich**. **Outstanding Supporting Performance** features **Penélope Cruz** (*The Invite*), **Adam Driver** (*Paper Tiger*), **Andrew Garfield** (*Artificial*), **Sandra Hüller** (*Fatherland*), **Channing Tatum** (*Josephine*), **Tom Courtenay**, **Esmé Creed-Miles**, **Skyler Gisondo**, **Kate O'Flynn**, and **Tao Okamoto**.\n\n- **Audience Award Returns:** After a six-year hiatus, the **Gotham Audience Award** returns to tonight's broadcast, determined directly by Gotham membership votes.\n- **Career Tributes:** Honorary citations will recognize **Danny Boyle** (Director Tribute), stop-motion studio **Laika** (Anniversary Tribute), **Ellen Burstyn**, **Inde Navarrette** (Spotlight Tribute for *Obsession*), and ***Elsinore*** (Legacy Tribute honoring the late Ian Charleson).\n\n### Capping a Landmark NYC Holiday Cultural Weekend\n\nTonight's red carpet closes a remarkable stretch across the five boroughs. After Thursday's nor'easter forced the **100th Macy's Thanksgiving Day Parade** into an unprecedented move to **Saturday, November 28**, clear weekend skies drew massive Midtown crowds from the Upper West Side to Herald Square before holiday moviegoers pushed the domestic five-day Thanksgiving box office to roughly **$217 million**—led by Lionsgate's ***The Hunger Games: Sunrise on the Reaping*** ($83.5 million over five days, **$231.7 million** cumulative), ahead of Universal's ***Focker In-Law*** ($39.5 million) and Disney's ***Hexed*** ($32 million). For awards strategists gathering beneath Cipriani's marble columns tonight, a strong Gotham speech remains the season's sharpest launchpad into December critics' polls.\n\nSource: Gotham Film & Media Institute, *TheWrap*, *The Daily Beast*, and *Boxoffice Pro* weekend reporting (Nov. 29–30, 2026)."
+    },
+    {
         "id": "hunger-games-sunrise-on-the-reaping-dominates-thanksgiving-box-office-past-200m",
         "title": "\u2018The Hunger Games: Sunrise on the Reaping\u2019 Dominates Thanksgiving Box Office Past $200 Million Domestic",
         "kicker": "BOX OFFICE \u2022 CINEMA",
@@ -5655,6 +5869,42 @@ Furthermore, cloud streaming platforms and mobile distribution networks have low
   ],
 
   'Sports': [
+    {
+        "id": "xavier-gipson-punt-return-powers-giants-past-colts-34-30-harbaugh-200th-win",
+        "title": "Xavier Gipson’s 67-Yard Punt Return Powers Giants Past Colts 34–30 for John Harbaugh’s 200th Win",
+        "kicker": "NFL SUNDAY • NEW YORK GIANTS",
+        "summary": "Scoring 14 unanswered fourth-quarter points capped by Xavier Gipson's electric 67-yard punt return touchdown, the New York Giants rallied past Indianapolis 34–30 Sunday to hand coach John Harbaugh his 200th career NFL victory.",
+        "category": "Sports",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "New York Sports Desk",
+            "avatar": "/images/authors/staff.webp"
+        },
+        "publishedAt": "Nov 30, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/xavier-gipson-punt-return-powers-giants-past-colts-34-30-harbaugh-200th-win.webp",
+        "imageCaption": "New York Giants wide receiver and return specialist Xavier Gipson (#80) sprints downfield during Sunday's 34–30 comeback victory over the Indianapolis Colts at Lucas Oil Stadium.",
+        "imageCredit": "New York Giants / NFL",
+        "tags": [
+            "New York Giants",
+            "Xavier Gipson",
+            "John Harbaugh",
+            "NFL",
+            "New York Jets",
+            "New York Knicks",
+            "NFC East"
+        ],
+        "bullets": [
+            "Trailing 30–20 entering the fourth quarter, the Giants scored 14 unanswered points—sealed by Xavier Gipson's 67-yard punt return touchdown with 6:48 remaining—to beat Indianapolis 34–30.",
+            "Head coach John Harbaugh earned his 200th career NFL coaching win (187 regular season, 13 postseason), becoming just the 13th coach in league history to reach the milestone as New York improved to 7–3–1.",
+            "In a mixed New York Sunday across the pro leagues, the Jets defeated Miami 23–12 while the Knicks fell 132–108 to Atlanta at Madison Square Garden."
+        ],
+        "body": "INDIANAPOLIS — With their NFC East lead wobbling and a ten-point fourth-quarter deficit staring them down on the road, the **New York Giants** leaned on explosive special teams and relentless poise Sunday afternoon, storming back with **14 unanswered fourth-quarter points** to defeat the **Indianapolis Colts 34–30** at Lucas Oil Stadium.\n\nThe victory pushed New York to **7–3–1** atop the division—just ahead of a pivotal December opener at home against the 10–1 San Francisco 49ers—and delivered head coach **John Harbaugh** his **200th career NFL win** (187 regular season and 13 postseason), making him only the **13th coach in pro football history** to join the 200-win fraternity alongside Don Shula, Bill Belichick, Andy Reid, and Tom Landry.\n\n### Xavier Gipson Delivers Historic Two-Way Spark\n\nAfter Anthony Richardson Sr.'s one-yard touchdown sneak put Indianapolis ahead **30–20** early in the fourth quarter, New York's rally ignited immediately. Backup quarterback **Jameis Winston** punched in a one-yard rushing touchdown with **10:02** remaining to trim the margin to three.\n\nMinutes later, recently signed wideout and returner **Xavier Gipson** flipped the game on its head. Fielding a Colts punt cleanly, Gipson sliced through traffic and raced **67 yards down the sideline for the go-ahead touchdown** with **6:48** left, giving New York a 34–30 lead it would never relinquish. Combined with his **49-yard jet-sweep rushing touchdown** in the first half, Gipson became the first NFL player in a decade to score both a rushing touchdown and a punt-return touchdown in the same game.\n\n- **Air Attack & Ground Clincher:** Quarterback **J.J. McCarthy** finished 13-of-22 for **268 yards** and a touchdown pass, repeatedly finding rookie receiver **Malachi Fields**, who erupted for **140 receiving yards on four catches** (every reception gaining at least 25 yards, including a 25-yard score). New York's offensive line then drained nearly the final five minutes off the clock with three clutch first downs.\n- **Colts Bright Spots:** In defeat (3–9), **Jonathan Taylor** rushed for a season-high **133 yards and two touchdowns** on 21 carries, while **Anthony Richardson Sr.** threw for 198 yards and ran for 53 yards and a score.\n\n### Jets Cruise Past Dolphins as Hawks Snap Knicks at MSG\n\nElsewhere across New York's packed Sunday slate, the **New York Jets** handled the **Miami Dolphins 23–12** at Hard Rock Stadium to cap a clean NFL road sweep for the metropolitan area. At Madison Square Garden on Sunday night, however, the **Atlanta Hawks** rode a blistering **19-for-41 three-point barrage** to defeat the **New York Knicks 132–108**, handing New York (12–8) a wire-to-wire loss despite **27 points and 10 rebounds** from **Karl-Anthony Towns** and **20 points** from **Jalen Brunson**.\n\nSource: New York Giants, New York Jets, NBA game logs, and *Sports Illustrated* reporting (Nov. 29–30, 2026)."
+    },
     {
         "id": "bears-eagles-and-bills-prevail-in-dramatic-thanksgiving-day-nfl-tripleheader",
         "title": "Rams Open Thanksgiving Week Past Packers Before Bears, Eagles, and Bills Sweep Holiday Tripleheader",
@@ -6325,6 +6575,42 @@ On the stadium infrastructure front, club executives evaluated demonstrations of
   ],
 
   'Science': [
+    {
+        "id": "nasa-tess-watches-giant-exoplanet-toi-2535-b-transits-vanish",
+        "title": "NASA’s TESS Watches Giant Exoplanet TOI-2535 b’s Transits Slowly Vanish Over Seven Years",
+        "kicker": "SPACE & ASTRONOMY • NASA TESS",
+        "summary": "Astronomers analyzing seven years of NASA TESS observations say the gas giant TOI-2535 b became the first known exoplanet around a single star whose transits disappeared entirely in 2026 due to a hidden companion's gravitational tug.",
+        "category": "Science",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Science & Space Exploration Desk",
+            "avatar": "/images/authors/staff.webp"
+        },
+        "publishedAt": "Nov 30, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/nasa-tess-watches-giant-exoplanet-toi-2535-b-transits-vanish.webp",
+        "imageCaption": "Artist concept illustrating hot Jupiter gas giant exoplanets; seven years of NASA TESS data revealed that TOI-2535 b's transits disappeared in 2026 as a companion planet tilted its orbit.",
+        "imageCredit": "NASA / ESA / SciTechDaily",
+        "tags": [
+            "NASA",
+            "TESS",
+            "Exoplanets",
+            "TOI-2535 b",
+            "Astronomy",
+            "Astrophysics",
+            "UCLA"
+        ],
+        "bullets": [
+            "Using NASA's Transiting Exoplanet Survey Satellite (TESS) from April 2019 through March 2026, a UCLA-led team documented the complete disappearance of exoplanet TOI-2535 b's starlight transits.",
+            "Orbiting a star roughly 1,000 light-years away every 8.25 days, TOI-2535 b is the first confirmed exoplanet around a single star observed to cease transiting entirely.",
+            "Published in The Astrophysical Journal Letters, orbital modeling indicates a mutually inclined companion planet is pulling TOI-2535 b out of Earth's line of sight—and it will not return to view for 30 to 50 years."
+        ],
+        "body": "In an extraordinary seven-year cosmic disappearing act captured by **NASA's Transiting Exoplanet Survey Satellite (TESS)**, astronomers have documented a giant exoplanet orbiting a distant sun slowly tilt its orbital path out of Earth's line of sight—until its telltale dips in starlight vanished altogether in 2026.\n\nDetailed in *The Astrophysical Journal Letters* by a **UCLA-led astronomy team**, the findings center on **TOI-2535 b**, a hot-Jupiter gas giant located roughly **1,000 light-years from Earth** that whips around its host star every **8.25 days**. Between **April 2019 and March 2026**, TESS repeatedly monitored the star's brightness, capturing the subtle shadows cast each time the planet crossed in front of its stellar disk. Over that span, astronomers watched those transits grow progressively shorter and shallower before stopping completely this year.\n\n### Gravitational Tug-of-War With an Unseen Neighbor\n\nNormally, planetary transits repeat with clockwork predictability unless an outside force disturbs the orbit. By combining seven years of TESS photometry with ground-based radial-velocity measurements, researchers concluded that **TOI-2535 b** is locked in a long-term gravitational tug-of-war with a second, unseen companion planet orbiting on a differently tilted plane.\n\n- **Precessing Orbital Tilt:** Mutual gravitational torques from the inclined neighbor—estimated to be at least a Saturn-mass companion—are gradually precessing TOI-2535 b's orbital orientation so it appears from Earth to graze closer to the edge of its star before missing the stellar disk entirely.\n- **First Around a Single Star:** While rare transit disappearances have previously been inferred in complex multi-star systems, TOI-2535 b marks the **first confirmed exoplanet orbiting a single star** whose transits were directly watched fading away from start to finish.\n- **Decades-Long Absence:** Dynamical simulations indicate the planetary geometry will not swing back across Earth's line of sight for another **30 to 50 years**.\n\n### Why Vanishing Transits Matter for Exoplanet Census Maps\n\nBeyond its visual drama, the vanishing of TOI-2535 b carries major implications for how NASA and European astrophysicists interpret exoplanet demographics. Space telescopes like Kepler and TESS rely heavily on transits to catalog worlds beyond our solar system. Discovering an active, fast-precessing world dropping off transit catalogs in real time proves that many multi-planet systems hide companions on skewed, misaligned orbits that only multi-year monitoring can detect.\n\nResearchers say follow-up radial-velocity campaigns will continue tracking the host star's subtle wobble over the coming decade to pin down the exact mass and orbit of the perturbing neighbor—even while TOI-2535 b itself remains invisible to transit telescopes until the middle of the century.\n\nSource: *The Astrophysical Journal Letters*, UCLA Astronomy, *SciTechDaily*, and NASA TESS mission data (Nov. 29–30, 2026)."
+    },
     {
         "id": "columbia-zuckerman-study-finds-neurons-operate-as-versatile-multitaskers-across-brain-regions",
         "title": "Columbia Zuckerman Study Reveals Brain Neurons Act as Versatile Multitaskers Rather Than Rigid Specialists",
@@ -7012,6 +7298,41 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
   ],
 
   'Opinion': [
+    {
+        "id": "when-private-satellite-networks-become-battlefield-infrastructure-congress-must-set-rules",
+        "title": "When Private Satellites Become Battlefield Infrastructure, Congress Must Write the Rules",
+        "kicker": "EDITORIAL • NATIONAL SECURITY & GOVERNANCE",
+        "summary": "The weekend clash between SpaceX and incoming intelligence chairs proves Washington can no longer rely on informal corporate assurances when private orbital constellations sit at the heart of U.S. defense.",
+        "category": "Opinion",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Editorial Board",
+            "role": "Opinion & National Security Desk",
+            "avatar": "/images/authors/staff.webp"
+        },
+        "publishedAt": "Nov 30, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/when-private-satellite-networks-become-battlefield-infrastructure-congress-must-set-rules.webp",
+        "imageCaption": "The U.S. Capitol in Washington, where incoming congressional committee chairs are preparing formal oversight inquiries into private defense satellite networks and export-control enforcement.",
+        "imageCredit": "NASA HQ / Public Domain",
+        "tags": [
+            "Editorial",
+            "Congress",
+            "SpaceX",
+            "Defense Policy",
+            "Oversight",
+            "National Security"
+        ],
+        "bullets": [
+            "Weekend clashes over alleged Iranian Starlink exposure and Ukrainian Starshield throttling illustrate the danger of leaving critical military communications governed by ad-hoc corporate discretion.",
+            "Incoming House Intelligence Chair Jim Himes and Senate defense leaders are right to insist on sworn oversight rather than social-media denials.",
+            "Congress should codify clear export-control auditing, uninterrupted wartime service guarantees, and transparent escalation channels for all dual-use orbital contractors."
+        ],
+        "body": "A healthy democracy does not adjudicate classified battlefield communications disputes in dueling posts on social media. Yet that is precisely where American defense governance found itself this weekend after *The Washington Post* reported on a classified Pentagon briefing alleging Iranian military exploitation of **Starlink**, **SpaceX** dismissed the account on X as \"patently false,\" and incoming House Intelligence Chair **Rep. Jim Himes** pledged formal congressional scrutiny.\n\nWhether intelligence committees ultimately corroborate elements of the Defense Department briefing or vindicate SpaceX's vehement denial, the episode exposes a dangerous structural blind spot in U.S. national security. Over the past four years, low-Earth-orbit satellite constellations operated by a single private company have evolved from commercial broadband experiments into indispensable nervous systems for allied militaries, drone defense, and crisis diplomacy. Yet federal procurement law and congressional oversight still treat those orbital networks as though they were ordinary off-the-shelf hardware purchases.\n\n### Private Discretion Is No Substitute for Statutory Guardrails\n\nEvery legacy defense platform—from fighter jets to encrypted tactical radios—operates under unambiguous chains of command, statutory export controls, and inspector-general audits. By contrast, dual-use satellite networks operate as live, centrally updated software constellations. The owner holds real-time visibility over terminal telemetry, regional geofencing, and bandwidth prioritization across active conflict zones.\n\nThat arrangement creates twin risks that Congress can no longer afford to leave unresolved:\n\n- **Accountability for Gray-Market Leakage:** When sanctioned adversaries or proxy militias seek commercial terminals through third-country shell brokers, Pentagon and Treasury officials need mandatory, auditable verification logs—not press statements—confirming how unauthorized activations are detected and severed.\n- **Operational Continuity Under Fire:** As Senate inquiries into **Starshield** throttling in Ukraine have underscored, allied commanders and U.S. troops relying on taxpayer-funded satellite links cannot be left guessing whether a private executive's technical or geopolitical judgment might alter battlefield coverage mid-operation.\n\n### Three Rules the Next Congress Should Enact\n\nAs the incoming Congress organizes its intelligence and armed services dockets for January, lawmakers should resist partisan theater and focus on three durable statutory reforms. First, mandate real-time, auditable export-control telemetry sharing between dual-use satellite operators and the Departments of Defense and Commerce whenever terminals ping near sanctioned jurisdictions. Second, write ironclad continuity-of-service clauses into all Pentagon Starshield and commercial augmentation contracts so operational control rests with combatant commanders, not corporate boardrooms. Third, require regular classified briefings to the Gang of Eight and armed services committees whenever intelligence agencies flag potential adversary exploitation of U.S.-built orbital infrastructure.\n\nAmerican aerospace innovation has given the United States and its allies an extraordinary strategic edge in space. Protecting that edge requires matching private engineering brilliance with clear public law.\n\nSource: Newyorkerherald Editorial Board analysis referencing CNN *State of the Union*, *The Washington Post*, and Senate defense oversight statements (Nov. 29–30, 2026)."
+    },
     {
         "id": "the-black-friday-agent-test-why-autonomous-ai-shoppers-need-clearer-rules",
         "title": "The Black Friday Agent Test: Why Autonomous AI Shoppers Need Clearer Consumer Rules",
@@ -7997,46 +8318,46 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
   const all = getAllArticles();
   const mapping: Record<string, string[]> = {
     us: [
+      'tsa-screens-record-3-million-thanksgiving-return-travelers-amid-eastern-storms',
       'thanksgiving-storm-cuts-power-across-new-york-and-northeast-forcing-flood-rescues',
       'hochul-declares-state-of-emergency-as-thanksgiving-coastal-storm-forces-bridge-bans-nyc',
-      'brooklyn-appeals-court-clears-500m-pied-a-terre-luxury-tax-backed-by-hochul-and-mamdani',
-      'nyc-joins-national-lawsuit-challenging-federal-hud-mixed-status-immigrant-housing-rule'
+      'brooklyn-appeals-court-clears-500m-pied-a-terre-luxury-tax-backed-by-hochul-and-mamdani'
     ],
     politics: [
+      'us-forces-destroy-iranian-mine-laying-sea-drone-in-strait-of-hormuz',
       'trump-defends-nvidia-ceo-jensen-huang-amid-reports-of-doj-security-review-gaps',
       'federal-judge-alikhan-blocks-trump-administration-fcc-retaliation-against-abc-licenses',
-      'house-democrats-expand-probe-into-donald-trump-jr-1789-capital-venture-fund',
-      'federal-appeals-court-revives-trump-effort-to-transfer-manhattan-criminal-case-to-federal-court'
+      'house-democrats-expand-probe-into-donald-trump-jr-1789-capital-venture-fund'
     ],
     business: [
+      'cyber-monday-2026-poised-to-top-15-billion-first-in-us-history',
       'nasdaq-futures-surge-into-black-friday-session-as-wall-street-tests-consumer-resilience',
       'october-pce-inflation-climbs-to-3-8-percent-roiling-fed-december-rate-outlook',
-      'dow-surpasses-50000-milestone-while-nasdaq-slips-on-ai-volatility-and-fed-inflation-debate',
-      'wall-street-rebounds-in-dramatic-1450-point-surge-as-nvidia-leadership-and-treasury-yield-retreat-reignite-markets'
+      'dow-surpasses-50000-milestone-while-nasdaq-slips-on-ai-volatility-and-fed-inflation-debate'
     ],
     tech: [
+      'bill-gates-warns-open-weight-ai-models-threaten-critical-infrastructure',
       'black-friday-2026-emerges-as-live-stress-test-for-agentic-ai-shopping-and-site-ops',
       'nvidia-slump-and-anthropic-ipo-dip-deepen-ai-capex-reckoning-on-wall-street',
-      'governor-hochul-signs-five-year-ban-on-ai-chatbot-toys-citing-youth-safety-and-privacy',
-      'amazon-acquires-decart-ai-optimization-stack-in-7-5b-deal-for-hyperscale-chip-efficiency'
+      'governor-hochul-signs-five-year-ban-on-ai-chatbot-toys-citing-youth-safety-and-privacy'
     ],
     entertainment: [
+      'gotham-film-awards-2026-open-awards-season-at-cipriani-wall-street',
       'hunger-games-sunrise-on-the-reaping-dominates-thanksgiving-box-office-past-200m',
       'macys-100th-thanksgiving-parade-postponed-to-saturday-as-nbc-airs-2025-encore',
-      'radio-city-christmas-spectacular-and-lincoln-center-seven-guitars-anchor-nyc-holiday-season',
-      'broadway-posts-record-38m-early-thanksgiving-box-office-as-star-studded-revivals-propel-midtown-surge'
+      'radio-city-christmas-spectacular-and-lincoln-center-seven-guitars-anchor-nyc-holiday-season'
     ],
     sports: [
+      'xavier-gipson-punt-return-powers-giants-past-colts-34-30-harbaugh-200th-win',
       'bears-eagles-and-bills-prevail-in-dramatic-thanksgiving-day-nfl-tripleheader',
       'knicks-erupt-for-39-point-fourth-quarter-to-rout-cavaliers-121-102-for-sixth-straight-win',
-      'knicks-host-cavaliers-in-pivotal-msg-nba-cup-clash-as-rangers-target-buffalo-rebound',
-      'new-york-knicks-edge-indiana-pacers-106-103-at-msg-behind-clutch-brunson-towns-masterclass'
+      'knicks-host-cavaliers-in-pivotal-msg-nba-cup-clash-as-rangers-target-buffalo-rebound'
     ],
     science: [
+      'nasa-tess-watches-giant-exoplanet-toi-2535-b-transits-vanish',
       'columbia-zuckerman-study-finds-neurons-operate-as-versatile-multitaskers-across-brain-regions',
       'nasa-equips-titan-bound-dragonfly-rotorcraft-cameras-as-esa-euclid-spots-first-comet',
-      'deepmind-neuralgcm-and-nasa-ai-earth-models-sharpen-coastal-storm-forecasting-ahead-of-thanksgiving',
-      'landmark-phase-three-orion-four-trial-confirms-twice-yearly-sirna-therapy-slashes-cardiovascular-events'
+      'deepmind-neuralgcm-and-nasa-ai-earth-models-sharpen-coastal-storm-forecasting-ahead-of-thanksgiving'
     ]
   };
 
