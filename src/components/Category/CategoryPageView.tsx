@@ -124,13 +124,6 @@ export default function CategoryPage() {
 
             {/* Right Headline & Summary (5 Cols) */}
             <div style={{ gridColumn: 'span 5', display: 'flex', flexDirection: 'column' }}>
-              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '8px' }}>
-                <span className="aura-pill">
-                  {lead.kicker}
-                </span>
-                
-              </div>
-
               <Link href={getArticleUrl(lead)} style={{ textDecoration: 'none', marginBottom: '10px' }}>
                 <h2 className="font-heading" style={{
                   fontSize: 'clamp(1.4rem, 2.2vw, 1.85rem)',
@@ -204,10 +197,6 @@ export default function CategoryPage() {
                 </Link>
 
                 <div style={{ display: 'flex', flexDirection: 'column' }}>
-                  <span className="aura-pill" style={{ marginBottom: '4px' }}>
-                    {story.kicker}
-                  </span>
-
                   <Link href={getArticleUrl(story)} style={{ textDecoration: 'none' }}>
                     <h3 className="font-heading" style={{
                       fontSize: '1rem',
@@ -255,14 +244,9 @@ export default function CategoryPage() {
                     borderBottom: idx !== sidebarDispatches.length - 1 ? '1px solid var(--border-rule)' : 'none'
                   }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '2px' }}>
-                    <span className="aura-pill">
-                      {disp.kicker}
-                    </span>
-                    <span style={{ fontSize: '0.62rem', color: 'var(--text-muted)' }}>
-                      {disp.publishedAt}
-                    </span>
-                  </div>
+                  <span style={{ fontSize: '0.62rem', color: 'var(--text-muted)', display: 'block', marginBottom: '2px' }}>
+                    {disp.publishedAt}
+                  </span>
 
                   <Link href={getArticleUrl(disp)} style={{ textDecoration: 'none' }}>
                     <h5 className="font-heading" style={{
@@ -314,10 +298,6 @@ export default function CategoryPage() {
                     <img src={art.imageUrl} alt={art.title} className="aura-card-img" />
                   </div>
                 </Link>
-
-                <span className="aura-pill" style={{ marginBottom: '4px' }}>
-                  {art.kicker}
-                </span>
 
                 <Link href={getArticleUrl(art)} style={{ textDecoration: 'none' }}>
                   <h4 className="font-heading" style={{

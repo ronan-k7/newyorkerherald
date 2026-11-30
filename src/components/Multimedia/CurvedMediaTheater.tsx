@@ -83,7 +83,7 @@ export default function CurvedMediaTheater() {
               </div>
 
               <span className="aura-pill" style={{ marginBottom: '4px' }}>
-                {vid.category} • {vid.views}
+                {vid.category}
               </span>
 
               <h4 className="font-heading" style={{ fontSize: '0.88rem', fontWeight: 800, lineHeight: 1.25, color: 'var(--text-primary)', marginBottom: '4px' }}>

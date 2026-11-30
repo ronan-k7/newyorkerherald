@@ -1,8 +1,17 @@
 import type { Metadata } from 'next';
-import { notFound } from 'next/navigation';
+import { notFound, redirect } from 'next/navigation';
 import { getArticleById, getArticleUrl } from '@/data/newsData';
 import ArticleClientWrapper from './ArticleClientWrapper';
 import { SITE_URL, parsePublishedTimeToIso } from '@/lib/siteConfig';
+import {
+  HERRERA_AUDIT_ID,
+  HERRERA_AUDIT_URL,
+  HERRERA_AUDIT_TITLE,
+  HERRERA_AUDIT_DECK,
+  HERRERA_AUDIT_SHARE_IMAGE,
+  HERRERA_AUDIT_PARAGRAPHS,
+  HERRERA_AUDIT_ARTICLE
+} from '@/data/herreraAuditArticle';
 
 type Props = {
   params: Promise<{ category: string; slug: string }>;
@@ -12,7 +21,100 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const baseUrl = SITE_URL;
 
-  if (slug.includes('rossini')) {
+  if (slug === HERRERA_AUDIT_ID) {
+    const canonicalUrl = `${baseUrl}${HERRERA_AUDIT_URL}`;
+    const shareCardUrl = `${baseUrl}${HERRERA_AUDIT_SHARE_IMAGE}`;
+    const portraitUrl = `${baseUrl}/images/rossini/julio-herrera-velutini.jpg`;
+    const publishedIso = parsePublishedTimeToIso(HERRERA_AUDIT_ARTICLE.publishedAt);
+    const keywords = [
+      'Mark Rossini',
+      'Julio Herrera Velutini',
+      'Wanda Vázquez Garced',
+      'Bancrédito International Bank & Trust Corporation',
+      'OCIF',
+      'George Joyner',
+      'Puerto Rico corruption case',
+      'Presidential pardon',
+      'Donald Trump',
+      'Bank audits'
+    ];
+
+    return {
+      title: HERRERA_AUDIT_TITLE,
+      description: HERRERA_AUDIT_DECK,
+      keywords,
+      authors: [{ name: 'Newyorkerherald Staff', url: `${baseUrl}/author/editorial-board` }],
+      creator: 'Newyorkerherald',
+      publisher: 'Newyorkerherald Media Group',
+      category: 'Politics',
+      alternates: {
+        canonical: canonicalUrl
+      },
+      robots: {
+        index: true,
+        follow: true,
+        googleBot: {
+          index: true,
+          follow: true,
+          'max-video-preview': -1,
+          'max-image-preview': 'large',
+          'max-snippet': -1
+        }
+      },
+      openGraph: {
+        title: HERRERA_AUDIT_TITLE,
+        description: HERRERA_AUDIT_DECK,
+        url: canonicalUrl,
+        siteName: 'Newyorkerherald',
+        locale: 'en_US',
+        type: 'article',
+        publishedTime: publishedIso,
+        modifiedTime: publishedIso,
+        authors: [`${baseUrl}/author/editorial-board`],
+        section: 'Politics',
+        tags: keywords,
+        images: [
+          {
+            url: shareCardUrl,
+            width: 1200,
+            height: 630,
+            type: 'image/jpeg',
+            alt: 'Rossini says Herrera Velutini sought a fair audit of his bank — Julio Herrera Velutini, Mark Rossini, and Wanda Vázquez Garced'
+          },
+          {
+            url: portraitUrl,
+            width: 1086,
+            height: 1448,
+            type: 'image/jpeg',
+            alt: 'Julio Herrera Velutini, founder of Bancrédito International Bank & Trust Corporation'
+          }
+        ]
+      },
+      other: {
+        'article:published_time': publishedIso,
+        'article:modified_time': publishedIso,
+        'publish_date': publishedIso,
+        'article:section': 'Politics',
+        'article:author': 'Newyorkerherald Staff',
+        'news_keywords': keywords.join(', ')
+      },
+      twitter: {
+        card: 'summary_large_image',
+        site: '@newyorkerherald',
+        creator: '@newyorkerherald',
+        title: HERRERA_AUDIT_TITLE,
+        description: HERRERA_AUDIT_DECK,
+        images: [
+          {
+            url: shareCardUrl,
+            alt: 'Rossini says Herrera Velutini sought a fair audit of his bank'
+          }
+        ]
+      }
+    };
+  }
+
+  if (slug.includes('rossini') && slug !== HERRERA_AUDIT_ID) {
     const canonicalUrl = `${baseUrl}/politics/mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure`;
     const imageUrl = `${baseUrl}/images/rossini/mark-rossini.webp`;
     const cleanTitle = 'Mark Rossini Receives Second Full Pardon as Federal Case Moves Toward Closure';
@@ -205,7 +307,127 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function DynamicArticlePage({ params }: Props) {
   const { category, slug } = await params;
 
-  if (slug.includes('rossini') || slug.includes('turhan-mildon') || slug === 'the-vanity-of-alina-habba-mildon') {
+  if (slug === HERRERA_AUDIT_ID) {
+    if (category !== 'politics') {
+      redirect(HERRERA_AUDIT_URL);
+    }
+    const baseUrl = SITE_URL;
+    const canonicalUrl = `${baseUrl}${HERRERA_AUDIT_URL}`;
+    const shareCardUrl = `${baseUrl}${HERRERA_AUDIT_SHARE_IMAGE}`;
+    const portraitUrl = `${baseUrl}/images/rossini/julio-herrera-velutini.jpg`;
+    const publishedIso = parsePublishedTimeToIso(HERRERA_AUDIT_ARTICLE.publishedAt);
+    const articleBody = HERRERA_AUDIT_PARAGRAPHS.join('\n\n');
+    const wordCount = articleBody.split(/\s+/).filter(Boolean).length;
+
+    const structuredData = {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'NewsArticle',
+          '@id': `${canonicalUrl}#article`,
+          mainEntityOfPage: {
+            '@type': 'WebPage',
+            '@id': canonicalUrl
+          },
+          headline: HERRERA_AUDIT_TITLE,
+          alternativeHeadline: HERRERA_AUDIT_DECK,
+          description: HERRERA_AUDIT_DECK,
+          articleSection: 'Politics',
+          inLanguage: 'en-US',
+          isAccessibleForFree: true,
+          wordCount,
+          articleBody,
+          datePublished: publishedIso,
+          dateModified: publishedIso,
+          url: canonicalUrl,
+          image: [
+            {
+              '@type': 'ImageObject',
+              url: shareCardUrl,
+              width: 1200,
+              height: 630
+            },
+            {
+              '@type': 'ImageObject',
+              url: portraitUrl,
+              width: 1086,
+              height: 1448
+            }
+          ],
+          keywords: [
+            'Mark Rossini',
+            'Julio Herrera Velutini',
+            'Wanda Vázquez Garced',
+            'Bancrédito International Bank & Trust Corporation',
+            'OCIF',
+            'George Joyner',
+            'Puerto Rico',
+            'Donald Trump'
+          ],
+          about: [
+            { '@type': 'Person', name: 'Julio Herrera Velutini' },
+            { '@type': 'Person', name: 'Mark Rossini' },
+            { '@type': 'Person', name: 'Wanda Vázquez Garced' },
+            { '@type': 'Person', name: 'George Joyner' },
+            { '@type': 'Organization', name: 'Bancrédito International Bank & Trust Corporation' },
+            { '@type': 'GovernmentOrganization', name: 'Puerto Rico Office of the Commissioner of Financial Institutions (OCIF)' }
+          ],
+          author: {
+            '@type': 'Organization',
+            name: 'Newyorkerherald Staff',
+            url: `${baseUrl}/author/editorial-board`
+          },
+          publisher: {
+            '@type': 'Organization',
+            name: 'Newyorkerherald',
+            url: baseUrl,
+            logo: {
+              '@type': 'ImageObject',
+              url: shareCardUrl,
+              width: 1200,
+              height: 630
+            }
+          }
+        },
+        {
+          '@type': 'BreadcrumbList',
+          '@id': `${canonicalUrl}#breadcrumb`,
+          itemListElement: [
+            {
+              '@type': 'ListItem',
+              position: 1,
+              name: 'Home',
+              item: baseUrl
+            },
+            {
+              '@type': 'ListItem',
+              position: 2,
+              name: 'Politics',
+              item: `${baseUrl}/politics`
+            },
+            {
+              '@type': 'ListItem',
+              position: 3,
+              name: HERRERA_AUDIT_TITLE,
+              item: canonicalUrl
+            }
+          ]
+        }
+      ]
+    };
+
+    return (
+      <>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
+        />
+        <ArticleClientWrapper category={category} slug={slug} />
+      </>
+    );
+  }
+
+  if ((slug.includes('rossini') && slug !== HERRERA_AUDIT_ID) || slug.includes('turhan-mildon') || slug === 'the-vanity-of-alina-habba-mildon') {
     return <ArticleClientWrapper category={category} slug={slug} />;
   }
 

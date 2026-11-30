@@ -119,7 +119,7 @@ export default function AlinaHabbaSpecialDossierPage() {
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
               <span className="aura-pill" style={{ letterSpacing: '0.06em' }}>
-                U.S. News
+                US
               </span>
               <span style={{ fontSize: '0.76rem', color: 'var(--text-muted)', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '4px' }}>
                 <Clock size={13} /> 12 min read

@@ -82,7 +82,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: fullUrl,
       lastModified: articleDate,
       changeFrequency: 'daily',
-      priority: article.id === 'the-vanity-of-alina-habba-mildon' ? 0.95 : 0.8,
+      priority:
+        article.id === 'the-vanity-of-alina-habba-mildon' ||
+        article.id === 'rossini-says-herrera-velutini-sought-a-fair-audit-of-his-bank'
+          ? 0.95
+          : 0.8,
     });
   }
 

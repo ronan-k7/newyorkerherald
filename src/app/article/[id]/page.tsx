@@ -176,7 +176,7 @@ export default function ArticleDetailPage() {
             {/* Kicker & Top Actions */}
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '10px' }}>
               <span className="aura-pill">
-                {article.kicker || article.category}
+                {article.category}
               </span>
 
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
@@ -399,7 +399,7 @@ export default function ArticleDetailPage() {
 
                     <div style={{ flex: 1 }}>
                       <span className="aura-pill" style={{ marginBottom: '2px' }}>
-                        {rel.kicker}
+                        {rel.category}
                       </span>
                       <Link href={getArticleUrl(rel)} style={{ textDecoration: 'none' }}>
                         <h4 className="font-heading" style={{ fontSize: '0.78rem', fontWeight: 800, lineHeight: 1.25, color: 'var(--text-primary)', margin: '2px 0 2px 0' }}>

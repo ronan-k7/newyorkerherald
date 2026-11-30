@@ -48,14 +48,16 @@ export default function TagPage() {
 
   // Find matching articles
   const matchingArticles: Article[] = React.useMemo(() => {
-    const slugLower = slug.toLowerCase();
-    const tagLower = tagName.toLowerCase();
+    const normalize = (val: string) =>
+      val.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const slugLower = normalize(slug);
+    const tagLower = normalize(tagName);
 
     const matched = allArticles.filter(art => {
       // Check tags
       if (art.tags && art.tags.some(t => {
-        const tLower = t.toLowerCase();
-        const tSlug = t.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+        const tLower = normalize(t);
+        const tSlug = tLower.replace(/[^a-z0-9]+/g, '-');
         return tLower === tagLower || tSlug === slugLower || tLower.includes(tagLower);
       })) {
         return true;
@@ -238,7 +240,7 @@ export default function TagPage() {
                   <div style={{ padding: '24px 28px', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '10px' }}>
                       <span className="aura-pill">
-                        {art.kicker || art.category}
+                        {art.category}
                       </span>
                       <span style={{ fontSize: '0.74rem', color: 'var(--text-muted)' }}>
                         {art.publishedAt}

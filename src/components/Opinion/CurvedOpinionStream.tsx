@@ -56,7 +56,7 @@ export default function CurvedOpinionStream() {
               </div>
 
               <span className="aura-pill" style={{ marginBottom: '4px' }}>
-                {col.columnTitle}
+                Opinion
               </span>
 
               <h4 className="font-heading" style={{

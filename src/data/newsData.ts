@@ -7,6 +7,11 @@ import {
   VAZQUEZ_SENTENCING_DATE,
   VAZQUEZ_SENTENCING_PARAGRAPHS
 } from '@/data/vazquezSentencingArticle';
+import {
+  HERRERA_AUDIT_ID,
+  HERRERA_AUDIT_URL,
+  HERRERA_AUDIT_ARTICLE
+} from '@/data/herreraAuditArticle';
 
 export const BREAKING_NEWS_ITEMS = [
   {
@@ -2908,6 +2913,7 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
     }
   ],
   'Politics': [
+    HERRERA_AUDIT_ARTICLE,
     {
         "id": "us-forces-destroy-iranian-mine-laying-sea-drone-in-strait-of-hormuz",
         "title": "U.S. Forces Destroy Iranian Mine-Laying Sea Drone in Strait of Hormuz Amid Tanker Fire Reports",
@@ -8180,6 +8186,7 @@ export function getArticleUrl(articleOrId: Article | { id: string; category?: st
       return '/politics/mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure';
     }
     if (articleOrId === VAZQUEZ_SENTENCING_ID) return '/opinion/' + VAZQUEZ_SENTENCING_ID;
+    if (articleOrId === HERRERA_AUDIT_ID) return HERRERA_AUDIT_URL;
     if (articleOrId === 'the-vanity-of-alina-habba-mildon') return '/us/the-vanity-of-alina-habba-mildon';
     if (articleOrId === 'turhan-mildon-caracas-washington-venezuela-business-interests') return '/politics/turhan-mildon-caracas-washington-venezuela-business-interests';
     const art = getArticleById(articleOrId);
@@ -8193,6 +8200,7 @@ export function getArticleUrl(articleOrId: Article | { id: string; category?: st
     return '/politics/mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure';
   }
   if (articleOrId.id === VAZQUEZ_SENTENCING_ID) return '/opinion/' + VAZQUEZ_SENTENCING_ID;
+  if (articleOrId.id === HERRERA_AUDIT_ID) return HERRERA_AUDIT_URL;
   if (articleOrId.id === 'the-vanity-of-alina-habba-mildon') return '/us/the-vanity-of-alina-habba-mildon';
   if (articleOrId.id === 'turhan-mildon-caracas-washington-venezuela-business-interests') return '/politics/turhan-mildon-caracas-washington-venezuela-business-interests';
   const catSlug = getCategorySlugFromCategoryName(articleOrId.category || 'us');

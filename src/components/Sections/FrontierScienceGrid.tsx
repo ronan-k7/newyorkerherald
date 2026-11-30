@@ -57,7 +57,7 @@ export default function FrontierScienceGrid() {
               </div>
 
               <span className="aura-pill" style={{ marginBottom: '4px' }}>
-                {art.kicker}
+                {art.category}
               </span>
 
               <Link href={getArticleUrl(art)} style={{ textDecoration: 'none' }}>

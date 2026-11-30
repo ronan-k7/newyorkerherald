@@ -251,7 +251,7 @@ export default function AuthorProfilePage() {
                   <div style={{ display: 'flex', flexDirection: 'column', minWidth: 0 }}>
                     <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '3px' }}>
                       <span className="aura-pill">
-                        {art.kicker}
+                        {art.category}
                       </span>
                     </div>
 

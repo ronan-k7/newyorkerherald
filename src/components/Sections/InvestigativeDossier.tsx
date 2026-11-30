@@ -48,7 +48,7 @@ export default function InvestigativeDossier() {
             </Link>
 
             <span style={{ fontSize: '0.68rem', fontWeight: 800, color: 'var(--brand-primary)', textTransform: 'uppercase', letterSpacing: '0.06em', display: 'block', marginBottom: '4px' }}>
-              {INVESTIGATIVE_FEATURE.kicker}
+              {INVESTIGATIVE_FEATURE.category}
             </span>
 
             <Link href={getArticleUrl(INVESTIGATIVE_FEATURE)} style={{ textDecoration: 'none' }}>

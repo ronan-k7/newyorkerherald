@@ -132,7 +132,7 @@ export default function TurhanMildonDossierPage() {
           }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
               <span className="aura-pill" style={{ letterSpacing: '0.06em' }}>
-                International Business / Politics
+                Politics
               </span>
               <span style={{ fontSize: '0.76rem', color: 'var(--text-muted)', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '4px' }}>
                 <Clock size={13} /> 9 min read
