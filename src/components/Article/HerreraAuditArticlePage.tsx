@@ -28,12 +28,12 @@ export default function HerreraAuditArticlePage() {
       <style>{`
         .ha-page-wrap { padding: 24px 20px 70px 20px; flex: 1; }
         .ha-header { border-top: 4px solid var(--text-primary); padding-top: 22px; margin-bottom: 44px; }
-        .ha-masthead { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 44px; align-items: center; }
-        .ha-title { font-family: var(--font-serif); font-size: clamp(1.7rem, 4.2vw, 3.45rem); font-weight: 700; line-height: 1.1; letter-spacing: -0.025em; color: var(--text-primary); margin: 0 0 18px 0; }
-        .ha-deck { font-family: var(--font-serif); font-style: italic; font-size: clamp(1rem, 1.5vw, 1.28rem); line-height: 1.52; color: var(--text-secondary); margin: 0 0 22px 0; padding-left: 16px; border-left: 3px solid var(--brand-primary); max-width: 680px; }
+        .ha-masthead { display: grid; grid-template-columns: minmax(0, 1fr) 440px; gap: 40px; align-items: center; }
+        .ha-title { font-family: var(--font-heading); font-size: clamp(1.8rem, 3.8vw, 3.1rem); font-weight: 900; line-height: 1.08; letter-spacing: -0.035em; color: var(--text-primary); margin: 0 0 18px 0; }
+        .ha-deck { font-family: var(--font-body); font-size: clamp(1rem, 1.35vw, 1.16rem); line-height: 1.55; color: var(--text-secondary); margin: 0 0 22px 0; padding-left: 16px; border-left: 3px solid var(--brand-primary); max-width: 680px; }
         .ha-byline-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 14px; border-top: 1px solid var(--border-hairline); }
-        .ha-p { font-family: var(--font-serif); font-size: 1.18rem; line-height: 1.85; color: var(--text-secondary); margin: 0 0 24px 0; }
-        .ha-p-first::first-letter { font-family: var(--font-heading); font-weight: 900; font-size: 4rem; line-height: 0.82; float: left; padding: 6px 12px 0 0; color: var(--brand-primary); }
+        .ha-p { font-family: var(--font-body); font-size: 1.04rem; line-height: 1.8; color: var(--text-secondary); margin: 0 0 22px 0; }
+        .ha-p-first::first-letter { font-family: var(--font-heading); font-weight: 900; font-size: 3.4rem; line-height: 0.85; float: left; padding: 5px 11px 0 0; color: var(--brand-primary); }
         .ha-gallery-wrap { max-width: 520px; margin: 28px auto 34px auto; padding: 14px; background-color: var(--bg-surface-elevated); border: 1px solid var(--border-hairline); border-radius: var(--radius-sm); }
         .ha-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
         .ha-gallery-cap { padding: 10px 12px; font-size: 0.75rem; line-height: 1.4; color: var(--text-secondary); border-top: 1px solid var(--border-hairline); }
@@ -41,17 +41,17 @@ export default function HerreraAuditArticlePage() {
         .ha-related { max-width: 820px; margin: 36px auto 0 auto; padding: 20px 22px; background-color: var(--bg-surface-elevated); border: 1px solid var(--border-hairline); border-radius: var(--radius-sm); }
         @media (max-width: 960px) {
           .ha-masthead { grid-template-columns: 1fr; gap: 24px; }
-          .ha-masthead-figure { max-width: 300px; margin: 0 auto; }
+          .ha-masthead-figure { max-width: 540px; margin: 0 auto; }
         }
         @media (max-width: 640px) {
           .ha-page-wrap { padding: 14px 14px 48px 14px; }
           .ha-header { border-top-width: 3px; padding-top: 14px; margin-bottom: 26px; }
           .ha-title { font-size: 1.68rem; line-height: 1.14; margin-bottom: 14px; }
-          .ha-deck { font-size: 0.98rem; line-height: 1.5; padding-left: 12px; margin-bottom: 16px; }
+          .ha-deck { font-size: 0.96rem; line-height: 1.5; padding-left: 12px; margin-bottom: 16px; }
           .ha-byline-bar { align-items: flex-start; gap: 10px; }
-          .ha-masthead-figure { max-width: 260px; }
-          .ha-p { font-size: 1.03rem; line-height: 1.72; margin-bottom: 18px; }
-          .ha-p-first::first-letter { font-size: 2.9rem; line-height: 0.86; padding: 4px 9px 0 0; }
+          .ha-masthead-figure { max-width: 100%; }
+          .ha-p { font-size: 0.98rem; line-height: 1.72; margin-bottom: 18px; }
+          .ha-p-first::first-letter { font-size: 2.75rem; line-height: 0.88; padding: 4px 9px 0 0; }
           .ha-gallery-wrap { margin: 22px auto 24px auto; padding: 10px; }
           .ha-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
           .ha-gallery-cap { padding: 8px 9px; font-size: 0.69rem; line-height: 1.35; }
@@ -121,14 +121,14 @@ export default function HerreraAuditArticlePage() {
             >
               <img
                 src={HERRERA_AUDIT_IMAGE}
-                alt="Julio Herrera Velutini, banker and founder of Bancrédito International Bank & Trust Corporation"
-                width={1086}
-                height={1448}
+                alt="Mark Rossini and Julio Herrera Velutini beside Bancrédito International Bank & Trust Corporation and financial audit documents"
+                width={1024}
+                height={576}
                 decoding="async"
-                style={{ width: '100%', height: 'auto', aspectRatio: '3 / 4', objectFit: 'cover', objectPosition: 'center top', display: 'block' }}
+                style={{ width: '100%', height: 'auto', aspectRatio: '16 / 9', objectFit: 'cover', objectPosition: 'center center', display: 'block' }}
               />
               <figcaption style={{ padding: '10px 14px', fontSize: '0.74rem', color: 'var(--text-secondary)', borderTop: '1px solid var(--border-hairline)', lineHeight: 1.4 }}>
-                <strong style={{ color: 'var(--text-primary)' }}>Julio Herrera Velutini</strong>, banker and founder of Bancrédito International Bank &amp; Trust Corporation.
+                <strong style={{ color: 'var(--text-primary)' }}>Mark Rossini and Julio Herrera Velutini</strong>, alongside Bancrédito International Bank &amp; Trust Corporation and financial audit records.
               </figcaption>
             </figure>
           </div>

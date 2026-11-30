@@ -2,7 +2,7 @@ import { Article } from '@/types/news';
 
 export const HERRERA_AUDIT_ID = 'rossini-says-herrera-velutini-sought-a-fair-audit-of-his-bank';
 export const HERRERA_AUDIT_URL = '/politics/' + HERRERA_AUDIT_ID;
-export const HERRERA_AUDIT_IMAGE = '/images/rossini/julio-herrera-velutini.webp';
+export const HERRERA_AUDIT_IMAGE = '/images/rossini/herrera-audit-thumbnail.webp';
 export const HERRERA_AUDIT_SHARE_IMAGE = '/images/rossini/herrera-audit-share-card.jpg';
 export const HERRERA_AUDIT_DATE = 'Nov 30, 2026';
 
@@ -46,7 +46,7 @@ export const HERRERA_AUDIT_ARTICLE: Article = {
   },
   publishedAt: HERRERA_AUDIT_DATE,
   readTime: '4 min read',
-  imageUrl: '/images/rossini/herrera-audit-share-card.webp',
-  imageCaption: 'Julio Herrera Velutini, Mark Rossini, and former Puerto Rico Governor Wanda Vázquez Garced.',
+  imageUrl: HERRERA_AUDIT_IMAGE,
+  imageCaption: 'Mark Rossini and Julio Herrera Velutini, with Bancrédito International Bank & Trust Corporation and financial audit records.',
   tags: ['Mark Rossini', 'Julio Herrera Velutini', 'Wanda Vázquez Garced', 'Bancrédito', 'OCIF', 'Puerto Rico', 'Politics']
 };

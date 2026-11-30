@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (slug === HERRERA_AUDIT_ID) {
     const canonicalUrl = `${baseUrl}${HERRERA_AUDIT_URL}`;
     const shareCardUrl = `${baseUrl}${HERRERA_AUDIT_SHARE_IMAGE}`;
-    const portraitUrl = `${baseUrl}/images/rossini/julio-herrera-velutini.jpg`;
+    const thumbnailUrl = `${baseUrl}/images/rossini/herrera-audit-thumbnail.jpg`;
     const publishedIso = parsePublishedTimeToIso(HERRERA_AUDIT_ARTICLE.publishedAt);
     const keywords = [
       'Mark Rossini',
@@ -82,11 +82,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
             alt: 'Rossini says Herrera Velutini sought a fair audit of his bank — Julio Herrera Velutini, Mark Rossini, and Wanda Vázquez Garced'
           },
           {
-            url: portraitUrl,
-            width: 1086,
-            height: 1448,
+            url: thumbnailUrl,
+            width: 1024,
+            height: 576,
             type: 'image/jpeg',
-            alt: 'Julio Herrera Velutini, founder of Bancrédito International Bank & Trust Corporation'
+            alt: 'Mark Rossini and Julio Herrera Velutini beside Bancrédito International Bank & Trust Corporation and audit records'
           }
         ]
       },
@@ -314,7 +314,7 @@ export default async function DynamicArticlePage({ params }: Props) {
     const baseUrl = SITE_URL;
     const canonicalUrl = `${baseUrl}${HERRERA_AUDIT_URL}`;
     const shareCardUrl = `${baseUrl}${HERRERA_AUDIT_SHARE_IMAGE}`;
-    const portraitUrl = `${baseUrl}/images/rossini/julio-herrera-velutini.jpg`;
+    const thumbnailUrl = `${baseUrl}/images/rossini/herrera-audit-thumbnail.jpg`;
     const publishedIso = parsePublishedTimeToIso(HERRERA_AUDIT_ARTICLE.publishedAt);
     const articleBody = HERRERA_AUDIT_PARAGRAPHS.join('\n\n');
     const wordCount = articleBody.split(/\s+/).filter(Boolean).length;
@@ -349,9 +349,9 @@ export default async function DynamicArticlePage({ params }: Props) {
             },
             {
               '@type': 'ImageObject',
-              url: portraitUrl,
-              width: 1086,
-              height: 1448
+              url: thumbnailUrl,
+              width: 1024,
+              height: 576
             }
           ],
           keywords: [
