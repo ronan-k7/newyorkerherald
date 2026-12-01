@@ -136,23 +136,3 @@ export interface PhotoStory {
   caption?: string;
   description?: string;
 }
-
-export interface Comment {
-  id: string;
-  articleId: string;
-  authorName: string;
-  authorRole: string;
-  authorAvatar?: string;
-  content: string;
-  createdAt: string;
-  likes: number;
-}
-
-export interface UserAccount {
-  id: string;
-  name: string;
-  email: string;
-  role: string;
-  avatar?: string;
-  createdAt: string;
-}

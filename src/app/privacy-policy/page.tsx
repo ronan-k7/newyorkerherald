@@ -16,12 +16,12 @@ export default function PrivacyPolicyPage() {
     {
       icon: Database,
       title: 'Information We Collect',
-      body: 'When you visit Newyorkerherald, certain information may be collected automatically, such as your IP address, browser type, device information, pages visited, and other basic analytics telemetry. We may also collect information that you voluntarily provide through contact forms, email communications, newsletter subscriptions, or account registrations.'
+      body: 'When you visit Newyorkerherald, certain information may be collected automatically, such as your IP address, browser type, device information, pages visited, and other basic analytics telemetry. We may also collect information that you voluntarily provide through email communications.'
     },
     {
       icon: FileText,
       title: 'How We Use Information',
-      body: 'The information we collect helps us operate, maintain, and improve our website and journalism. It may be used to respond to inquiries, deliver morning newsletters, analyze website performance, enhance reader experience, prevent fraud or misuse, and comply with legal obligations.'
+      body: 'The information we collect helps us operate, maintain, and improve our website and journalism. It may be used to respond to inquiries, analyze website performance, enhance reader experience, prevent fraud or misuse, and comply with legal obligations.'
     },
     {
       icon: Globe,
@@ -31,7 +31,7 @@ export default function PrivacyPolicyPage() {
     {
       icon: UserCheck,
       title: 'Third-Party Services',
-      body: 'We may employ third-party service providers, including cloud hosting, analytics, content delivery networks (CDNs), and newsletter distribution partners. These providers may collect and process information strictly in accordance with their respective privacy policies and applicable laws.'
+      body: 'We may employ third-party service providers, including cloud hosting, analytics, and content delivery networks (CDNs). These providers may collect and process information strictly in accordance with their respective privacy policies and applicable laws.'
     },
     {
       icon: Lock,

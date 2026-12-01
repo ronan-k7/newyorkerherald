@@ -1,23 +1,12 @@
 'use client';
 
-import React, { useState } from 'react';
+import React from 'react';
 import Link from 'next/link';
 import CurvedHeader from '@/components/Header/CurvedHeader';
 import CurvedFooter from '@/components/Footer/CurvedFooter';
-import { ArrowLeft, Mail, AlertCircle, Send, CheckCircle2, MessageSquare, Newspaper, Megaphone } from 'lucide-react';
+import { ArrowLeft, Mail, AlertCircle, MessageSquare, Newspaper, Megaphone } from 'lucide-react';
 
 export default function ContactPage() {
-  const [submitted, setSubmitted] = useState(false);
-  const [sending, setSending] = useState(false);
-  const [error, setError] = useState('');
-  const [formData, setFormData] = useState({
-    name: '',
-    email: '',
-    department: 'general',
-    subject: '',
-    message: ''
-  });
-
   const channels = [
     {
       icon: Mail,
@@ -50,24 +39,6 @@ export default function ContactPage() {
       desc: 'Inquiries regarding corporate sponsorships, syndication licenses, and brand partnerships.'
     }
   ];
-
-  const handleSubmit = async (e: React.FormEvent) => {
-    e.preventDefault();
-    if (sending) return;
-    setSending(true);
-    setError('');
-    try {
-      const result = await fetch('/api/contact', {
-        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(formData)
-      });
-      if (result.ok) setSubmitted(true);
-      else setError(result.status === 400 ? 'Check all fields. Messages can contain up to 10,000 characters.' : 'Your message could not be saved. Try again or email the newsroom directly.');
-    } catch {
-      setError('Connection failed. Try again or email the newsroom directly.');
-    } finally {
-      setSending(false);
-    }
-  };
 
   return (
     <main style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
@@ -139,171 +110,7 @@ export default function ContactPage() {
                 We strive to respond to all inquiries within 2–5 business days. Direct inbox: <strong style={{ color: 'var(--brand-primary)' }}>newyorkerherld@gmail.com</strong>
               </p>
 
-              {submitted ? (
-                <div style={{
-                  padding: '24px',
-                  backgroundColor: 'var(--bg-surface)',
-                  border: '1px solid var(--border-hairline)',
-                  borderRadius: 'var(--radius-xs)',
-                  textAlign: 'center'
-                }}>
-                  <CheckCircle2 size={32} color="var(--accent-emerald)" style={{ margin: '0 auto 10px auto' }} />
-                  <h3 className="font-heading" style={{ fontSize: '1.1rem', fontWeight: 800, margin: '0 0 6px 0', color: 'var(--text-primary)' }}>
-                    Message Received
-                  </h3>
-                  <p style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', margin: 0 }}>
-                    Thank you for contacting Newyorkerherald. Your message has been saved in the newsroom inbox.
-                  </p>
-                </div>
-              ) : (
-                <form onSubmit={handleSubmit} style={{ display: 'flex', flexDirection: 'column', gap: '14px' }}>
-                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '14px' }}>
-                    <div>
-                      <label style={{ display: 'block', fontSize: '0.72rem', fontWeight: 800, textTransform: 'uppercase', marginBottom: '4px', color: 'var(--text-primary)' }}>
-                        Your Name
-                      </label>
-                      <input
-                        type="text"
-                        required
-                        placeholder="John Doe"
-                        value={formData.name}
-                        onChange={e => setFormData({ ...formData, name: e.target.value })}
-                        style={{
-                          width: '100%',
-                          padding: '8px 12px',
-                          fontSize: '0.82rem',
-                          borderRadius: 'var(--radius-xs)',
-                          border: '1px solid var(--border-hairline)',
-                          backgroundColor: 'var(--bg-surface)',
-                          color: 'var(--text-primary)',
-                          outline: 'none'
-                        }}
-                      />
-                    </div>
-                    <div>
-                      <label style={{ display: 'block', fontSize: '0.72rem', fontWeight: 800, textTransform: 'uppercase', marginBottom: '4px', color: 'var(--text-primary)' }}>
-                        Email Address
-                      </label>
-                      <input
-                        type="email"
-                        required
-                        placeholder="john@example.com"
-                        value={formData.email}
-                        onChange={e => setFormData({ ...formData, email: e.target.value })}
-                        style={{
-                          width: '100%',
-                          padding: '8px 12px',
-                          fontSize: '0.82rem',
-                          borderRadius: 'var(--radius-xs)',
-                          border: '1px solid var(--border-hairline)',
-                          backgroundColor: 'var(--bg-surface)',
-                          color: 'var(--text-primary)',
-                          outline: 'none'
-                        }}
-                      />
-                    </div>
-                  </div>
-
-                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '14px' }}>
-                    <div>
-                      <label style={{ display: 'block', fontSize: '0.72rem', fontWeight: 800, textTransform: 'uppercase', marginBottom: '4px', color: 'var(--text-primary)' }}>
-                        Department Desk
-                      </label>
-                      <select
-                        value={formData.department}
-                        onChange={e => setFormData({ ...formData, department: e.target.value })}
-                        style={{
-                          width: '100%',
-                          padding: '8px 12px',
-                          fontSize: '0.82rem',
-                          borderRadius: 'var(--radius-xs)',
-                          border: '1px solid var(--border-hairline)',
-                          backgroundColor: 'var(--bg-surface)',
-                          color: 'var(--text-primary)',
-                          outline: 'none'
-                        }}
-                      >
-                        <option value="general">General Inquiries</option>
-                        <option value="editorial">News Tips &amp; Stories</option>
-                        <option value="corrections">Corrections &amp; Accuracy</option>
-                        <option value="press">Media &amp; Press</option>
-                        <option value="advertising">Advertising &amp; Partnerships</option>
-                      </select>
-                    </div>
-
-                    <div>
-                      <label style={{ display: 'block', fontSize: '0.72rem', fontWeight: 800, textTransform: 'uppercase', marginBottom: '4px', color: 'var(--text-primary)' }}>
-                        Subject Line
-                      </label>
-                      <input
-                        type="text"
-                        required
-                        placeholder="Inquiry topic"
-                        value={formData.subject}
-                        onChange={e => setFormData({ ...formData, subject: e.target.value })}
-                        style={{
-                          width: '100%',
-                          padding: '8px 12px',
-                          fontSize: '0.82rem',
-                          borderRadius: 'var(--radius-xs)',
-                          border: '1px solid var(--border-hairline)',
-                          backgroundColor: 'var(--bg-surface)',
-                          color: 'var(--text-primary)',
-                          outline: 'none'
-                        }}
-                      />
-                    </div>
-                  </div>
-
-                  <div>
-                    <label style={{ display: 'block', fontSize: '0.72rem', fontWeight: 800, textTransform: 'uppercase', marginBottom: '4px', color: 'var(--text-primary)' }}>
-                      Detailed Message
-                    </label>
-                    <textarea
-                      required
-                      rows={5}
-                      placeholder="Please provide as much detail as possible, including links or references where applicable..."
-                      value={formData.message}
-                      onChange={e => setFormData({ ...formData, message: e.target.value })}
-                      style={{
-                        width: '100%',
-                        padding: '10px 12px',
-                        fontSize: '0.82rem',
-                        lineHeight: 1.5,
-                        borderRadius: 'var(--radius-xs)',
-                        border: '1px solid var(--border-hairline)',
-                        backgroundColor: 'var(--bg-surface)',
-                        color: 'var(--text-primary)',
-                        outline: 'none',
-                        resize: 'vertical'
-                      }}
-                    />
-                  </div>
-
-                  {error && <p role="alert">{error}</p>}
-                  <button
-                    disabled={sending}
-                    type="submit"
-                    style={{
-                      alignSelf: 'flex-start',
-                      backgroundColor: 'var(--brand-primary)',
-                      color: '#FFFFFF',
-                      padding: '8px 20px',
-                      borderRadius: 'var(--radius-xs)',
-                      fontWeight: 800,
-                      fontSize: '0.82rem',
-                      display: 'flex',
-                      alignItems: 'center',
-                      gap: '6px',
-                      cursor: 'pointer',
-                      border: 'none'
-                    }}
-                  >
-                    <Send size={14} />
-                    <span>{sending ? 'Sending…' : 'Send Message'}</span>
-                  </button>
-                </form>
-              )}
+              <a href="mailto:newyorkerherld@gmail.com" style={{ color: 'var(--brand-primary)', textDecoration: 'underline' }}>Email the newsroom</a>
             </div>
 
             {/* Corrections Instructions Card */}

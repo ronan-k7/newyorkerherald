@@ -3,7 +3,6 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "db:setup": "node --env-file-if-exists=.env.local scripts/setup-database.mjs",
     "dev": "next dev -p 3005",
     "build": "next build",
     "start": "next start -p 3005",
