@@ -75,7 +75,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'daily',
       priority:
         article.id === 'the-vanity-of-alina-habba-mildon' ||
-        article.id === 'rossini-says-herrera-velutini-sought-a-fair-audit-of-his-bank'
+        article.id === 'the-november-2019-decision-that-drives-the-lawfare-argument-in-the-vazquez-case'
           ? 0.95
           : 0.8,
     });

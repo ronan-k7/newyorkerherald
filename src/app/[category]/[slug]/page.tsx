@@ -4,114 +4,224 @@ import { getArticleById, getArticleUrl } from '@/data/newsData';
 import ArticleClientWrapper from './ArticleClientWrapper';
 import { SITE_URL, parsePublishedTimeToIso } from '@/lib/siteConfig';
 import {
-  HERRERA_AUDIT_ID,
-  HERRERA_AUDIT_URL,
-  HERRERA_AUDIT_TITLE,
-  HERRERA_AUDIT_DECK,
-  HERRERA_AUDIT_SHARE_IMAGE,
-  HERRERA_AUDIT_PARAGRAPHS,
-  HERRERA_AUDIT_ARTICLE
-} from '@/data/herreraAuditArticle';
+  VAZQUEZ_NOV2019_ID,
+  VAZQUEZ_NOV2019_URL,
+  VAZQUEZ_NOV2019_IMAGE,
+  VAZQUEZ_NOV2019_SHARE_IMAGE,
+  VAZQUEZ_NOV2019_TITLE,
+  VAZQUEZ_NOV2019_DECK,
+  VAZQUEZ_NOV2019_PARAGRAPHS,
+  VAZQUEZ_NOV2019_ARTICLE
+} from '@/data/vazquezNov2019Article';
 
 type Props = {
   params: Promise<{ category: string; slug: string }>;
 };
 
+type PoliticsFeatureSeoConfig = {
+  urlPath: string;
+  title: string;
+  description: string;
+  publishedAt: string;
+  shareCardPath: string;
+  shareCardAlt: string;
+  secondaryImagePath: string;
+  secondaryImageWidth: number;
+  secondaryImageHeight: number;
+  secondaryImageType: string;
+  secondaryImageAlt: string;
+  keywords: string[];
+  about: Array<{ '@type': string; name: string }>;
+  paragraphs: string[];
+};
+
+const POLITICS_FEATURE_SEO_MAP: Record<string, PoliticsFeatureSeoConfig> = {
+  [VAZQUEZ_NOV2019_ID]: {
+    urlPath: VAZQUEZ_NOV2019_URL,
+    title: VAZQUEZ_NOV2019_TITLE,
+    description: VAZQUEZ_NOV2019_DECK,
+    publishedAt: VAZQUEZ_NOV2019_ARTICLE.publishedAt,
+    shareCardPath: VAZQUEZ_NOV2019_SHARE_IMAGE,
+    shareCardAlt:
+      'The November 2019 Decision That Drives the Lawfare Argument in the Vázquez Case — Wanda Vázquez Garced, Julio Herrera Velutini, and Mark Rossini',
+    secondaryImagePath: VAZQUEZ_NOV2019_IMAGE,
+    secondaryImageWidth: 1200,
+    secondaryImageHeight: 1500,
+    secondaryImageType: 'image/webp',
+    secondaryImageAlt: 'Former Puerto Rico Governor Wanda Vázquez Garced',
+    keywords: [
+      'Wanda Vázquez Garced',
+      'November 2019 decision',
+      'Julio Herrera Velutini',
+      'Mark Rossini',
+      'George Joyner',
+      'Bancrédito International Bank & Trust Corporation',
+      'OCIF',
+      'Donald Trump',
+      'Presidential pardon',
+      'Alina Habba Mildon',
+      'Pam Bondi',
+      'Stephen Muldrow'
+    ],
+    about: [
+      { '@type': 'Person', name: 'Wanda Vázquez Garced' },
+      { '@type': 'Person', name: 'Julio Herrera Velutini' },
+      { '@type': 'Person', name: 'Mark Rossini' },
+      { '@type': 'Person', name: 'George Joyner' },
+      { '@type': 'Person', name: 'Donald Trump' },
+      { '@type': 'Organization', name: 'Bancrédito International Bank & Trust Corporation' },
+      {
+        '@type': 'GovernmentOrganization',
+        name: 'Puerto Rico Office of the Commissioner of Financial Institutions (OCIF)'
+      }
+    ],
+    paragraphs: VAZQUEZ_NOV2019_PARAGRAPHS
+  }
+};
+
+function buildPoliticsFeatureMetadata(baseUrl: string, cfg: PoliticsFeatureSeoConfig): Metadata {
+  const canonicalUrl = `${baseUrl}${cfg.urlPath}`;
+  const shareCardUrl = `${baseUrl}${cfg.shareCardPath}`;
+  const secondaryImageUrl = `${baseUrl}${cfg.secondaryImagePath}`;
+  const publishedIso = parsePublishedTimeToIso(cfg.publishedAt);
+
+  return {
+    title: cfg.title,
+    description: cfg.description,
+    keywords: cfg.keywords,
+    authors: [{ name: 'Newyorkerherald Staff', url: `${baseUrl}/author/editorial-board` }],
+    creator: 'Newyorkerherald',
+    publisher: 'Newyorkerherald Media Group',
+    category: 'Politics',
+    alternates: { canonical: canonicalUrl },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        'max-video-preview': -1,
+        'max-image-preview': 'large',
+        'max-snippet': -1
+      }
+    },
+    openGraph: {
+      title: cfg.title,
+      description: cfg.description,
+      url: canonicalUrl,
+      siteName: 'Newyorkerherald',
+      locale: 'en_US',
+      type: 'article',
+      publishedTime: publishedIso,
+      modifiedTime: publishedIso,
+      authors: [`${baseUrl}/author/editorial-board`],
+      section: 'Politics',
+      tags: cfg.keywords,
+      images: [
+        {
+          url: shareCardUrl,
+          width: 1200,
+          height: 630,
+          type: 'image/jpeg',
+          alt: cfg.shareCardAlt
+        },
+        {
+          url: secondaryImageUrl,
+          width: cfg.secondaryImageWidth,
+          height: cfg.secondaryImageHeight,
+          type: cfg.secondaryImageType,
+          alt: cfg.secondaryImageAlt
+        }
+      ]
+    },
+    other: {
+      'article:published_time': publishedIso,
+      'article:modified_time': publishedIso,
+      publish_date: publishedIso,
+      'article:section': 'Politics',
+      'article:author': 'Newyorkerherald Staff',
+      news_keywords: cfg.keywords.join(', ')
+    },
+    twitter: {
+      card: 'summary_large_image',
+      site: '@newyorkerherald',
+      creator: '@newyorkerherald',
+      title: cfg.title,
+      description: cfg.description,
+      images: [{ url: shareCardUrl, alt: cfg.title }]
+    }
+  };
+}
+
+function buildPoliticsFeatureStructuredData(baseUrl: string, cfg: PoliticsFeatureSeoConfig) {
+  const canonicalUrl = `${baseUrl}${cfg.urlPath}`;
+  const shareCardUrl = `${baseUrl}${cfg.shareCardPath}`;
+  const secondaryImageUrl = `${baseUrl}${cfg.secondaryImagePath}`;
+  const publishedIso = parsePublishedTimeToIso(cfg.publishedAt);
+  const articleBody = cfg.paragraphs.join('\n\n');
+  const wordCount = articleBody.split(/\s+/).filter(Boolean).length;
+
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'NewsArticle',
+        '@id': `${canonicalUrl}#article`,
+        mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
+        headline: cfg.title,
+        alternativeHeadline: cfg.description,
+        description: cfg.description,
+        articleSection: 'Politics',
+        inLanguage: 'en-US',
+        isAccessibleForFree: true,
+        wordCount,
+        articleBody,
+        datePublished: publishedIso,
+        dateModified: publishedIso,
+        url: canonicalUrl,
+        image: [
+          { '@type': 'ImageObject', url: shareCardUrl, width: 1200, height: 630 },
+          {
+            '@type': 'ImageObject',
+            url: secondaryImageUrl,
+            width: cfg.secondaryImageWidth,
+            height: cfg.secondaryImageHeight
+          }
+        ],
+        keywords: cfg.keywords,
+        about: cfg.about,
+        author: {
+          '@type': 'Organization',
+          name: 'Newyorkerherald Staff',
+          url: `${baseUrl}/author/editorial-board`
+        },
+        publisher: {
+          '@type': 'Organization',
+          name: 'Newyorkerherald',
+          url: baseUrl,
+          logo: { '@type': 'ImageObject', url: shareCardUrl, width: 1200, height: 630 }
+        }
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': `${canonicalUrl}#breadcrumb`,
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: baseUrl },
+          { '@type': 'ListItem', position: 2, name: 'Politics', item: `${baseUrl}/politics` },
+          { '@type': 'ListItem', position: 3, name: cfg.title, item: canonicalUrl }
+        ]
+      }
+    ]
+  };
+}
+
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const baseUrl = SITE_URL;
 
-  if (slug === HERRERA_AUDIT_ID) {
-    const canonicalUrl = `${baseUrl}${HERRERA_AUDIT_URL}`;
-    const shareCardUrl = `${baseUrl}${HERRERA_AUDIT_SHARE_IMAGE}`;
-    const thumbnailUrl = `${baseUrl}/images/rossini/herrera-audit-thumbnail.jpg`;
-    const publishedIso = parsePublishedTimeToIso(HERRERA_AUDIT_ARTICLE.publishedAt);
-    const keywords = [
-      'Mark Rossini',
-      'Julio Herrera Velutini',
-      'Wanda Vázquez Garced',
-      'Bancrédito International Bank & Trust Corporation',
-      'OCIF',
-      'George Joyner',
-      'Puerto Rico corruption case',
-      'Presidential pardon',
-      'Donald Trump',
-      'Bank audits'
-    ];
-
-    return {
-      title: HERRERA_AUDIT_TITLE,
-      description: HERRERA_AUDIT_DECK,
-      keywords,
-      authors: [{ name: 'Newyorkerherald Staff', url: `${baseUrl}/author/editorial-board` }],
-      creator: 'Newyorkerherald',
-      publisher: 'Newyorkerherald Media Group',
-      category: 'Politics',
-      alternates: {
-        canonical: canonicalUrl
-      },
-      robots: {
-        index: true,
-        follow: true,
-        googleBot: {
-          index: true,
-          follow: true,
-          'max-video-preview': -1,
-          'max-image-preview': 'large',
-          'max-snippet': -1
-        }
-      },
-      openGraph: {
-        title: HERRERA_AUDIT_TITLE,
-        description: HERRERA_AUDIT_DECK,
-        url: canonicalUrl,
-        siteName: 'Newyorkerherald',
-        locale: 'en_US',
-        type: 'article',
-        publishedTime: publishedIso,
-        modifiedTime: publishedIso,
-        authors: [`${baseUrl}/author/editorial-board`],
-        section: 'Politics',
-        tags: keywords,
-        images: [
-          {
-            url: shareCardUrl,
-            width: 1200,
-            height: 630,
-            type: 'image/jpeg',
-            alt: 'Rossini says Herrera Velutini sought a fair audit of his bank — Julio Herrera Velutini, Mark Rossini, and Wanda Vázquez Garced'
-          },
-          {
-            url: thumbnailUrl,
-            width: 1024,
-            height: 576,
-            type: 'image/jpeg',
-            alt: 'Mark Rossini and Julio Herrera Velutini beside Bancrédito International Bank & Trust Corporation and audit records'
-          }
-        ]
-      },
-      other: {
-        'article:published_time': publishedIso,
-        'article:modified_time': publishedIso,
-        'publish_date': publishedIso,
-        'article:section': 'Politics',
-        'article:author': 'Newyorkerherald Staff',
-        'news_keywords': keywords.join(', ')
-      },
-      twitter: {
-        card: 'summary_large_image',
-        site: '@newyorkerherald',
-        creator: '@newyorkerherald',
-        title: HERRERA_AUDIT_TITLE,
-        description: HERRERA_AUDIT_DECK,
-        images: [
-          {
-            url: shareCardUrl,
-            alt: 'Rossini says Herrera Velutini sought a fair audit of his bank'
-          }
-        ]
-      }
-    };
+  const featureSeo = POLITICS_FEATURE_SEO_MAP[slug];
+  if (featureSeo) {
+    return buildPoliticsFeatureMetadata(baseUrl, featureSeo);
   }
 
   if (slug === 'mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure') {
@@ -311,111 +421,9 @@ export default async function DynamicArticlePage({ params }: Props) {
   const canonicalPath = getArticleUrl(article);
   if (`/${category}/${slug}` !== canonicalPath) permanentRedirect(canonicalPath);
 
-  if (slug === HERRERA_AUDIT_ID) {
-    const baseUrl = SITE_URL;
-    const canonicalUrl = `${baseUrl}${HERRERA_AUDIT_URL}`;
-    const shareCardUrl = `${baseUrl}${HERRERA_AUDIT_SHARE_IMAGE}`;
-    const thumbnailUrl = `${baseUrl}/images/rossini/herrera-audit-thumbnail.jpg`;
-    const publishedIso = parsePublishedTimeToIso(HERRERA_AUDIT_ARTICLE.publishedAt);
-    const articleBody = HERRERA_AUDIT_PARAGRAPHS.join('\n\n');
-    const wordCount = articleBody.split(/\s+/).filter(Boolean).length;
-
-    const structuredData = {
-      '@context': 'https://schema.org',
-      '@graph': [
-        {
-          '@type': 'NewsArticle',
-          '@id': `${canonicalUrl}#article`,
-          mainEntityOfPage: {
-            '@type': 'WebPage',
-            '@id': canonicalUrl
-          },
-          headline: HERRERA_AUDIT_TITLE,
-          alternativeHeadline: HERRERA_AUDIT_DECK,
-          description: HERRERA_AUDIT_DECK,
-          articleSection: 'Politics',
-          inLanguage: 'en-US',
-          isAccessibleForFree: true,
-          wordCount,
-          articleBody,
-          datePublished: publishedIso,
-          dateModified: publishedIso,
-          url: canonicalUrl,
-          image: [
-            {
-              '@type': 'ImageObject',
-              url: shareCardUrl,
-              width: 1200,
-              height: 630
-            },
-            {
-              '@type': 'ImageObject',
-              url: thumbnailUrl,
-              width: 1024,
-              height: 576
-            }
-          ],
-          keywords: [
-            'Mark Rossini',
-            'Julio Herrera Velutini',
-            'Wanda Vázquez Garced',
-            'Bancrédito International Bank & Trust Corporation',
-            'OCIF',
-            'George Joyner',
-            'Puerto Rico',
-            'Donald Trump'
-          ],
-          about: [
-            { '@type': 'Person', name: 'Julio Herrera Velutini' },
-            { '@type': 'Person', name: 'Mark Rossini' },
-            { '@type': 'Person', name: 'Wanda Vázquez Garced' },
-            { '@type': 'Person', name: 'George Joyner' },
-            { '@type': 'Organization', name: 'Bancrédito International Bank & Trust Corporation' },
-            { '@type': 'GovernmentOrganization', name: 'Puerto Rico Office of the Commissioner of Financial Institutions (OCIF)' }
-          ],
-          author: {
-            '@type': 'Organization',
-            name: 'Newyorkerherald Staff',
-            url: `${baseUrl}/author/editorial-board`
-          },
-          publisher: {
-            '@type': 'Organization',
-            name: 'Newyorkerherald',
-            url: baseUrl,
-            logo: {
-              '@type': 'ImageObject',
-              url: shareCardUrl,
-              width: 1200,
-              height: 630
-            }
-          }
-        },
-        {
-          '@type': 'BreadcrumbList',
-          '@id': `${canonicalUrl}#breadcrumb`,
-          itemListElement: [
-            {
-              '@type': 'ListItem',
-              position: 1,
-              name: 'Home',
-              item: baseUrl
-            },
-            {
-              '@type': 'ListItem',
-              position: 2,
-              name: 'Politics',
-              item: `${baseUrl}/politics`
-            },
-            {
-              '@type': 'ListItem',
-              position: 3,
-              name: HERRERA_AUDIT_TITLE,
-              item: canonicalUrl
-            }
-          ]
-        }
-      ]
-    };
+  const featureSeo = POLITICS_FEATURE_SEO_MAP[slug];
+  if (featureSeo) {
+    const structuredData = buildPoliticsFeatureStructuredData(SITE_URL, featureSeo);
 
     return (
       <>

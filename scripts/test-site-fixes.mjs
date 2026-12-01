@@ -38,7 +38,7 @@ try {
     await wait(100);
   }
   const rossini = 'mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure';
-  const slugs = ['/politics/' + rossini, '/politics/rossini-says-herrera-velutini-sought-a-fair-audit-of-his-bank',
+  const slugs = ['/politics/' + rossini, '/politics/the-november-2019-decision-that-drives-the-lawfare-argument-in-the-vazquez-case',
     '/us/the-vanity-of-alina-habba-mildon', '/politics/turhan-mildon-caracas-washington-venezuela-business-interests'];
   for (const path of slugs) assert.equal((await request(path)).status, 200, path);
   for (const path of ['/sports/' + rossini, '/article/' + rossini]) {
@@ -46,7 +46,13 @@ try {
     assert.equal(response.status, 308, path);
     assert.equal(new URL(response.headers.get('location'), base).pathname, slugs[0]);
   }
-  for (const path of ['/politics/unknown-rossini', '/us/unknown-turhan-mildon', '/article/unknown']) assert.equal((await request(path)).status, 404, path);
+  for (const path of [
+    '/politics/rossini-says-herrera-velutini-sought-a-fair-audit-of-his-bank',
+    '/rossini-says-herrera-velutini-sought-a-fair-audit-of-his-bank',
+    '/politics/unknown-rossini',
+    '/us/unknown-turhan-mildon',
+    '/article/unknown'
+  ]) assert.equal((await request(path)).status, 404, path);
   const contact = await request('/contact');
   assert.equal(contact.status, 200);
   assert.match(await contact.text(), /mailto:newyorkerherld@gmail\.com/);

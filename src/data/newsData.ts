@@ -8,10 +8,10 @@ import {
   VAZQUEZ_SENTENCING_PARAGRAPHS
 } from '@/data/vazquezSentencingArticle';
 import {
-  HERRERA_AUDIT_ID,
-  HERRERA_AUDIT_URL,
-  HERRERA_AUDIT_ARTICLE
-} from '@/data/herreraAuditArticle';
+  VAZQUEZ_NOV2019_ID,
+  VAZQUEZ_NOV2019_URL,
+  VAZQUEZ_NOV2019_ARTICLE
+} from '@/data/vazquezNov2019Article';
 
 export const BREAKING_NEWS_ITEMS = [
   {
@@ -3020,7 +3020,7 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
         ],
         "body": "WASHINGTON — The **U.S. Supreme Court** appeared sharply divided along ideological lines on Monday, November 30, as justices heard oral arguments in ***Crowther v. Board of Regents of the University System of Georgia*** (Docket No. 25-183), a landmark civil rights dispute that could determine whether millions of teachers, coaches, and university faculty across America can sue federally funded employers under **Title IX**.\n\nThe consolidated appeals stem from lawsuits filed by **MaChelle Joseph**, the former head women's basketball coach fired by Georgia Tech, and **Thomas Crowther**, a fine arts professor whose contract was not renewed at Augusta University. Both institutions belong to the **University System of Georgia**. Each plaintiff alleged unlawful sex-based workplace discrimination, only to have the **11th U.S. Circuit Court of Appeals** dismiss their Title IX claims on the ground that **Title VII of the Civil Rights Act of 1964** provides the sole federal avenue for employment discrimination suits.\n\n### A Deep Circuit Split Reaches the High Court\n\nMonday's argument placed a long-simmering federal appellate divide squarely before the justices. **Eight federal circuit courts** across the country—including circuits governing New York, California, and much of the Northeast and Midwest—have previously held that faculty, staff, and coaches may pursue implied private rights of action for workplace sex discrimination under the 1972 education statute. Only a minority of circuits, led by the 11th Circuit, have barred those claims.\n\nRepresenting Joseph and Crowther, attorney **Gregory Dubinsky** told the bench that existing Supreme Court precedent leaves little ambiguity. Dubinsky anchored his case in the Court's 2005 decision in ***Jackson v. Birmingham Board of Education***, which held that an Alabama high school girls' basketball coach could bring a Title IX retaliation lawsuit after complaining that his players received unequal funding.\n\n\"There's no basis in *Jackson* or the statute or other precedents or, frankly, in common sense,\" Dubinsky argued, to conclude that Congress authorized retaliation suits by coaches while barring direct discrimination suits by those same educators.\n\n### Conservative Justices Probe Statutory Boundaries With Title VII\n\nThroughout the session, several conservative justices tested whether allowing parallel Title IX employment suits undermines the detailed administrative exhaustion rules, filing deadlines, and damages caps Congress wrote into Title VII.\n\n- **Statutory Tension:** **Justice Neil Gorsuch** and **Justice Amy Coney Barrett** pressed Dubinsky and supporting counsel on why plaintiffs should bypass Title VII's Equal Employment Opportunity Commission (EEOC) process through an implied cause of action under a funding statute. At one point, Gorsuch remarked sharply from the bench: *\"I'm still not hearing any answer to Justice Barrett's question.\"*\n- **Liberal Counterarguments:** The Court's liberal bloc signaled concern that stripping Title IX workplace protections would gut protections for coaches and teachers advocating on behalf of students and contradict decades of Department of Education regulations and *Jackson* itself.\n- **High Stakes for Campus Governance:** Higher education legal analysts note that Title IX carries longer statutes of limitations in many states and lacks Title VII's statutory damages caps, making the Court's ruling a watershed moment for public K-12 districts and university systems nationwide.\n\n### Broad Implications for Public Schools and Higher Education\n\nIf the Supreme Court affirms the 11th Circuit, faculty and athletic staff across federally funded schools in the Second Circuit—including public and private campuses across New York—could see a major federal litigation channel closed, funneling future workplace bias cases exclusively through Title VII's tighter procedural framework. Conversely, a reversal would harmonize national doctrine and preserve Title IX as a dual safeguard for both students and educators.\n\nA final written ruling in *Crowther v. Board of Regents* is expected before the Supreme Court concludes its current term in late June 2027.\n\nSource: U.S. Supreme Court oral argument docket (No. 25-183), Higher Ed Dive, Ballotpedia, and JURIST reporting (Nov. 30, 2026)."
     },
-    HERRERA_AUDIT_ARTICLE,
+    VAZQUEZ_NOV2019_ARTICLE,
     {
         "id": "us-forces-destroy-iranian-mine-laying-sea-drone-in-strait-of-hormuz",
         "title": "U.S. Forces Destroy Iranian Mine-Laying Sea Drone in Strait of Hormuz Amid Tanker Fire Reports",
@@ -8508,7 +8508,7 @@ export function getArticleUrl(articleOrId: Article | { id: string; category?: st
       return '/politics/mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure';
     }
     if (articleOrId === VAZQUEZ_SENTENCING_ID) return '/opinion/' + VAZQUEZ_SENTENCING_ID;
-    if (articleOrId === HERRERA_AUDIT_ID) return HERRERA_AUDIT_URL;
+    if (articleOrId === VAZQUEZ_NOV2019_ID) return VAZQUEZ_NOV2019_URL;
     if (articleOrId === 'the-vanity-of-alina-habba-mildon') return '/us/the-vanity-of-alina-habba-mildon';
     if (articleOrId === 'turhan-mildon-caracas-washington-venezuela-business-interests') return '/politics/turhan-mildon-caracas-washington-venezuela-business-interests';
     const art = getArticleById(articleOrId);
@@ -8522,7 +8522,7 @@ export function getArticleUrl(articleOrId: Article | { id: string; category?: st
     return '/politics/mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure';
   }
   if (articleOrId.id === VAZQUEZ_SENTENCING_ID) return '/opinion/' + VAZQUEZ_SENTENCING_ID;
-  if (articleOrId.id === HERRERA_AUDIT_ID) return HERRERA_AUDIT_URL;
+  if (articleOrId.id === VAZQUEZ_NOV2019_ID) return VAZQUEZ_NOV2019_URL;
   if (articleOrId.id === 'the-vanity-of-alina-habba-mildon') return '/us/the-vanity-of-alina-habba-mildon';
   if (articleOrId.id === 'turhan-mildon-caracas-washington-venezuela-business-interests') return '/politics/turhan-mildon-caracas-washington-venezuela-business-interests';
   const catSlug = getCategorySlugFromCategoryName(articleOrId.category || 'us');
