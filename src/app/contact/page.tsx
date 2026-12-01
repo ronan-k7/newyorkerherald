@@ -8,6 +8,8 @@ import { ArrowLeft, Mail, AlertCircle, Send, CheckCircle2, MessageSquare, Newspa
 
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState('');
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -49,10 +51,21 @@ export default function ContactPage() {
     }
   ];
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (formData.email && formData.message) {
-      setSubmitted(true);
+    if (sending) return;
+    setSending(true);
+    setError('');
+    try {
+      const result = await fetch('/api/contact', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(formData)
+      });
+      if (result.ok) setSubmitted(true);
+      else setError(result.status === 400 ? 'Check all fields. Messages can contain up to 10,000 characters.' : 'Your message could not be saved. Try again or email the newsroom directly.');
+    } catch {
+      setError('Connection failed. Try again or email the newsroom directly.');
+    } finally {
+      setSending(false);
     }
   };
 
@@ -139,7 +152,7 @@ export default function ContactPage() {
                     Message Received
                   </h3>
                   <p style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', margin: 0 }}>
-                    Thank you for contacting Newyorkerherald. Your submission has been forwarded to our editorial team at newyorkerherld@gmail.com.
+                    Thank you for contacting Newyorkerherald. Your message has been saved in the newsroom inbox.
                   </p>
                 </div>
               ) : (
@@ -267,7 +280,9 @@ export default function ContactPage() {
                     />
                   </div>
 
+                  {error && <p role="alert">{error}</p>}
                   <button
+                    disabled={sending}
                     type="submit"
                     style={{
                       alignSelf: 'flex-start',
@@ -285,7 +300,7 @@ export default function ContactPage() {
                     }}
                   >
                     <Send size={14} />
-                    <span>Send Message</span>
+                    <span>{sending ? 'Sending…' : 'Send Message'}</span>
                   </button>
                 </form>
               )}

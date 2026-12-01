@@ -8,7 +8,7 @@ import HerreraAuditArticlePage from '@/components/Article/HerreraAuditArticlePag
 import VazquezSentencingArticlePage from '@/components/Article/VazquezSentencingArticlePage';
 import { VAZQUEZ_SENTENCING_ID } from '@/data/vazquezSentencingArticle';
 import { HERRERA_AUDIT_ID } from '@/data/herreraAuditArticle';
-import ArticleDetailPage from '@/app/article/[id]/page';
+import ArticleDetailPage from '@/components/Article/ArticleDetailPage';
 
 export default function ArticleClientWrapper({ category, slug }: { category: string; slug: string }) {
   if (slug === VAZQUEZ_SENTENCING_ID) {
@@ -20,10 +20,10 @@ export default function ArticleClientWrapper({ category, slug }: { category: str
   if (slug === 'the-vanity-of-alina-habba-mildon') {
     return <AlinaHabbaSpecialDossierPage />;
   }
-  if (slug === 'turhan-mildon-caracas-washington-venezuela-business-interests' || slug.includes('turhan-mildon')) {
+  if (slug === 'turhan-mildon-caracas-washington-venezuela-business-interests') {
     return <TurhanMildonDossierPage />;
   }
-  if (slug.includes('rossini')) {
+  if (slug === 'mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure') {
     return <MarkRossiniArticlePage />;
   }
 

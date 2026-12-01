@@ -1,25 +1,19 @@
 import { NextResponse } from 'next/server';
-import { readDbFile } from '@/lib/serverDb';
-import { UserAccount } from '@/types/news';
+import { authenticate, cookieName, sessionSeconds } from '@/lib/memberSession';
 
 export async function POST(req: Request) {
+  const data = await req.json().catch(() => null);
+  if (typeof data?.email !== 'string' || typeof data.password !== 'string' || !data.password || data.password.length > 1024) {
+    return NextResponse.json({ success: false }, { status: 400 });
+  }
   try {
-    const { email, password } = await req.json();
-    const users = readDbFile<UserAccount[]>('users.json', []);
-    const user = users.find(u => u.email.toLowerCase() === email.toLowerCase());
-
-    if (!user) {
-      return NextResponse.json({ success: false, message: 'Invalid credentials' }, { status: 401 });
-    }
-
-    const res = NextResponse.json({ success: true, user });
-    res.cookies.set('aura_session', JSON.stringify({ id: user.id, email: user.email, name: user.name, role: user.role }), {
-      httpOnly: true,
-      path: '/',
-      maxAge: 60 * 60 * 24 * 7
-    });
-    return res;
-  } catch (error) {
-    return NextResponse.json({ success: false, message: 'Server error' }, { status: 500 });
+    const session = await authenticate(data.email.trim().toLowerCase(), data.password);
+    if (!session) return NextResponse.json({ success: false }, { status: 401 });
+    const response = NextResponse.json({ success: true, user: session.user });
+    response.cookies.set(cookieName, session.token, { httpOnly: true, secure: process.env.NODE_ENV === 'production', sameSite: 'lax', path: '/', maxAge: sessionSeconds });
+    response.cookies.delete('aura_session');
+    return response;
+  } catch {
+    return NextResponse.json({ success: false }, { status: 503 });
   }
 }

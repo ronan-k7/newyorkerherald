@@ -4,7 +4,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import Link from 'next/link';
 import { useNews } from '@/context/NewsContext';
-import { CloudSun, Search, Menu, X, ChevronRight } from 'lucide-react';
+import { Search, Menu, X, ChevronRight } from 'lucide-react';
 
 interface CurvedHeaderProps {
   activeCategory?: string;
@@ -28,8 +28,13 @@ export default function CurvedHeader({ activeCategory = 'All', onSelectCategory 
   }, []);
 
   useEffect(() => {
-    const now = new Date();
-    setDateStr(now.toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric' }));
+    const formatter = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/New_York', weekday: 'short', month: 'short', day: 'numeric', year: 'numeric'
+    });
+    const update = () => setDateStr(formatter.format(new Date()));
+    update();
+    const timer = window.setInterval(update, 60000);
+    return () => window.clearInterval(timer);
   }, []);
 
   // Lock body scroll when mobile menu is open
@@ -133,12 +138,11 @@ export default function CurvedHeader({ activeCategory = 'All', onSelectCategory 
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '5px', fontWeight: 700, color: 'var(--text-primary)' }}>
               <span style={{ width: '6px', height: '6px', borderRadius: '0px', backgroundColor: 'var(--brand-primary)', display: 'inline-block' }} />
-              <span>{dateStr || 'Mon, Nov 2, 2026'}</span>
+              <span>{dateStr}</span>
             </div>
 
             <div className="hidden-mobile" style={{ display: 'flex', alignItems: 'center', gap: '4px', color: 'var(--text-muted)' }}>
-              <CloudSun size={13} color="var(--accent-amber)" />
-              <span>24°C • Global Edition</span>
+              <span>Global Edition</span>
             </div>
           </div>
 
@@ -550,7 +554,7 @@ export default function CurvedHeader({ activeCategory = 'All', onSelectCategory 
           {/* Drawer Footer: Edition info and Social links */}
           <div className="mobile-drawer-footer">
             <div className="mobile-drawer-edition-badge">
-              <span>{dateStr || 'Mon, Nov 2, 2026'}</span>
+              <span>{dateStr}</span>
               <span>•</span>
               <span>Global Edition</span>
             </div>

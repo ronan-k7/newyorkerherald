@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { useNews } from '@/context/NewsContext';
-import { X, Lock, Mail, User, ShieldCheck, Check, Sparkles } from 'lucide-react';
+import { X, Lock, Mail, ShieldCheck } from 'lucide-react';
 
 export default function AuthModal() {
   const { isAuthModalOpen, setIsAuthModalOpen, login } = useNews();
@@ -20,17 +20,10 @@ export default function AuthModal() {
     const success = await login(email, password);
     setLoading(false);
     if (!success) {
-      setError('Invalid member credentials. Use the demo account below.');
+      setError('Sign-in failed. Check your details and try again.');
     }
   };
 
-  const handleQuickDemo = async (demoEmail: string) => {
-    setEmail(demoEmail);
-    setPassword('password123');
-    setLoading(true);
-    await login(demoEmail, 'password123');
-    setLoading(false);
-  };
 
   return (
     <div className="aura-modal-backdrop" onClick={() => setIsAuthModalOpen(false)}>
@@ -152,60 +145,6 @@ export default function AuthModal() {
             {loading ? 'Authenticating...' : 'Sign In as Member'}
           </button>
         </form>
-
-        {/* 1-Click Demo Accounts */}
-        <div style={{
-          backgroundColor: 'var(--bg-subtle)',
-          borderRadius: 'var(--radius-card)',
-          padding: '16px',
-          border: '1px solid var(--border-glass)'
-        }}>
-          <span style={{ fontSize: '0.72rem', fontWeight: 800, color: 'var(--text-secondary)', textTransform: 'uppercase', display: 'block', marginBottom: '8px' }}>
-            Instant Demo Member Accounts
-          </span>
-
-          <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
-            <button
-              onClick={() => handleQuickDemo('reader@newyorkerherald.com')}
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '5px',
-                backgroundColor: 'var(--bg-surface)',
-                border: '1px solid var(--border-subtle)',
-                padding: '6px 12px',
-                borderRadius: 'var(--radius-pill)',
-                fontSize: '0.74rem',
-                fontWeight: 700,
-                color: 'var(--brand-primary)',
-                boxShadow: 'var(--shadow-soft-sm)'
-              }}
-            >
-              <User size={12} />
-              <span>Sarah Jenkins (Member)</span>
-            </button>
-
-            <button
-              onClick={() => handleQuickDemo('alex@newyorkerherald.com')}
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '5px',
-                backgroundColor: 'var(--bg-surface)',
-                border: '1px solid var(--border-subtle)',
-                padding: '6px 12px',
-                borderRadius: 'var(--radius-pill)',
-                fontSize: '0.74rem',
-                fontWeight: 700,
-                color: 'var(--brand-primary)',
-                boxShadow: 'var(--shadow-soft-sm)'
-              }}
-            >
-              <User size={12} />
-              <span>Alex Mercer (Member)</span>
-            </button>
-          </div>
-        </div>
 
       </div>
     </div>

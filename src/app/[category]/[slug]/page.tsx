@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { notFound, redirect } from 'next/navigation';
+import { notFound, permanentRedirect } from 'next/navigation';
 import { getArticleById, getArticleUrl } from '@/data/newsData';
 import ArticleClientWrapper from './ArticleClientWrapper';
 import { SITE_URL, parsePublishedTimeToIso } from '@/lib/siteConfig';
@@ -114,7 +114,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
 
-  if (slug.includes('rossini') && slug !== HERRERA_AUDIT_ID) {
+  if (slug === 'mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure') {
     const canonicalUrl = `${baseUrl}/politics/mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure`;
     const imageUrl = `${baseUrl}/images/rossini/mark-rossini.webp`;
     const cleanTitle = 'Mark Rossini Receives Second Full Pardon as Federal Case Moves Toward Closure';
@@ -174,7 +174,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
 
-  if (slug.includes('turhan-mildon')) {
+  if (slug === 'turhan-mildon-caracas-washington-venezuela-business-interests') {
     const canonicalUrl = `${baseUrl}/politics/turhan-mildon-caracas-washington-venezuela-business-interests`;
     const imageUrl = `${baseUrl}/images/news/turhan-mildon-caracas-washington-venezuela-business-interests.webp`;
     const cleanTitle = 'Turhan Mildon’s Business Interests: From Caracas to Washington';
@@ -306,11 +306,12 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function DynamicArticlePage({ params }: Props) {
   const { category, slug } = await params;
+  const article = getArticleById(slug);
+  if (!article) notFound();
+  const canonicalPath = getArticleUrl(article);
+  if (`/${category}/${slug}` !== canonicalPath) permanentRedirect(canonicalPath);
 
   if (slug === HERRERA_AUDIT_ID) {
-    if (category !== 'politics') {
-      redirect(HERRERA_AUDIT_URL);
-    }
     const baseUrl = SITE_URL;
     const canonicalUrl = `${baseUrl}${HERRERA_AUDIT_URL}`;
     const shareCardUrl = `${baseUrl}${HERRERA_AUDIT_SHARE_IMAGE}`;
@@ -427,15 +428,10 @@ export default async function DynamicArticlePage({ params }: Props) {
     );
   }
 
-  if ((slug.includes('rossini') && slug !== HERRERA_AUDIT_ID) || slug.includes('turhan-mildon') || slug === 'the-vanity-of-alina-habba-mildon') {
+  if ((slug === 'mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure') || slug === 'turhan-mildon-caracas-washington-venezuela-business-interests' || slug === 'the-vanity-of-alina-habba-mildon') {
     return <ArticleClientWrapper category={category} slug={slug} />;
   }
 
-  const article = getArticleById(slug);
-
-  if (!article) {
-    notFound();
-  }
 
   const baseUrl = SITE_URL;
   const canonicalUrl = `${baseUrl}${getArticleUrl(article)}`;

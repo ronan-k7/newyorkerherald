@@ -37,3 +37,5 @@ next-env.d.ts
 # temporary helper scripts & files
 temp_*
 scripts/temp_*
+
+/.herald-data/

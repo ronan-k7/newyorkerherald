@@ -1,26 +1,15 @@
-import { NextResponse } from 'next/server';
-import { readDbFile, writeDbFile } from '@/lib/serverDb';
+import { query } from '@/lib/database.mjs';
 
 export async function POST(req: Request) {
+  const data = await req.json().catch(() => null);
+  const email = typeof data?.email === 'string' ? data.email.trim().toLowerCase() : '';
+  if (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    return Response.json({ success: false, message: 'Invalid email' }, { status: 400 });
+  }
   try {
-    const { email } = await req.json();
-    if (!email || !email.includes('@')) {
-      return NextResponse.json({ success: false, message: 'Invalid email' }, { status: 400 });
-    }
-
-    const subs = readDbFile<any[]>('subscriptions.json', []);
-    if (!subs.some(s => s.email.toLowerCase() === email.toLowerCase())) {
-      subs.push({
-        id: 'sub_' + Date.now(),
-        email: email.toLowerCase(),
-        frequency: 'daily',
-        subscribedAt: new Date().toISOString()
-      });
-      writeDbFile('subscriptions.json', subs);
-    }
-
-    return NextResponse.json({ success: true });
+    await query('INSERT INTO subscriptions VALUES (?, ?, ?) ON CONFLICT(email) DO NOTHING', [email, 'daily', new Date().toISOString()]);
+    return Response.json({ success: true });
   } catch {
-    return NextResponse.json({ success: false }, { status: 500 });
+    return Response.json({ success: false }, { status: 503 });
   }
 }

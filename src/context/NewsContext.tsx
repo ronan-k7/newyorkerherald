@@ -32,8 +32,14 @@ export function NewsProvider({ children }: { children: React.ReactNode }) {
   const [isAuthModalOpen, setIsAuthModalOpen] = useState(false);
 
   useEffect(() => {
-    document.documentElement.setAttribute('data-theme', 'light');
-    document.documentElement.style.fontSize = '17px';
+    const savedTheme = localStorage.getItem('aura_theme');
+    const savedFont = localStorage.getItem('aura_font');
+    const theme = savedTheme === 'dark' || savedTheme === 'sand' ? savedTheme : 'light';
+    const font = savedFont === 'sm' || savedFont === 'md' ? savedFont : 'lg';
+    setThemeState(theme);
+    setFontScaleState(font);
+    document.documentElement.setAttribute('data-theme', theme);
+    document.documentElement.style.fontSize = { sm: '14.5px', md: '15.5px', lg: '17px' }[font];
 
     // Check user session
     fetch('/api/auth/me')
@@ -81,9 +87,9 @@ export function NewsProvider({ children }: { children: React.ReactNode }) {
 
   const logout = async () => {
     try {
-      await fetch('/api/auth/logout', { method: 'POST' });
+      const response = await fetch('/api/auth/logout', { method: 'POST' });
+      if (response.ok) setCurrentUser(null);
     } catch {}
-    setCurrentUser(null);
   };
 
   const subscribeToNewsletter = async (email: string): Promise<boolean> => {

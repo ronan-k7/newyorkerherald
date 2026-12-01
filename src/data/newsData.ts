@@ -1604,7 +1604,7 @@ export const CATEGORY_ARTICLES: Record<string, Article[]> = {
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "National Security & Oversight Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 30, 2026",
         "readTime": "8 min read",
@@ -1640,7 +1640,7 @@ export const CATEGORY_ARTICLES: Record<string, Article[]> = {
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Justice & Transnational Crime Desk",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 27, 2026",
         "readTime": "8 min read",
@@ -1674,7 +1674,7 @@ export const CATEGORY_ARTICLES: Record<string, Article[]> = {
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Investigative & Justice Oversight Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 26, 2026",
         "readTime": "7 min read",
@@ -1708,7 +1708,7 @@ export const CATEGORY_ARTICLES: Record<string, Article[]> = {
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Investigative & State Fiscal Oversight Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 25, 2026",
         "readTime": "7 min read",
@@ -1742,7 +1742,7 @@ export const CATEGORY_ARTICLES: Record<string, Article[]> = {
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Investigative & Regulatory Oversight Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 24, 2026",
         "readTime": "7 min read",
@@ -2254,7 +2254,7 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "New York & National Transport Desk",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 30, 2026",
         "readTime": "7 min read",
@@ -2290,7 +2290,7 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "New York Metro & Emergency Affairs Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 27, 2026",
         "readTime": "7 min read",
@@ -2324,7 +2324,7 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "New York Metro & Emergency Affairs Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 26, 2026",
         "readTime": "7 min read",
@@ -2358,7 +2358,7 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "City Hall & Municipal Governance Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 25, 2026",
         "readTime": "7 min read",
@@ -2392,7 +2392,7 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Municipal Governance & Public Policy Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 24, 2026",
         "readTime": "7 min read",
@@ -2927,7 +2927,7 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Washington & Foreign Affairs Desk",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 30, 2026",
         "readTime": "7 min read",
@@ -2963,7 +2963,7 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Washington & National Security Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 27, 2026",
         "readTime": "7 min read",
@@ -2997,7 +2997,7 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Federal Judiciary & Media Policy Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 26, 2026",
         "readTime": "7 min read",
@@ -3031,7 +3031,7 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Washington & Congressional Affairs Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 25, 2026",
         "readTime": "7 min read",
@@ -3065,7 +3065,7 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "National Legal Affairs & Constitutional Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 24, 2026",
         "readTime": "7 min read",
@@ -3742,7 +3742,7 @@ In Washington, national security officials convened in the White House Situation
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Wall Street & Consumer Economy Desk",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 30, 2026",
         "readTime": "7 min read",
@@ -3778,7 +3778,7 @@ In Washington, national security officials convened in the White House Situation
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Wall Street & Retail Markets Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 27, 2026",
         "readTime": "7 min read",
@@ -3812,7 +3812,7 @@ In Washington, national security officials convened in the White House Situation
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Wall Street & Macroeconomic Policy Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 26, 2026",
         "readTime": "7 min read",
@@ -3846,7 +3846,7 @@ In Washington, national security officials convened in the White House Situation
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Wall Street & Macroeconomics Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 25, 2026",
         "readTime": "7 min read",
@@ -3881,7 +3881,7 @@ In Washington, national security officials convened in the White House Situation
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Wall Street & Global Capital Markets Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 24, 2026",
         "readTime": "7 min read",
@@ -4455,7 +4455,7 @@ Sports finance experts note that the move mirrors a broader institutional trend 
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Technology & Cyber Policy Desk",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 30, 2026",
         "readTime": "7 min read",
@@ -4490,7 +4490,7 @@ Sports finance experts note that the move mirrors a broader institutional trend 
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Artificial Intelligence & Platforms Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 27, 2026",
         "readTime": "7 min read",
@@ -4524,7 +4524,7 @@ Sports finance experts note that the move mirrors a broader institutional trend 
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Silicon Valley & Enterprise AI Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 26, 2026",
         "readTime": "7 min read",
@@ -4558,7 +4558,7 @@ Sports finance experts note that the move mirrors a broader institutional trend 
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Technology Regulation & Digital Privacy Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 25, 2026",
         "readTime": "6 min read",
@@ -4592,7 +4592,7 @@ Sports finance experts note that the move mirrors a broader institutional trend 
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Emerging Technology & Artificial Intelligence Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 24, 2026",
         "readTime": "7 min read",
@@ -5202,7 +5202,7 @@ Aerospace financial analysts estimate that SpaceX's commercial launch and satell
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Arts, Film & Culture Desk",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 30, 2026",
         "readTime": "7 min read",
@@ -5237,7 +5237,7 @@ Aerospace financial analysts estimate that SpaceX's commercial launch and satell
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Culture & Film Industry Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 27, 2026",
         "readTime": "7 min read",
@@ -5271,7 +5271,7 @@ Aerospace financial analysts estimate that SpaceX's commercial launch and satell
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Arts, Television & Midtown Culture Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 26, 2026",
         "readTime": "6 min read",
@@ -5305,7 +5305,7 @@ Aerospace financial analysts estimate that SpaceX's commercial launch and satell
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Arts, Theater & Culture Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 25, 2026",
         "readTime": "6 min read",
@@ -5339,7 +5339,7 @@ Aerospace financial analysts estimate that SpaceX's commercial launch and satell
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Arts, Culture & Broadway Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 24, 2026",
         "readTime": "6 min read",
@@ -5888,7 +5888,7 @@ Furthermore, cloud streaming platforms and mobile distribution networks have low
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "New York Sports Desk",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 30, 2026",
         "readTime": "7 min read",
@@ -5924,7 +5924,7 @@ Furthermore, cloud streaming platforms and mobile distribution networks have low
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "National Sports & New York Metro Desk",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 27, 2026",
         "readTime": "7 min read",
@@ -5958,7 +5958,7 @@ Furthermore, cloud streaming platforms and mobile distribution networks have low
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "New York Basketball & Hockey Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 26, 2026",
         "readTime": "6 min read",
@@ -5992,7 +5992,7 @@ Furthermore, cloud streaming platforms and mobile distribution networks have low
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "New York Pro Basketball & Hockey Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 25, 2026",
         "readTime": "6 min read",
@@ -6026,7 +6026,7 @@ Furthermore, cloud streaming platforms and mobile distribution networks have low
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Professional Basketball & New York Sports Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 24, 2026",
         "readTime": "6 min read",
@@ -6594,7 +6594,7 @@ On the stadium infrastructure front, club executives evaluated demonstrations of
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Science & Space Exploration Desk",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 30, 2026",
         "readTime": "7 min read",
@@ -6630,7 +6630,7 @@ On the stadium infrastructure front, club executives evaluated demonstrations of
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Science & Academic Research Desk",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 27, 2026",
         "readTime": "7 min read",
@@ -6664,7 +6664,7 @@ On the stadium infrastructure front, club executives evaluated demonstrations of
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Spaceflight, Physics & Astronomy Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 26, 2026",
         "readTime": "7 min read",
@@ -6699,7 +6699,7 @@ On the stadium infrastructure front, club executives evaluated demonstrations of
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Climate, Space & Earth Sciences Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 25, 2026",
         "readTime": "7 min read",
@@ -6734,7 +6734,7 @@ On the stadium infrastructure front, club executives evaluated demonstrations of
         "author": {
             "name": "Newyorkerherald Staff",
             "role": "Medical Research & Clinical Sciences Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 24, 2026",
         "readTime": "7 min read",
@@ -7317,7 +7317,7 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
         "author": {
             "name": "Newyorkerherald Editorial Board",
             "role": "Opinion & National Security Desk",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 30, 2026",
         "readTime": "6 min read",
@@ -7352,7 +7352,7 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
         "author": {
             "name": "Newyorkerherald Editorial Board",
             "role": "Opinion & Digital Policy",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 27, 2026",
         "readTime": "6 min read",
@@ -7386,7 +7386,7 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
         "author": {
             "name": "Newyorkerherald Editorial Board",
             "role": "Opinion & Constitutional Commentary Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 26, 2026",
         "readTime": "6 min read",
@@ -7420,7 +7420,7 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
         "author": {
             "name": "Newyorkerherald Editorial Board",
             "role": "Opinion & Constitutional Commentary Bureau",
-            "avatar": "/images/authors/staff.webp"
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
         },
         "publishedAt": "Nov 25, 2026",
         "readTime": "6 min read",
