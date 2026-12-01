@@ -16,37 +16,37 @@ import {
 export const BREAKING_NEWS_ITEMS = [
   {
     id: 'brk-1',
-    kicker: 'TRAVEL SURGE',
-    headline: 'TSA Screens Over 3 Million in Thanksgiving Return Rush as Rain and Gusts Delay East Coast Flights',
-    time: '6m ago',
-    url: '/us/tsa-screens-record-3-million-thanksgiving-return-travelers-amid-eastern-storms'
+    kicker: 'NEW YORK CITY',
+    headline: 'Mayor Mamdani Breaks Ground on $90M, 40,000-Sq-Ft Walter Gladwin Recreation Center in Tremont',
+    time: '8m ago',
+    url: '/us/mamdani-breaks-ground-on-90m-walter-gladwin-recreation-center-in-bronx'
   },
   {
     id: 'brk-2',
-    kicker: 'PERSIAN GULF',
-    headline: 'U.S. Forces Destroy Iranian Mine-Laying Sea Drone in Strait of Hormuz Amid Tanker Fire Reports',
-    time: '18m ago',
-    url: '/politics/us-forces-destroy-iranian-mine-laying-sea-drone-in-strait-of-hormuz'
+    kicker: 'SUPREME COURT',
+    headline: 'Divided Justices Weigh Title IX Educator Discrimination Protections in Crowther Oral Arguments',
+    time: '19m ago',
+    url: '/politics/supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments'
   },
   {
     id: 'brk-3',
-    kicker: 'CONGRESSIONAL PROBE',
-    headline: 'Lawmakers Demand Answers From SpaceX Over Alleged Iranian Starlink Use and Starshield Disruptions',
-    time: '29m ago',
-    url: '/investigation/lawmakers-press-spacex-over-alleged-iranian-starlink-use-and-starshield-disruptions'
+    kicker: 'JUSTICE DEPT.',
+    headline: 'DOJ Announces $53M False Claims Act Settlement With Karl Storz Over Hospital Kickback Claims',
+    time: '31m ago',
+    url: '/investigation/doj-reaches-53m-false-claims-settlement-with-karl-storz-over-kickbacks'
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#CyberMonday15B',
-  '#StraitOfHormuz',
-  '#SpaceXOversight',
-  '#TSARecord3M',
-  '#GiantsColts3430',
-  '#Harbaugh200Wins',
-  '#BillGatesAI',
-  '#GothamAwards2026',
-  '#NASATESS'
+  '#WalterGladwinBronx',
+  '#CrowtherSCOTUS',
+  '#KarlStorz53M',
+  '#SP500Close7344',
+  '#AnthropicSafety',
+  '#DunePartThree',
+  '#CanesShutoutRangers',
+  '#CygnusXL',
+  '#FedDecemberBind'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -1592,6 +1592,42 @@ As the Federal Energy Regulatory Commission (FERC) convenes national stakeholder
 export const CATEGORY_ARTICLES: Record<string, Article[]> = {
   'Investigation': [
     {
+        "id": "doj-reaches-53m-false-claims-settlement-with-karl-storz-over-kickbacks",
+        "title": "DOJ Reaches $53 Million False Claims Act Settlement With Karl Storz Over Alleged Hospital Kickbacks",
+        "kicker": "FEDERAL ENFORCEMENT • HEALTHCARE FRAUD",
+        "summary": "The Justice Department announced a $53 million civil settlement with medical device maker Karl Storz Endoscopy-America resolving whistleblower claims over alleged kickbacks billed to Medicare and Medicaid.",
+        "category": "Investigation",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Justice & Healthcare Enforcement Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 1, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/doj-reaches-53m-false-claims-settlement-with-karl-storz-over-kickbacks.webp",
+        "imageCaption": "The Robert F. Kennedy Department of Justice Building in Washington, D.C., where the Civil Division announced a $53 million False Claims Act settlement with Karl Storz Endoscopy-America Inc.",
+        "imageCredit": "Wikimedia Commons / Public Domain",
+        "tags": [
+            "Investigation",
+            "DOJ",
+            "False Claims Act",
+            "Karl Storz",
+            "Medicare",
+            "Whistleblower",
+            "HHS-OIG"
+        ],
+        "bullets": [
+            "The DOJ Civil Division and U.S. Attorney's Office for the District of New Jersey announced a $53 million settlement with Karl Storz Endoscopy-America Inc. (KSEA) on Nov. 30, 2026.",
+            "Federal investigators alleged KSEA used 'Centers of Excellence' programs, free equipment loans, discounts, meals, and grants between 2014 and 2019 to induce surgical equipment purchases.",
+            "The action originated from a qui tam whistleblower suit filed by two former KSEA compliance employees, Victoria Browning and Charissa Shalat, who will share $8.75 million."
+        ],
+        "body": "WASHINGTON — The **U.S. Department of Justice (DOJ)** has secured a **$53 million civil False Claims Act settlement** with **Karl Storz Endoscopy-America Inc. (KSEA)**, resolving federal allegations that the El Segundo, California-based U.S. subsidiary of German medical technology manufacturer Karl Storz SE & Co. KG unlawfully induced hospitals and physicians to purchase surgical hardware billed to **Medicare and Medicaid**.\n\nAnnounced on November 30, 2026, by the Justice Department's Civil Division alongside the **U.S. Attorney's Office for the District of New Jersey** and the **Department of Health and Human Services Office of Inspector General (HHS-OIG)**, the agreement closes a multi-year investigation sparked by internal corporate compliance whistleblowers. Under the terms of the civil resolution, KSEA denied the government's allegations and made no admission of liability.\n\n### How Alleged Inducements Targeted Academic Hospitals\n\nAccording to federal prosecutors, between **January 1, 2014, and December 31, 2019**, KSEA deployed a slate of improper financial and non-monetary incentives designed to steer surgical device procurement at academic medical centers, hospital networks, and physician practices:\n\n- **'Centers of Excellence' Programs:** Federal investigators alleged KSEA offered preferred institutional customers free or steeply discounted capital equipment packaged inside purported clinical excellence partnerships.\n- **No-Cost Equipment Loans and Hospitality:** Prosecutors cited no-cost surgical equipment loans, meals, hospitality perks, charitable contributions, and research grants tied to purchasing or recommending Karl Storz endoscopic systems.\n- **Federal Reimbursement Exposure:** Because hospitals and surgeons subsequently billed federal healthcare programs for procedures utilizing those devices, the DOJ contended that the resulting Medicare and Medicaid claims were tainted by Anti-Kickback Statute violations.\n\n\"The Department of Justice has longstanding concerns about potentially improper relationships between medical device companies and the health care providers who then use these products in procedures paid for by Medicare and Medicaid,\" said **Acting Assistant Attorney General Jonathan D. Guynn** of the Justice Department's Civil Division. \"Such relationships have the potential to influence a provider's judgment about what device to select and ultimately drive up costs for everyone.\"\n\n### Whistleblowers Trigger Federal New Jersey Probe\n\nThe investigation originated under the *qui tam* provisions of the False Claims Act in the **U.S. District Court for the District of New Jersey** (*United States ex rel. Browning et al. v. Karl Storz SE and Co. KG, et al.*). Two former KSEA compliance employees, **Victoria Browning** and **Charissa Shalat**, initially alerted federal authorities to the alleged internal sales practices and will receive an **$8.75 million** whistleblower share of the federal recovery.\n\n**U.S. Attorney Robert Frazer** for the District of New Jersey underscored that federal patients rely on unbiased clinical judgment untainted by vendor perks. \"Federal beneficiaries deserve to have their care and the devices and drugs used in that care chosen objectively by their health care provider, without any improper influence from manufacturers tainting those decisions,\" Frazer said.\n\n### HHS-OIG Warns Device Makers Against 'Cost of Doing Business' Kickbacks\n\nHealth enforcement regulators used the $53 million payout to issue a pointed warning across the medical device sector ahead of 2027 compliance audits. **Deputy Inspector General for Investigations Scott J. Lampert** of HHS-OIG stated that investigators continue to trace manufacturer grants, loaner fleets, and consulting arrangements for disguised kickbacks.\n\n\"Our investigators and partners follow the money to expose schemes that threaten the integrity of Medicare and Medicaid,\" Lampert said. \"Any company that treats kickbacks as a cost for doing business should know that the consequences are far steeper than they bargained for.\"\n\nSource: U.S. Department of Justice Office of Public Affairs (Nov. 30, 2026), HHS-OIG, and U.S. District Court for the District of New Jersey settlement records."
+    },
+    {
         "id": "lawmakers-press-spacex-over-alleged-iranian-starlink-use-and-starshield-disruptions",
         "title": "Lawmakers Demand Answers From SpaceX Over Alleged Iranian Starlink Use and Starshield Disruptions",
         "kicker": "CONGRESSIONAL OVERSIGHT • NATIONAL SECURITY",
@@ -2241,6 +2277,42 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
     }
   ],
   'US': [
+    {
+        "id": "mamdani-breaks-ground-on-90m-walter-gladwin-recreation-center-in-bronx",
+        "title": "Mayor Mamdani Breaks Ground on $90 Million Walter Gladwin Recreation Center in the Bronx",
+        "kicker": "NEW YORK CITY • PUBLIC INFRASTRUCTURE",
+        "summary": "New York City Mayor Zohran Kwame Mamdani joined NYC Parks and state leaders in Tremont to break ground on a 40,000-square-foot, $90 million civic recreation hub scheduled to open in fall 2029.",
+        "category": "US",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "New York City Hall & Urban Affairs Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 1, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/mamdani-breaks-ground-on-90m-walter-gladwin-recreation-center-in-bronx.webp",
+        "imageCaption": "Architectural rendering of the 40,000-square-foot Walter Gladwin Recreation Center in Tremont, the Bronx, where Mayor Zohran Kwame Mamdani broke ground alongside city and state officials.",
+        "imageCredit": "NYC Mayor's Office / Marvel Architects",
+        "tags": [
+            "US",
+            "New York City",
+            "Bronx",
+            "Zohran Mamdani",
+            "Walter Gladwin Park",
+            "Public Infrastructure",
+            "NYC Parks"
+        ],
+        "bullets": [
+            "Mayor Zohran Kwame Mamdani, NYC Parks Commissioner Tricia Shimamura, and DDC Commissioner Paul A. Ochoa broke ground Nov. 30 on the 40,000-square-foot center in Tremont.",
+            "The $90 million capital project combines $75 million in City Hall funding with a $15 million DASNY grant under New York State's NY BRICKS program.",
+            "Designed by Marvel Architects, the facility will feature a gymnasium, indoor walking track, fitness rooms, dance studio, and multipurpose cultural spaces ahead of a fall 2029 completion."
+        ],
+        "body": "NEW YORK — Standing along East Tremont Avenue in the heart of the central Bronx, New York City Mayor **Zohran Kwame Mamdani** joined parks and state infrastructure officials on November 30 to break ground on the **$90 million Walter Gladwin Recreation Center**, launching construction on one of the borough's largest public civic investments in decades.\n\nRising inside **Walter Gladwin Park**, the **40,000-square-foot** facility is engineered to bring free and low-cost athletic, cultural, and after-school amenities directly to Tremont families along a busy commercial corridor soon to be served by the Bronx's first dedicated busway. City Hall allocated **$75 million** toward the capital build, paired with a **$15 million grant** administered by the **Dormitory Authority of the State of New York (DASNY)** through the state's NY BRICKS initiative.\n\n### Inside the 40,000-Square-Foot Tremont Civic Hub\n\nDesigned by **Marvel Architects** and managed alongside the **Department of Design and Construction (DDC)** under Commissioner **Paul A. Ochoa**, the center is slated for completion in **fall 2029**. City planners structured the building and surrounding park grounds to serve youth, seniors, and neighborhood organizations year-round:\n\n- **Indoor Athletics and Wellness:** The ground-up complex will house a full regulation gymnasium, an elevated indoor walking track, dedicated cardio and strength training rooms, and a specialized dance studio.\n- **Arts, Youth, and Community Rooms:** Flexible multipurpose classrooms will anchor after-school tutoring, summer camp cohorts, senior wellness workshops, and local cultural programming.\n- **Redesigned East Tremont Plaza:** Exterior site work includes an accessible pedestrian plaza directly off East Tremont Avenue, a landscaped event lawn with winding walkways, and shaded green seating areas for small neighborhood gatherings.\n\n### City and State Officials Frame Public Space as Affordability\n\nAt Monday's groundbreaking ceremony, **Mayor Mamdani** linked the brick-and-mortar investment directly to his administration's broader cost-of-living agenda across the five boroughs, emphasizing that urban affordability depends on accessible civic infrastructure as much as household prices.\n\n\"An affordable city is about more than what New Yorkers pay for groceries or a ride across town. It's about what they have access to — places to exercise, make art, play and spend time with their friends,\" Mamdani said. \"With 40,000 square feet of new gyms, dance studios and gathering spaces, the Walter Gladwin Recreation Center will make that kind of public excellence a reality for Tremont families. And with the Bronx's first busway right outside, New Yorkers will have an easier, faster ride to the best new spot on the block.\"\n\n**NYC Parks Commissioner Tricia Shimamura** underscored the neighborhood's long wait for modern indoor athletic capacity in a borough where community facilities have historically lagged behind Manhattan and parts of Brooklyn. \"Walter Gladwin Park has long been a place where Tremont comes together, and today we are breaking ground on a recreation center worthy of this community,\" Shimamura said, calling the project \"a promise kept to the people of this community\" across every age group and mobility level.\n\n### State Capital Partnership and Neighborhood Impact\n\nRepresenting Albany's capital contribution, **DASNY President and CEO Robert J. Rodriguez** noted that co-financing neighborhood recreation centers yields durable public health and social returns far beyond the construction phase. \"Projects like this represent an investment not only in infrastructure, but in the future of a community,\" Rodriguez said.\n\nFor Tremont residents and Bronx community boards, the milestone transitions years of planning and NY BRICKS grant coordination into active site excavation. City officials pledged regular construction milestones through 2027 and 2028 as steel framing and park plaza upgrades take shape ahead of the planned 2029 opening.\n\nSource: Office of the Mayor of New York City (NYC.gov), NYC Department of Parks and Recreation, and Dormitory Authority of the State of New York (Nov. 30, 2026)."
+    },
     {
         "id": "tsa-screens-record-3-million-thanksgiving-return-travelers-amid-eastern-storms",
         "title": "TSA Screens Over 3 Million in Thanksgiving Return Rush as Rain and Gusts Delay East Coast Flights",
@@ -2913,6 +2985,41 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
     }
   ],
   'Politics': [
+    {
+        "id": "supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments",
+        "title": "Supreme Court Weighs Whether Title IX Protects Educators From Workplace Sex Discrimination",
+        "kicker": "SUPREME COURT • CIVIL RIGHTS",
+        "summary": "A deeply divided Supreme Court heard oral arguments Nov. 30 in Crowther v. Board of Regents, testing whether employees of federally funded schools and universities can sue directly under Title IX.",
+        "category": "Politics",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Supreme Court & Constitutional Affairs Desk",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 1, 2026",
+        "readTime": "8 min read",
+        "imageUrl": "/images/news/supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments.webp",
+        "imageCaption": "The facade of the U.S. Supreme Court in Washington, D.C., where justices heard oral arguments in Crowther v. Board of Regents of the University System of Georgia.",
+        "imageCredit": "Tom Brenner / Getty Images via Higher Ed Dive",
+        "tags": [
+            "Politics",
+            "Supreme Court",
+            "Title IX",
+            "Crowther v. Board of Regents",
+            "Higher Education",
+            "Civil Rights"
+        ],
+        "bullets": [
+            "The Supreme Court heard oral arguments Nov. 30, 2026, in Crowther v. Board of Regents of the University System of Georgia (Docket No. 25-183).",
+            "Eight federal appellate circuits allow school and university employees to bring sex-discrimination suits under Title IX, while the 11th Circuit ruled Title VII is the exclusive remedy.",
+            "Conservative justices pressed advocates over statutory overlap with Title VII, while liberal justices pointed to the Court's 2005 Jackson v. Birmingham Board of Education precedent."
+        ],
+        "body": "WASHINGTON — The **U.S. Supreme Court** appeared sharply divided along ideological lines on Monday, November 30, as justices heard oral arguments in ***Crowther v. Board of Regents of the University System of Georgia*** (Docket No. 25-183), a landmark civil rights dispute that could determine whether millions of teachers, coaches, and university faculty across America can sue federally funded employers under **Title IX**.\n\nThe consolidated appeals stem from lawsuits filed by **MaChelle Joseph**, the former head women's basketball coach fired by Georgia Tech, and **Thomas Crowther**, a fine arts professor whose contract was not renewed at Augusta University. Both institutions belong to the **University System of Georgia**. Each plaintiff alleged unlawful sex-based workplace discrimination, only to have the **11th U.S. Circuit Court of Appeals** dismiss their Title IX claims on the ground that **Title VII of the Civil Rights Act of 1964** provides the sole federal avenue for employment discrimination suits.\n\n### A Deep Circuit Split Reaches the High Court\n\nMonday's argument placed a long-simmering federal appellate divide squarely before the justices. **Eight federal circuit courts** across the country—including circuits governing New York, California, and much of the Northeast and Midwest—have previously held that faculty, staff, and coaches may pursue implied private rights of action for workplace sex discrimination under the 1972 education statute. Only a minority of circuits, led by the 11th Circuit, have barred those claims.\n\nRepresenting Joseph and Crowther, attorney **Gregory Dubinsky** told the bench that existing Supreme Court precedent leaves little ambiguity. Dubinsky anchored his case in the Court's 2005 decision in ***Jackson v. Birmingham Board of Education***, which held that an Alabama high school girls' basketball coach could bring a Title IX retaliation lawsuit after complaining that his players received unequal funding.\n\n\"There's no basis in *Jackson* or the statute or other precedents or, frankly, in common sense,\" Dubinsky argued, to conclude that Congress authorized retaliation suits by coaches while barring direct discrimination suits by those same educators.\n\n### Conservative Justices Probe Statutory Boundaries With Title VII\n\nThroughout the session, several conservative justices tested whether allowing parallel Title IX employment suits undermines the detailed administrative exhaustion rules, filing deadlines, and damages caps Congress wrote into Title VII.\n\n- **Statutory Tension:** **Justice Neil Gorsuch** and **Justice Amy Coney Barrett** pressed Dubinsky and supporting counsel on why plaintiffs should bypass Title VII's Equal Employment Opportunity Commission (EEOC) process through an implied cause of action under a funding statute. At one point, Gorsuch remarked sharply from the bench: *\"I'm still not hearing any answer to Justice Barrett's question.\"*\n- **Liberal Counterarguments:** The Court's liberal bloc signaled concern that stripping Title IX workplace protections would gut protections for coaches and teachers advocating on behalf of students and contradict decades of Department of Education regulations and *Jackson* itself.\n- **High Stakes for Campus Governance:** Higher education legal analysts note that Title IX carries longer statutes of limitations in many states and lacks Title VII's statutory damages caps, making the Court's ruling a watershed moment for public K-12 districts and university systems nationwide.\n\n### Broad Implications for Public Schools and Higher Education\n\nIf the Supreme Court affirms the 11th Circuit, faculty and athletic staff across federally funded schools in the Second Circuit—including public and private campuses across New York—could see a major federal litigation channel closed, funneling future workplace bias cases exclusively through Title VII's tighter procedural framework. Conversely, a reversal would harmonize national doctrine and preserve Title IX as a dual safeguard for both students and educators.\n\nA final written ruling in *Crowther v. Board of Regents* is expected before the Supreme Court concludes its current term in late June 2027.\n\nSource: U.S. Supreme Court oral argument docket (No. 25-183), Higher Ed Dive, Ballotpedia, and JURIST reporting (Nov. 30, 2026)."
+    },
     HERRERA_AUDIT_ARTICLE,
     {
         "id": "us-forces-destroy-iranian-mine-laying-sea-drone-in-strait-of-hormuz",
@@ -3730,6 +3837,42 @@ In Washington, national security officials convened in the White House Situation
 
   'Business & Economy': [
     {
+        "id": "wall-street-rebounds-to-end-november-as-markets-brace-for-ism-jobs-and-fed",
+        "title": "Wall Street Closes Higher to Wrap Up Volatile November as Markets Brace for ISM, Jobs Data and the Fed",
+        "kicker": "WALL STREET • MACROECONOMICS",
+        "summary": "The S&P 500 climbed to 7,344.73 and the Nasdaq surged 1.45% on Nov. 30 as tech shares steadied, setting a cautious early-December stage ahead of ISM manufacturing surveys, Friday payrolls, and the Fed's December meeting.",
+        "category": "Business",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Wall Street & Financial Markets Desk",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 1, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/wall-street-rebounds-to-end-november-as-markets-brace-for-ism-jobs-and-fed.webp",
+        "imageCaption": "The facade of the New York Stock Exchange in Lower Manhattan as Wall Street transitions into December 2026 amid heightened monetary policy and inflation scrutiny.",
+        "imageCredit": "Wikimedia Commons / Public Domain",
+        "tags": [
+            "Business",
+            "Wall Street",
+            "S&P 500",
+            "Nasdaq",
+            "Federal Reserve",
+            "ISM",
+            "Payrolls"
+        ],
+        "bullets": [
+            "On Monday, Nov. 30, the S&P 500 gained 0.65% to close at 7,344.73, the Dow rose 0.1% to 50,823.73, and the Nasdaq Composite jumped 1.45% to 24,479.21.",
+            "Despite Monday's tech-led rebound powered by Broadcom, Micron, and Alphabet, major U.S. benchmarks finished November with net monthly losses amid AI capex and rate volatility.",
+            "Early December futures edged higher Tuesday as traders awaited ISM manufacturing and services readings, Friday's November payrolls report, and the Dec. 8–10 FOMC meeting."
+        ],
+        "body": "NEW YORK — U.S. equities closed Monday, November 30 on firm footing to salvage the final session of a turbulent month, as megacap semiconductor and technology shares led a broad afternoon rally while bond and currency desks braced for a pivotal slate of early-December macroeconomic data.\n\nAt Monday's closing bell on Broad Street, the benchmark **S&P 500** rose **0.65%** (47.24 points) to settle at **7,344.73**, while the blue-chip **Dow Jones Industrial Average** edged up **0.1%** (48.79 points) to **50,823.73**. The **Nasdaq Composite** paced Wall Street's advance, surging **1.45%** (349.71 points) to **24,479.21**, while the Nasdaq 100 climbed **1.3%** to **27,065**, propelled by renewed institutional buying in **Broadcom**, **Micron Technology**, and **Alphabet**.\n\n### Tech Bounce Softens a Bruising Monthly Stretch\n\nEven with Monday's green close—and Tuesday morning equity futures pointing roughly 0.2% higher as December trading began—Wall Street's major averages ended November with net monthly losses. Over the past four weeks, investors navigated whipsaw swings tied to soaring artificial intelligence capital expenditures, elevated sovereign bond yields, and persistent uncertainty over the **Federal Reserve's** interest-rate path.\n\nMeanwhile, the **U.S. dollar** held near a 20-month high against major peers overnight into Tuesday, reflecting stubbornly firm Treasury yields and resilient domestic output. Revised third-quarter U.S. gross domestic product growth of **4.3% annualized**, combined with an October Personal Consumption Expenditures (PCE) inflation reading of **3.8%** headline (**3.3%** core), has sharply complicated expectations that borrowing costs can ease soon.\n\n### Three Catalysts Dominating This Week's Trading Desk Calendar\n\nInstitutional strategists say early December trading will hinge almost immediately on three macroeconomic and policy checkpoints leading directly into next week's **Federal Open Market Committee (FOMC)** gathering on **December 8–10**:\n\n- **ISM Manufacturing and Services Surveys:** Purchasing managers' indexes due this week will offer the freshest snapshot of how industrial orders, input prices, and supply chains are digesting proposed **Section 301 tariffs** targeting 14 major trading partners.\n- **Friday's November Nonfarm Payrolls:** Wall Street consensus projects roughly **85,000 to 90,000** net jobs added in November with the unemployment rate holding steady at **4.1%**—a tight range that could quickly shift Fed expectations if wage pressures surprise higher.\n- **Enterprise Software and AI Bellwethers:** Beyond macro prints, earnings updates from **Salesforce**, **MongoDB**, and **Okta**, alongside Tuesday's closed-door congressional testimony by Nvidia CEO Jensen Huang, will test whether enterprise AI software demand justifies multi-hundred-billion-dollar hardware spending.\n\n### Currency and Commodity Signals Point to Tight Conditions\n\nAcross global cross-asset markets Tuesday morning, Brent crude oil traded in the upper-$90s per barrel amid ongoing Middle East maritime security risks, keeping energy pass-through costs on central bankers' radar. In Asia, stronger-than-expected quarterly Indian GDP growth of **7.9%** offered pockets of regional resilience, though equity benchmarks from Tokyo to Hong Kong paused cautiously ahead of U.S. labor figures.\n\nFor Manhattan asset managers closing out year-end books, the message entering December is clear: after a volatile November that tested AI multiples and stretched rate expectations, this week's ISM and payroll prints leave zero margin for complacency before the Federal Reserve delivers its final policy verdict of 2026.\n\nSource: New York Stock Exchange market close data (Nov. 30, 2026), Trading Economics, Oppenheimer, and Business Standard reporting (Dec. 1, 2026)."
+    },
+    {
         "id": "cyber-monday-2026-poised-to-top-15-billion-first-in-us-history",
         "title": "Cyber Monday 2026 Poised to Top $15 Billion for First Time in U.S. History as AI Traffic Surges",
         "kicker": "RETAIL & MARKETS • CYBER MONDAY",
@@ -4442,6 +4585,42 @@ Sports finance experts note that the move mirrors a broader institutional trend 
   ],
 
   'Tech': [
+    {
+        "id": "anthropic-delays-next-frontier-ai-pretraining-calls-for-federal-safety-rules",
+        "title": "Anthropic Delays Next Frontier AI Model Pretraining by Six Weeks and Pushes for Federal Safety Guardrails",
+        "kicker": "ARTIFICIAL INTELLIGENCE • SAFETY & POLICY",
+        "summary": "Anthropic CEO Dario Amodei announced a six-week delay to the company's next frontier model pretraining run, reallocated 100+ engineers to safety, and unveiled a five-point legislative blueprint.",
+        "category": "Tech",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "San Francisco Tech & AI Policy Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 1, 2026",
+        "readTime": "8 min read",
+        "imageUrl": "/images/news/anthropic-delays-next-frontier-ai-pretraining-calls-for-federal-safety-rules.webp",
+        "imageCaption": "Anthropic CEO Dario Amodei speaking on stage; Amodei announced a six-week delay to Anthropic's next frontier AI pretraining run alongside a five-part legislative framework.",
+        "imageCredit": "New York Times DealBook Summit / TechCrunch",
+        "tags": [
+            "Tech",
+            "Anthropic",
+            "Dario Amodei",
+            "AI Safety",
+            "Frontier AI",
+            "Regulation",
+            "Cybersecurity"
+        ],
+        "bullets": [
+            "In an essay published Nov. 30 ('We Must Pace the Frontier, Part 2'), Anthropic CEO Dario Amodei delayed the company's next frontier model pretraining from November to at least January 2027.",
+            "Anthropic reassigned more than 100 technical staffers from capability scaling to alignment, security, and monitoring, and imposed an internal 14-day waiting period on recursive self-improvement research.",
+            "Amodei proposed five statutory rules for Washington, including embedded federal evaluators inside labs and 60-to-90-day regulatory pacing windows."
+        ],
+        "body": "SAN FRANCISCO — **Anthropic** chief executive **Dario Amodei** has ordered a rare six-week pause on the company's next major frontier artificial intelligence training run, reallocating more than **100 engineers** to alignment and security while urging Congress to enact mandatory federal guardrails on the world's fastest-scaling AI laboratories.\n\nPublished on November 30, 2026, under the title ***\"We Must Pace the Frontier, Part 2,\"*** Amodei's policy essay marks a sharp escalation from abstract safety warnings to concrete operational slowdowns inside one of Silicon Valley's most closely watched newly public AI giants. Anthropic confirmed it has pushed back pretraining for its next-generation frontier model from November 2026 until at least **January 2027** to fortify model-weight security and internal safeguard testing.\n\n### Unilateral Slowdowns Inside the Lab\n\nUnlike previous industry pledges framed around distant hypotheticals, Amodei detailed immediate structural changes inside Anthropic's engineering organization aimed at preventing uncontrolled recursive self-improvement (RSI)—the point at which an AI system accelerates the design of its own successor faster than human teams can audit it:\n\n- **Six-Week Pretraining Hold:** Engineers paused the next frontier pretraining launch to harden model-weight custody and close potential cyber-exfiltration pathways.\n- **100+ Staff Reassignment:** Anthropic shifted more than 100 senior technical researchers and engineers off pure pretraining and reinforcement learning capability runs and onto alignment, mechanistic monitoring, and security infrastructure.\n- **Internal 'Speed Limit':** The company instituted an immediate **14-day mandatory waiting period** after training a new frontier model before internal researchers may deploy it to accelerate subsequent model research.\n\n### A Five-Point Blueprint for Federal AI Legislation\n\nArguing that voluntary corporate restraint cannot survive fierce commercial competition indefinitely, Amodei called on lawmakers in Washington to establish binding industry-wide legislation built around five core pillars:\n\n- **Mandatory Catastrophic Risk Assessments:** Requiring frontier labs to evaluate biological weapon assistance, autonomous cyber-offense, and loss-of-control hazards prior to training or release.\n- **Third-Party Auditing Authority:** Granting licensed independent auditors statutory power to probe frontier systems for hidden failure modes.\n- **'Embedded Evaluators':** Modeled after federal bank examiners stationed inside Wall Street institutions, licensed technical evaluators would hold employee-level internal access inside top AI labs.\n- **Statutory RSI Waiting Periods:** Establishing mandatory **60-to-90-day federal waiting periods** before newly trained frontier models can be used to automate successor research.\n- **Capability-Based Halting Power:** Authorizing regulators to pause training or commercial deployment if security and alignment controls fail to match raw compute capability.\n\n### Geopolitical Friction and Wall Street Scrutiny\n\nAmodei's announcement landed at a delicate moment for both Silicon Valley and financial markets. Following Anthropic's recent public listing and amid heightened Wall Street skepticism over multi-hundred-billion-dollar AI infrastructure debt, the six-week delay sparked immediate debate over whether voluntary pacing cedes commercial ground to rivals or sets a durable governance standard.\n\nAddressing national-security critics directly, Amodei argued that tight U.S. semiconductor export controls against authoritarian rivals such as China are precisely what give democratic labs the strategic breathing room to slow down safely without surrendering technological leadership. Whether a divided Congress turns those five principles into binding federal law in 2027 remains an open question—but Anthropic has placed the governance debate squarely at the top of Washington's tech agenda.\n\nSource: Dario Amodei essay ('We Must Pace the Frontier, Part 2'), TechCrunch, Business Standard, and Crypto Briefing reporting (Nov. 30, 2026)."
+    },
     {
         "id": "bill-gates-warns-open-weight-ai-models-threaten-critical-infrastructure",
         "title": "Bill Gates Warns Open-Weight AI Models Threaten Banks, Hospitals and Grids Over Next Five Years",
@@ -5190,6 +5369,42 @@ Aerospace financial analysts estimate that SpaceX's commercial launch and satell
 
   'Entertainment': [
     {
+        "id": "warner-bros-postpones-dune-part-three-la-premiere-amid-storm-warnings",
+        "title": "Warner Bros. Postpones ‘Dune: Part Three’ Los Angeles World Premiere Amid Severe Storm Warnings",
+        "kicker": "HOLLYWOOD • FILM & BOX OFFICE",
+        "summary": "Warner Bros. shifted the Dec. 1 world premiere of Denis Villeneuve's 'Dune: Part Three' at Hollywood's TCL Chinese Theatre to Wednesday, Dec. 2, after Los Angeles Mayor Karen Bass issued storm and flash-flood alerts.",
+        "category": "Entertainment",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Los Angeles Culture & Film Desk",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 1, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/warner-bros-postpones-dune-part-three-la-premiere-amid-storm-warnings.webp",
+        "imageCaption": "Timothée Chalamet in Warner Bros. Pictures' 'Dune: Part Three'; the studio postponed Tuesday's Los Angeles world premiere by 24 hours due to severe storm and flood warnings.",
+        "imageCredit": "Warner Bros. Pictures via TheWrap",
+        "tags": [
+            "Entertainment",
+            "Dune Part Three",
+            "Warner Bros",
+            "Denis Villeneuve",
+            "Timothée Chalamet",
+            "Los Angeles",
+            "Box Office"
+        ],
+        "bullets": [
+            "Warner Bros. announced Nov. 30 that the world premiere of 'Dune: Part Three' at the TCL Chinese Theatre in Hollywood will move from Tuesday, Dec. 1 to Wednesday, Dec. 2.",
+            "The studio cited consultation with Los Angeles city officials following local emergency declarations and Mayor Karen Bass's warning urging residents to stay off flooded roads.",
+            "The 24-hour shift avoids red-carpet safety hazards while capping a booming Thanksgiving theatrical stretch led by 'The Hunger Games: Sunrise on the Reaping' ($419.2M global)."
+        ],
+        "body": "LOS ANGELES — **Warner Bros. Pictures** has pushed back the star-studded Los Angeles world premiere of ***Dune: Part Three*** by twenty-four hours, pulling Tuesday night's red-carpet gala at Hollywood's historic **TCL Chinese Theatre** after municipal authorities warned of dangerous heavy rainfall, street flooding, and mudslide hazards across Southern California.\n\nOriginally scheduled for Tuesday evening, **December 1, 2026**, the flagship screening of director **Denis Villeneuve's** sci-fi trilogy finale will now take place on **Wednesday, December 2**, the studio confirmed Monday in coordination with Los Angeles city emergency planners.\n\n### Studio Cites Guest and Crew Safety as Atmospheric Storm Peaks\n\nIn a brief statement announcing the schedule shift, Warner Bros. emphasized that severe weather forecasts left no room for an outdoor Hollywood Boulevard carpet rollout involving hundreds of cast members, crew, press, and guests.\n\n\"The safety of our guests, talent and those working on the event is our priority,\" the studio stated, noting the adjustment followed direct consultation with city authorities.\n\nLos Angeles **Mayor Karen Bass** issued emergency storm advisories urging Angelenos to avoid unnecessary travel as the Pacific storm front peaked Tuesday, bringing flash-flood warnings across canyon corridors and burn-scar neighborhoods. Moving the premiere to Wednesday night allows public works crews time to clear standing water along Highland Avenue and Hollywood Boulevard before stars including **Timothée Chalamet** and Villeneuve arrive for global press coverage.\n\n### High Stakes for Hollywood's December Slate\n\nThe brief weather delay lands during a surprisingly buoyant moment for domestic moviegoing following the Thanksgiving corridor:\n\n- **Thanksgiving Momentum:** Lionsgate's *The Hunger Games: Sunrise on the Reaping* dominated the five-day holiday box office with an estimated **$83.5 million** domestic haul, lifting its worldwide total past **$419.2 million**, while Disney's *Hexed* opened in second place with **$32 million** over five days.\n- **Awards & Prestige Synergy:** Monday night's **36th Annual Gotham Film Awards** at Cipriani Wall Street in Manhattan officially launched winter awards season—where *The Invite* won Best Feature alongside honors for Ian McKellen and Julianne Moore—putting intense early spotlight on major December theatrical debuts.\n- **Global Box Office Anchor:** Industry analysts project *Dune: Part Three* to serve as one of the holiday season's primary IMAX and premium-large-format revenue engines alongside strong international holdovers.\n\nStudio representatives indicated that international press junket schedules and global theatrical release windows remain intact despite the one-day Los Angeles premiere adjustment, with Wednesday's rescheduled TCL Chinese Theatre showcase expected to proceed under clearing Southern California skies.\n\nSource: Warner Bros. Pictures statement, *Los Angeles Times*, and *TheWrap* reporting (Nov. 30 – Dec. 1, 2026)."
+    },
+    {
         "id": "gotham-film-awards-2026-open-awards-season-at-cipriani-wall-street",
         "title": "36th Annual Gotham Film Awards Open Awards Season at Cipriani Wall Street Tonight",
         "kicker": "FILM & CULTURE • NEW YORK CITY",
@@ -5875,6 +6090,41 @@ Furthermore, cloud streaming platforms and mobile distribution networks have low
   ],
 
   'Sports': [
+    {
+        "id": "carolina-hurricanes-blank-new-york-rangers-5-0-behind-bussi-shutout",
+        "title": "Hurricanes Rout Rangers 5–0 at Madison Square Garden Behind Brandon Bussi’s 29-Save Shutout",
+        "kicker": "NHL • NEW YORK RANGERS",
+        "summary": "Long Island native Brandon Bussi stopped 29 shots for a road shutout while Mark Jankowski, Taylor Hall, and Seth Jarvis fueled Carolina's 5–0 demolition of the Rangers on Nov. 30.",
+        "category": "Sports",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "New York Sports & NHL Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 1, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/carolina-hurricanes-blank-new-york-rangers-5-0-behind-bussi-shutout.webp",
+        "imageCaption": "Carolina Hurricanes forward Seth Jarvis (#24) battles near the New York Rangers crease during Carolina's 5–0 shutout victory at Madison Square Garden on Nov. 30, 2026.",
+        "imageCredit": "Getty Images / CBS New York",
+        "tags": [
+            "Sports",
+            "NHL",
+            "New York Rangers",
+            "Carolina Hurricanes",
+            "Madison Square Garden",
+            "Brandon Bussi"
+        ],
+        "bullets": [
+            "The NHL-leading Carolina Hurricanes defeated the New York Rangers 5–0 at Madison Square Garden on Monday, Nov. 30, extending Carolina's winning streak to five games.",
+            "Long Island native Brandon Bussi earned the shutout with 29 saves in his 11th start of the season, while Rangers goalie Joonas Korpisalo stopped 30 of 35 shots.",
+            "Mark Jankowski tallied a goal and an assist, Taylor Hall and Seth Jarvis logged three assists each, and Sebastian Aho, Sean Walker, and Jordan Staal added third-period goals in under 2:30."
+        ],
+        "body": "NEW YORK — Even without injured forward **Logan Stankoven**, the NHL-leading **Carolina Hurricanes** dismantled the **New York Rangers 5–0** at **Madison Square Garden** on Monday night, November 30, riding a 29-save shutout from Long Island native **Brandon Bussi** and a ruthless third-period surge that silenced Manhattan's home crowd.\n\nThe victory extended the defending Stanley Cup champions' winning streak to **five consecutive games** and marked their **ninth triumph in ten outings**, padding Carolina's cushion atop the overall league standings while dropping New York into a sharp reset ahead of Thursday's slate.\n\n### Fast Start and Physical Edge Set the Tone\n\nWith Stankoven sidelined by a lower-body injury, **Mark Jankowski** stepped onto Carolina's second line between **Taylor Hall** and **Jackson Blake**—and needed barely sixty seconds to transform the matchup:\n\n- **Opening-Minute Strike:** Driving straight into the blue paint on the line's very first shift, Jankowski forced a puck onto net and **Jackson Blake** buried the rebound exactly **1:00 into the first period** for a 1–0 lead.\n- **First-Period Flashpoint:** Late in the opening frame, Hurricanes winger **Andrei Svechnikov** caught defenseman **Marcus Pettersson** with a high hit away from the puck, sparking repeated Rangers retaliation shifts and costly New York penalties. Svechnikov squared off with **Tye Kartye** in the second period to cool tensions, though New York's discipline problems lingered.\n- **Power-Play Dagger:** Following a controversial tripping call on Rangers forward **Noah Laba**, Hall threaded a crisp feed to Jankowski, who skated in and roofed a backhand past **Joonas Korpisalo** with just seven seconds left on the man advantage.\n\n### Three Goals in Under 150 Seconds Seal Madison Square Garden Rout\n\nAlthough Korpisalo kept New York within striking distance through two periods—finishing with **30 saves on 35 shots**—the Hurricanes erupted early in the third period with three goals in less than **two minutes and thirty seconds**.\n\nCaptain **Jordan Staal**, **Sebastian Aho**, and defenseman **Sean Walker** each found the back of the net during the blitz, with **Taylor Hall** and **Seth Jarvis** collecting **three assists apiece** to orchestrate Carolina's relentless transition attack.\n\nAt the opposite end, Bussi—making just his **11th start of the season**—barely faced sustained high-danger traffic thanks to Carolina's structured neutral-zone defense, yet delivered sharp, timely stops across 60 minutes to record the clean sheet in front of friends and family near his Long Island roots.\n\n### Up Next Across the Tri-State Ice\n\nMonday's lopsided defeat compounds mounting pressure on the Rangers' special-teams execution and defensive coverage as December begins, while the **New York Islanders** host the Florida Panthers on Tuesday night. Both the Rangers (hosting **San Jose**) and the Hurricanes (hosting **Columbus**) return to action Thursday night, with New York searching for an immediate home response after being shut out on Garden ice.\n\nSource: Associated Press, CBS New York, and NHL official box score reporting (Nov. 30 – Dec. 1, 2026)."
+    },
     {
         "id": "xavier-gipson-punt-return-powers-giants-past-colts-34-30-harbaugh-200th-win",
         "title": "Xavier Gipson’s 67-Yard Punt Return Powers Giants Past Colts 34–30 for John Harbaugh’s 200th Win",
@@ -6581,6 +6831,42 @@ On the stadium infrastructure front, club executives evaluated demonstrations of
   ],
 
   'Science': [
+    {
+        "id": "northrop-grumman-cygnus-xl-arrives-at-iss-with-nasa-science-cargo",
+        "title": "Northrop Grumman Cygnus XL Cargo Spacecraft Arrives at Space Station With 11,000 Pounds of NASA Science",
+        "kicker": "SPACEFLIGHT • NASA & ISS",
+        "summary": "Following a Sunday Falcon 9 launch from Cape Canaveral, Northrop Grumman's Cygnus XL (S.S. James 'Jim' A. Lovell) arrived at the International Space Station early Dec. 1 for Canadarm2 capture.",
+        "category": "Science",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Spaceflight & Science Desk",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 1, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/northrop-grumman-cygnus-xl-arrives-at-iss-with-nasa-science-cargo.webp",
+        "imageCaption": "Northrop Grumman's Cygnus XL cargo spacecraft lifts off atop a SpaceX Falcon 9 rocket from Cape Canaveral Space Force Station, Florida, on Nov. 29, 2026, before arriving at the ISS on Dec. 1.",
+        "imageCredit": "NASA",
+        "tags": [
+            "Science",
+            "NASA",
+            "ISS",
+            "Cygnus XL",
+            "Northrop Grumman",
+            "SpaceX",
+            "Spaceflight"
+        ],
+        "bullets": [
+            "Northrop Grumman's Cygnus XL spacecraft (CRS-25, named S.S. James 'Jim' A. Lovell) arrived at the International Space Station early Tuesday, Dec. 1, 2026.",
+            "NASA astronauts Jessica Watkins and Luke Delaney operated the Canadarm2 robotic arm for capture ahead of installation on the Unity module's Earth-facing port.",
+            "Launched Nov. 29 atop a Falcon 9 rocket, the 11,000-pound payload delivers cancer drug-delivery studies, radiation sensors, muscle-loss research, and Moon-to-Mars food experiments."
+        ],
+        "body": "HOUSTON & CAPE CANAVERAL — Northrop Grumman's enlarged **Cygnus XL** cargo spacecraft arrived at the **International Space Station (ISS)** before dawn on Tuesday, **December 1, 2026**, delivering roughly **11,000 pounds** of biomedical experiments, technology demonstrations, and crew provisions to the orbiting laboratory.\n\nFlying the **Northrop Grumman Commercial Resupply Services 25 (CRS-25)** mission—and named the ***S.S. James “Jim” A. Lovell*** in honor of the late Apollo 13 commander—the pressurized freighter lifted off at **10:47 a.m. EST Sunday, November 29**, aboard a **SpaceX Falcon 9** rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida. After a two-day orbital chase and solar array deployment, NASA live arrival operations began at **1:10 a.m. EST Tuesday** ahead of a scheduled **2:35 a.m. EST** capture window.\n\n### Precision Robotic Capture Aboard the Station\n\nWorking from the Cupola robotic workstation inside the station, NASA astronauts **Jessica Watkins** and **Luke Delaney** commanded the **Canadarm2** robotic arm to grapple the approaching Cygnus XL vehicle as both spacecraft raced above Earth at 17,500 miles per hour. Following capture, robotics flight controllers at **NASA's Johnson Space Center** in Houston took over remote operations to berth Cygnus onto the Earth-facing docking port of the station's **Unity module**.\n\n### Inside the 11,000-Pound Biomedical and Exploration Manifest\n\nAccording to **NASA Headquarters** mission briefings, the expanded Cygnus XL cargo hold supports dozens of active investigations spanning terrestrial medicine and deep-space exploration readiness:\n\n- **Oncology and Arthritis Therapies:** Microgravity fluid and crystallization studies aimed at sharpening targeted drug delivery for cancer and osteoarthritis treatments, alongside experiments designed to predict cancer metastasis pathways.\n- **Astronaut Health and Radiation:** Next-generation studies targeting skeletal muscle loss during prolonged weightlessness and upgraded **radiation sensing** hardware critical for deep-space crews.\n- **Orbital Manufacturing and Food Systems:** Technology demonstrations including **Lockheed Martin's JOINS** in-space welding test, paired with biological food production experiments supporting future long-duration habitats on the Moon and Mars.\n\n### Extended Stay Through May 2027\n\nBeyond scientific hardware, the resupply ship carried fresh crew provisions and seasonal holiday items for the Expedition crew ahead of winter operations. Under current NASA flight planning, the *S.S. James “Jim” A. Lovell* will remain attached to the Unity module until **May 2027**, serving as an auxiliary orbital laboratory and stowage bay before departing packed with several thousand pounds of disposable station cargo for a controlled destructive reentry over the Pacific Ocean.\n\nSource: NASA Headquarters Release 26-099, Space.com, and Johnson Space Center Mission Control updates (Nov. 29 – Dec. 1, 2026)."
+    },
     {
         "id": "nasa-tess-watches-giant-exoplanet-toi-2535-b-transits-vanish",
         "title": "NASA’s TESS Watches Giant Exoplanet TOI-2535 b’s Transits Slowly Vanish Over Seven Years",
@@ -7304,6 +7590,42 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
   ],
 
   'Opinion': [
+    {
+        "id": "why-sweeping-tariffs-and-sticky-inflation-put-the-fed-in-a-pre-holiday-bind",
+        "title": "Why Sweeping Tariffs and Sticky Inflation Put the Federal Reserve in a Pre-Holiday Bind",
+        "kicker": "EDITORIAL • ECONOMIC POLICY",
+        "summary": "As Wall Street closes a volatile November and braces for Friday's jobs print before the Dec. 8–10 FOMC meeting, Washington's 14-nation tariff push collides head-on with 3.8% inflation and central-bank credibility.",
+        "category": "Opinion",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Editorial Board",
+            "role": "Opinion & Economic Policy Desk",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 1, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/why-sweeping-tariffs-and-sticky-inflation-put-the-fed-in-a-pre-holiday-bind.webp",
+        "imageCaption": "The Marriner S. Eccles Federal Reserve Board Building in Washington, D.C., where policymakers confront sticky 3.8% PCE inflation and looming 14-nation tariff proposals ahead of the December FOMC meeting.",
+        "imageCredit": "Wikimedia Commons / Public Domain",
+        "tags": [
+            "Opinion",
+            "Editorial",
+            "Federal Reserve",
+            "Tariffs",
+            "Inflation",
+            "Economy",
+            "Monetary Policy"
+        ],
+        "bullets": [
+            "Annual PCE inflation at 3.8% (core 3.3%) and upwardly revised 4.3% Q3 GDP leave the Federal Reserve virtually no margin for premature easing at its Dec. 8–10 meeting.",
+            "Proposed Section 301 duties across 14 major trading partners threaten to push import costs higher just as New York households and businesses wrestle with elevated borrowing rates.",
+            "Fiscal and trade policymakers must stop treating monetary policy as a shock absorber for inflationary border taxes."
+        ],
+        "body": "NEW YORK & WASHINGTON — Wall Street managed to finish November on an upbeat note Monday—with the S&P 500 climbing back to **7,344.73** and the Nasdaq jumping **1.45%**—yet beneath that single-session relief rally lies an unmistakable macroeconomic collision bearing down on the **Marriner S. Eccles Federal Reserve Board Building**.\n\nWithin days, policymakers at the central bank will review the final **ISM manufacturing and services surveys** and Friday's **November nonfarm payrolls report** before convening the year's decisive **December 8–10 Federal Open Market Committee (FOMC)** meeting. They will do so under the shadow of **3.8% annual PCE inflation** (**3.3% core**), an unexpectedly hot **4.3% annualized third-quarter GDP** revision, and a U.S. dollar perched near a **20-month high**. Worse still, those price pressures are now colliding with the White House's proposed **Section 301 tariff framework** targeting **14 major trading partners**, from the European Union and Japan to China and India.\n\n### Central Banks Cannot Out-Tighten Cost-Push Tariffs Alone\n\nMonetary policy is a blunt instrument built to cool excess aggregate demand—not to neutralize sweeping border levies imposed on intermediate industrial parts and consumer imports. Yet when trade policy injects new cost-push inflation into supply chains at a moment when core prices already sit more than a full percentage point above the Federal Reserve's **2% target**, the central bank is left with only painful options:\n\n- **Higher-for-Longer Borrowing Costs:** To defend long-term inflation expectations, the Fed must either hold policy rates restrictively high or deliver another 25-basis-point tightening step, squeezing small-business credit, municipal transit borrowing, and mortgage affordability across New York and the nation.\n- **Squeezed Corporate Margins:** Domestic manufacturers and retailers already warn that duties ranging from **20% to 40%** on imported components cannot simply be absorbed overnight; they pass into shelf prices or force hiring freezes ahead of 2027.\n- **Global Currency Distortion:** A surging U.S. dollar tightens global financial conditions abroad while making American exports less competitive—undercutting the very domestic manufacturing revival tariffs purport to champion.\n\n### Three Principles for Economic Stewardship Heading Into 2027\n\nAvoiding a self-inflicted stagflationary trap requires coordination grounded in arithmetic rather than political slogans. First, as public hearings on the 14-nation tariff schedule approach in January, the administration should narrow duties strictly to verified, targeted dumping violations rather than broad-based levies that function as a regressive tax on American households. Second, Congress must meet its **December 11 government funding deadline** with clean, predictable appropriations rather than brinkmanship that rattles Treasury auctions. Third, lawmakers in both parties must respect the **Federal Reserve's operational independence** as it navigates Friday's labor data and next week's FOMC vote.\n\nWall Street's November swings proved that markets can absorb technological disruption and sector rotation. What investors—and working families—cannot afford is a policy clash where trade brinkmanship forces the Federal Reserve to keep interest rates punishingly high to put out an inflationary fire lit in Washington.\n\nSource: Newyorkerherald Editorial Board analysis citing Bureau of Economic Analysis (PCE/GDP), NYSE closing data (Nov. 30, 2026), and FOMC schedule."
+    },
     {
         "id": "when-private-satellite-networks-become-battlefield-infrastructure-congress-must-set-rules",
         "title": "When Private Satellites Become Battlefield Infrastructure, Congress Must Write the Rules",
@@ -8326,46 +8648,46 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
   const all = getAllArticles();
   const mapping: Record<string, string[]> = {
     us: [
+      'mamdani-breaks-ground-on-90m-walter-gladwin-recreation-center-in-bronx',
       'tsa-screens-record-3-million-thanksgiving-return-travelers-amid-eastern-storms',
       'thanksgiving-storm-cuts-power-across-new-york-and-northeast-forcing-flood-rescues',
-      'hochul-declares-state-of-emergency-as-thanksgiving-coastal-storm-forces-bridge-bans-nyc',
-      'brooklyn-appeals-court-clears-500m-pied-a-terre-luxury-tax-backed-by-hochul-and-mamdani'
+      'hochul-declares-state-of-emergency-as-thanksgiving-coastal-storm-forces-bridge-bans-nyc'
     ],
     politics: [
+      'supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments',
       'us-forces-destroy-iranian-mine-laying-sea-drone-in-strait-of-hormuz',
       'trump-defends-nvidia-ceo-jensen-huang-amid-reports-of-doj-security-review-gaps',
-      'federal-judge-alikhan-blocks-trump-administration-fcc-retaliation-against-abc-licenses',
-      'house-democrats-expand-probe-into-donald-trump-jr-1789-capital-venture-fund'
+      'federal-judge-alikhan-blocks-trump-administration-fcc-retaliation-against-abc-licenses'
     ],
     business: [
+      'wall-street-rebounds-to-end-november-as-markets-brace-for-ism-jobs-and-fed',
       'cyber-monday-2026-poised-to-top-15-billion-first-in-us-history',
       'nasdaq-futures-surge-into-black-friday-session-as-wall-street-tests-consumer-resilience',
-      'october-pce-inflation-climbs-to-3-8-percent-roiling-fed-december-rate-outlook',
-      'dow-surpasses-50000-milestone-while-nasdaq-slips-on-ai-volatility-and-fed-inflation-debate'
+      'october-pce-inflation-climbs-to-3-8-percent-roiling-fed-december-rate-outlook'
     ],
     tech: [
+      'anthropic-delays-next-frontier-ai-pretraining-calls-for-federal-safety-rules',
       'bill-gates-warns-open-weight-ai-models-threaten-critical-infrastructure',
       'black-friday-2026-emerges-as-live-stress-test-for-agentic-ai-shopping-and-site-ops',
-      'nvidia-slump-and-anthropic-ipo-dip-deepen-ai-capex-reckoning-on-wall-street',
-      'governor-hochul-signs-five-year-ban-on-ai-chatbot-toys-citing-youth-safety-and-privacy'
+      'nvidia-slump-and-anthropic-ipo-dip-deepen-ai-capex-reckoning-on-wall-street'
     ],
     entertainment: [
+      'warner-bros-postpones-dune-part-three-la-premiere-amid-storm-warnings',
       'gotham-film-awards-2026-open-awards-season-at-cipriani-wall-street',
       'hunger-games-sunrise-on-the-reaping-dominates-thanksgiving-box-office-past-200m',
-      'macys-100th-thanksgiving-parade-postponed-to-saturday-as-nbc-airs-2025-encore',
-      'radio-city-christmas-spectacular-and-lincoln-center-seven-guitars-anchor-nyc-holiday-season'
+      'macys-100th-thanksgiving-parade-postponed-to-saturday-as-nbc-airs-2025-encore'
     ],
     sports: [
+      'carolina-hurricanes-blank-new-york-rangers-5-0-behind-bussi-shutout',
       'xavier-gipson-punt-return-powers-giants-past-colts-34-30-harbaugh-200th-win',
       'bears-eagles-and-bills-prevail-in-dramatic-thanksgiving-day-nfl-tripleheader',
-      'knicks-erupt-for-39-point-fourth-quarter-to-rout-cavaliers-121-102-for-sixth-straight-win',
-      'knicks-host-cavaliers-in-pivotal-msg-nba-cup-clash-as-rangers-target-buffalo-rebound'
+      'knicks-erupt-for-39-point-fourth-quarter-to-rout-cavaliers-121-102-for-sixth-straight-win'
     ],
     science: [
+      'northrop-grumman-cygnus-xl-arrives-at-iss-with-nasa-science-cargo',
       'nasa-tess-watches-giant-exoplanet-toi-2535-b-transits-vanish',
       'columbia-zuckerman-study-finds-neurons-operate-as-versatile-multitaskers-across-brain-regions',
-      'nasa-equips-titan-bound-dragonfly-rotorcraft-cameras-as-esa-euclid-spots-first-comet',
-      'deepmind-neuralgcm-and-nasa-ai-earth-models-sharpen-coastal-storm-forecasting-ahead-of-thanksgiving'
+      'nasa-equips-titan-bound-dragonfly-rotorcraft-cameras-as-esa-euclid-spots-first-comet'
     ]
   };
 
