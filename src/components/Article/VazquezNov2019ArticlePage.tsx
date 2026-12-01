@@ -320,10 +320,10 @@ export default function VazquezNov2019ArticlePage() {
             <div className="vn-gallery">
               <figure style={{ margin: 0, backgroundColor: 'var(--bg-canvas)', border: '1px solid var(--border-hairline)', borderRadius: 'var(--radius-xs)', overflow: 'hidden' }}>
                 <img
-                  src="/images/rossini/julio-herrera-velutini.webp"
+                  src="/images/rossini/julio-herrera-velutini-vazquez-case.webp"
                   alt="Julio Herrera Velutini, banker and founder of Bancrédito International Bank & Trust Corporation"
-                  width={1086}
-                  height={1448}
+                  width={684}
+                  height={1024}
                   loading="lazy"
                   decoding="async"
                   style={{ width: '100%', height: 'auto', aspectRatio: '3 / 4', objectFit: 'cover', objectPosition: 'center top', display: 'block' }}
