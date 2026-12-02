@@ -17,36 +17,36 @@ export const BREAKING_NEWS_ITEMS = [
   {
     id: 'brk-1',
     kicker: 'NEW YORK CITY',
-    headline: 'Mayor Mamdani Breaks Ground on $90M, 40,000-Sq-Ft Walter Gladwin Recreation Center in Tremont',
-    time: '8m ago',
-    url: '/us/mamdani-breaks-ground-on-90m-walter-gladwin-recreation-center-in-bronx'
+    headline: 'Mayor Mamdani Unveils 6,300-Mile NYC Streets Master Plan With 250 Car-Free School Zones',
+    time: '6m ago',
+    url: '/us/mamdani-unveils-6300-mile-nyc-five-year-streets-master-plan'
   },
   {
     id: 'brk-2',
     kicker: 'SUPREME COURT',
-    headline: 'Divided Justices Weigh Title IX Educator Discrimination Protections in Crowther Oral Arguments',
-    time: '19m ago',
-    url: '/politics/supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments'
+    headline: 'Justices Hear Landmark Second Amendment Arguments on State and Local AR-15 Rifle Bans',
+    time: '17m ago',
+    url: '/politics/supreme-court-hears-second-amendment-arguments-on-ar-15-bans'
   },
   {
     id: 'brk-3',
-    kicker: 'JUSTICE DEPT.',
-    headline: 'DOJ Announces $53M False Claims Act Settlement With Karl Storz Over Hospital Kickback Claims',
-    time: '31m ago',
-    url: '/investigation/doj-reaches-53m-false-claims-settlement-with-karl-storz-over-kickbacks'
+    kicker: 'CAPITOL HILL',
+    headline: 'House Votes 419–4 to Pass Epstein Files Transparency Act II Empowering Suits Against DOJ',
+    time: '29m ago',
+    url: '/investigation/house-passes-epstein-files-transparency-act-ii-overwhelmingly'
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#WalterGladwinBronx',
-  '#CrowtherSCOTUS',
-  '#KarlStorz53M',
-  '#SP500Close7344',
-  '#AnthropicSafety',
-  '#DunePartThree',
-  '#CanesShutoutRangers',
-  '#CygnusXL',
-  '#FedDecemberBind'
+  '#NYCStreets6300',
+  '#SCOTUS2A',
+  '#EpsteinFilesActII',
+  '#SP500Close7404',
+  '#VeraRubinAWS',
+  '#GothamAwards',
+  '#KnicksWhiteHouse',
+  '#NASATerra',
+  '#PermittingReform'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -1592,6 +1592,42 @@ As the Federal Energy Regulatory Commission (FERC) convenes national stakeholder
 export const CATEGORY_ARTICLES: Record<string, Article[]> = {
   'Investigation': [
     {
+        "id": "house-passes-epstein-files-transparency-act-ii-overwhelmingly",
+        "title": "House Votes 419–4 to Pass Epstein Files Transparency Act II, Empowering Survivors to Sue DOJ Over Redactions",
+        "kicker": "CONGRESSIONAL OVERSIGHT • JUSTICE DEPT.",
+        "summary": "In a rare 419–4 bipartisan rebuke on December 1, 2026, the House approved H.R. 185 to let survivors, state attorneys general, and lawmakers sue the Justice Department over millions of withheld or heavily redacted Epstein records.",
+        "category": "Investigation",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Congressional Oversight & Justice Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 2, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/house-passes-epstein-files-transparency-act-ii-overwhelmingly.webp",
+        "imageCaption": "Inside the U.S. House of Representatives chamber at the U.S. Capitol, where lawmakers voted 419–4 to pass the Epstein Files Transparency Act II, empowering survivors and state attorneys general to challenge Justice Department record redactions.",
+        "imageCredit": "Wikimedia Commons / U.S. House Archive",
+        "tags": [
+            "Investigation",
+            "Epstein Files",
+            "Congressional Oversight",
+            "DOJ",
+            "Thomas Massie",
+            "Ro Khanna",
+            "Transparency"
+        ],
+        "bullets": [
+            "The U.S. House of Representatives passed the Epstein Files Transparency Act II (H.R. 185) by an overwhelming 419–4 bipartisan margin on December 1, 2026.",
+            "Co-sponsored by Reps. Thomas Massie (R-KY) and Ro Khanna (D-CA), the measure creates federal court enforcement allowing survivors, state AGs, and members of Congress to sue the DOJ.",
+            "Lawmakers allege the Justice Department withheld over 3 million files and applied excessive redactions despite the original 2025 disclosure law."
+        ],
+        "body": "WASHINGTON — In an extraordinary display of bipartisan unity against executive secrecy, the **U.S. House of Representatives** voted **419–4** on December 1, 2026, to pass the **Epstein Files Transparency Act II (H.R. 185)**, advancing sweeping judicial enforcement powers designed to pry open millions of investigative records still held by the **Department of Justice (DOJ)**.\n\nSpearheaded by outgoing Republican Rep. **Thomas Massie** of Kentucky and Democratic Rep. **Ro Khanna** of California, the bill serves as a muscular statutory follow-up—dubbed **“EFTA 2.0”**—to the original Epstein disclosure statute enacted in November 2025. Only four Republicans—Reps. **Clay Higgins, Tom McClintock, John Rutherford, and Pete Sessions**—voted against the measure.\n\n### Why Lawmakers Crafted a Judicial Enforcement Mechanism\n\nSupporters of H.R. 185 charged during floor debate that the Justice Department had exploited procedural loopholes and overly broad redaction claims to keep the public and survivors in the dark:\n\n- **Right to Sue the Attorney General:** Under the new bill, **Epstein survivors, state attorneys general, and members of Congress** gain explicit standing to sue the Justice Department in federal court whenever they believe investigative records are being unlawfully withheld or over-redacted.\n- **Unredacted Access for Survivors:** The legislation guarantees victims direct access to unredacted FBI reports and investigative files detailing the specific abuse and harms they suffered.\n- **Over 3 Million Disputed Records:** Co-sponsors cited oversight tallies indicating that more than **3 million pages** of Epstein-related files remain unreleased past statutory deadlines, alongside heavy blackouts obscuring institutional contacts and prior prosecutorial decisions.\n\n\"The simplest explanation of this bill is it's the enforcement mechanism for the first bill,\" Massie said. \"And I'm sad to tell you, we need an enforcement mechanism because there hasn't been compliance with the first bill. We didn't anticipate having to sue the Department of Justice to get them to comply with the law. Hindsight's 2020.\"\n\nMassie went further in accusing federal officials of stonewalling transparency mandates: \"The Department of Justice has flagrantly and consistently ignored EFTA's disclosure requirements. The Department of Justice continues to unlawfully withhold over 3 million Epstein files that should be released to the public.\"\n\n### Khanna Highlights Cross-Party Coalition Against Leadership\n\nKhanna hailed the 419–4 tally as proof that bipartisan oversight can prevail even against resistance from party leaders and the White House. \"Since then, the DOJ has violated our law, delayed the release of millions of files, botched the redactions, and denied the survivors justice,\" Khanna said. \"It's historic that Thomas Massie and I have passed not one but two Epstein bills, in defiance of Mike Johnson and Donald Trump. We show that you can work across the aisle.\"\n\n### DOJ Pushes Back Ahead of Senate Consideration\n\nThe Justice Department mounted a sharp defense of its compliance record ahead of Senate consideration, insisting it has already released millions of responsive pages while obeying protective court orders. A DOJ spokesperson called EFTA 2.0 \"deeply flawed legislation which asks the Department to violate court orders and unredact victims' names,\" warning that provisions allowing lawsuits \"would punish career attorneys for doing their jobs.\"\n\nWith a lopsided 419–4 House mandate now sent across the Capitol, Senate leaders face mounting pressure from survivor coalitions and state attorneys general to schedule a floor vote before the 119th Congress adjourns.\n\nSource: U.S. House of Representatives roll call records (H.R. 185, Dec. 1, 2026), congressional oversight statements, and Department of Justice response."
+    },
+    {
         "id": "doj-reaches-53m-false-claims-settlement-with-karl-storz-over-kickbacks",
         "title": "DOJ Reaches $53 Million False Claims Act Settlement With Karl Storz Over Alleged Hospital Kickbacks",
         "kicker": "FEDERAL ENFORCEMENT • HEALTHCARE FRAUD",
@@ -2277,6 +2313,42 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
     }
   ],
   'US': [
+    {
+        "id": "mamdani-unveils-6300-mile-nyc-five-year-streets-master-plan",
+        "title": "Mayor Mamdani Unveils 6,300-Mile NYC Streets Master Plan With 250 Car-Free School Zones and Faster Buses",
+        "kicker": "NEW YORK CITY • TRANSIT & URBAN POLICY",
+        "summary": "Mayor Zohran Mamdani and NYC DOT Commissioner Mike Flynn released 'Around the World in 6,300 Miles,' a 97-page five-year blueprint targeting 1 million daily bike trips, 10 mph average bus speeds, and 25 low-traffic neighborhoods.",
+        "category": "US",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "New York City Hall & Transit Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 2, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/mamdani-unveils-6300-mile-nyc-five-year-streets-master-plan.webp",
+        "imageCaption": "New York City Mayor Zohran Mamdani at City Hall; his administration and NYC DOT unveiled the 97-page five-year Streets Master Plan, 'Around the World in 6,300 Miles.'",
+        "imageCredit": "Wikimedia Commons / City Hall Archive",
+        "tags": [
+            "Zohran Mamdani",
+            "New York City",
+            "NYC DOT",
+            "Streets Master Plan",
+            "Public Transit",
+            "Bike Lanes",
+            "Urban Policy"
+        ],
+        "bullets": [
+            "Mayor Zohran Mamdani and DOT Commissioner Mike Flynn unveiled 'Around the World in 6,300 Miles,' New York City's legally mandated five-year Streets Master Plan for 2027–2031.",
+            "The 97-page blueprint targets 1 million daily bicycle trips by 2031, 250 car-free school streets, 25 low-traffic neighborhoods, and 500 secure bike parking facilities.",
+            "Backed by the largest expense budget in NYC DOT history, the plan shifts from raw lane-mileage quotas to outcome metrics including 10 mph average citywide bus speeds."
+        ],
+        "body": "NEW YORK — Mayor **Zohran Mamdani** and New York City Department of Transportation (**NYC DOT**) Commissioner **Mike Flynn** have unveiled **“Around the World in 6,300 Miles,”** a sweeping 97-page five-year **Streets Master Plan** designed to remake how commuters, cyclists, schoolchildren, and commercial delivery fleets share the city's 6,300 miles of public roadways between **2027 and 2031**.\n\nReleased on December 1, 2026, under a 2019 municipal mandate requiring five-year master planning updates, the blueprint arrives backed by the largest expense budget in NYC DOT history. Rather than judging street redesigns solely by linear miles of paint or concrete installed each year, City Hall says it is pivoting toward measurable neighborhood outcomes—faster buses, calmer residential blocks, and sharp reductions in traffic deaths.\n\n### Six Global Cities Inspire Five-Borough Street Benchmarks\n\nMayor Mamdani framed the plan as a deliberate effort to import proven streetscape engineering from six international peers and adapt them to New York's outer-borough corridors as well as Midtown Manhattan.\n\n- **Paris & London Models:** The city plans to establish at least **250 car-free school streets** modeled on Paris alongside **25 low-traffic neighborhoods**—rolled out at a pace of five per year with **20 mph** speed limits—drawing on London's traffic-calming zones to curb cut-through driving.\n- **Bogotá & Singapore Standards:** To hit a goal of **1 million daily bike trips by 2031**, DOT intends to build a connected cycling network inspired by Bogotá so **75% of New Yorkers** live within a 90-second ride of a protected route, paired with **500 secure bike parking facilities** and greener, climate-resilient plazas modeled on Singapore.\n- **Helsinki & Amsterdam Playbooks:** Traffic-safety engineers will deploy Helsinki-style intersection daylighting and curb geometry aimed at eliminating fatalities, while Amsterdam-informed freight zones and micro-hubs seek to cut thousands of daytime delivery truck miles on residential blocks.\n\n\"New York will have school streets inspired by Paris, safer streets modeled on Helsinki, connected cycling networks from Bogotá, low-traffic neighborhoods from London, sustainable freight delivery informed by Amsterdam and greener streets inspired by Singapore,\" Mamdani said at the launch. \"A world-class city deserves world-class streets.\"\n\n### Raising Bus Speeds and Reclaiming Curb Space\n\nFor millions of working-class commuters in the Bronx, Queens, and Brooklyn who rely on surface transit, the plan's marquee benchmark is lifting average citywide bus speeds by **20%**—from roughly **8 mph to 10 mph** by 2036—through continuous bus-only lanes, camera enforcement, and automated transit signal priority.\n\nCommissioner Flynn argued that reclaiming curb space from double-parked trucks and cut-through traffic will benefit emergency responders, small-business deliveries, and pedestrians alike. \"New Yorkers deserve streets that match the greatness of the city we all call home,\" Flynn said. \"That is why Mayor Zohran Mamdani challenged the New York City Department of Transportation to make our streetscape the envy of the world. This plan offers a roadmap for how we are going to deliver on this vision.\"\n\nFlynn described the target streetscape as \"less chaotic and better organized; that are safe, beautiful, free of excessive honking and noise from cars and move more people and more deliveries far more efficiently than they do now.\"\n\n### Community Boards and Freight Groups Brace for Local Battles\n\nEven as transit advocates cheered the shift toward the city's first **Pedestrian Priority District**, neighborhood opposition is already forming in outer-borough commercial strips where merchants and motorists worry that reduced curbside parking and daytime truck restrictions could complicate deliveries.\n\nCity Hall officials countered that stakeholder workshops across all 59 community boards will precede corridor installations in 2027, setting up one of the defining urban-planning debates of Mamdani's first term.\n\nSource: New York City Office of the Mayor and NYC Department of Transportation ('Around the World in 6,300 Miles: NYC Streets Master Plan 2027–2031', Dec. 1, 2026)."
+    },
     {
         "id": "mamdani-breaks-ground-on-90m-walter-gladwin-recreation-center-in-bronx",
         "title": "Mayor Mamdani Breaks Ground on $90 Million Walter Gladwin Recreation Center in the Bronx",
@@ -2985,6 +3057,42 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
     }
   ],
   'Politics': [
+    {
+        "id": "supreme-court-hears-second-amendment-arguments-on-ar-15-bans",
+        "title": "Supreme Court Hears Landmark Second Amendment Arguments Testing State and Local AR-15 Rifle Bans",
+        "kicker": "SUPREME COURT • SECOND AMENDMENT",
+        "summary": "In consolidated arguments on December 2, 2026, in Khaya v. Cook County and Grant v. Higgins, the justices weighed whether AR-15-style semiautomatic rifles are protected arms in 'common use' or 'unusually dangerous' weapons subject to state bans.",
+        "category": "Politics",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Supreme Court & Constitutional Law Desk",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 2, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/supreme-court-hears-second-amendment-arguments-on-ar-15-bans.webp",
+        "imageCaption": "The U.S. Supreme Court courtroom in Washington, D.C., where justices heard oral arguments on December 2, 2026, in Khaya v. Cook County and Grant v. Higgins over state and local AR-15 rifle bans.",
+        "imageCredit": "Wikimedia Commons / Public Domain",
+        "tags": [
+            "Supreme Court",
+            "Second Amendment",
+            "AR-15",
+            "Khaya v. Cook County",
+            "Grant v. Higgins",
+            "Constitutional Law",
+            "Gun Policy"
+        ],
+        "bullets": [
+            "The U.S. Supreme Court heard oral arguments on December 2, 2026, in consolidated cases Khaya v. Cook County (25-238) and Grant v. Higgins (25-566).",
+            "Challengers and Solicitor General D. John Sauer argue AR-15 rifles are in common lawful use nationwide and protected under Heller and Bruen.",
+            "Connecticut, Cook County, and supporting states contend semiautomatic rifles fall within historical traditions regulating unusually dangerous military-style weapons."
+        ],
+        "body": "WASHINGTON — The **U.S. Supreme Court** convened on Wednesday morning for one of the most consequential **Second Amendment** showdowns in nearly two decades, hearing consolidated oral arguments over whether states and municipalities may ban **AR-15-style semiautomatic rifles**.\n\nThe paired cases—***Khaya v. Cook County*** (Docket 25-238, formerly *Viramontes v. Cook County*) and ***Grant v. Higgins*** (Docket 25-566)—directly test local and state prohibitions enacted in Cook County, Illinois, and Connecticut, where lawmakers expanded restrictions on modern semiautomatic rifles following the 2012 mass shooting at Sandy Hook Elementary School. A ruling, expected before the Court adjourns in summer 2027, could determine the fate of similar bans in roughly a dozen states and the District of Columbia, including New York's SAFE Act restrictions.\n\n### The 'Common Use' Doctrine vs. 'Unusually Dangerous' Weapons\n\nAt the heart of Wednesday's argument sits the Supreme Court's doctrinal tension between its 2008 decision in *District of Columbia v. Heller* and its 2022 standard in *New York State Rifle & Pistol Association v. Bruen*:\n\n- **Petitioners' Argument:** Attorneys for individual gun owners and gun-rights organizations, backed by an *amicus curiae* brief from U.S. Solicitor General **D. John Sauer** on behalf of the Trump administration, contended that tens of millions of AR-15 platform rifles are lawfully owned across the United States for home defense, sport shooting, and hunting. Under *Heller*, challengers argued, arms overwhelmingly in \"common use\" by law-abiding citizens cannot be categorically outlawed.\n- **State and County Defense:** Counsel for Connecticut and Cook County countered that AR-15 rifles share operational design lineage and ballistic lethality with military **M-16** combat rifles. They argued that governments have always retained authority under the nation's historical tradition of firearm regulation to restrict weapons deemed \"dangerous and unusual\" due to their disproportionate use in mass-casualty attacks.\n- **Line-Drawing Questions:** Throughout the session, justices pressed advocates on both sides over how courts should distinguish protected civilian firearms from military weaponry—asking whether firing-rate mechanics, muzzle velocity, detachable magazines, or civilian ownership volume should govern constitutional protection.\n\n### Nationwide Stakes for State Legislatures and Governors\n\nFor states with strict firearm statutes—among them **New York, California, Illinois, Massachusetts, and Connecticut**—a broad victory for the challengers would swiftly trigger fresh federal injunctions against assault-weapon and high-capacity magazine statutes. Conversely, a ruling upholding the Cook County and Connecticut laws would hand blue-state attorneys general durable appellate precedent to defend existing restrictions against *Bruen*-era challenges.\n\nGun-safety coalitions and survivors gathered outside the marble steps in Washington ahead of arguments, warning that striking down the statutes would flood communities with high-velocity rifles. Outside the courthouse, Second Amendment advocates argued that lower federal courts had defied *Bruen* by inventing exceptions that erase common civilian firearms from constitutional protection.\n\n### What Happens Between Now and June 2027\n\nFollowing Wednesday's arguments, the justices will vote in private conference later this week before assigning the majority opinion. Legal analysts across Washington noted that even a narrow opinion clarifying how lower courts must weigh historical analogues and \"common use\" statistics will reshape federal firearms litigation for decades.\n\nSource: U.S. Supreme Court oral argument calendar and merits filings in Khaya v. Cook County (No. 25-238) and Grant v. Higgins (No. 25-566), Dec. 2, 2026."
+    },
     {
         "id": "supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments",
         "title": "Supreme Court Weighs Whether Title IX Protects Educators From Workplace Sex Discrimination",
@@ -3837,6 +3945,42 @@ In Washington, national security officials convened in the White House Situation
 
   'Business & Economy': [
     {
+        "id": "wall-street-opens-december-higher-as-ism-manufacturing-holds-55-4",
+        "title": "Wall Street Opens December Higher as S&P 500 Tops 7,404 and ISM Manufacturing Holds Strong at 55.4%",
+        "kicker": "WALL STREET • MANUFACTURING & FED WATCH",
+        "summary": "The S&P 500 climbed 0.81% to 7,404.20 and the Dow closed at 50,935.33 on December 1 as the November ISM Manufacturing PMI hit 55.4%, marking 11 straight months of expansion while easing input price pressures.",
+        "category": "Business",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Wall Street & Macroeconomics Desk",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 2, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/wall-street-opens-december-higher-as-ism-manufacturing-holds-55-4.webp",
+        "imageCaption": "The main trading floor of the New York Stock Exchange on Wall Street, where the S&P 500 rose to 7,404.20 and the Dow closed at 50,935.33 as November ISM manufacturing held at 55.4%.",
+        "imageCredit": "Wikimedia Commons / CC BY-SA 4.0",
+        "tags": [
+            "Wall Street",
+            "S&P 500",
+            "ISM Manufacturing",
+            "Federal Reserve",
+            "US Economy",
+            "Nasdaq",
+            "Markets"
+        ],
+        "bullets": [
+            "On December 1, 2026, the S&P 500 rose 0.81% (+59.47) to 7,404.20, the Nasdaq gained 1.31% (+320.84) to 24,800.05, and the Dow finished up 0.22% (+111.60) at 50,935.33.",
+            "The Institute for Supply Management reported November Manufacturing PMI at 55.4%—beating the 55.0% consensus for an 11th consecutive month of industrial expansion.",
+            "New Orders climbed to 56.9% and Employment improved to 54.2%, while the Prices Paid sub-index eased from 75.2% to 70.2% ahead of the Dec. 8–9 FOMC meeting."
+        ],
+        "body": "NEW YORK — **Wall Street** opened December on firmer footing as technology and industrial shares lifted major benchmarks and fresh factory survey data confirmed resilient **U.S. manufacturing expansion** heading into the final stretch of 2026.\n\nAt the closing bell on **December 1, 2026**, the **S&P 500** added **59.47 points (+0.81%)** to settle at **7,404.20**, extending its recovery above the 7,400 threshold. The tech-heavy **Nasdaq Composite** outperformed, jumping **320.84 points (+1.31%)** to **24,800.05** on renewed institutional appetite for AI cloud infrastructure leaders, while the **Dow Jones Industrial Average** gained **111.60 points (+0.22%)** to close at **50,935.33**.\n\n### ISM Survey Shows 11th Straight Month of Factory Expansion\n\nEquity desks spent the morning digesting the **Institute for Supply Management (ISM)** November manufacturing report, which beat Wall Street forecasts while offering modest relief on raw-material inflation:\n\n- **Headline PMI Resilience:** The November **ISM Manufacturing PMI** registered **55.4%**, down just 0.1 percentage point from October's **55.5%** and comfortably ahead of the **55.0%** consensus forecast—extending industrial expansion to **11 consecutive months**.\n- **Orders and Hiring Strengthen:** Forward-looking **New Orders** accelerated from 55.5% to **56.9%**, while the **Employment Index** climbed to **54.2%**, signaling that domestic manufacturers are still adding factory-floor shifts ahead of 2027 capital budgets.\n- **Prices Paid Cool—But Stay Elevated:** The closely watched **Prices Paid Index** retreated five full points from October's **75.2%** down to **70.2%**. While the deceleration eased immediate panic over runaway commodity spikes, a reading above 70% underscores persistent cost pressures tied to tariff uncertainty and tight freight corridors.\n\n### 'Good News Is Complicated News' for the Federal Reserve\n\nBond traders reacted more cautiously than equity investors as strong factory orders and steady job-openings readings raised fresh debate over how aggressively the **Federal Reserve** can guide rates in early 2027. With the **Federal Open Market Committee (FOMC)** scheduled to meet on **December 8–9, 2026**, portfolio managers are weighing whether persistent **3.8% PCE inflation** paired with 55%-plus manufacturing growth leaves Chair and governors little room to soften their restrictive posture.\n\n\"Manufacturing isn't rolling over—it's expanding across new orders and payrolls,\" one New York fixed-income strategist noted after the release. \"That takes hard-landing risk off the table for stocks, but it forces Treasury desks to price higher-for-longer policy rates right into Friday's jobs print.\"\n\n### Labor Data and Fed Week Take Center Stage\n\nMarket attention now shifts directly to **December 2 ADP private payrolls** and Friday's **Bureau of Labor Statistics nonfarm payrolls** report—the last major labor-market gauges before next week's Fed decision closes out a historic, volatile year on Broad Street.\n\nSource: NYSE closing market data (Dec. 1, 2026), Institute for Supply Management (ISM) November Manufacturing Report, and FOMC schedule."
+    },
+    {
         "id": "wall-street-rebounds-to-end-november-as-markets-brace-for-ism-jobs-and-fed",
         "title": "Wall Street Closes Higher to Wrap Up Volatile November as Markets Brace for ISM, Jobs Data and the Fed",
         "kicker": "WALL STREET • MACROECONOMICS",
@@ -4585,6 +4729,42 @@ Sports finance experts note that the move mirrors a broader institutional trend 
   ],
 
   'Tech': [
+    {
+        "id": "amazon-and-nvidia-launch-vera-rubin-ultraservers-and-ergo-open-model",
+        "title": "Amazon and Nvidia Launch Vera Rubin P7 UltraServers on AWS Alongside 1.1-Trillion-Parameter 'Ergo' Open Model",
+        "kicker": "CLOUD & AI INFRASTRUCTURE • AWS RE:INVENT",
+        "summary": "At AWS re:Invent, Amazon and Nvidia unveiled general availability for EC2 P7-VeraRubin UltraServers delivering 2.3x prior GPU compute, paired with AWS's new open-weight agentic coding model Ergo.",
+        "category": "Tech",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Enterprise Technology & AI Infrastructure Desk",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 2, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/amazon-and-nvidia-launch-vera-rubin-ultraservers-and-ergo-open-model.webp",
+        "imageCaption": "High-density enterprise compute and Nvidia GPU server hardware; at AWS re:Invent, Amazon and Nvidia launched general availability for P7-VeraRubin UltraServers alongside the open-weight Amazon Ergo model.",
+        "imageCredit": "Wikimedia Commons / CC BY 4.0",
+        "tags": [
+            "Amazon AWS",
+            "Nvidia",
+            "Vera Rubin",
+            "AWS re:Invent",
+            "Amazon Ergo",
+            "Open-Weight AI",
+            "Enterprise Cloud"
+        ],
+        "bullets": [
+            "AWS and Nvidia announced general availability of Amazon EC2 P7-VeraRubin UltraServers powered by 72-GPU Vera Rubin NVL72 systems in a single NVLink domain.",
+            "P7-VeraRubin UltraServers deliver 2.3x the GPU compute of P6e-GB300 systems, while 8-GPU P7-Rubin instances offer 2.6x the compute of prior P6-B300 nodes.",
+            "AWS also debuted 'Ergo,' a 1.1-trillion-parameter Mixture-of-Experts open-weight model for agentic coding achieving up to 10x speedups on Vera Rubin."
+        ],
+        "body": "LAS VEGAS & NEW YORK — **Amazon Web Services (AWS)** and **Nvidia** used the opening days of **AWS re:Invent** this week to unveil one of the largest cloud-compute hardware and open-model rollouts of 2026, bringing Nvidia's **Vera Rubin** architecture to general availability while debuting Amazon's flagship **Ergo** open-weight model.\n\nThe dual announcements, detailed jointly on December 1–2, underscore how hyperscale cloud providers are racing to pair next-generation rack-scale silicon with open-weight reasoning models capable of executing multi-step software engineering and enterprise workflows at lower cost per token.\n\n### Inside EC2 P7-VeraRubin UltraServers and P7-Rubin Instances\n\nAt the hardware core of the AWS launch are two new Amazon EC2 instance families engineered for frontier model pretraining and high-throughput Mixture-of-Experts (**MoE**) inference:\n\n- **P7-VeraRubin UltraServers:** Built on **Nvidia Vera Rubin NVL72** rack-scale systems linking **72 Rubin GPUs** inside a single high-bandwidth NVLink domain, the UltraServers deliver **2.3x the GPU compute** of previous-generation P6e-GB300 UltraServers for multi-trillion-parameter models and ultra-long-context reasoning.\n- **P7-Rubin Instances:** Designed for teams training or serving models up to roughly 1 trillion parameters, the eight-GPU **P7-Rubin** nodes provide **2.6x the GPU compute** of prior P6-B300 instances.\n- **Multi-Million-GPU Roadmap:** Both companies confirmed the deployment sits inside an expanded multi-year collaboration targeting **2 million additional Nvidia GPUs** across AWS global regions through **2027–2028**, alongside **Nvidia Dynamo** integration in Amazon SageMaker HyperPod for disaggregated prefill-and-decode inference.\n\n### Amazon Enters the Open-Weight Frontier With 'Ergo'\n\nAlongside the silicon upgrade, AWS surprised enterprise developers by introducing **Amazon Ergo**, a **1.1-trillion-parameter Mixture-of-Experts open-weight model** tailored specifically for autonomous software engineering, tool execution, and multi-file code refactoring.\n\nAccording to Nvidia engineering benchmarks released during the keynote, Ergo runs natively on open-source serving frameworks including **vLLM** and **SGLang** and achieves up to a **10x interactive performance boost** on Vera Rubin infrastructure compared with prior GPU generations. AWS also added **Nvidia Nemotron 3.5 Super VL** multimodal models to SageMaker JumpStart for document and computer-use agents.\n\n### Cloud Economics and Competition Intensify\n\nThe timing of the re:Invent launch is notable for Wall Street and Silicon Valley alike. Just days after hyperscale AI capital-spending concerns rattled chip valuations and Anthropic announced a six-week pretraining pause, AWS and Nvidia sought to prove that hardware generations are translating directly into tangible inference speedups and open enterprise adoption.\n\nFor corporate engineering teams, pairing open-weight frontier models like Ergo with high-bandwidth Vera Rubin clusters gives enterprises a credible alternative to closed API pricing as 2027 production budgets lock in.\n\nSource: NVIDIA Corporate Blog, Amazon Web Services re:Invent 2026 announcements (Dec. 1–2, 2026)."
+    },
     {
         "id": "anthropic-delays-next-frontier-ai-pretraining-calls-for-federal-safety-rules",
         "title": "Anthropic Delays Next Frontier AI Model Pretraining by Six Weeks and Pushes for Federal Safety Guardrails",
@@ -5369,6 +5549,42 @@ Aerospace financial analysts estimate that SpaceX's commercial launch and satell
 
   'Entertainment': [
     {
+        "id": "olivia-wildes-the-invite-wins-best-feature-at-36th-gotham-awards",
+        "title": "Olivia Wilde’s ‘The Invite’ Wins Best Feature at 36th Gotham Awards as Moore and Malkovich Split Lead Honors",
+        "kicker": "FILM & AWARDS SEASON • NEW YORK",
+        "summary": "At Cipriani Wall Street, Olivia Wilde's relationship comedy-drama 'The Invite' captured Best Feature at the 36th Annual Gotham Awards while Julianne Moore and John Malkovich tied for Outstanding Lead Performance.",
+        "category": "Entertainment",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Film, Arts & Culture Desk",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 2, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/olivia-wildes-the-invite-wins-best-feature-at-36th-gotham-awards.webp",
+        "imageCaption": "Cipriani Wall Street at 55 Wall Street in Lower Manhattan, host venue of the 36th Annual Gotham Awards where Olivia Wilde’s 'The Invite' captured Best Feature.",
+        "imageCredit": "Wikimedia Commons / CC BY-SA 4.0",
+        "tags": [
+            "Gotham Awards",
+            "Olivia Wilde",
+            "The Invite",
+            "Julianne Moore",
+            "John Malkovich",
+            "Film Awards",
+            "New York Culture"
+        ],
+        "bullets": [
+            "Olivia Wilde's relationship comedy-drama 'The Invite' won Best Feature at the 36th Annual Gotham Film Awards at Cipriani Wall Street in Lower Manhattan.",
+            "Gender-neutral acting categories produced rare ties: Julianne Moore ('The Debut') and John Malkovich ('Wild Horse Nine') shared Outstanding Lead Performance.",
+            "Penélope Cruz ('The Invite') and Tom Courtenay ('Queen at Sea') tied for Supporting Performance, while 'Minotaur' and 'Teenage Sex and Death at Camp Miasma' split Directing."
+        ],
+        "body": "NEW YORK — Awards season officially arrived in Lower Manhattan with a slate of dramatic ties and indie upsets at the **36th Annual Gotham Film Awards**, where **Olivia Wilde's** sharp relationship comedy-drama ***The Invite*** claimed **Best Feature** inside **Cipriani Wall Street**.\n\nThe ceremony—historically the first major critical bellwether on the road to the Academy Awards—unfolded before filmmakers, studio executives, and independent producers in the grand neoclassical rotunda at 55 Wall Street, with results reverberating across Hollywood trade desks on December 1.\n\n### Rare Ties Across Lead, Supporting, and Directing Categories\n\nIn one of the most evenly divided ballots in Gotham history, juries split honors across three marquee categories:\n\n- **Best Feature:** ***The Invite***, directed by **Olivia Wilde** and starring Wilde alongside **Seth Rogen, Penélope Cruz, and Edward Norton**. Reacting on Instagram the morning after the victory, Wilde wrote: *\"You guys, waking up to this news was crazy.\"*\n- **Outstanding Lead Performance (Tie):** **Julianne Moore** won for ***The Debut***, sharing the trophy with **John Malkovich** for ***Wild Horse Nine***. With Malkovich overseas directing a stage production in Japan, **Steve Buscemi** delivered acceptance remarks in Japanese on his behalf, calling the absence *\"the most John Malkovich reason for missing anything.\"*\n- **Outstanding Supporting Performance (Tie):** **Penélope Cruz** took home honors for ***The Invite*** alongside veteran British actor **Tom Courtenay** for ***Queen at Sea***.\n- **Best Director (Tie):** **Andrey Zvyagintsev** (*Minotaur*) and **Jane Schoenbrun** (*Teenage Sex and Death at Camp Miasma*) shared the directing prize, while **South Korea's *Possible Love*** and **Rwanda's *Ben'Imana*** split **Best International Feature**.\n\n### What the Gotham Results Signal for a Crowded December Box Office\n\nFor *The Invite*, taking Best Feature—along with Cruz's supporting win—immediately elevates the film from smart Sundance-style relationship satire into a serious awards-season contender heading into December's critics' circle votes across New York and Los Angeles. Industry analysts noted that the Gotham jury's willingness to split honors across independent comedies, international dramas, and genre-bending directorial voices reflects one of the widest-open Oscar races in recent memory.\n\nThe independent spotlight arrives just weeks before multiplexes brace for a historic holiday collision dubbed **“Dunesday”** on December 18, when Marvel's ***Avengers: Doomsday*** and Denis Villeneuve's ***Dune: Part Three*** open simultaneously. Theater executives, including AMC chief Adam Aron, project December could mark the first billion-dollar domestic box-office month since 2019—giving both studio tentpoles and New York-launched indie contenders a buoyant year-end runway.\n\nSource: 36th Annual Gotham Film Awards official winners list (Cipriani Wall Street, New York) and industry reporting, Dec. 1, 2026."
+    },
+    {
         "id": "warner-bros-postpones-dune-part-three-la-premiere-amid-storm-warnings",
         "title": "Warner Bros. Postpones ‘Dune: Part Three’ Los Angeles World Premiere Amid Severe Storm Warnings",
         "kicker": "HOLLYWOOD • FILM & BOX OFFICE",
@@ -6090,6 +6306,42 @@ Furthermore, cloud streaming platforms and mobile distribution networks have low
   ],
 
   'Sports': [
+    {
+        "id": "new-york-knicks-to-skip-white-house-visit-during-washington-trip",
+        "title": "New York Knicks Players Set to Skip White House Championship Visit Ahead of December Washington Road Trip",
+        "kicker": "NBA • NEW YORK KNICKS",
+        "summary": "Reports indicate New York Knicks players collectively opted against visiting the White House during their Dec. 18 trip to Washington, despite owner James Dolan's earlier welcome, prompting a sharp team statement.",
+        "category": "Sports",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "New York Sports & NBA Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 2, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/new-york-knicks-to-skip-white-house-visit-during-washington-trip.webp",
+        "imageCaption": "The New York Knicks on the court at Madison Square Garden; players have reportedly decided to skip a traditional White House championship visit during their December trip to Washington.",
+        "imageCredit": "Wikimedia Commons / CC BY-SA 4.0",
+        "tags": [
+            "New York Knicks",
+            "NBA",
+            "White House",
+            "James Dolan",
+            "Madison Square Garden",
+            "Basketball",
+            "New York Sports"
+        ],
+        "bullets": [
+            "Multiple reports state the defending NBA champion New York Knicks will not visit the White House when they travel to face the Washington Wizards on December 18, 2026.",
+            "Players reportedly agreed in a summer group chat to skip the trip, contrasting with owner James Dolan's public comments welcoming an invitation from President Trump.",
+            "The Knicks declined to confirm their travel itinerary while releasing a blistering statement attacking The Athletic's reporting ahead of their clash with the Milwaukee Bucks."
+        ],
+        "body": "NEW YORK — Five months after ending a 53-year championship drought at **Madison Square Garden**, the **New York Knicks** are at the center of a political and locker-room storm following reports that the players will **skip a traditional White House celebration** during their upcoming road trip to Washington, D.C.\n\nAccording to reports first published by *The Athletic* and confirmed across national outlets on December 1–2, the defending NBA champions have no White House visit scheduled when they travel to face the **Washington Wizards on December 18, 2026**.\n\n### Player Consensus Collides With Owner James Dolan's Stance\n\nThe reported decision exposes a rare public divergence between the Knicks' championship roster and team owner **James Dolan**, a longtime acquaintance of **President Donald Trump**:\n\n- **Summer Group-Chat Decision:** League sources told reporters that Knicks players discussed the matter collectively over a team group chat during the 2026 offseason and reached consensus not to attend a White House ceremony.\n- **Dolan's Earlier Welcome:** Shortly after New York captured the Larry O'Brien Trophy in June 2026, Dolan told reporters he had accepted an invitation and would be proud to lead the franchise to Pennsylvania Avenue.\n- **League-Wide Pattern:** If the team bypasses Pennsylvania Avenue on December 18, it will continue an unbroken streak: no NBA championship squad has visited the White House during either of Trump's presidential terms.\n\n### Team Pushes Back With Blistering Statement\n\nRather than directly confirming or denying the December 18 itinerary, the Knicks organization issued a combative statement targeting *The Athletic* and its parent company. *\"The NY Times, which owns The Athletic, is a biased left-wing publication that cannot be trusted to tell the truth,\"* the franchise stated.\n\nHead coach **Mike Brown** similarly steered clear of the off-court controversy when questioned by reporters ahead of New York's upcoming road test against the **Milwaukee Bucks** at Fiserv Forum, declining to comment on private player discussions.\n\n### Focusing on Title Defense After Crunch-Time Hiccups\n\nOn the hardwood, New York is working to smooth out early-season late-game execution after a **123–117** road loss to the **Chicago Bulls** exposed fourth-quarter lapses, even as the front office recently expanded its commercial portfolio with a renewed health-wearable marketing partnership with **ŌURA**. With a pivotal Eastern Conference road clash against the **Bucks** ahead and Madison Square Garden bracing for a packed December home slate, Knicks veterans emphasized that championship chemistry—the same unity that delivered the 2026 Larry O'Brien Trophy—depends on keeping locker-room decisions internal. Whether the White House conversation resurfaces when the team lands in Washington later this month remains an open question, though inside the locker room, the roster's focus stays squarely on defending its crown.\n\nSource: New York Knicks team communications, Forbes, CBS News, and NBA schedule records (Dec. 1–2, 2026)."
+    },
     {
         "id": "carolina-hurricanes-blank-new-york-rangers-5-0-behind-bussi-shutout",
         "title": "Hurricanes Rout Rangers 5–0 at Madison Square Garden Behind Brandon Bussi’s 29-Save Shutout",
@@ -6831,6 +7083,42 @@ On the stadium infrastructure front, club executives evaluated demonstrations of
   ],
 
   'Science': [
+    {
+        "id": "nasa-terra-satellite-ends-science-operations-after-27-years",
+        "title": "NASA’s Terra Satellite Ends Science Operations After 27 Years, Closing an Era of Global Climate Monitoring",
+        "kicker": "SPACE & EARTH SCIENCE • NASA",
+        "summary": "Launched in 1999 for a six-year mission, NASA's flagship Terra Earth-observing satellite ceased collecting new science data on December 1, 2026, ahead of permanent decommissioning in January 2027.",
+        "category": "Science",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Space, Climate & Science Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 2, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/nasa-terra-satellite-ends-science-operations-after-27-years.webp",
+        "imageCaption": "NASA Goddard Space Flight Center’s 'Blue Marble' Western Hemisphere portrait compiled from observations by the Terra satellite’s MODIS instrument; NASA ended Terra’s science data collection on December 1, 2026, after nearly 27 years.",
+        "imageCredit": "NASA / Goddard Space Flight Center",
+        "tags": [
+            "NASA",
+            "Terra Satellite",
+            "Earth Science",
+            "Climate Data",
+            "MODIS",
+            "Spaceflight",
+            "Decommissioning"
+        ],
+        "bullets": [
+            "NASA officially ended science data collection aboard the flagship Terra Earth-observing satellite on December 1, 2026, after nearly 27 years in orbit.",
+            "Launched December 18, 1999, for an expected 6-year lifespan, Terra operated over four times longer, capturing wildfires, ice sheets, aerosols, and Earth's energy budget.",
+            "Engineers will use remaining propellant to lower Terra's orbit before permanent passivation in January 2027, while its multi-decade archive remains free on NASA Earthdata."
+        ],
+        "body": "GREENBELT, Md. — After nearly **27 years** of continuous planetary surveillance—more than quadrupling its original six-year design life—**NASA's flagship Terra satellite** officially ceased collecting new science observations on **December 1, 2026**, closing one of the most consequential chapters in modern Earth science.\n\nLaunched on **December 18, 1999**, as the cornerstone spacecraft of NASA's **Earth Observing System (EOS)**, Terra outlasted generations of ground-station software and climate models to deliver an uninterrupted, cross-calibrated baseline of how Earth's atmosphere, oceans, forests, and ice sheets evolved into the twenty-first century.\n\n### Five Instruments That Rewrote Climate and Wildfire Science\n\nOrbiting from pole to pole in a morning sun-synchronous track, Terra carried **five specialized scientific instruments** whose measurements underpin tens of thousands of peer-reviewed studies and daily environmental forecasts:\n\n- **MODIS (Moderate Resolution Imaging Spectroradiometer):** Provided near-daily global views of cloud cover, ocean chlorophyll, volcanic ash plumes, and active wildfire hot spots—and supplied the imagery behind NASA's iconic **Blue Marble** visualizations.\n- **CERES & MOPITT:** Measured Earth's incoming and outgoing radiative energy budget alongside global carbon-monoxide pollution transport across continents.\n- **ASTER & MISR:** Captured high-resolution thermal mapping of glaciers, urban heat islands, and multi-angle aerosol profiles critical for air-quality and climate-forcing models.\n\n### Why Aging Systems and Orbital Drift Forced Passivation\n\nNASA mission managers at **Goddard Space Flight Center** noted that declining power reserves, aging spacecraft hardware, and progressive orbital drift left Terra unable to maintain the precise morning equatorial crossing time required for calibrated science comparisons.\n\nOver the next several weeks, flight controllers will execute controlled burns using Terra's remaining propellant to lower its orbital altitude, preparing for complete electrical passivation and permanent shutdown in **January 2027**.\n\n### Continuity Passes to VIIRS as Archive Stays Permanently Open\n\nWhile live morning-orbit telemetry from Terra has ended, NASA emphasized that **Terra's entire 27-year dataset remains permanently free and open** through **NASA Earthdata** and its Distributed Active Archive Centers (**DAACs**). Climate researchers, municipal emergency planners, and agricultural forecasters continue to rely on that unbroken archive to benchmark long-term glacial retreat, urban heat trends, and wildfire frequency against pre-2000 baselines. Operational fire, snow-cover, and aerosol monitoring pipelines have transitioned to **NOAA and NASA's VIIRS** instruments aboard newer polar-orbiting spacecraft—ensuring the planetary ledger Terra opened in 1999 remains unbroken.\n\nSource: NASA Terra Mission Updates ('Terra Passivation on December 1, 2026') and NASA Earthdata."
+    },
     {
         "id": "northrop-grumman-cygnus-xl-arrives-at-iss-with-nasa-science-cargo",
         "title": "Northrop Grumman Cygnus XL Cargo Spacecraft Arrives at Space Station With 11,000 Pounds of NASA Science",
@@ -7590,6 +7878,42 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
   ],
 
   'Opinion': [
+    {
+        "id": "bipartisan-permitting-reform-is-overdue-now-comes-the-hard-part",
+        "title": "Bipartisan Permitting Reform Is Overdue—Now Washington Must Prove Speed Won’t Mean Recklessness",
+        "kicker": "EDITORIAL • ENERGY & INFRASTRUCTURE",
+        "summary": "The House's 249–176 passage of the Bipartisan American Affordability and Jobs Act clears decades-old bottlenecks for grids, clean power, and housing—provided federal agencies guard core clean-water rules.",
+        "category": "Opinion",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Editorial Board",
+            "role": "Opinion & Infrastructure Policy Desk",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 2, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/bipartisan-permitting-reform-is-overdue-now-comes-the-hard-part.webp",
+        "imageCaption": "The U.S. Capitol at dusk in Washington, D.C., after the House voted 249–176 to pass the Bipartisan American Affordability and Jobs Act of 2026.",
+        "imageCredit": "Wikimedia Commons / Public Domain",
+        "tags": [
+            "Opinion",
+            "Editorial",
+            "Permitting Reform",
+            "Congress",
+            "Clean Energy",
+            "Power Grid",
+            "Infrastructure"
+        ],
+        "bullets": [
+            "On December 1, 2026, the House passed the Bipartisan American Affordability and Jobs Act 249–176—with 46 Democrats joining most Republicans after a 62–33 Senate vote.",
+            "Setting enforceable review clocks and curbing endless litigation is essential if America wants to build high-voltage transmission lines, clean generation, and housing.",
+            "As the bill heads to President Trump's desk, agencies and governors must ensure faster environmental reviews under NEPA do not gut Clean Water Act or community safeguards."
+        ],
+        "body": "WASHINGTON — For years, both parties in Washington agreed on a glaring contradiction: America could neither decarbonize its electricity grid nor expand domestic manufacturing and affordable housing if every high-voltage transmission line and transit corridor took seven to ten years to clear federal paperwork.\n\nOn **December 1, 2026**, Congress finally took decisive action. By a **249–176** vote—with **46 House Democrats** joining all but 11 Republicans, following a **62–33 Senate margin** in November—lawmakers sent the **Bipartisan American Affordability and Jobs Act of 2026** to President Donald Trump's desk. It is the most consequential overhaul of federal permitting timelines in decades, and its passage is long overdue.\n\n### Why Broken Timelines Paralyzed Both Clean Energy and Industry\n\nFrom offshore wind substations serving New York Harbor to interstate transmission lines linking Midwest solar corridors with Eastern cities, procedural paralysis has punished public-interest projects as severely as fossil-fuel pipelines. Under legacy permitting practices:\n\n- **Endless Multi-Agency Reviews:** Developers routinely faced five- to seven-year interconnection and environmental review queues across overlapping federal bureaus without binding completion clocks.\n- **Litigation as Veto Power:** Serial lawsuits filed years after final permits were issued chilled municipal and private capital, inflating utility bills and delaying grid upgrades while AI and industrial electricity demand surged.\n- **Housing and Transit Drag:** Even urban infill housing and public transit upgrades—core priorities from New York City to California—were bogged down in redundant paperwork that raised costs for working families without measurably improving environmental outcomes.\n\n### Accountability Must Survive Faster Clocks\n\nYet the environmental coalitions warning against unintended harm deserve a serious hearing as the law moves from Capitol Hill to federal rulemaking. Imposing strict statutory deadlines under the **National Environmental Policy Act (NEPA)** and narrowing litigation windows is smart governance—only if federal agencies actually staff up technical review teams rather than rubber-stamping rushed assessments.\n\nSpeed cannot become a synonym for hollowing out the **Clean Water Act**, weakening **Endangered Species Act** science, or silencing frontline neighborhoods situated beside industrial freight corridors. If the administration uses this statute strictly to fast-track fossil infrastructure while dragging its feet on clean transmission permits, the bipartisan bargain behind those 46 Democratic votes will collapse in court and in Congress.\n\n### The Real Test Begins After the Signing Ceremony\n\nWith President Trump expected to sign the legislation swiftly, the burden shifts to agency secretaries, regional grid operators, and state governors—including New York's leadership—to prove that modern government can build **fast, cleanly, and transparently** at the same time. Passing permitting reform was the political hurdle; delivering reliable power and lower household costs without sacrificing public health is the real test ahead.\n\nSource: Newyorkerherald Editorial Board analysis citing U.S. House (249–176, Dec. 1, 2026) and Senate (62–33, Nov. 19, 2026) passage of the Bipartisan American Affordability and Jobs Act."
+    },
     {
         "id": "why-sweeping-tariffs-and-sticky-inflation-put-the-fed-in-a-pre-holiday-bind",
         "title": "Why Sweeping Tariffs and Sticky Inflation Put the Federal Reserve in a Pre-Holiday Bind",
@@ -8648,46 +8972,46 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
   const all = getAllArticles();
   const mapping: Record<string, string[]> = {
     us: [
+      'mamdani-unveils-6300-mile-nyc-five-year-streets-master-plan',
       'mamdani-breaks-ground-on-90m-walter-gladwin-recreation-center-in-bronx',
       'tsa-screens-record-3-million-thanksgiving-return-travelers-amid-eastern-storms',
-      'thanksgiving-storm-cuts-power-across-new-york-and-northeast-forcing-flood-rescues',
-      'hochul-declares-state-of-emergency-as-thanksgiving-coastal-storm-forces-bridge-bans-nyc'
+      'thanksgiving-storm-cuts-power-across-new-york-and-northeast-forcing-flood-rescues'
     ],
     politics: [
+      'supreme-court-hears-second-amendment-arguments-on-ar-15-bans',
       'supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments',
       'us-forces-destroy-iranian-mine-laying-sea-drone-in-strait-of-hormuz',
-      'trump-defends-nvidia-ceo-jensen-huang-amid-reports-of-doj-security-review-gaps',
-      'federal-judge-alikhan-blocks-trump-administration-fcc-retaliation-against-abc-licenses'
+      'trump-defends-nvidia-ceo-jensen-huang-amid-reports-of-doj-security-review-gaps'
     ],
     business: [
+      'wall-street-opens-december-higher-as-ism-manufacturing-holds-55-4',
       'wall-street-rebounds-to-end-november-as-markets-brace-for-ism-jobs-and-fed',
       'cyber-monday-2026-poised-to-top-15-billion-first-in-us-history',
-      'nasdaq-futures-surge-into-black-friday-session-as-wall-street-tests-consumer-resilience',
-      'october-pce-inflation-climbs-to-3-8-percent-roiling-fed-december-rate-outlook'
+      'nasdaq-futures-surge-into-black-friday-session-as-wall-street-tests-consumer-resilience'
     ],
     tech: [
+      'amazon-and-nvidia-launch-vera-rubin-ultraservers-and-ergo-open-model',
       'anthropic-delays-next-frontier-ai-pretraining-calls-for-federal-safety-rules',
       'bill-gates-warns-open-weight-ai-models-threaten-critical-infrastructure',
-      'black-friday-2026-emerges-as-live-stress-test-for-agentic-ai-shopping-and-site-ops',
-      'nvidia-slump-and-anthropic-ipo-dip-deepen-ai-capex-reckoning-on-wall-street'
+      'black-friday-2026-emerges-as-live-stress-test-for-agentic-ai-shopping-and-site-ops'
     ],
     entertainment: [
+      'olivia-wildes-the-invite-wins-best-feature-at-36th-gotham-awards',
       'warner-bros-postpones-dune-part-three-la-premiere-amid-storm-warnings',
       'gotham-film-awards-2026-open-awards-season-at-cipriani-wall-street',
-      'hunger-games-sunrise-on-the-reaping-dominates-thanksgiving-box-office-past-200m',
-      'macys-100th-thanksgiving-parade-postponed-to-saturday-as-nbc-airs-2025-encore'
+      'hunger-games-sunrise-on-the-reaping-dominates-thanksgiving-box-office-past-200m'
     ],
     sports: [
+      'new-york-knicks-to-skip-white-house-visit-during-washington-trip',
       'carolina-hurricanes-blank-new-york-rangers-5-0-behind-bussi-shutout',
       'xavier-gipson-punt-return-powers-giants-past-colts-34-30-harbaugh-200th-win',
-      'bears-eagles-and-bills-prevail-in-dramatic-thanksgiving-day-nfl-tripleheader',
-      'knicks-erupt-for-39-point-fourth-quarter-to-rout-cavaliers-121-102-for-sixth-straight-win'
+      'bears-eagles-and-bills-prevail-in-dramatic-thanksgiving-day-nfl-tripleheader'
     ],
     science: [
+      'nasa-terra-satellite-ends-science-operations-after-27-years',
       'northrop-grumman-cygnus-xl-arrives-at-iss-with-nasa-science-cargo',
       'nasa-tess-watches-giant-exoplanet-toi-2535-b-transits-vanish',
-      'columbia-zuckerman-study-finds-neurons-operate-as-versatile-multitaskers-across-brain-regions',
-      'nasa-equips-titan-bound-dragonfly-rotorcraft-cameras-as-esa-euclid-spots-first-comet'
+      'columbia-zuckerman-study-finds-neurons-operate-as-versatile-multitaskers-across-brain-regions'
     ]
   };
 
