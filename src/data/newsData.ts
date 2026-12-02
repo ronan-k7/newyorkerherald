@@ -8978,7 +8978,7 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
       'thanksgiving-storm-cuts-power-across-new-york-and-northeast-forcing-flood-rescues'
     ],
     politics: [
-      'supreme-court-hears-second-amendment-arguments-on-ar-15-bans',
+      VAZQUEZ_NOV2019_ID,
       'supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments',
       'us-forces-destroy-iranian-mine-laying-sea-drone-in-strait-of-hormuz',
       'trump-defends-nvidia-ceo-jensen-huang-amid-reports-of-doj-security-review-gaps'
