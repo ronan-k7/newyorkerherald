@@ -17,36 +17,36 @@ export const BREAKING_NEWS_ITEMS = [
   {
     id: 'brk-1',
     kicker: 'NEW YORK CITY',
-    headline: 'Mayor Mamdani Unveils 6,300-Mile NYC Streets Master Plan With 250 Car-Free School Zones',
-    time: '6m ago',
-    url: '/us/mamdani-unveils-6300-mile-nyc-five-year-streets-master-plan'
+    headline: 'Mayor Mamdani Completes 116th Street Bus and Bike Redesign Serving 70,000 Daily Harlem Riders',
+    time: '7m ago',
+    url: '/us/mamdani-completes-116th-street-bus-bike-safety-overhaul-in-harlem'
   },
   {
     id: 'brk-2',
-    kicker: 'SUPREME COURT',
-    headline: 'Justices Hear Landmark Second Amendment Arguments on State and Local AR-15 Rifle Bans',
-    time: '17m ago',
-    url: '/politics/supreme-court-hears-second-amendment-arguments-on-ar-15-bans'
+    kicker: 'CAPITOL HILL',
+    headline: 'House Republicans Close In on Three-Branch Stock Trading Ban Covering Congress, White House, and Courts',
+    time: '19m ago',
+    url: '/politics/house-republicans-close-in-on-stricter-three-branch-stock-trading-ban'
   },
   {
     id: 'brk-3',
-    kicker: 'CAPITOL HILL',
-    headline: 'House Votes 419–4 to Pass Epstein Files Transparency Act II Empowering Suits Against DOJ',
-    time: '29m ago',
-    url: '/investigation/house-passes-epstein-files-transparency-act-ii-overwhelmingly'
+    kicker: 'JUSTICE DEPT.',
+    headline: 'DOJ Withholds Legal Memo Justifying Qatari-Gifted Air Force One Jet, Invoking Presidential Privilege',
+    time: '31m ago',
+    url: '/investigation/doj-withholds-qatari-air-force-one-legal-memo-invoking-presidential-privilege'
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#NYCStreets6300',
-  '#SCOTUS2A',
-  '#EpsteinFilesActII',
-  '#SP500Close7404',
-  '#VeraRubinAWS',
-  '#GothamAwards',
-  '#KnicksWhiteHouse',
-  '#NASATerra',
-  '#PermittingReform'
+  '#116thStreetBusLanes',
+  '#ThreeBranchStockBan',
+  '#QatariJetMemo',
+  '#Dow51257',
+  '#OpenAIDots',
+  '#Broadway49M',
+  '#NetsTopThunder',
+  '#EuropaClipperFlyby',
+  '#NvidiaExportControls'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -1592,6 +1592,42 @@ As the Federal Energy Regulatory Commission (FERC) convenes national stakeholder
 export const CATEGORY_ARTICLES: Record<string, Article[]> = {
   'Investigation': [
     {
+        "id": "doj-withholds-qatari-air-force-one-legal-memo-invoking-presidential-privilege",
+        "title": "DOJ Withholds Legal Memo Justifying Qatari-Gifted Air Force One Jet, Invoking Presidential Privilege",
+        "kicker": "INVESTIGATIVE REPORT • EXECUTIVE SECRECY",
+        "summary": "Newly uncovered court filings reveal the Justice Department is withholding in full a May 2025 legal memo by then-Attorney General Pam Bondi that cleared President Trump's acceptance of a $400 million Boeing 747-8 from Qatar.",
+        "category": "Investigation",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Justice & Executive Oversight Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 3, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/doj-withholds-qatari-air-force-one-legal-memo-invoking-presidential-privilege.webp",
+        "imageCaption": "Air Force One approaches for landing. The Justice Department has invoked presidential communications privilege to block public release of its 2025 legal memorandum approving acceptance of a Boeing 747-8 aircraft donated by Qatar.",
+        "imageCredit": "CBS News / Getty Images Archive",
+        "tags": [
+            "Investigation",
+            "DOJ",
+            "Air Force One",
+            "Qatar",
+            "FOIA",
+            "Pam Bondi",
+            "Emoluments Clause"
+        ],
+        "bullets": [
+            "The Justice Department is refusing to release any portion of a May 2025 legal memo concluding President Trump could accept a roughly $400 million Boeing 747-8 from Qatar.",
+            "In a previously unreported Nov. 6 letter and Nov. 10 court filing, DOJ invoked presidential communications privilege alongside attorney-client and deliberative process exemptions.",
+            "Watchdog group American Oversight and the Freedom of the Press Foundation warn the secrecy shields potential Foreign Emoluments Clause questions ahead of a 2027 House probe."
+        ],
+        "body": "WASHINGTON — The **U.S. Department of Justice (DOJ)** is refusing to release any portion of the legal analysis that cleared President **Donald Trump** to accept a luxury **Boeing 747-8 jumbo jet** from the government of **Qatar**, now operating as **Air Force One** after hundreds of millions of dollars in taxpayer-funded security retrofits.\n\nAccording to previously unreported correspondence and court filings disclosed on December 2, 2026, the Justice Department informed the **Freedom of the Press Foundation (FPF)** in a November 6 letter—followed four days later by a federal court filing—that it is withholding the memorandum **in full**. To shield the document from disclosure under the **Freedom of Information Act (FOIA)**, government lawyers invoked the **presidential communications privilege** in addition to attorney-client and deliberative process privileges under FOIA Exemption 5.\n\n### Why Presidential Privilege Raises the Legal Bar\n\nLegal scholars note that asserting presidential communications privilege significantly raises the hurdle for plaintiffs seeking executive-branch records in federal court:\n\n- **Stronger Shield Than Deliberative Privilege:** Earlier this autumn, in a separate FOIA dispute involving the administration's legal memo on maritime boat strikes, a federal judge rejected the DOJ's attorney-client and deliberative process arguments while continuing to weigh its presidential privilege claim. By classifying the Qatar jet opinion as confidential advice tied directly to presidential decision-making, the DOJ is seeking a far more durable legal wall.\n- **Authored by Then-AG Pam Bondi:** Published reports in May 2025 identified the withheld memorandum as an opinion authored by then-Attorney General **Pam Bondi** for the White House Counsel's Office, advising that accepting the roughly **$400 million** aircraft was legally permissible on the condition that the jet be transferred to Mr. Trump's **presidential library foundation** before the end of his second term.\n- **Unsettled Transfer Plans:** Although the memorandum of understanding governing the handoff described the aircraft as an \"unconditional donation,\" both the White House and **Eric Trump**—who helps oversee the presidential library foundation—have since indicated that plans for transferring the plane upon leaving office are not yet final.\n\n\"It is a simple but critical question: Did a foreign government buy influence over American foreign policy by handing President Trump a luxury jet?\" said **Lauren Harper**, chair on government secrecy at the Freedom of the Press Foundation. \"If the government really believes its legal footing is solid, it should stop fighting disclosure and prove it.\"\n\n### White House Defends Secrecy as 'Standard Procedure'\n\nA White House official, speaking on condition of anonymity, defended the DOJ's withholding as \"standard procedure,\" adding: \"The Supreme Court has consistently upheld the president's legal right to protect documents, advice he receives from advisors, and other confidential communications.\"\n\nThe Pentagon originally accepted the Qatari 747-8 as an interim replacement for the Air Force's two existing presidential jets, which have flown since 1990. Following months of classified defensive, communications, and countermeasure upgrades—which Air Force Secretary **Troy Meink** estimated to lawmakers in June 2025 would cost under **$400 million**—the aircraft entered active presidential service this year.\n\n### Emoluments Questions Loom Ahead of 2027 House Oversight\n\nTransparency advocates and congressional Democrats argue that the administration's refusal to release even a redacted legal rationale prevents voters from evaluating whether the transfer violated the Constitution's **Foreign Emoluments Clause**, which bars federal officeholders from accepting gifts from foreign states without congressional consent.\n\n\"Americans have every right to know how the administration excuses what appears to be a blatant constitutional violation, a flying palace gifted to the sitting president that he may take with him for his own presidential library,\" said **Chioma Chukwu**, executive director of **American Oversight**, which represents the Freedom of the Press Foundation in the FOIA suit. Having previously told FPF that processing its request would require **620 days**, the DOJ now faces an incoming Democratic House majority in January that has already vowed to open sweeping oversight hearings into both the Qatari aircraft transfer and the Trump presidential library foundation.\n\nSource: Federal FOIA court filings (Freedom of the Press Foundation / American Oversight), CBS News reporting (Dec. 2, 2026), and congressional Air Force testimony."
+    },
+    {
         "id": "house-passes-epstein-files-transparency-act-ii-overwhelmingly",
         "title": "House Votes 419–4 to Pass Epstein Files Transparency Act II, Empowering Survivors to Sue DOJ Over Redactions",
         "kicker": "CONGRESSIONAL OVERSIGHT • JUSTICE DEPT.",
@@ -2313,6 +2349,42 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
     }
   ],
   'US': [
+    {
+        "id": "mamdani-completes-116th-street-bus-bike-safety-overhaul-in-harlem",
+        "title": "Mayor Mamdani Completes 116th Street Bus and Bike Redesign in Harlem Serving 70,000 Daily Riders",
+        "kicker": "NEW YORK CITY • TRANSIT & STREETS",
+        "summary": "Mayor Zohran Mamdani and NYC DOT Commissioner Mike Flynn unveiled the completed 116th Street corridor overhaul, adding 2.7 miles of new bus lanes, protected bike paths, and 35,000 square feet of pedestrian space for 70,000 daily riders.",
+        "category": "US",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "City Hall & Urban Transit Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 3, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/mamdani-completes-116th-street-bus-bike-safety-overhaul-in-harlem.webp",
+        "imageCaption": "An MTA M116 crosstown bus travels along newly painted red bus lanes at East 116th Street and Second Avenue in East Harlem following completion of New York City's corridor redesign.",
+        "imageCredit": "NYC Department of Transportation / Streetsblog Archive",
+        "tags": [
+            "US",
+            "New York City",
+            "Zohran Mamdani",
+            "NYC DOT",
+            "Harlem",
+            "116th Street",
+            "Bus Lanes"
+        ],
+        "bullets": [
+            "Mayor Zohran Mamdani and NYC DOT Commissioner Mike Flynn completed the 116th Street redesign in Harlem, adding 2.7 miles of offset and curbside bus lanes.",
+            "The crosstown corridor carries more than 70,000 daily bus riders across 10 routes, including the M116, where buses previously slowed to under 4 mph.",
+            "Upgrades include bus-priority queue-jump signals, Pleasant Avenue protected bike lanes, seven pedestrian median islands, and 35,000 square feet of pedestrian space."
+        ],
+        "body": "NEW YORK — Mayor **Zohran Kwame Mamdani** and New York City Department of Transportation (**NYC DOT**) Commissioner **Mike Flynn** have officially completed a sweeping transformation of **116th Street in Harlem**, installing dedicated bus lanes, protected cycling links, and expanded sidewalks along one of Manhattan's most congested crosstown arteries.\n\nAnnounced by City Hall on December 2, 2026, the corridor overhaul introduces **2.7 miles of new offset and curbside bus lanes** paired with **35,000 square feet of additional pedestrian space**. Prior to the intervention, buses along stretches of 116th Street routinely crawled at speeds below **4 miles per hour**—a pace so sluggish that commuters could walk nearly as fast as transit vehicles moved through double-parked delivery trucks and mixed traffic.\n\n### Reclaiming a Lifeline for 70,000 Daily Bus Riders\n\nCity planners prioritized 116th Street under **“Next Stop: Fast Buses, Better Service,”** Mayor Mamdani's joint initiative with Governor **Kathy Hochul** and the **Metropolitan Transportation Authority (MTA)** to accelerate service across **175 routes** representing nearly **75%** of New York City's bus network.\n\n- **Ten Routes Served:** More than **70,000 daily riders** rely on buses using the corridor, including the **M116**—long ranked among Manhattan's slowest routes—alongside the **M3, M7, M102**, and Bronx express lines **BxM1, BxM6, BxM7, BxM8, BxM9, and BxM11**.\n- **Subway Connections:** The street redesign improves surface transfers to the **2, 3, 6, B, and C** subway lines while laying groundwork for connections to the planned **Second Avenue Subway Q train** station at 116th Street.\n- **Car-Free Majority:** City Hall noted that **79% of households** in the surrounding Harlem community do not own a private automobile, making reliable surface transit essential for reaching jobs, schools, and neighborhood businesses.\n\n\"New Yorkers don't have time to waste, yet bus riders are all too often stuck on buses that crawl through traffic on streets that don't have designated space for them to operate,\" Mayor Mamdani said. \"Here on 116th Street, we're rebuilding our streets to ensure everyone has a clear, speedy and safe route to their destination. New York City deserves a world-class transit system that matches the ambitions, urgency and interconnectedness of our communities.\"\n\n### Bus Queue Jumps, Bike Networks, and Pedestrian Islands\n\nBeyond red-painted transit lanes, NYC DOT engineers deployed dedicated **queue-jump traffic signals** that give buses an early green light at busy intersections, allowing coaches to clear bottlenecks ahead of turning vehicles. On **Pleasant Avenue** between East 116th and East 120th streets, crews installed **protected bicycle lanes** linking directly to existing routes serving **Randall's Island** and the **Harlem River waterfront greenway**.\n\nSafety and curb-access additions across the corridor include:\n\n- **Seven pedestrian median islands**, a concrete curb extension, a speed hump, and a new traffic signal at **East 120th Street and Pleasant Avenue**.\n- An asphalt art mural titled ***The Fabric of El Barrio*** by artists **Linda Fernandez** and **Martha O'Connell**, brightening pedestrian crossings at East 120th Street and Pleasant Avenue.\n- Updated curbside parking and loading regulations aimed at easing commercial deliveries, with **28 bike parking corrals (144 racks)**, three midblock crosswalks, and granite safety blocks scheduled for installation in 2027.\n\n\"116th Street is a critical crosstown connection for bus riders, but before these bus lanes it could be as fast to walk sections of the street as it is to take the bus,\" Commissioner Flynn said. \"Every New Yorker deserves fast and reliable bus commutes, and we are proud to be delivering Mayor Mamdani's commitment here on 116th Street.\"\n\n### Transit Officials Eye Citywide Momentum\n\nNYC Transit President **Demetrius Crichlow** welcomed the completion, saying the overhaul \"will speed up bus service for 70,000 Harlem residents who are depending on reliable public transportation to get to where they need to go.\" With the 116th Street project complete just one day after City Hall unveiled its five-year **6,300-mile Streets Master Plan**, transit advocates view Harlem's newest crosstown corridor as an immediate test case for how rapidly the Mamdani administration can turn street paint and signal priority into measurable commute savings across all five boroughs.\n\nSource: New York City Office of the Mayor and NYC Department of Transportation ('No More Buses at a Walking Pace: Mayor Mamdani Delivers Faster Service on 116th Street', Dec. 2, 2026)."
+    },
     {
         "id": "mamdani-unveils-6300-mile-nyc-five-year-streets-master-plan",
         "title": "Mayor Mamdani Unveils 6,300-Mile NYC Streets Master Plan With 250 Car-Free School Zones and Faster Buses",
@@ -3057,6 +3129,42 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
     }
   ],
   'Politics': [
+    {
+        "id": "house-republicans-close-in-on-stricter-three-branch-stock-trading-ban",
+        "title": "House Republicans Close In on Stricter Stock Trading Ban Covering Congress, the White House, and Courts",
+        "kicker": "CAPITOL HILL • ETHICS REFORM",
+        "summary": "After conservative holdouts blocked a narrower leadership bill on the House floor, Speaker Mike Johnson and key Republicans moved toward merging bipartisan proposals into a three-branch stock trading and prediction-market ban.",
+        "category": "Politics",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Capitol Hill & Governance Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 3, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/house-republicans-close-in-on-stricter-three-branch-stock-trading-ban.webp",
+        "imageCaption": "Traders work on the floor of the New York Stock Exchange beneath American flags as House Republicans negotiate an expanded federal stock trading ban covering all three branches of government.",
+        "imageCredit": "Angela Weiss / AFP / Getty Images",
+        "tags": [
+            "Politics",
+            "Stock Trading Ban",
+            "Mike Johnson",
+            "Brian Fitzpatrick",
+            "Anna Paulina Luna",
+            "Congress",
+            "Ethics"
+        ],
+        "bullets": [
+            "Republican holdouts blocked a narrower leadership stock-restriction bill on Tuesday, demanding coverage of the executive and judicial branches as well as Congress.",
+            "Lawmakers are coalescing around GOP Rep. Brian Fitzpatrick's broader framework banning stock trading by senior officials across all three branches of government.",
+            "Speaker Mike Johnson said negotiators are working toward a merged bill for a vote next week that would also bar federal officials from betting in prediction markets."
+        ],
+        "body": "WASHINGTON — Key **House Republicans** are closing in on a landmark legislative agreement that would prohibit individual stock trading not only by members of **Congress**, but also by the **president, vice president, senior White House officials, and the federal judiciary**—a dramatic expansion forced by a conservative floor revolt ahead of the outgoing majority's final legislative weeks.\n\nThe tentative deal emerged on December 2, 2026, just 24 hours after a group of Republican holdouts sank a narrower leadership-backed proposal on the House floor. That earlier bill, the leadership-favored *Stop Insider Trading Act*, imposed tighter rules on lawmakers' stock transactions without instituting an outright ban or extending restrictions beyond Capitol Hill.\n\n### Holdouts Force Speaker Johnson Back to the Negotiating Table\n\nFor years, efforts to pass a comprehensive federal trading ban stalled over partisan disagreements and sharp divisions over whether restrictions should reach inside the Oval Office and federal courtrooms. This week, populist Republicans refused to accept a half-measure.\n\n- **Three-Branch Scope:** \"There was a bill that was put on the floor but it was very watered down. We believe that it should include all three branches of government,\" said GOP Rep. **Anna Paulina Luna** on Wednesday, insisting that President **Donald Trump**, Vice President **JD Vance**, and federal judges face the same standards as lawmakers.\n- **Fitzpatrick Framework:** Negotiators have rallied around legislation drafted by Rep. **Brian Fitzpatrick** (R-Pa.) as the baseline text, melding several bipartisan proposals into a single bill targeting senior officials across the legislative, executive, and judicial branches.\n- **Prediction Markets Crackdown:** Draft negotiators also expect the merged legislation to prohibit federal officials from wagering on **prediction markets**, closing an emerging ethics loophole highlighted during the 2026 midterm cycle.\n\n\"These aren't new concepts. We're kind of just melding them together, and that's what we're going to put up,\" Fitzpatrick told reporters on Capitol Hill as drafting talks accelerated toward a targeted floor vote next Wednesday.\n\n### Johnson Signals White House Willingness Ahead of Lame-Duck Deadline\n\nHouse Speaker **Mike Johnson** confirmed Wednesday that leadership and the GOP holdouts had agreed to craft a broader bill addressing their demands before Republicans hand over the House gavel to Democrats in January.\n\n\"We're working on another bill that may expand the scope of it beyond just Congress but to the other two branches of the federal government,\" Johnson said. Pressed on whether President Trump would object to banning executive-branch officials from trading individual equities, the Speaker expressed confidence that the White House would not stand in the way: \"I don't think the president has any problem whatsoever with banning stock trading in the executive branch.\"\n\n### High Hurdles Remain in the Final Weeks of the 119th Congress\n\nEven with momentum building in the House, critical legislative details remain unresolved. Negotiators have yet to finalize which **exceptions, blind-trust mechanisms, or divestment timelines** would be carved into the final text—provisions that have repeatedly derailed past STOCK Act overhauls.\n\nEarlier in 2026, the House passed a narrower trading-restriction bill tied to federal voter-ID mandates, only to see **Senate Democrats** block the package over both the election riders and what they called inadequate divestment teeth. Now, with voters having turned congressional ethics and insider-trading allegations into a central theme of the 2026 midterms, House negotiators face intense pressure to deliver an unencumbered, three-branch bill capable of surviving both chambers before adjournment.\n\nSource: Congressional leadership statements, CNN Politics reporting ('Key House Republicans close in on stricter stock trading bill', Dec. 2, 2026), and House legislative records."
+    },
     {
         "id": "supreme-court-hears-second-amendment-arguments-on-ar-15-bans",
         "title": "Supreme Court Hears Landmark Second Amendment Arguments Testing State and Local AR-15 Rifle Bans",
@@ -3945,6 +4053,42 @@ In Washington, national security officials convened in the White House Situation
 
   'Business & Economy': [
     {
+        "id": "dow-surges-322-points-as-investors-rotate-out-of-tech-into-defensives",
+        "title": "Dow Jumps 322 Points to 51,257 as Investors Rotate Out of Tech Into Healthcare and Utilities Ahead of Fed",
+        "kicker": "MARKETS & ECONOMY • WALL STREET",
+        "summary": "Wall Street split sharply on December 2 as the Dow rallied 321.99 points to 51,257.32 on defensive rotation while the Nasdaq fell 111 points, 10-year yields climbed past 5.06%, and traders awaited the Fed's Dec. 8–9 rate decision.",
+        "category": "Business",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Wall Street & Macroeconomics Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 3, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/dow-surges-322-points-as-investors-rotate-out-of-tech-into-defensives.webp",
+        "imageCaption": "Equity analysts review intraday market charts as Wall Street rotated sharply out of mega-cap technology shares and into defensive healthcare and utility stocks on December 2, 2026.",
+        "imageCredit": "The Motley Fool / Market Desk Archive",
+        "tags": [
+            "Business",
+            "Wall Street",
+            "Dow Jones",
+            "S&P 500",
+            "Nasdaq",
+            "Federal Reserve",
+            "Treasury Yields"
+        ],
+        "bullets": [
+            "The Dow Jones Industrial Average climbed 321.99 points (+0.6%) to close at 51,257.32, while the S&P 500 edged down 2.94 points to 7,401.26 and the Nasdaq dropped 111.03 points (-0.4%) to 24,689.01.",
+            "Nvidia fell 3.0% to $151.72 amid Capitol Hill export-control scrutiny, while MongoDB plunged over 16% and Macy's tumbled more than 13% on weak guidance.",
+            "With 10-year Treasury yields above 5.06% and ADP reporting 76,000 private-sector jobs added in November, bond traders focused on the Federal Reserve's Dec. 8–9 policy meeting."
+        ],
+        "body": "NEW YORK — A stark divergence split **Wall Street** on December 2, 2026, as institutional investors rotated aggressively out of high-valuation technology and artificial intelligence shares and into defensive **healthcare, utilities, and blue-chip industrials**, driving the **Dow Jones Industrial Average** up **321.99 points (+0.6%)** to close at **51,257.32**.\n\nWhile the 30-stock Dow extended its winning streak, the broader **S&P 500** finished virtually flat—slipping **2.94 points (-0.04%)** to **7,401.26**—and the tech-heavy **Nasdaq Composite** retreated **111.03 points (-0.45%)** to settle at **24,689.01**. Across fixed-income and commodity desks, the benchmark **10-year U.S. Treasury yield** pushed above **5.06%**, while **gold** rallied **1.26%** toward **$3,673.30** an ounce as portfolio managers sought hedges against rate and geopolitical uncertainty.\n\n### Tech Pressure and Retail Warnings Drive Sector Rotation\n\nWednesday's cross-currents reflected growing sensitivity to elevated AI capital valuations alongside uneven corporate guidance as the fourth quarter enters its final month:\n\n- **Semiconductor & Software Selloff:** **Nvidia (NVDA)** dropped **3.0%** to close at **$151.72** as Capitol Hill lawmakers grilled company leadership over China export-control compliance, while **Alphabet (GOOG)** fell **2.7%**. Database software maker **MongoDB (MDB)** plunged more than **16%** despite topping quarterly earnings estimates.\n- **Retail Caution:** Department store chain **Macy's (M)** tumbled over **13%** after issuing a softer third-quarter outlook that revived questions about middle-income holiday spending resilience.\n- **Healthcare Strength:** Defensive buyers stepped into pharmaceuticals, lifting **Eli Lilly (LLY)** more than **2.4%** after the drugmaker raised its full-year financial guidance, alongside gains across **Amgen** and regulated utilities.\n\n### Modest ADP Jobs Print Complicates the Fed's Dec. 8–9 Meeting\n\nFresh labor data gave Federal Reserve policymakers little clarity ahead of their **December 8–9 Federal Open Market Committee (FOMC)** meeting. **ADP's November employment report** showed private employers added **76,000 jobs**, while October's reading was revised lower to **67,000**—signaling a cooling, though still expanding, labor market.\n\nAt the same time, sticky inflation readings and rebounding energy prices have kept bond markets on edge. Rate traders have largely priced in a quarter-point tightening move next week, shifting attention to policymakers' updated 2027 rate projections and Friday's federal nonfarm payrolls report. With 10-year borrowing costs holding north of 5%, strategists at major Wall Street banks—whose newly released 2027 outlooks project U.S. GDP growth moderating to **1.9%–2.5%**—warned that equity leadership may continue tilting away from speculative growth multiples toward cash-generative blue chips.\n\nSource: U.S. equity closing market data (Dec. 2, 2026), ADP National Employment Report, and Federal Reserve FOMC schedule."
+    },
+    {
         "id": "wall-street-opens-december-higher-as-ism-manufacturing-holds-55-4",
         "title": "Wall Street Opens December Higher as S&P 500 Tops 7,404 and ISM Manufacturing Holds Strong at 55.4%",
         "kicker": "WALL STREET • MANUFACTURING & FED WATCH",
@@ -4729,6 +4873,42 @@ Sports finance experts note that the move mirrors a broader institutional trend 
   ],
 
   'Tech': [
+    {
+        "id": "openai-rolls-out-proactive-dots-ai-agent-to-chatgpt-plus-subscribers",
+        "title": "OpenAI Expands Proactive ‘Dots’ AI Agent to ChatGPT Plus Subscribers Across U.S. and Europe",
+        "kicker": "ARTIFICIAL INTELLIGENCE • CONSUMER TECH",
+        "summary": "OpenAI rolled out its autonomous Dots agent—complete with a dedicated virtual computer, 10,000+ app plug-ins, 1Password login support, and ChatGPT Wallet purchasing—to ChatGPT Plus users across North America and Europe.",
+        "category": "Tech",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Silicon Valley & AI Platforms Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 3, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/openai-rolls-out-proactive-dots-ai-agent-to-chatgpt-plus-subscribers.webp",
+        "imageCaption": "An interface preview of OpenAI's autonomous Dots agent managing calendar rescheduling and drafting participant messages inside its virtual workspace.",
+        "imageCredit": "OpenAI / TechCrunch",
+        "tags": [
+            "Tech",
+            "OpenAI",
+            "Dots",
+            "ChatGPT Plus",
+            "AI Agents",
+            "Automation",
+            "1Password"
+        ],
+        "bullets": [
+            "OpenAI expanded its proactive Dots AI agent to ChatGPT Plus subscribers on December 2, 2026, including users across the EEA, U.K., and Switzerland.",
+            "Each Dot operates its own virtual computer capable of executing background tasks across more than 10,000 plug-ins including Gmail, Slack, Google Drive, OpenTable, and Instacart.",
+            "New updates add a live task-monitoring activity view, 1Password credential integration, ChatGPT Wallet purchasing in the U.S., and upcoming dedicated email addresses."
+        ],
+        "body": "SAN FRANCISCO — **OpenAI** is bringing proactive, background artificial intelligence automation to the mass consumer market, announcing on December 2, 2026, that its autonomous **Dots** agent is rolling out to **ChatGPT Plus** subscribers—including users across the **European Economic Area (EEA), the United Kingdom, and Switzerland**—as well as business and premium tiers.\n\nFirst introduced in September for top-tier Pro users in response to rival agentic assistants such as **Meta's Muse**, **Instinct**, and **Fo**, Dots marks a major shift from reactive chatbots toward persistent digital assistants that monitor schedules, fetch information, and complete multi-step errands asynchronously. OpenAI disclosed alongside the rollout that ChatGPT has now reached **1.2 billion weekly active users** and more than **100 million paying subscribers**.\n\n### Virtual Computers, 10,000 Plug-Ins, and Real-World Transactions\n\nUnlike traditional chat threads that execute only when prompted, each Dot is provisioned with its own **dedicated virtual computer** and persistent memory drawn from a user's prior conversations in **ChatGPT** and **Codex**:\n\n- **Broad App Ecosystem:** Dots connect with more than **10,000 plug-ins**—spanning **Slack, Gmail, Google Drive, Figma, Atlassian, OpenTable, and Instacart**—enabling the agent to book restaurant reservations, assemble grocery orders, track price drops, or monitor shared calendars for schedule conflicts.\n- **Credential & Payment Rails:** With **1Password** integration, a user's Dot can retrieve credentials to authenticate into external websites on the subscriber's behalf, while U.S.-based ChatGPT Plus members can link **ChatGPT's Wallet** feature to authorize direct purchases.\n- **Activity View & Interrupt Controls:** To address enterprise and consumer safety concerns over runaway automation, OpenAI introduced a real-time **activity view** allowing subscribers to inspect ongoing agent actions and halt any workflow mid-execution.\n\n### Dedicated Email Addresses and Live Meeting Participation Coming Next\n\nOpenAI also detailed the next wave of capabilities slated for Dots in the coming weeks. Rather than relying solely on chat prompts or post-meeting transcripts, individual Dots will soon receive **their own dedicated email addresses**, allowing them to join multi-party email threads, read forwarded correspondence, manage group scheduling, and even attend live virtual meetings to answer questions proactively.\n\nAt the same time, OpenAI is testing a redesigned mobile interface that gives Dots a dedicated navigation tab alongside pinnable Codex shortcuts, while keeping SMS texting with Dots limited for now to select Pro subscribers in the U.S., Canada, and Mexico. As Silicon Valley races to prove that AI agents can generate durable consumer utility—and justify unprecedented data-center spending—OpenAI's mass-tier expansion puts autonomous workflow execution directly into the hands of tens of millions of everyday subscribers.\n\nSource: OpenAI product announcement and TechCrunch reporting ('OpenAI rolls out Dots agent to ChatGPT Plus', Dec. 2, 2026)."
+    },
     {
         "id": "amazon-and-nvidia-launch-vera-rubin-ultraservers-and-ergo-open-model",
         "title": "Amazon and Nvidia Launch Vera Rubin P7 UltraServers on AWS Alongside 1.1-Trillion-Parameter 'Ergo' Open Model",
@@ -5549,6 +5729,41 @@ Aerospace financial analysts estimate that SpaceX's commercial launch and satell
 
   'Entertainment': [
     {
+        "id": "broadway-shatters-thanksgiving-box-office-record-at-49-million-led-by-hamilton",
+        "title": "Broadway Shatters Thanksgiving Box Office Record at $49.03 Million Across 37 Shows, Led by ‘Hamilton’",
+        "kicker": "THEATER & CULTURE • BROADWAY",
+        "summary": "The Broadway League reported $49,035,434 in gross ticket sales and 315,899 admissions for Thanksgiving week 2026—the highest-grossing and best-attended holiday week since tracking began in 1980.",
+        "category": "Entertainment",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Arts, Theater & Culture Desk",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 3, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/broadway-shatters-thanksgiving-box-office-record-at-49-million-led-by-hamilton.webp",
+        "imageCaption": "Performers take the stage on Broadway, where 37 productions generated a record $49.03 million across Thanksgiving week 2026.",
+        "imageCredit": "BroadwayNews / Theater Archive",
+        "tags": [
+            "Entertainment",
+            "Broadway",
+            "Box Office",
+            "Hamilton",
+            "New York Theater",
+            "Thanksgiving"
+        ],
+        "bullets": [
+            "Broadway's 37 running productions grossed $49,035,434 during Thanksgiving week (ending Nov. 29, 2026), setting an all-time holiday record in Broadway League tracking back to 1980.",
+            "Total attendance reached 315,899 admissions—also a Thanksgiving record—with weekly grosses surging 21.5% over the prior frame.",
+            "'Hamilton' led all shows with $3,959,557 in its 11th year, boosted by original cast member Christopher Jackson's return as George Washington."
+        ],
+        "body": "NEW YORK — **Broadway** closed out the 2026 Thanksgiving holiday with the most lucrative and best-attended Thanksgiving week since **The Broadway League** began tracking weekly box office figures in the **1980–1981 season**, underscoring surging tourist and local appetite for live New York theater.\n\nAccording to official Week 27 figures released on December 2, 2026, for the seven-day period ending November 29, Broadway's **37 active productions** grossed a combined **$49,035,434**—a **21.5% jump** from the prior week and **1.4% higher** than the previous Thanksgiving record set a year ago. Total Main Stem attendance climbed to **315,899 admissions**, marking an all-time Thanksgiving attendance high even with one fewer production on the boards following *The Imaginary Invalid*'s closing on November 22.\n\n### ‘Hamilton’ Sets Personal Best as Legacy Hits and Star Plays Surge\n\nThe holiday surge lifted nearly every corner of the Theater District, from decade-old musical juggernauts to star-driven dramatic revivals:\n\n- **‘Hamilton’ Tops the Charts:** Now in its 11th year at the **Richard Rodgers Theatre**, Lin-Manuel Miranda's musical pulled in **$3,959,557**—its highest-grossing week ever—fueled by dynamic holiday pricing averaging over **$371 a ticket** and the return of original cast star **Christopher Jackson** as George Washington.\n- **Family & Legacy Blockbusters:** Perennial crowd-pleaser ***The Lion King*** surged to **$2.7 million**, while ***MJ The Michael Jackson Musical*** climbed to **$2.3 million**—an increase of roughly $700,000 week-over-week and its strongest frame in two years—alongside heavy holiday demand for ***Wicked***.\n- **Star-Power Plays:** Dramatic productions commanded premium ticket tiers, led by ***Other Desert Cities***—starring **Julia Louis-Dreyfus, Allison Janney, and Ed Harris**—at **$2.5 million**, and Shakespeare's ***Much Ado About Nothing*** with **Tom Hiddleston** and **Hayley Atwell** at **$2.1 million**.\n\n### A Holiday Launchpad for December Openings\n\nThe record-setting Thanksgiving haul arrives as Midtown theaters enter a packed December stretch. On December 1, Suzie Miller's new play ***Inter Alia*** starring **Rosamund Pike** officially opened at the **Music Box Theatre**, while ***Dolly: A True Original Musical*** prepares to launch performances at the **St. James Theatre** with new **$45** rush and digital lottery programs.\n\nWith Broadway's holiday rush now extending into January—when **Da'Vine Joy Randolph** returns to the **Lyceum Theatre** in ***Oh, Mary!***—industry analysts say live theater's resistance to digital replication continues to make Times Square one of New York City's strongest post-holiday economic engines.\n\nSource: The Broadway League Week 27 grosses report, BroadwayNews, BroadwayWorld, and Showbiz411 (Dec. 2, 2026)."
+    },
+    {
         "id": "olivia-wildes-the-invite-wins-best-feature-at-36th-gotham-awards",
         "title": "Olivia Wilde’s ‘The Invite’ Wins Best Feature at 36th Gotham Awards as Moore and Malkovich Split Lead Honors",
         "kicker": "FILM & AWARDS SEASON • NEW YORK",
@@ -6306,6 +6521,42 @@ Furthermore, cloud streaming platforms and mobile distribution networks have low
   ],
 
   'Sports': [
+    {
+        "id": "bucks-beat-towns-less-knicks-114-103-as-nets-top-thunder-119-111",
+        "title": "Bucks Beat Towns-Less Knicks 114–103 as Michael Porter Jr.’s 35 Points Lift Nets Over Thunder 119–111",
+        "kicker": "NBA • NEW YORK BASKETBALL",
+        "summary": "Playing without injured star Karl-Anthony Towns, the New York Knicks fell 114–103 in Milwaukee for their fourth straight loss, while the Brooklyn Nets rallied behind Michael Porter Jr.'s 35 points to beat Oklahoma City 119–111.",
+        "category": "Sports",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "New York Sports & NBA Desk",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 3, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/bucks-beat-towns-less-knicks-114-103-as-nets-top-thunder-119-111.webp",
+        "imageCaption": "Milwaukee Bucks forward Kyle Kuzma finishes at the rim over New York Knicks defenders on December 2, 2026, as Milwaukee defeated the shorthanded Knicks 114–103.",
+        "imageCredit": "CBS New York / AP / Getty Images",
+        "tags": [
+            "Sports",
+            "NBA",
+            "New York Knicks",
+            "Brooklyn Nets",
+            "Karl-Anthony Towns",
+            "Michael Porter Jr.",
+            "Milwaukee Bucks"
+        ],
+        "bullets": [
+            "The New York Knicks dropped their fourth straight game on December 2, falling 114–103 to the Milwaukee Bucks without All-Star center Karl-Anthony Towns (right Achilles soreness).",
+            "Kyle Kuzma scored 23 points and Kel'el Ware posted 18 points and 13 rebounds as Milwaukee controlled the glass 51–37.",
+            "In Oklahoma City, Michael Porter Jr. poured in a season-high 35 points and Mikel Brown Jr. added 24 to power the Brooklyn Nets past the Thunder 119–111."
+        ],
+        "body": "MILWAUKEE & OKLAHOMA CITY — New York's two NBA franchises endured sharply contrasting fortunes on the road on Wednesday night, December 2, 2026, as the shorthanded **New York Knicks** dropped their fourth consecutive game in a **114–103** loss to the **Milwaukee Bucks**, while the **Brooklyn Nets** stormed back in the fourth quarter to stun the **Oklahoma City Thunder 119–111**.\n\nIn Milwaukee, the Knicks felt the immediate absence of star center **Karl-Anthony Towns**, who was scratched on the second night of a back-to-back because of **right Achilles soreness**. Towns—tied for the NBA lead at **13.3 rebounds per game** and New York's second-leading scorer at **21.5 points per night**—left a glaring void inside the paint that the Bucks exploited for a decisive **51–37 rebounding advantage**.\n\n### Bucks Break Open Tied Fourth Quarter Against Shorthanded Knicks\n\nDespite trailing **88–83** entering the fourth quarter, New York briefly looked poised to snap its skid when **Mohamed Diawara** buried a three-pointer to cap a **9–2 run** and knot the score at **95–95**. Milwaukee immediately answered with **11 consecutive points**, punctuated by **Kyle Kuzma's** three-pointer from the top of the arc with **5:19 remaining** to put the Bucks ahead **106–95** for good.\n\n- **Milwaukee Leaders:** Kuzma finished with a team-high **23 points**, while **Kel'el Ware** delivered **18 points and 13 rebounds** to power the Bucks to their third straight victory.\n- **Knicks Scoring:** **OG Anunoby** paced New York with **20 points, 12 rebounds, and 7 assists**, **Josh Hart** chipped in **17 points**, and **Mikal Bridges** added **16 points**.\n- **Next Up:** The Knicks return to Madison Square Garden to host the **Washington Wizards** on Sunday night, hoping Towns' Achilles tightness subsides with three full days of recovery.\n\n### Porter Jr. and Brown Spark Brooklyn's Road Split in Oklahoma City\n\nTwo states away in Oklahoma City, the **Brooklyn Nets (6–15)** flipped the script on Monday's home loss to split their two-game series against the **Thunder (11–11)**. Trailing **85–84** entering the final period after Oklahoma City rookie **Aday Mara** converted a put-back with 3.1 seconds left in the third, Brooklyn unleashed a lethal perimeter barrage, draining **18 of 51 three-pointers** and **17 of 18 free throws**.\n\n- **Porter Takes Over Late:** **Michael Porter Jr.** erupted for a season-high **35 points**—shooting **12-for-23** overall and **6-for-12** from beyond the arc, including **16 points in the fourth quarter** and a dagger corner three with **2:56 left** that stretched Brooklyn's lead to **111–101**.\n- **First-Half Spark:** **Mikel Brown Jr.** scored **22 of his 24 points** before halftime on **5-of-6 shooting from deep**, helping Brooklyn erase an early **38–29** deficit with a **32–17** surge.\n- **Thunder Short-Handed:** **Shai Gilgeous-Alexander** recorded **33 points**—his 10th straight 30-point outing—and **Alex Caruso** added **19**, but Oklahoma City absorbed its fourth loss in five games while missing injured starters **Jalen Williams, Chet Holmgren, and Cason Wallace**.\n\nSource: Associated Press NBA game recaps and CBS New York / CBS Sports box scores (Dec. 2–3, 2026)."
+    },
     {
         "id": "new-york-knicks-to-skip-white-house-visit-during-washington-trip",
         "title": "New York Knicks Players Set to Skip White House Championship Visit Ahead of December Washington Road Trip",
@@ -7083,6 +7334,42 @@ On the stadium infrastructure front, club executives evaluated demonstrations of
   ],
 
   'Science': [
+    {
+        "id": "nasas-europa-clipper-executes-earth-gravity-assist-flyby-toward-jupiter",
+        "title": "NASA’s Europa Clipper Executes Earth Gravity-Assist Flyby on Slingshot Trajectory to Jupiter",
+        "kicker": "SPACE & PLANETARY SCIENCE • NASA JPL",
+        "summary": "Passing roughly 2,000 miles west of Africa on December 3, 2026, NASA's largest planetary spacecraft harnessed Earth's gravity to accelerate toward Jupiter while calibrating all nine science instruments.",
+        "category": "Science",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Space & Planetary Science Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 3, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/nasas-europa-clipper-executes-earth-gravity-assist-flyby-toward-jupiter.webp",
+        "imageCaption": "An artist's depiction released by NASA's Jet Propulsion Laboratory shows the Europa Clipper spacecraft swinging past Earth during its December 3, 2026 gravity-assist flyby.",
+        "imageCredit": "NASA / JPL-Caltech",
+        "tags": [
+            "Science",
+            "NASA",
+            "Europa Clipper",
+            "Jupiter",
+            "Space Exploration",
+            "Planetary Science",
+            "JPL"
+        ],
+        "bullets": [
+            "NASA's 12,800-pound Europa Clipper spacecraft swept within roughly 1,950 to 2,133 miles (3,140 to 3,450 km) of Earth west of Africa at 3:14 p.m. EST on December 3, 2026.",
+            "The propellant-saving gravity-assist slingshot reshapes the orbiter's trajectory for its 1.8-billion-mile voyage to the Jupiter system, where arrival is set for April 2030.",
+            "Mission teams activated all nine onboard science instruments—including the magnetometer, E-THEMIS thermal imager, and ultraviolet spectrograph—for end-to-end calibration against known Earth baselines."
+        ],
+        "body": "PASADENA, Calif. — **NASA's Europa Clipper**—the largest spacecraft the U.S. space agency has ever built for a planetary mission—swept past Earth on **December 3, 2026**, using our home planet's orbital momentum as a propellant-saving gravitational slingshot toward **Jupiter** and its ice-encrusted ocean moon, **Europa**.\n\nAt closest approach—scheduled for **3:14 p.m. EST** over the Atlantic west of Africa—the **12,800-pound (6,000-kilogram)** spacecraft skimmed roughly **1,950 to 2,133 miles (3,140 to 3,450 kilometers)** above Earth's surface. Along portions of its trajectory over southern Europe and Africa, the solar-array-spanning probe even glinted brightly enough to be tracked by large amateur telescopes.\n\n### A 1.8-Billion-Mile Slingshot to April 2030 Orbit\n\nManaged by **Caltech** at **NASA's Jet Propulsion Laboratory (JPL)** in partnership with the **Johns Hopkins Applied Physics Laboratory**, Europa Clipper relies on planetary gravity assists to traverse **1.8 billion miles (2.9 billion kilometers)** of deep space without carrying prohibitive amounts of rocket fuel:\n\n- **Mars First, Now Earth:** In March 2025, Europa Clipper dipped within **550 miles** of Mars to reshape its solar orbit. Today's Earth flyby pulls the probe around our planet's gravity well to pick up crucial heliocentric speed on a multi-year beeline toward Jupiter, where it will enter orbit in **April 2030** before using moon **Ganymede's** gravity to brake into science operations.\n- **Hunting Ocean Ingredients:** Once at Jupiter, Europa Clipper will execute dozens of close passes over Europa to measure the thickness of its frozen shell, probe its geology, and determine whether the vast liquid-water ocean hidden beneath the ice holds the chemical ingredients for life.\n\n\"We're coming down into the gravity well of Earth, following its curve, and shooting out again,\" said **Robert Pappalardo**, Europa Clipper's project scientist at NASA JPL. \"The spacecraft is able to get pulled by the gravity of the planet and continue on its way—now with a slightly changed trajectory and moving faster than it was before.\"\n\n### Nine Instruments Run Live Dress Rehearsal Against Known Earth Data\n\nBeyond orbital mechanics, mission scientists turned the December 3 flyby into a full-scale operational dress rehearsal, powering on **all nine onboard scientific instruments** to compare live space measurements against well-documented terrestrial baselines:\n\n- **Magnetometer Calibration:** Scientists are pinning measurements from the **Europa Clipper Magnetometer** against Earth's well-mapped magnetic field—vital preparation for detecting subtle induced magnetic signatures from Europa's subsurface saltwater ocean.\n- **Thermal & Ultraviolet Scans:** The **E-THEMIS** infrared imager scanned Earth at eight-hour intervals to refine thermal mapping that will later hunt warm fracture zones on Europa's ice, while **Europa-UVS** teamed up with NASA's **Lunar Reconnaissance Orbiter (LAMP)** to observe hydrogen atoms escaping Earth's outermost geocorona.\n\n\"We're practicing the intricacies of the operation, but we're also practicing how to work together to produce the best science,\" said JPL project staff scientist **Erin Leonard**. \"This is Earth, and everyone understands what that data means. Imagine what it's going to be able to show you about Europa.\"\n\nSource: NASA Jet Propulsion Laboratory ('NASA's Europa Clipper Zooming by Earth on Way to Jupiter's Icy Moon', Dec. 2026 mission briefing)."
+    },
     {
         "id": "nasa-terra-satellite-ends-science-operations-after-27-years",
         "title": "NASA’s Terra Satellite Ends Science Operations After 27 Years, Closing an Era of Global Climate Monitoring",
@@ -7878,6 +8165,42 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
   ],
 
   'Opinion': [
+    {
+        "id": "congress-is-right-to-press-nvidia-on-export-controls-now-fix-enforcement",
+        "title": "Congress Is Right to Press Nvidia and Commerce on China Chip Controls—Now It Must Fix Enforcement",
+        "kicker": "EDITORIAL OPINION • TECH & NATIONAL SECURITY",
+        "summary": "After an 11-hour closed-door interview with Nvidia CEO Jensen Huang and mounting friction over Commerce Secretary Howard Lutnick's testimony, Congress must turn bipartisan frustration into enforceable semiconductor export rules.",
+        "category": "Opinion",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Editorial Board & Opinion Desk",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 3, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/congress-is-right-to-press-nvidia-on-export-controls-now-fix-enforcement.webp",
+        "imageCaption": "U.S. Commerce Secretary Howard Lutnick, whose agency oversees semiconductor export controls, has agreed to testify behind closed doors before the Senate Banking Committee amid bipartisan scrutiny over Nvidia chips reaching China.",
+        "imageCredit": "Jose Luis Magana / Associated Press",
+        "tags": [
+            "Opinion",
+            "Nvidia",
+            "Howard Lutnick",
+            "Jensen Huang",
+            "Export Controls",
+            "China",
+            "Congress"
+        ],
+        "bullets": [
+            "Bipartisan frustration boiled over on Capitol Hill after Nvidia CEO Jensen Huang repeatedly said 'I don't recall' during an 11-hour House interview and Commerce Secretary Howard Lutnick retreated to closed-door Senate testimony.",
+            "New reporting linking Chinese firms tied to a suspected intelligence asset—and Singapore intermediary Megaspeed—to advanced Nvidia servers exposes fatal blind spots in self-policed export rules.",
+            "Congress should back bipartisan legislation from Sens. Josh Hawley and Elizabeth Warren pairing strict end-user verification with real audit and subpoena teeth."
+        ],
+        "body": "WASHINGTON — When **Republican** and **Democratic** committee leaders finish an **11-hour congressional interview** sharing the exact same exasperation, the problem is no longer partisan theater—it is a structural failure of national security oversight. That was the unmistakable takeaway on Capitol Hill this week after **Nvidia CEO Jensen Huang** left lawmakers fuming over repeated variations of *\"I don't recall\"* and *\"I don't know,\"* while **Commerce Secretary Howard Lutnick** backed out of a public Senate Banking Committee hearing before agreeing to testify behind closed doors on December 17.\n\nIn a sharply polarized Congress, it takes an extraordinary breach of trust to unite House Foreign Affairs Chair **Brian Mast**, China Select Committee Chair **John Moolenaar**, Senate Banking Chair **Tim Scott**, Sen. **Thom Tillis**, Sen. **Elizabeth Warren**, and Rep. **Ro Khanna** in demanding plain answers. Yet the underlying facts surrounding America's premier AI chipmaker—and the Commerce Department's licensing apparatus—justify every ounce of their alarm.\n\n### A Scandal That Exposes Blind Spots in Export Compliance\n\nWhat began as scrutiny over Huang's personal relationship with **Alice Huang**, whom U.S. officials suspect of acting as a Chinese intelligence asset, has widened into a far more consequential test of U.S. semiconductor sovereignty:\n\n- **Advanced Chips Reaching China:** Reporting this week revealed that three companies in China with ties to Alice Huang obtained servers housing **Nvidia's most advanced AI processors** despite federal export restrictions—alongside ongoing congressional inquiries into **Megaspeed**, a Singapore-based firm linked to potential transshipment.\n- **Unanswered Licensing Decisions:** Lawmakers are right to press Lutnick's **Commerce Department** over its approval of more than **800,000 advanced chips** for Chinese buyers, as well as the timing of Nvidia's **$25 million donation** toward White House ballroom renovations while federal export policies were under active review.\n- **Evasion Over Candor:** As Sen. Tillis asked bluntly after Lutnick opted for a closed-door session instead of public testimony under oath: *\"What is he afraid of?\"* Public accountability on strategic technology cannot be conducted exclusively behind sealed doors.\n\n### Self-Certification Is No Match for State-Backed Diversion\n\nFor years, Washington relied on a fragile bargain with Silicon Valley: impose narrow technical thresholds on chip performance, ask manufacturers and cloud intermediaries to screen their own distributors, and assume commercial compliance teams will outsmart state-backed procurement networks. That model has plainly broken down.\n\nWhen the world's most valuable semiconductor company can sell hundreds of thousands of accelerators through third-country shell firms while its chief executive professes ignorance of where those clusters ultimately land, the flaw lies as much in **statutory enforcement** as in corporate culture. Export rules that depend on corporate good faith—while leaving the **Bureau of Industry and Security (BIS)** understaffed and under-resourced—invite exactly this kind of gray-market leakage.\n\n### Turn Bipartisan Anger Into Statutory Guardrails\n\nThursday's public Senate Banking Committee questioning of Jensen Huang—and Lutnick's upcoming December 17 appearance—must produce more than viral clips. Congress should seize this rare cross-aisle consensus around bipartisan legislation backed by **Sens. Josh Hawley (R-Mo.) and Elizabeth Warren (D-Mass.)** to overhaul how critical AI hardware is tracked after sale:\n\n- **Mandatory Hardware Telemetry & End-User Audits:** Require cryptographic location verification, serial-level lifecycle tracking, and independent physical audits for high-compute clusters shipped to sensitive transit hubs such as Singapore and the Gulf.\n- **Full Transparency on Licensing & Waivers:** Mandate timely public reporting to congressional oversight committees whenever the Commerce Department grants major export licenses or waivers, alongside strict cooling-off and conflict-of-interest rules prohibiting White House fundraising solicitations from firms with pending regulatory reviews.\n\nAmerica's lead in frontier artificial intelligence is a strategic asset won through decades of research and capital. Congress is right to demand answers from both Nvidia and the Commerce Department—now it must write export laws with the teeth to keep those answers honest.\n\nSource: Newyorkerherald Editorial Board analysis based on congressional committee statements and Los Angeles Times Capitol Hill reporting (Dec. 2–3, 2026)."
+    },
     {
         "id": "bipartisan-permitting-reform-is-overdue-now-comes-the-hard-part",
         "title": "Bipartisan Permitting Reform Is Overdue—Now Washington Must Prove Speed Won’t Mean Recklessness",
@@ -8972,46 +9295,46 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
   const all = getAllArticles();
   const mapping: Record<string, string[]> = {
     us: [
+      'mamdani-completes-116th-street-bus-bike-safety-overhaul-in-harlem',
       'mamdani-unveils-6300-mile-nyc-five-year-streets-master-plan',
       'mamdani-breaks-ground-on-90m-walter-gladwin-recreation-center-in-bronx',
-      'tsa-screens-record-3-million-thanksgiving-return-travelers-amid-eastern-storms',
-      'thanksgiving-storm-cuts-power-across-new-york-and-northeast-forcing-flood-rescues'
+      'tsa-screens-record-3-million-thanksgiving-return-travelers-amid-eastern-storms'
     ],
     politics: [
       VAZQUEZ_NOV2019_ID,
+      'supreme-court-hears-second-amendment-arguments-on-ar-15-bans',
       'supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments',
-      'us-forces-destroy-iranian-mine-laying-sea-drone-in-strait-of-hormuz',
-      'trump-defends-nvidia-ceo-jensen-huang-amid-reports-of-doj-security-review-gaps'
+      'us-forces-destroy-iranian-mine-laying-sea-drone-in-strait-of-hormuz'
     ],
     business: [
+      'dow-surges-322-points-as-investors-rotate-out-of-tech-into-defensives',
       'wall-street-opens-december-higher-as-ism-manufacturing-holds-55-4',
       'wall-street-rebounds-to-end-november-as-markets-brace-for-ism-jobs-and-fed',
-      'cyber-monday-2026-poised-to-top-15-billion-first-in-us-history',
-      'nasdaq-futures-surge-into-black-friday-session-as-wall-street-tests-consumer-resilience'
+      'cyber-monday-2026-poised-to-top-15-billion-first-in-us-history'
     ],
     tech: [
+      'openai-rolls-out-proactive-dots-ai-agent-to-chatgpt-plus-subscribers',
       'amazon-and-nvidia-launch-vera-rubin-ultraservers-and-ergo-open-model',
       'anthropic-delays-next-frontier-ai-pretraining-calls-for-federal-safety-rules',
-      'bill-gates-warns-open-weight-ai-models-threaten-critical-infrastructure',
-      'black-friday-2026-emerges-as-live-stress-test-for-agentic-ai-shopping-and-site-ops'
+      'bill-gates-warns-open-weight-ai-models-threaten-critical-infrastructure'
     ],
     entertainment: [
+      'broadway-shatters-thanksgiving-box-office-record-at-49-million-led-by-hamilton',
       'olivia-wildes-the-invite-wins-best-feature-at-36th-gotham-awards',
       'warner-bros-postpones-dune-part-three-la-premiere-amid-storm-warnings',
-      'gotham-film-awards-2026-open-awards-season-at-cipriani-wall-street',
-      'hunger-games-sunrise-on-the-reaping-dominates-thanksgiving-box-office-past-200m'
+      'gotham-film-awards-2026-open-awards-season-at-cipriani-wall-street'
     ],
     sports: [
+      'bucks-beat-towns-less-knicks-114-103-as-nets-top-thunder-119-111',
       'new-york-knicks-to-skip-white-house-visit-during-washington-trip',
       'carolina-hurricanes-blank-new-york-rangers-5-0-behind-bussi-shutout',
-      'xavier-gipson-punt-return-powers-giants-past-colts-34-30-harbaugh-200th-win',
-      'bears-eagles-and-bills-prevail-in-dramatic-thanksgiving-day-nfl-tripleheader'
+      'xavier-gipson-punt-return-powers-giants-past-colts-34-30-harbaugh-200th-win'
     ],
     science: [
+      'nasas-europa-clipper-executes-earth-gravity-assist-flyby-toward-jupiter',
       'nasa-terra-satellite-ends-science-operations-after-27-years',
       'northrop-grumman-cygnus-xl-arrives-at-iss-with-nasa-science-cargo',
-      'nasa-tess-watches-giant-exoplanet-toi-2535-b-transits-vanish',
-      'columbia-zuckerman-study-finds-neurons-operate-as-versatile-multitaskers-across-brain-regions'
+      'nasa-tess-watches-giant-exoplanet-toi-2535-b-transits-vanish'
     ]
   };
 
