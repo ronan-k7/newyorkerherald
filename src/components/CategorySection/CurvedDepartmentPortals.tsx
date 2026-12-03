@@ -86,7 +86,7 @@ export default function CurvedDepartmentPortals() {
               Politics
             </h3>
 
-            <Link href="/category/politics" style={{
+            <Link href="/politics" style={{
               display: 'flex',
               alignItems: 'center',
               gap: '3px',
@@ -112,7 +112,7 @@ export default function CurvedDepartmentPortals() {
               Business & Economy
             </h3>
 
-            <Link href="/category/business" style={{
+            <Link href="/business" style={{
               display: 'flex',
               alignItems: 'center',
               gap: '3px',
@@ -138,7 +138,7 @@ export default function CurvedDepartmentPortals() {
               Tech
             </h3>
 
-            <Link href="/category/tech" style={{
+            <Link href="/tech" style={{
               display: 'flex',
               alignItems: 'center',
               gap: '3px',
@@ -165,7 +165,7 @@ export default function CurvedDepartmentPortals() {
               <h4 className="section-title" style={{ fontSize: '0.92rem' }}>
                 Entertainment
               </h4>
-              <Link href="/category/entertainment" style={{ fontSize: '0.68rem', color: 'var(--brand-primary)', fontWeight: 700 }}>
+              <Link href="/entertainment" style={{ fontSize: '0.68rem', color: 'var(--brand-primary)', fontWeight: 700 }}>
                 View All
               </Link>
             </div>
@@ -209,7 +209,7 @@ export default function CurvedDepartmentPortals() {
               <h4 className="section-title" style={{ fontSize: '0.92rem' }}>
                 Sports
               </h4>
-              <Link href="/category/sports" style={{ fontSize: '0.68rem', color: 'var(--brand-primary)', fontWeight: 700 }}>
+              <Link href="/sports" style={{ fontSize: '0.68rem', color: 'var(--brand-primary)', fontWeight: 700 }}>
                 View All
               </Link>
             </div>
@@ -255,7 +255,7 @@ export default function CurvedDepartmentPortals() {
               Science
             </h3>
 
-            <Link href="/category/science" style={{
+            <Link href="/science" style={{
               display: 'flex',
               alignItems: 'center',
               gap: '3px',

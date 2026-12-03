@@ -24,7 +24,7 @@ export default function FrontierScienceGrid() {
             </h3>
           </div>
 
-          <Link href="/category/science" style={{
+          <Link href="/science" style={{
             display: 'flex',
             alignItems: 'center',
             gap: '3px',

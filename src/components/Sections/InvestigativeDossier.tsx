@@ -18,7 +18,7 @@ export default function InvestigativeDossier() {
             Investigation
           </h3>
 
-          <Link href="/category/investigation" style={{
+          <Link href="/investigation" style={{
             display: 'flex',
             alignItems: 'center',
             gap: '3px',

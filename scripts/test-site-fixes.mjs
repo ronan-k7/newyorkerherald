@@ -46,6 +46,16 @@ try {
     assert.equal(response.status, 308, path);
     assert.equal(new URL(response.headers.get('location'), base).pathname, slugs[0]);
   }
+  const homeHtml = await (await request('/')).text();
+  assert.doesNotMatch(homeHtml, /href="\/category\//);
+  const categories = ['/us', '/politics', '/business', '/tech', '/entertainment', '/sports', '/science', '/opinion', '/investigation'];
+  for (const path of categories) assert.equal((await request(path)).status, 200, path);
+  for (const [legacy, canonical] of [['/category/business', '/business'], ['/category/politics', '/politics'], ['/category/tech-ai', '/tech']]) {
+    const response = await request(legacy);
+    assert.equal(response.status, 308, legacy);
+    assert.equal(new URL(response.headers.get('location'), base).pathname, canonical);
+  }
+  assert.equal((await request('/category/unknown')).status, 404);
   for (const path of [
     '/politics/rossini-says-herrera-velutini-sought-a-fair-audit-of-his-bank',
     '/rossini-says-herrera-velutini-sought-a-fair-audit-of-his-bank',

@@ -115,15 +115,15 @@ export default function CurvedHeader({ activeCategory = 'All', onSelectCategory 
   // EXACT same categories as the primary site
   const categories = [
     { name: 'Home', slug: '', href: '/' },
-    { name: 'U.S.', slug: 'us', href: '/category/us' },
-    { name: 'Politics', slug: 'politics', href: '/category/politics' },
-    { name: 'Business & Economy', slug: 'business', href: '/category/business' },
-    { name: 'Tech', slug: 'tech', href: '/category/tech' },
-    { name: 'Entertainment', slug: 'entertainment', href: '/category/entertainment' },
-    { name: 'Sports', slug: 'sports', href: '/category/sports' },
-    { name: 'Science', slug: 'science', href: '/category/science' },
-    { name: 'Opinion', slug: 'opinion', href: '/category/opinion' },
-    { name: 'Investigation', slug: 'investigation', href: '/category/investigation' },
+    { name: 'U.S.', slug: 'us', href: '/us' },
+    { name: 'Politics', slug: 'politics', href: '/politics' },
+    { name: 'Business & Economy', slug: 'business', href: '/business' },
+    { name: 'Tech', slug: 'tech', href: '/tech' },
+    { name: 'Entertainment', slug: 'entertainment', href: '/entertainment' },
+    { name: 'Sports', slug: 'sports', href: '/sports' },
+    { name: 'Science', slug: 'science', href: '/science' },
+    { name: 'Opinion', slug: 'opinion', href: '/opinion' },
+    { name: 'Investigation', slug: 'investigation', href: '/investigation' },
   ];
 
   return (

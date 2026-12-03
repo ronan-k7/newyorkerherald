@@ -16,7 +16,7 @@ export default function CurvedOpinionStream() {
             Opinion
           </h3>
 
-          <Link href="/category/opinion" style={{
+          <Link href="/opinion" style={{
             display: 'flex',
             alignItems: 'center',
             gap: '3px',

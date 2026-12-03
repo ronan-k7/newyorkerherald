@@ -6,7 +6,7 @@ import Link from 'next/link';
 import CurvedHeader from '@/components/Header/CurvedHeader';
 import CurvedFooter from '@/components/Footer/CurvedFooter';
 import ArticleShareMenu from '@/components/Common/ArticleShareMenu';
-import { getArticleById, getAllArticles, AUTHORS_DATA, getAuthorSlugFromName, getArticleUrl } from '@/data/newsData';
+import { getArticleById, getAllArticles, AUTHORS_DATA, getAuthorSlugFromName, getArticleUrl, getCategorySlugFromCategoryName } from '@/data/newsData';
 import { useNews } from '@/context/NewsContext';
 import { 
   Clock, 
@@ -155,7 +155,7 @@ export default function ArticleDetailPage() {
             <span>Home</span>
           </Link>
           <span>/</span>
-          <Link href={`/category/${article.category.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`} style={{ color: 'var(--text-muted)', textDecoration: 'none' }}>
+          <Link href={`/${getCategorySlugFromCategoryName(article.category)}`} style={{ color: 'var(--text-muted)', textDecoration: 'none' }}>
             {article.category}
           </Link>
           <span>/</span>

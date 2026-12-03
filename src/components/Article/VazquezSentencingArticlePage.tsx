@@ -98,7 +98,7 @@ export default function VazquezSentencingArticlePage() {
             <span>Home</span>
           </Link>
           <span>/</span>
-          <Link href="/category/opinion" style={{ color: 'var(--text-muted)', textDecoration: 'none' }}>Opinion</Link>
+          <Link href="/opinion" style={{ color: 'var(--text-muted)', textDecoration: 'none' }}>Opinion</Link>
           <span>/</span>
           <span style={{ color: 'var(--brand-primary)', fontWeight: 800 }}>Sentencing Dispute Analysis</span>
         </nav>

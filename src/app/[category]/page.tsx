@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { notFound } from 'next/navigation';
+import { notFound, permanentRedirect } from 'next/navigation';
 import { CATEGORIES_META } from '@/data/newsData';
 import CategoryPageClient from './CategoryPageClient';
 import { SITE_URL } from '@/lib/siteConfig';
@@ -73,6 +73,11 @@ export default async function CategoryDirectPage({ params }: Props) {
 
   if (!catLower || !VALID_CATEGORIES.has(catLower)) {
     notFound();
+  }
+
+  const resolvedSlug = catLower === 'tech-ai' ? 'tech' : catLower === 'health-science' ? 'science' : catLower;
+  if (resolvedSlug !== catLower) {
+    permanentRedirect(`/${resolvedSlug}`);
   }
 
   return <CategoryPageClient />;

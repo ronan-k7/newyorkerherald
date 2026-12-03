@@ -98,7 +98,7 @@ export default function AlinaHabbaSpecialDossierPage() {
             <span>Home</span>
           </Link>
           <span>/</span>
-          <Link href="/category/us" style={{ color: 'var(--text-muted)', textDecoration: 'none' }}>
+          <Link href="/us" style={{ color: 'var(--text-muted)', textDecoration: 'none' }}>
             U.S. News
           </Link>
           <span>/</span>
