@@ -17,36 +17,36 @@ export const BREAKING_NEWS_ITEMS = [
   {
     id: 'brk-1',
     kicker: 'NEW YORK CITY',
-    headline: 'Mayor Mamdani Completes 116th Street Bus and Bike Redesign Serving 70,000 Daily Harlem Riders',
-    time: '7m ago',
-    url: '/us/mamdani-completes-116th-street-bus-bike-safety-overhaul-in-harlem'
+    headline: 'Mayor Mamdani Completes $50M Brooklyn Porous Pavement Project Absorbing 32M Gallons of Stormwater',
+    time: '6m ago',
+    url: '/us/mamdani-completes-50m-brooklyn-porous-pavement-flood-project'
   },
   {
     id: 'brk-2',
-    kicker: 'CAPITOL HILL',
-    headline: 'House Republicans Close In on Three-Branch Stock Trading Ban Covering Congress, White House, and Courts',
-    time: '19m ago',
-    url: '/politics/house-republicans-close-in-on-stricter-three-branch-stock-trading-ban'
+    kicker: 'WHITE HOUSE',
+    headline: 'Trump Signs Bipartisan American Affordability and Jobs Act Overhauling Federal Energy Permitting',
+    time: '18m ago',
+    url: '/politics/trump-signs-bipartisan-american-affordability-and-jobs-act-permitting-overhaul'
   },
   {
     id: 'brk-3',
     kicker: 'JUSTICE DEPT.',
-    headline: 'DOJ Withholds Legal Memo Justifying Qatari-Gifted Air Force One Jet, Invoking Presidential Privilege',
-    time: '31m ago',
-    url: '/investigation/doj-withholds-qatari-air-force-one-legal-memo-invoking-presidential-privilege'
+    headline: 'DOJ Unseals $5.2M ‘Operation Just a Gigolo’ Bank Fraud and HELOC Identity Theft Indictments in Albany',
+    time: '29m ago',
+    url: '/investigation/doj-unseals-operation-just-a-gigolo-albany-bank-fraud-indictments'
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#116thStreetBusLanes',
-  '#ThreeBranchStockBan',
-  '#QatariJetMemo',
-  '#Dow51257',
-  '#OpenAIDots',
-  '#Broadway49M',
-  '#NetsTopThunder',
-  '#EuropaClipperFlyby',
-  '#NvidiaExportControls'
+  '#BrooklynPorousPavement',
+  '#BAAJAPermittingLaw',
+  '#OperationJustAGigolo',
+  '#Dow51156',
+  '#PostQuantumAI',
+  '#OscarsYouTube415M',
+  '#Rangers10Goals',
+  '#LoriGlazeNASA',
+  '#KhayaVCookCounty'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -1592,6 +1592,42 @@ As the Federal Energy Regulatory Commission (FERC) convenes national stakeholder
 export const CATEGORY_ARTICLES: Record<string, Article[]> = {
   'Investigation': [
     {
+        "id": "doj-unseals-operation-just-a-gigolo-albany-bank-fraud-indictments",
+        "title": "DOJ Unseals $5.2 Million ‘Operation Just a Gigolo’ Bank Fraud and Identity Theft Indictments in Albany",
+        "kicker": "INVESTIGATIVE REPORT • FEDERAL PROSECUTION",
+        "summary": "Federal prosecutors in the Northern District of New York unsealed indictments against three defendants accused of stealing more than $5.2 million through forged IDs and hijacked home equity lines—a probe sparked by a 2025 TSA airport stop in Albany.",
+        "category": "Investigation",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Justice & Financial Crimes Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 4, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/doj-unseals-operation-just-a-gigolo-albany-bank-fraud-indictments.webp",
+        "imageCaption": "The James T. Foley United States Courthouse in Albany, New York, where federal prosecutors in the Northern District of New York unsealed the Operation Just a Gigolo bank fraud and identity theft indictments.",
+        "imageCredit": "Wikimedia Commons / James T. Foley U.S. Courthouse",
+        "tags": [
+            "Investigation",
+            "DOJ",
+            "FBI",
+            "Albany",
+            "Bank Fraud",
+            "Identity Theft",
+            "New York"
+        ],
+        "bullets": [
+            "A federal grand jury in Albany indicted Shahar Hassan, Quayshaun Graham, and Betrice Rucker over a nationwide $5.2 million bank fraud and identity theft conspiracy.",
+            "Prosecutors say the scheme targeted victims with strong credit and large Home Equity Lines of Credit (HELOCs) using real property records and forged identification.",
+            "The investigation began in December 2025 when TSA officers at Albany International Airport intercepted Graham carrying multiple counterfeit IDs."
+        ],
+        "body": "ALBANY, N.Y. — Federal prosecutors in the **Northern District of New York** have unsealed a multi-count indictment exposing a nationwide **$5.2 million bank fraud and identity theft ring** that weaponized property records and forged driver's licenses to drain victims' home equity lines—an investigation that began nearly a year ago with a routine luggage screening at **Albany International Airport**.\n\nAnnounced on December 3, 2026, by the **U.S. Attorney's Office for the Northern District of New York** alongside the **FBI**, the **Transportation Security Administration (TSA)**, and the **Albany County Sheriff's Office**, the case—officially dubbed **“Operation Just a Gigolo”**—charges three defendants in connection with an alleged fraud network operating since at least **July 2022**.\n\n### How an Airport Luggage Check Broke Open a Multi-State Ring\n\nAccording to federal court filings unsealed at the **James T. Foley United States Courthouse** in downtown Albany, the probe began in **December 2025** when TSA screeners at Albany International Airport intercepted **Quayshaun Graham**, 35, of **Schenectady, New York**, carrying numerous counterfeit identification documents in his carry-on bag.\n\n- **An Improbable Cover Story:** When questioned by FBI agents and Albany County Sheriff's investigators about why he was traveling with stacks of forged IDs bearing other people's names, Graham claimed he worked as a male escort and was using the documents to extort former clients—an explanation that prompted agents to name the investigation *Operation Just a Gigolo*.\n- **Tracing the Real Victims:** Investigators quickly dismantled that narrative. Cross-checking the seized identities against financial institutions and property records revealed that the names belonged to real homeowners across multiple states who had no connection to Graham and whose credit profiles had been systematically harvested.\n- **Coordinated Arrests and Asset Seizures:** Alongside unsealing the grand jury indictment, federal agents executed coordinated search warrants across multiple jurisdictions and seized luxury vehicles and additional financial records tied to the alleged enterprise.\n\n### Targeting Home Equity Lines With Property Data\n\nFederal prosecutors identified **Shahar Hassan**, 31, of **Palisades Park, New Jersey**—who allegedly operated under aliases including *“Shady”* and *“Joseph Bonnano”*—as the organizer who identified targets and directed field operatives. Also charged is **Betrice Rucker**, 40, of **Mooresville, North Carolina**, known in communications as *“Treasure.”*\n\nCourt documents detail how the conspiracy moved from data harvesting to cash extraction:\n\n- **Credit and HELOC Profiling:** Prosecutors allege Hassan used commercial real property data aggregators to pinpoint homeowners nationwide with high credit scores and substantial available balances in **Home Equity Lines of Credit (HELOCs)**.\n- **Impersonation and Shell Accounts:** Co-conspirators allegedly fabricated matching counterfeit identity documents, dispatched impersonators to bank branches and check-cashing outlets, opened shell financial accounts, and executed unauthorized HELOC transfers, loan draws, and forged checks totaling more than **$5.2 million**.\n- **Severe Statutory Penalties:** Each defendant faces federal charges of conspiracy to commit bank fraud—which carries a statutory maximum of up to **30 years in federal prison**—alongside mandatory consecutive penalties for **aggravated identity theft**.\n\n### Rising Pressure on Bank Authentication Standards\n\nFinancial crime investigators noted that the Albany indictment highlights a growing vulnerability in consumer banking: publicly accessible real estate and lien records increasingly allow organized fraud crews to pair homeowner equity data with high-grade counterfeit identification. For New York and federal regulators, the case underscores why banks face mounting pressure to adopt stronger multi-factor verification before releasing large home equity wire transfers—even when an in-person customer presents seemingly valid state credentials.\n\nSource: U.S. Attorney's Office for the Northern District of New York (Department of Justice press release, Dec. 3, 2026) and federal court filings in Albany."
+    },
+    {
         "id": "doj-withholds-qatari-air-force-one-legal-memo-invoking-presidential-privilege",
         "title": "DOJ Withholds Legal Memo Justifying Qatari-Gifted Air Force One Jet, Invoking Presidential Privilege",
         "kicker": "INVESTIGATIVE REPORT • EXECUTIVE SECRECY",
@@ -2349,6 +2385,42 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
     }
   ],
   'US': [
+    {
+        "id": "mamdani-completes-50m-brooklyn-porous-pavement-flood-project",
+        "title": "Mayor Mamdani Completes $50 Million Brooklyn Porous Pavement Project to Curb Flooding",
+        "kicker": "NEW YORK CITY • INFRASTRUCTURE",
+        "summary": "Mayor Zohran Mamdani and city environmental officials unveiled seven miles of newly installed porous pavement in Borough Park and Sunset Park, a $50 million effort projected to absorb 32 million gallons of stormwater a year.",
+        "category": "US",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "New York City & Infrastructure Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 4, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/mamdani-completes-50m-brooklyn-porous-pavement-flood-project.webp",
+        "imageCaption": "Newly installed porous pavement along a Brooklyn curbside lane. City officials say seven miles of permeable surfacing in Borough Park and Sunset Park will absorb up to 32 million gallons of stormwater annually.",
+        "imageCredit": "NYC Department of Environmental Protection",
+        "tags": [
+            "US",
+            "New York City",
+            "Mayor Mamdani",
+            "Brooklyn",
+            "Flooding",
+            "Infrastructure",
+            "NYC DEP"
+        ],
+        "bullets": [
+            "Mayor Zohran Mamdani, DEP Commissioner Lisa F. Garcia, and DDC Commissioner Paul A. Ochoa announced the completion of seven miles of porous pavement across Borough Park and Sunset Park.",
+            "The $50 million capital project is projected to absorb up to 32 million gallons of stormwater annually and prevent roughly 17 million gallons of combined sewer overflow.",
+            "An additional 26 miles of porous pavement are already under construction across Mapleton, Borough Park, Kensington, and Flatbush ahead of a citywide goal of 90 miles by 2033."
+        ],
+        "body": "NEW YORK — Standing along rain-tested blocks in southern Brooklyn, Mayor **Zohran Kwame Mamdani** joined city environmental and construction chiefs on December 3, 2026, to declare completion of New York City's first large-scale **porous pavement** corridor: **seven miles** of permeable curbside roadway engineered to swallow stormwater before it overwhelms neighborhood sewers.\n\nFlanked by **Department of Environmental Protection (DEP) Commissioner Lisa F. Garcia** and **Department of Design and Construction (DDC) Commissioner Paul A. Ochoa**, the mayor unveiled the **$50 million** capital project spanning **Borough Park** and **Sunset Park**. City engineers estimate the permeable strips will capture up to **32 million gallons of stormwater annually** while keeping roughly **17 million gallons of combined sewer overflow** out of New York Harbor and local waterways each year.\n\n### Turning Curbside Parking Lanes Into Underground Sponges\n\nUnlike conventional asphalt that sends heavy downpours racing toward street-corner catch basins, the newly laid permeable surface channels water straight into the ground without altering traffic patterns or eliminating neighborhood parking spaces:\n\n- **Two-Foot Subsurface Storage:** Crews excavated roughly **two feet** beneath existing curbside parking lanes in zones with absorbent soil, installing **underground drainage cells** and layered crushed stone to hold runoff temporarily before laying porous concrete on top.\n- **No Lost Parking Spots:** Because the treatment sits inside existing parking lanes rather than widening sidewalks or creating curb bump-outs, the roadway continues to carry everyday residential parking and commercial traffic.\n- **Relief for Working-Class Flood Zones:** Borough Park and Sunset Park sit in low-lying drainage basins where cloudbursts have repeatedly backed up aging combined sewers into basement apartments and storefront cellars.\n\n\"Climate change is already reshaping life in New York City, and working-class neighborhoods should not be left to bear the consequences,\" Mayor Mamdani said. \"We are investing in infrastructure that protects New Yorkers before the next storm — from porous pavement that absorbs millions of gallons of rainwater to waterfront promenades that guard against storm surge and concrete medians turned into green sponges full of native plants. We will not accept a city where a heavy rainstorm means families fear losing their homes, businesses or even their lives.\"\n\n### Expansion Toward 90 Miles Citywide by 2033\n\nDEP Commissioner Garcia noted that the project marks the transition from years of small pilot blocks to full neighborhood-scale deployment, while DDC Commissioner Ochoa described the strips as turning \"everyday parking lanes into stormwater management assets.\" City Hall confirmed a multi-year pipeline is already moving forward:\n\n- **26 Miles Underway in Brooklyn:** Construction is advancing in **Mapleton** and additional sections of **Borough Park**, with work slated to begin soon in **Kensington** and **Flatbush**—a combined expansion expected to manage **130 million gallons** of stormwater and block **60 million gallons** of sewer overflow annually by the end of **2029**.\n- **Next Wave in 2027:** Design work is nearing completion for **19 miles** in **Dyker Heights** and **Bensonhurst** and **nine miles** in the **Bronx River watershed**, with construction targeted to begin before the end of 2027 toward DEP's goal of **more than 90 miles** of porous pavement citywide by **2033**.\n\n### Community Leaders Welcome Resilience—With Eyes on Construction Pace\n\nLocal lawmakers and environmental justice advocates praised the completion even as some neighborhood residents noted months of curbside construction disruption. **Council Member Alexa Avilés** called the Sunset Park investment vital as extreme rain events intensify, while **Assemblymember Robert Carroll** credited the administration with deploying every available green-infrastructure tool. **Elizabeth Yeampierre**, executive director of Sunset Park advocacy group **UPROSE**, said the work advances the community's Green Resilient Industrial District (GRID) blueprint by confronting decades of cumulative flood and industrial burdens head-on.\n\nSource: New York City Office of the Mayor, NYC DEP, and NYC DDC joint announcement (Dec. 3, 2026)."
+    },
     {
         "id": "mamdani-completes-116th-street-bus-bike-safety-overhaul-in-harlem",
         "title": "Mayor Mamdani Completes 116th Street Bus and Bike Redesign in Harlem Serving 70,000 Daily Riders",
@@ -3129,6 +3201,42 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
     }
   ],
   'Politics': [
+    {
+        "id": "trump-signs-bipartisan-american-affordability-and-jobs-act-permitting-overhaul",
+        "title": "Trump Signs Bipartisan American Affordability and Jobs Act Overhauling Federal Permitting",
+        "kicker": "WHITE HOUSE • ENERGY & INFRASTRUCTURE",
+        "summary": "President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law in Washington on December 3, imposing strict deadlines on federal energy and data-center permitting over sharp opposition from environmental and tribal groups.",
+        "category": "Politics",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "White House & Capitol Hill Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 4, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/trump-signs-bipartisan-american-affordability-and-jobs-act-permitting-overhaul.webp",
+        "imageCaption": "President Donald Trump signs the Bipartisan American Affordability and Jobs Act into law in Washington, D.C., on December 3, 2026, flanked by bipartisan lawmakers and administration officials.",
+        "imageCredit": "Saul Loeb / AFP / Getty Images",
+        "tags": [
+            "Politics",
+            "Donald Trump",
+            "BAAJA",
+            "Permitting Reform",
+            "Energy",
+            "Congress",
+            "NEPA"
+        ],
+        "bullets": [
+            "President Trump signed the Bipartisan American Affordability and Jobs Act (BAAJA) into law on December 3 after it passed the House with 202 Republicans, 46 Democrats, and one independent, following a 62–33 Senate vote.",
+            "The law imposes strict timelines on federal environmental reviews and limits prolonged litigation while requiring hyperscale data centers to shoulder their own electric-grid upgrade costs.",
+            "Environmental groups, tribal organizations, and 17 Democratic state attorneys general warn the measure weakens NEPA, Clean Water Act safeguards, and tribal consultation."
+        ],
+        "body": "WASHINGTON — President **Donald Trump** signed the **Bipartisan American Affordability and Jobs Act (BAAJA)** into law on December 3, 2026, enacting the most consequential rewrite of federal infrastructure and energy permitting rules in decades after the measure cleared a divided Congress with backing from industry, labor unions, and a coalition of Senate moderates.\n\nFlanked by lawmakers and energy officials at the signing ceremony in Washington, Mr. Trump hailed the legislation—known on Capitol Hill as **BAAJA**—as a catalyst for domestic construction, energy production, and industrial expansion. \"Investment will pour in and, literally, millions of High Level Jobs will be created,\" the president wrote on Truth Social following congressional passage.\n\n### How the Bipartisan Coalition Cleared Both Chambers\n\nCrafted originally by two Republican and two Democratic senators, the package bridged sharp partisan divides over fossil fuels versus clean power by pairing faster approval clocks for all energy sources with new consumer protections against AI-driven utility spikes:\n\n- **Bipartisan Margins:** The House approved the final bill earlier this week as **46 Democrats** joined **202 Republicans** and one independent in favor, following a **62–33 Senate vote** last month.\n- **All-of-the-Above Permitting:** The statute streamlines federal reviews for **oil and gas pipelines, nuclear plants, electric transmission corridors, wind and solar farms, and hyperscale AI data centers**, while establishing \"permit certainty\" rules restricting agencies from rescinding already-approved authorizations.\n- **Grid Cost Protections:** Sen. **Martin Heinrich** (D-N.M.), one of the bill's principal architects, argued the final text will \"get more affordable energy on to the grid faster, make datacenters pay their fair share of electricity and grid costs, and create more than 100,000 good-paying American jobs – all while maintaining important environmental protections and strengthening tribal consultation.\"\n\n### Fierce Pushback From House Democrats, Tribes, and Conservationists\n\nDespite its bipartisan sponsors, the law triggered intense opposition from environmental advocates, **Native American tribal organizations**, **17 Democratic state attorneys general**, and senior House Democratic leaders who warned that faster approvals come at the expense of judicial accountability and community voice.\n\n- **House Leadership Dissent:** In a joint statement, House Minority Leader **Hakeem Jeffries** alongside Democratic Reps. **Katherine Clark** and **Pete Aguilar** acknowledged the urgency of grid reform but warned that BAAJA \"guts the National Environmental Policy Act, undermines tribal sovereignty, eliminates judicial review and fails to guarantee in law that the Trump administration will follow through on projects that increase low-carbon energy capacity.\"\n- **Clean Water and Cultural Site Warnings:** The **Sierra Club** charged that the law \"erodes tribal sovereignty and people's right to have a say in what is built in their communities\" while abandoning clean-water safeguards. Native American advocacy groups similarly cautioned that truncated review windows could allow mining and pipeline construction near sacred lands.\n- **Transmission vs. Fossil Lock-In:** While the **Natural Resources Defense Council (NRDC)** welcomed provisions accelerating high-voltage transmission lines, it concluded the statute \"goes too far in weakening essential environmental safeguards and opportunities for public participation.\"\n\n### Immediate Test in the 2027 Regulatory Rollout\n\nWith Mr. Trump's signature, federal agencies including the Interior Department, the Energy Department, and the Federal Energy Regulatory Commission must begin drafting fast-track permitting timetables early in 2027—setting up inevitable courtroom challenges from state attorneys general and tribal nations testing how far Congress can curtail **NEPA** litigation without violating constitutional due-process and treaty obligations.\n\nSource: White House Fact Sheet, U.S. Senate legislative records, and The Guardian Washington reporting (Dec. 3, 2026)."
+    },
     {
         "id": "house-republicans-close-in-on-stricter-three-branch-stock-trading-ban",
         "title": "House Republicans Close In on Stricter Stock Trading Ban Covering Congress, the White House, and Courts",
@@ -4053,6 +4161,42 @@ In Washington, national security officials convened in the White House Situation
 
   'Business & Economy': [
     {
+        "id": "dow-snaps-seven-day-win-streak-as-salesforce-tumbles-and-crypto-slides",
+        "title": "Dow Snaps Seven-Day Win Streak at 51,156 as Salesforce Slumps and Tech Rotation Lifts Nasdaq",
+        "kicker": "WALL STREET • MARKETS",
+        "summary": "The Dow Jones Industrial Average slipped 0.2% to 51,156.87 on December 3 as Salesforce dropped 4.9% on weak guidance and Nvidia dipped after Senate grilling, while cybersecurity gains nudged the S&P 500 and Nasdaq higher.",
+        "category": "Business",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Wall Street & Markets Desk",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 4, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/dow-snaps-seven-day-win-streak-as-salesforce-tumbles-and-crypto-slides.webp",
+        "imageCaption": "Financial market candlestick chart tracking mixed Wall Street trading as the Dow Jones Industrial Average snapped a seven-session winning streak while the Nasdaq and S&P 500 edged higher.",
+        "imageCredit": "Kiplinger / Future US Archive",
+        "tags": [
+            "Business",
+            "Wall Street",
+            "Dow Jones",
+            "Salesforce",
+            "Nvidia",
+            "Cybersecurity",
+            "Federal Reserve"
+        ],
+        "bullets": [
+            "The Dow Jones Industrial Average snapped a seven-session winning streak on December 3, slipping 100.45 points (0.20%) to close at 51,156.87, while the S&P 500 edged up 0.06% to 7,405.98 and the Nasdaq gained 0.34% to 24,773.02.",
+            "Salesforce fell 4.9% after issuing softer-than-expected fiscal fourth-quarter guidance, weighing heavily on the price-weighted Dow, while Nvidia slipped 0.8% following CEO Jensen Huang's Senate Banking testimony.",
+            "Cybersecurity stocks surged—led by Cloudflare (+13.2%)—while Bitcoin tumbled to a two-year low near $52,109 after the NSA and Big Tech warned of AI-accelerated threats to encryption."
+        ],
+        "body": "NEW YORK — Wall Street closed mixed on December 3, 2026, as the **Dow Jones Industrial Average** snapped a seven-day winning streak under pressure from **Salesforce** and **Nvidia**, even as a sharp rally in cybersecurity shares pulled the **S&P 500** and **Nasdaq Composite** back into positive territory ahead of next week's Federal Reserve policy decision.\n\nBy the closing bell at the New York Stock Exchange, the blue-chip **Dow** had fallen **100.45 points**, or **0.20%**, to **51,156.87**. The broader **S&P 500** recovered from morning losses to finish up **0.06%** at **7,405.98**, while the tech-heavy **Nasdaq Composite** climbed **0.34%** to **24,773.02**.\n\n### Salesforce Outlook and Nvidia Scrutiny Drag on Blue Chips\n\nMorning sentiment opened under strain from both corporate earnings guidance and high-stakes Washington oversight:\n\n- **Salesforce Guidance Miss:** **Salesforce (CRM)** dropped **4.9%**—acting as the single heaviest weight on the price-weighted Dow—despite beating third-quarter expectations with adjusted earnings of **$4.14 per share** on **$11.6 billion** in revenue. Investors balked at softer-than-expected fiscal 2027 fourth-quarter revenue and profit projections, which management attributed in part to foreign-exchange volatility, prompting several analysts to trim price targets.\n- **Nvidia Under Senate Spotlight:** **Nvidia (NVDA)** slid **0.8%** after reinstated CEO **Jensen Huang** spent more than three hours testifying before the **Senate Banking Committee** over export controls, smuggled AI processors in China, and his prior relationship with **Alice Huang**, whom U.S. officials suspect of acting as a Chinese intelligence asset. Lawmakers signaled plans to expand their inquiry, including issuing subpoenas to Nvidia's board.\n- **Mixed Labor Backdrop:** Market strategists also weighed fresh private-sector payrolls data showing **76,000 jobs** added in November as traders look ahead to federal employment figures and the **December 8–9 Federal Open Market Committee (FOMC)** meeting, where futures markets continue to price in an overwhelming probability of a **25-basis-point interest-rate hike** amid persistent tariff- and energy-linked inflation.\n\n### Cybersecurity Surges as Crypto Drops on NSA Encryption Warning\n\nThe sharpest intraday sector divergence followed an extraordinary joint warning from the **National Security Agency (NSA)** and major technology companies urging organizations to accelerate transitions to **post-quantum cryptography** because emerging AI capabilities could threaten existing encryption standards sooner than expected.\n\n- **Cybersecurity Stocks Rally:** Shares across the cybersecurity and cloud-defense complex jumped sharply on expectations of accelerated enterprise and federal upgrade spending, with **Cloudflare (NET)** surging **13.2%** after CEO **Matthew Prince** warned market participants on X: *\"Do not ignore this. Do not underestimate it.\"*\n- **Bitcoin Hits Two-Year Low:** Conversely, digital assets sold off steeply as investors assessed long-term cryptographic risks to blockchain security, driving **Bitcoin** down to a two-year low near **$52,109**.\n\n### Sector Rotation Defines Early December Tape\n\nWith the Federal Reserve now in its pre-meeting blackout period, institutional desks noted that December trading has quickly shifted away from uniform mega-cap tech buying toward selective stock picking—rewarding infrastructure security and defensive balance sheets while punishing any enterprise software guidance that hints at slower 2027 monetization.\n\nSource: Kiplinger market closing report, MarketWatch earnings coverage, and NYSE trading data (Dec. 3, 2026)."
+    },
+    {
         "id": "dow-surges-322-points-as-investors-rotate-out-of-tech-into-defensives",
         "title": "Dow Jumps 322 Points to 51,257 as Investors Rotate Out of Tech Into Healthcare and Utilities Ahead of Fed",
         "kicker": "MARKETS & ECONOMY • WALL STREET",
@@ -4873,6 +5017,42 @@ Sports finance experts note that the move mirrors a broader institutional trend 
   ],
 
   'Tech': [
+    {
+        "id": "openai-google-apple-microsoft-urge-post-quantum-encryption-over-ai-risks",
+        "title": "OpenAI, Google, Apple, and Microsoft Urge Urgent Post-Quantum Encryption Upgrade Over AI Risks",
+        "kicker": "CYBERSECURITY • ARTIFICIAL INTELLIGENCE",
+        "summary": "Eight of the world's largest tech firms joined U.S. intelligence and cyber agencies on December 3 to urge immediate migration to post-quantum cryptography, warning that rapid AI breakthroughs are shrinking the timeline before current encryption can be broken.",
+        "category": "Tech",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Technology & Cybersecurity Bureau",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 4, 2026",
+        "readTime": "7 min read",
+        "imageUrl": "/images/news/openai-google-apple-microsoft-urge-post-quantum-encryption-over-ai-risks.webp",
+        "imageCaption": "Visitors examine an IBM quantum computing system. Major technology companies and U.S. intelligence agencies warned on December 3, 2026, that rapid AI breakthroughs require accelerating the shift to post-quantum cryptography.",
+        "imageCredit": "Ross D. Franklin / Associated Press",
+        "tags": [
+            "Tech",
+            "AI",
+            "Cybersecurity",
+            "Post-Quantum Cryptography",
+            "OpenAI",
+            "Anthropic",
+            "NSA"
+        ],
+        "bullets": [
+            "OpenAI, Google, Apple, Microsoft, Amazon, Anthropic, Cloudflare, and Oracle issued a rare joint statement backing urgent U.S. government guidance to migrate to NIST post-quantum encryption standards.",
+            "The NSA, CISA, and the Office of the National Cyber Director warned that leading AI labs disclosed discoveries affecting current cryptographic security—and noted adversaries are already harvesting encrypted data for future decryption.",
+            "While officials stressed everyday encryption is not yet broken in practice, Anthropic disclosed that unreleased Claude models uncovered new theoretical methods for attacking mathematical encryption problems."
+        ],
+        "body": "SAN FRANCISCO — Eight of the world's most influential technology companies—including **OpenAI, Google, Apple, Microsoft, Amazon, Anthropic, Cloudflare, and Oracle**—issued an extraordinary joint call to action on December 3, 2026, urging governments, banks, and infrastructure operators to accelerate their transition to **post-quantum cryptography** because rapid advances in **artificial intelligence** are shrinking the margin of safety around modern internet security.\n\nThe coordinated statement followed urgent advisories from the **National Security Agency (NSA)**, the **Cybersecurity and Infrastructure Security Agency (CISA)**, and the **Office of the National Cyber Director (ONCD)** revealing that frontier AI firms had briefed federal officials on \"recent discoveries that impact the security\" of widely used encryption methods.\n\n### 'Adversaries Are Already Collecting Encrypted Information'\n\nFor years, cybersecurity planners treated the migration to **National Institute of Standards and Technology (NIST)** post-quantum standards primarily as a race against future quantum-computing hardware—often referred to as *Q-Day*. The December 3 disclosures signaled that advanced AI math models are accelerating that threat vector from an unexpected direction:\n\n- **Harvest Now, Decrypt Later:** \"This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information,\" the NSA warned on its website. \"Adversaries are already collecting encrypted information to decrypt once the capabilities become available.\"\n- **Anthropic's Mathematical Findings:** Just days earlier, **Anthropic** disclosed that unreleased versions of its **Claude** AI system had identified a new theoretical method for solving complex mathematical problems underlying modern encryption—findings that cannot yet execute practical real-world attacks but forced security architects to revise long-term assumptions.\n- **Urgency Without Immediate Panic:** In a joint follow-up note with CISA and ONCD, the NSA emphasized that recent AI advances do **not** pose an immediate, widespread threat to live consumer communications today, while urging critical institutions to \"prioritize\" migration before outdated systems can be exploited.\n\n\"Do not ignore this. Do not underestimate it,\" **Cloudflare CEO Matthew Prince** posted on social media. \"Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet.\"\n\n### U.S., U.K., and European Timelines Come Under Pressure\n\nIn their joint statement, the eight tech giants pledged to support organizations and governments \"in implementing this change across the internet,\" backing NIST-standardized post-quantum algorithms designed to resist both conventional supercomputers and future quantum machines.\n\nAllied cyber authorities moved quickly to reassure the public while tightening institutional deadlines:\n\n- **2030–2031 Critical Infrastructure Targets:** U.S. and British cyber officials currently target early **2031** for upgrading high-value systems, while European Commission spokesman **Thomas Regnier** said EU member states have agreed on a roadmap to protect critical infrastructure and encryption by the end of **2030**.\n- **Accelerated Scientific Pace:** **Daniel Gardham**, a secure-systems lecturer at the University of Surrey's Centre for Cyber Security, noted that \"the rate of scientific advancement over the last couple of years has perhaps accelerated beyond what was expected,\" forcing authorities to rethink timetables drafted only a few years ago.\n- **Consumer Guidance:** Both U.S. officials and British government spokesperson **Cat Simmons** stressed that everyday consumers do not face an imminent breach and should focus on keeping phones, browsers, and operating systems updated while banks and cloud providers perform the heavy cryptographic migration behind the scenes.\n\nSource: Los Angeles Times, The Guardian, and joint U.S. technology coalition / NSA advisories (Dec. 3, 2026)."
+    },
     {
         "id": "openai-rolls-out-proactive-dots-ai-agent-to-chatgpt-plus-subscribers",
         "title": "OpenAI Expands Proactive ‘Dots’ AI Agent to ChatGPT Plus Subscribers Across U.S. and Europe",
@@ -5729,6 +5909,42 @@ Aerospace financial analysts estimate that SpaceX's commercial launch and satell
 
   'Entertainment': [
     {
+        "id": "oscars-to-move-to-youtube-in-415m-five-year-streaming-deal",
+        "title": "Oscars to Move to YouTube in $415 Million Five-Year Deal Starting in 2029, Ending ABC Run",
+        "kicker": "HOLLYWOOD • BROADCAST & STREAMING",
+        "summary": "Municipal bond filings published December 3 reveal YouTube will pay $415 million over five years for global Oscars streaming rights starting in 2029—ending Disney-owned ABC's half-century run as Hollywood's broadcast home.",
+        "category": "Entertainment",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Hollywood & Media Industry Desk",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 4, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/oscars-to-move-to-youtube-in-415m-five-year-streaming-deal.webp",
+        "imageCaption": "An Oscar statue stands outside the Academy Awards ceremony. New financial filings published on December 3, 2026, detail the Academy's $415 million five-year agreement to move the broadcast to YouTube starting in 2029.",
+        "imageCredit": "Associated Press",
+        "tags": [
+            "Entertainment",
+            "Oscars",
+            "YouTube",
+            "ABC",
+            "Disney",
+            "Hollywood",
+            "Streaming"
+        ],
+        "bullets": [
+            "Financial filings published December 3 by the Municipal Securities Rulemaking Board show Google's YouTube will pay $415 million ($83 million annually) for global Oscars rights from 2029 through 2033.",
+            "The pact ends ABC's continuous Oscars broadcast streak dating back to 1976, with Disney paying $145 million in 2027 and $149.3 million in 2028 for its final two ceremonies.",
+            "YouTube will stream the live ceremony free to consumers in most territories while the Academy retains independent sponsorship categories projected to add roughly $50 million."
+        ],
+        "body": "LOS ANGELES — Hollywood's biggest night is leaving broadcast television at a steep discount—and betting its future on global digital reach. According to financial disclosures published on December 3, 2026, by the **Municipal Securities Rulemaking Board**, **Google's YouTube** will pay **$415 million** over five years—an average of **$83 million per year**—for exclusive worldwide rights to stream the **Academy Awards** from **2029 through 2033**.\n\nFirst reported by *Variety* and *The Wall Street Journal*, the disclosures expose the exact financial architecture behind the Academy of Motion Picture Arts and Sciences' historic decision to end its broadcast partnership with Disney-owned **ABC**, which has aired the Oscars continuously since **1976**.\n\n### A 44% Rights-Fee Cut—With New Sponsorship Upside\n\nThe bond documents reveal that YouTube is acquiring global live and on-demand distribution for roughly **44% less** per year than ABC is paying for U.S. rights alone at the end of its current contract:\n\n- **ABC's Final Payouts:** Under the expiring Disney agreement, ABC is scheduled to pay **$145 million** for the 99th Oscars in **2027** and **$149.3 million** for the landmark 100th ceremony on **March 5, 2028**.\n- **No Revenue Share, But Carve-Outs:** The YouTube contract states that \"no revenue-share or other additional payments are payable to the Academy.\" However, while YouTube controls ad sales around the telecast, the Academy retains rights to sell independent sponsorships and category partnerships—such as luxury fashion, watches, banking, credit cards, airlines, hotels, spirits, cinema tech, and insurance—projected by *Variety* to generate roughly **$50 million** over five years.\n- **Venue Move and Ticket Expansion:** The 2029 transition coincides with the **101st Academy Awards** moving from the Dolby Theatre in Hollywood to a larger venue at **LA Live** in downtown Los Angeles, giving the Academy roughly **1,000 additional seats** to monetize while remaining responsible for production costs.\n\n### Free Global Streaming and Format Influence\n\nFor Google, the agreement converts the Oscars into a tentpole global live event across **YouTube** and **YouTube TV**, covering the main ceremony, red-carpet pre-shows, short films, podcasts, and promotional programming:\n\n- **Free Worldwide Access:** \"Google will distribute the live Show globally, at a minimum free to consumers on YouTube, subject to limited territorial exclusions,\" the filings state, with full-length replays remaining available on demand for at least **four weeks** and Google permitted to strike international sublicensing deals in consultation with the Academy.\n- **Creative Veto Power:** Under the contract, which runs until 120 days after the 2033 ceremony, Google holds formal input into the ceremony's format and entertainment content—including the authority to veto major structural changes.\n\n### Counting Down ABC's Final Two Ceremonies\n\nIndustry analysts noted that the deal reflects a stark reality for legacy entertainment institutions: as linear broadcast television ratings have eroded, the Academy opted for YouTube's unmatched international youth reach even at a lower baseline fee. Before that shift arrives, **Conan O'Brien**—who hosted *Anora*'s 2025 win and *One Battle After Another*'s 2026 triumph—returns for a third straight year on ABC and Hulu for the **99th Oscars on March 14, 2027**, with preliminary voting opening December 7.\n\nSource: Municipal Securities Rulemaking Board filings, Variety, The Wall Street Journal, and Associated Press reporting (Dec. 3–4, 2026)."
+    },
+    {
         "id": "broadway-shatters-thanksgiving-box-office-record-at-49-million-led-by-hamilton",
         "title": "Broadway Shatters Thanksgiving Box Office Record at $49.03 Million Across 37 Shows, Led by ‘Hamilton’",
         "kicker": "THEATER & CULTURE • BROADWAY",
@@ -6521,6 +6737,42 @@ Furthermore, cloud streaming platforms and mobile distribution networks have low
   ],
 
   'Sports': [
+    {
+        "id": "new-york-rangers-rout-san-jose-sharks-10-3-at-madison-square-garden",
+        "title": "Rangers Rout Sharks 10–3 at Madison Square Garden as Miller, Lafrenière Score Five Points Apiece",
+        "kicker": "NHL • MADISON SQUARE GARDEN",
+        "summary": "J.T. Miller and Alexis Lafrenière notched five points each and Mika Zibanejad tied Mark Messier for fifth on New York's career scoring list as the Rangers erupted for 10 goals at home for the first time since 1992.",
+        "category": "Sports",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "New York Sports Desk",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 4, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/new-york-rangers-rout-san-jose-sharks-10-3-at-madison-square-garden.webp",
+        "imageCaption": "New York Rangers forward Alexis Lafrenière (13) battles in front of the San Jose Sharks crease during New York's 10–3 victory at Madison Square Garden on December 3, 2026.",
+        "imageCredit": "Getty Images / CBS New York",
+        "tags": [
+            "Sports",
+            "NHL",
+            "New York Rangers",
+            "San Jose Sharks",
+            "Madison Square Garden",
+            "Mika Zibanejad",
+            "Alexis Lafreniere"
+        ],
+        "bullets": [
+            "The New York Rangers crushed the San Jose Sharks 10–3 at Madison Square Garden on December 3, hitting double-digit goals in a game for the first time since November 10, 1998—and at home for the first time since December 13, 1992.",
+            "J.T. Miller and Alexis Lafrenière matched career highs with five points apiece, while 13 of 18 Rangers skaters recorded at least one point.",
+            "Mika Zibanejad tallied three points to tie Mark Messier for fifth on the Rangers' all-time career scoring list, trailing only Rod Gilbert, Brian Leetch, Jean Ratelle, and Andy Bathgate."
+        ],
+        "body": "NEW YORK — The **New York Rangers** turned **Madison Square Garden** into a vintage offensive showcase on Thursday night, December 3, 2026, dismantling the **San Jose Sharks 10–3** in a historic outburst that saw New York hit double-digit goals on home ice for the first time in nearly **34 years**.\n\n**J.T. Miller** and **Alexis Lafrenière** matched their career highs with **five points apiece**, while **Mika Zibanejad** posted three points to tie Hall of Famer **Mark Messier** for fifth place on the franchise's all-time scoring list. In all, **13 of the Rangers' 18 skaters** found the scoresheet as New York recorded its first 10-goal game anywhere since November 10, 1998, at Tampa Bay—and its first at Madison Square Garden since December 13, 1992, against Montreal.\n\n### Balanced Scoring and a Second-Period Avalanche\n\nFrom the opening frame, San Jose struggled to contain New York's transition speed or clean up plays around its own crease:\n\n- **Goalie Chase in the Second:** Sharks starter **Alex Nedeljkovic**, who endured repeated puck-handling misadventures, was pulled late in the second period after surrendering **seven goals on 20 shots**. Things improved little for reliever **Jaroslav Askarov**: Miller promptly beat him on a breakaway on the very first shot he faced for his second goal of the night.\n- **Depth Up and Down the Lineup:** **Will Cuylle** chipped in **two goals and an assist**, defenseman **Marcus Pettersson** scored his first goal of the season, and **Max Sasson** notched his first goal in a Rangers sweater as New York kept pressing through all three periods.\n- **Garand Holds the Fort:** At the opposite end of the Garden ice, Rangers goaltender **Dylan Garand** turned aside **21 shots**, conceding only goals by **Mason Marchment**, **Alex Wennberg**, and **Macklin Celebrini**.\n\n### Zibanejad Joins Franchise Royalty on Toffoli's Milestone Night\n\nWhile the scoreboard lopsidedness stole the evening, the night carried milestone resonance for both benches. With three points, **Zibanejad** moved level with **Messier** at fifth in Rangers history; now only **Rod Gilbert, Brian Leetch, Jean Ratelle, and Andy Bathgate** stand ahead of the Swedish center on Broadway's all-time list.\n\nFor San Jose, the defeat spoiled a personal landmark for veteran forward **Tyler Toffoli**, who suited up for his **1,000th NHL regular-season game** and picked up an assist on Wennberg's second-period tally. The Sharks' defensive spiral has now seen San Jose surrender **21 goals over its last three games**—all losses—and **34 goals across its last six contests**, winning just once in that span.\n\n### Back-to-Back Tests Ahead in New York\n\nNeither club gets much time to catch its breath. San Jose remains in the metro area to face the **New York Islanders** on Friday night in the second half of a back-to-back, while the Rangers host the **Colorado Avalanche** at Madison Square Garden on Saturday night carrying surging offensive momentum.\n\nSource: Associated Press, CBS New York, and NHL game summary (Dec. 3, 2026)."
+    },
     {
         "id": "bucks-beat-towns-less-knicks-114-103-as-nets-top-thunder-119-111",
         "title": "Bucks Beat Towns-Less Knicks 114–103 as Michael Porter Jr.’s 35 Points Lift Nets Over Thunder 119–111",
@@ -7334,6 +7586,42 @@ On the stadium infrastructure front, club executives evaluated demonstrations of
   ],
 
   'Science': [
+    {
+        "id": "nasa-human-spaceflight-chief-lori-glaze-to-retire-after-19-years",
+        "title": "NASA Human Spaceflight Chief Dr. Lori Glaze to Retire After 19 Years Leading Artemis and ISS",
+        "kicker": "SPACEFLIGHT • NASA",
+        "summary": "NASA announced on December 3 that Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate, will retire December 31 after more than 19 years leading Artemis II, lunar base planning, and robotic planetary exploration.",
+        "category": "Science",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Science & Space Desk",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 4, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/nasa-human-spaceflight-chief-lori-glaze-to-retire-after-19-years.webp",
+        "imageCaption": "Official NASA Headquarters portrait of Dr. Lori Glaze, Associate Administrator for the Human Spaceflight Mission Directorate, who will retire December 31, 2026, after more than 19 years at the agency.",
+        "imageCredit": "NASA Headquarters",
+        "tags": [
+            "Science",
+            "NASA",
+            "Lori Glaze",
+            "Artemis",
+            "Human Spaceflight",
+            "ISS",
+            "Planetary Science"
+        ],
+        "bullets": [
+            "NASA announced December 3 that Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate, will retire effective December 31, 2026.",
+            "During her tenure, Glaze oversaw the successful Artemis II lunar-environment mission, accelerated Artemis III, initiated NASA's Moon Base Program, and consolidated human spaceflight directorates.",
+            "Joel Montalbano, currently deputy associate administrator, will step in as acting associate administrator starting January 1, 2027."
+        ],
+        "body": "WASHINGTON — **NASA** announced on December 3, 2026, that **Dr. Lori Glaze**, the veteran planetary scientist and senior executive leading the **Human Spaceflight Mission Directorate (HSMD)**, will retire effective **December 31, 2026**, closing a career of more than **19 years** that spanned both America's robotic solar-system fleet and its return of astronauts to lunar orbit.\n\nNASA named **Joel Montalbano**, currently deputy associate administrator for the mission directorate, to serve as **acting associate administrator** beginning **January 1, 2027**.\n\n### Steering Artemis II, the Moon Base Program, and ISS Consolidation\n\nAs head of HSMD at NASA Headquarters in Washington, Glaze led the agency's largest operational portfolio through a defining stretch for U.S. human spaceflight—including **Artemis II**, which returned American astronauts to the lunar environment, alongside marking more than **25 years of continuous human presence** aboard the **International Space Station (ISS)**.\n\n- **Consolidating Human Spaceflight:** Glaze oversaw an organizational realignment unifying NASA's human exploration and space operations under a single mission directorate after previously serving as associate administrator for the **Exploration Systems Development Mission Directorate**.\n- **Accelerating Artemis III and Lunar Infrastructure:** Under her leadership, teams accelerated preparations for crewed lunar-surface landings under **Artemis III** and stood up NASA's **Moon Base Program** to lay technical groundwork for sustained lunar operations and eventual **Mars** expeditions.\n\n\"Dr. Lori Glaze concludes an outstanding career at NASA, spanning planetary science to human exploration. In the last year alone, she oversaw the successful Artemis II mission as America returned to the lunar environment, accelerated Artemis III, initiated the Moon Base effort, consolidated operations and exploration into a single Mission Directorate, and prepared the largest team at NASA for the exciting road ahead,\" said **NASA Administrator Jared Isaacman**. \"We are grateful for her years of service and dedication, for the history she helped make, and for all the history soon to be made thanks to her leadership.\"\n\n### From Venus Volcanology to Mars Rovers and Asteroid Deflection\n\nBefore moving to human spaceflight leadership, Glaze spent **six years as director of NASA's Planetary Science Division** within the Science Mission Directorate and earlier led science organizations at **Goddard Space Flight Center** in Greenbelt, Maryland. Her scientific research focused on physical processes in terrestrial and planetary volcanology, atmospheric transport, and geologic mass movements, and she served as principal investigator for the **DAVINCI** Venus mission concept before joining headquarters.\n\nHer planetary division tenure delivered a landmark run of robotic milestones:\n\n- **Mars and Asteroids:** NASA landed **InSight**, operated **Perseverance** sample collection and **Ingenuity's** powered flights on Mars, returned asteroid samples to Earth via **OSIRIS-REx**, and proved planetary defense with the **DART** asteroid-deflection impact test.\n- **Deep-Space Launches:** Her teams also launched **Lucy** toward Jupiter's Trojan asteroids and **Psyche** toward a metal-rich world.\n\n\"There are no words to fully describe how proud I am of all the teams I have had the honor to work with throughout my career in this agency,\" Glaze said. \"Thank you all for allowing me to join you in doing our part in enriching the human experience by delivering historic missions of science and exploration through NASA.\"\n\nSource: NASA Headquarters Press Release 26-100 (Dec. 3, 2026)."
+    },
     {
         "id": "nasas-europa-clipper-executes-earth-gravity-assist-flyby-toward-jupiter",
         "title": "NASA’s Europa Clipper Executes Earth Gravity-Assist Flyby on Slingshot Trajectory to Jupiter",
@@ -8165,6 +8453,42 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
   ],
 
   'Opinion': [
+    {
+        "id": "why-the-supreme-court-must-preserve-state-authority-in-khaya-v-cook-county",
+        "title": "Why the Supreme Court Must Preserve State Authority Over Assault Weapons in Khaya v. Cook County",
+        "kicker": "EDITORIAL OPINION • SUPREME COURT",
+        "summary": "After solemn oral arguments in Khaya v. Cook County and Grant v. Higgins, the justices must recognize that democratic legislatures—from Chicago and Connecticut to New York—retain constitutional room to regulate weapons built for mass casualties.",
+        "category": "Opinion",
+        "edition": [
+            "US & Americas",
+            "Global"
+        ],
+        "author": {
+            "name": "Newyorkerherald Staff",
+            "role": "Editorial Board & Legal Affairs",
+            "avatar": "/images/authors/newyorkerherald_staff.jpg"
+        },
+        "publishedAt": "Dec 4, 2026",
+        "readTime": "6 min read",
+        "imageUrl": "/images/news/why-the-supreme-court-must-preserve-state-authority-in-khaya-v-cook-county.webp",
+        "imageCaption": "The facade of the U.S. Supreme Court in Washington, D.C. During oral arguments in Khaya v. Cook County and Grant v. Higgins, justices weighed whether state and local bans on AR-15-style rifles square with the Second Amendment.",
+        "imageCredit": "Katie Barlow / SCOTUSblog",
+        "tags": [
+            "Opinion",
+            "Supreme Court",
+            "Second Amendment",
+            "Khaya v. Cook County",
+            "Gun Policy",
+            "NYPD",
+            "Federalism"
+        ],
+        "bullets": [
+            "In oral arguments on December 2 in Khaya v. Cook County and Grant v. Higgins, the Supreme Court confronted whether states and municipalities can still restrict AR-15-style rifles.",
+            "Chief Justice John Roberts and Justice Sonia Sotomayor pressed challengers and the U.S. Solicitor General on a modern reality with no Founding-era analog: a lone shooter capable of inflicting mass casualties in seconds.",
+            "With police departments including the NYPD backing state restrictions, the Court should decline to stretch a rigid 'common use' formula into a nationwide ban on democratic public-safety legislation."
+        ],
+        "body": "WASHINGTON — Inside a quiet Supreme Court chamber this week, the weight of **Newtown**, **Parkland**, **Las Vegas**, and **Highland Park** hung visibly over more than two hours of oral argument in ***Khaya v. Cook County*** and ***Grant v. Higgins***. With **Sandy Hook Promise** co-founder **Nicole Hockley** seated in the gallery alongside **New York City Police Commissioner Jessica Tisch** and lawmakers from Illinois and Connecticut, the justices confronted the defining constitutional test of the post-*Bruen* era: does the Second Amendment strip states and cities of the power to ban **AR-15-style semiautomatic rifles**?\n\nFor communities across New York, Connecticut, and Illinois—and for every local legislature tasked with protecting schools, parades, and neighborhoods—the answer must be no.\n\n### A 'Common Problem' With No Founding-Era Analog\n\nThe challengers, backed in argument by **U.S. Solicitor General D. John Sauer**, urged the Court to apply an inflexible reading of *District of Columbia v. Heller* and *Bruen*: because millions of Americans own AR-15s today, they argue the rifles are in \"common use\" for lawful purposes and therefore categorically beyond legislative prohibition.\n\nYet as **Chief Justice John Roberts** and **Justice Sonia Sotomayor** pointed out from the bench, treating raw commercial sales volume as a constitutional veto ignores both history and lethal reality:\n\n- **The Speed of Mass Casualties:** Justice Sotomayor put the point bluntly to challengers' counsel **Peter Patterson**: *\"An AR-15 is capable of killing a lot of people. We already have proof of that. In seconds, double-digit number[s] of people can be pulverized. Why can't the legislature make the judgment that that kind of weapon is too dangerous to carry?\"*\n- **Searching for an 18th-Century Match:** Chief Justice Roberts pressed Solicitor General Sauer directly on whether his \"common use\" framework accounts for modern America's \"common problem\": *\"The great tragedy here is we have a single shooter and he's able to inflict a large number of casualties. What was the closest analog to that at the Founding?\"*\n- **Why Law Enforcement Stands With the States:** It is no coincidence that the **New York City Police Department (NYPD)** filed an amicus brief supporting Cook County and Connecticut, represented by former U.S. Solicitor General **Elizabeth Prelogar**. Urban police leaders understand that high-velocity, rapid-fire rifles engineered for battlefield lethality pose a fundamentally different threat to officers and civilians than the handguns protected in *Heller*.\n\n### Common Use Cannot Become a One-Way Constitutional Ratchet\n\nTo strike down state and municipal assault-weapon restrictions on the sole ground that manufacturers successfully marketed AR-15s over the past two decades would reward industry proliferation with permanent constitutional immunity. Any future weapon system—no matter how destructive—would automatically place itself beyond elected regulation the moment enough units left store shelves.\n\nThat is not originalism; it is abdication. Throughout American history, legislatures retained authority to regulate classes of weapons deemed \"dangerous and unusual\" precisely because technology evolves faster than statute books. As **Justice Amy Coney Barrett** explored in questioning about sensitive places like schools and complementary tools such as red-flag laws, constitutional text has always coexisted with serious public-safety guardrails.\n\n### Federalism Demands Room for Local Judgment\n\nReasonable Americans disagree about the wisest mix of licensing, red-flag enforcement, and hardware bans. What the Constitution has never done—and what this Court should refuse to do—is command Connecticut, Illinois, and New York to accept the exact same firearms rules as rural states with vastly different population densities and policing realities. When the Court issues its opinion next year, it should uphold state authority in *Khaya v. Cook County* and leave the balance between lawful self-defense and mass-casualty prevention where democratic self-government belongs: with the people and their elected representatives.\n\nSource: Newyorkerherald Editorial Board analysis based on U.S. Supreme Court oral arguments and SCOTUSblog reporting (Dec. 2–3, 2026)."
+    },
     {
         "id": "congress-is-right-to-press-nvidia-on-export-controls-now-fix-enforcement",
         "title": "Congress Is Right to Press Nvidia and Commerce on China Chip Controls—Now It Must Fix Enforcement",
@@ -9295,46 +9619,46 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
   const all = getAllArticles();
   const mapping: Record<string, string[]> = {
     us: [
+      'mamdani-completes-50m-brooklyn-porous-pavement-flood-project',
       'mamdani-completes-116th-street-bus-bike-safety-overhaul-in-harlem',
       'mamdani-unveils-6300-mile-nyc-five-year-streets-master-plan',
-      'mamdani-breaks-ground-on-90m-walter-gladwin-recreation-center-in-bronx',
-      'tsa-screens-record-3-million-thanksgiving-return-travelers-amid-eastern-storms'
+      'mamdani-breaks-ground-on-90m-walter-gladwin-recreation-center-in-bronx'
     ],
     politics: [
       VAZQUEZ_NOV2019_ID,
+      'house-republicans-close-in-on-stricter-three-branch-stock-trading-ban',
       'supreme-court-hears-second-amendment-arguments-on-ar-15-bans',
-      'supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments',
-      'us-forces-destroy-iranian-mine-laying-sea-drone-in-strait-of-hormuz'
+      'supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments'
     ],
     business: [
+      'dow-snaps-seven-day-win-streak-as-salesforce-tumbles-and-crypto-slides',
       'dow-surges-322-points-as-investors-rotate-out-of-tech-into-defensives',
       'wall-street-opens-december-higher-as-ism-manufacturing-holds-55-4',
-      'wall-street-rebounds-to-end-november-as-markets-brace-for-ism-jobs-and-fed',
-      'cyber-monday-2026-poised-to-top-15-billion-first-in-us-history'
+      'wall-street-rebounds-to-end-november-as-markets-brace-for-ism-jobs-and-fed'
     ],
     tech: [
+      'openai-google-apple-microsoft-urge-post-quantum-encryption-over-ai-risks',
       'openai-rolls-out-proactive-dots-ai-agent-to-chatgpt-plus-subscribers',
       'amazon-and-nvidia-launch-vera-rubin-ultraservers-and-ergo-open-model',
-      'anthropic-delays-next-frontier-ai-pretraining-calls-for-federal-safety-rules',
-      'bill-gates-warns-open-weight-ai-models-threaten-critical-infrastructure'
+      'anthropic-delays-next-frontier-ai-pretraining-calls-for-federal-safety-rules'
     ],
     entertainment: [
+      'oscars-to-move-to-youtube-in-415m-five-year-streaming-deal',
       'broadway-shatters-thanksgiving-box-office-record-at-49-million-led-by-hamilton',
       'olivia-wildes-the-invite-wins-best-feature-at-36th-gotham-awards',
-      'warner-bros-postpones-dune-part-three-la-premiere-amid-storm-warnings',
-      'gotham-film-awards-2026-open-awards-season-at-cipriani-wall-street'
+      'warner-bros-postpones-dune-part-three-la-premiere-amid-storm-warnings'
     ],
     sports: [
+      'new-york-rangers-rout-san-jose-sharks-10-3-at-madison-square-garden',
       'bucks-beat-towns-less-knicks-114-103-as-nets-top-thunder-119-111',
       'new-york-knicks-to-skip-white-house-visit-during-washington-trip',
-      'carolina-hurricanes-blank-new-york-rangers-5-0-behind-bussi-shutout',
-      'xavier-gipson-punt-return-powers-giants-past-colts-34-30-harbaugh-200th-win'
+      'carolina-hurricanes-blank-new-york-rangers-5-0-behind-bussi-shutout'
     ],
     science: [
+      'nasa-human-spaceflight-chief-lori-glaze-to-retire-after-19-years',
       'nasas-europa-clipper-executes-earth-gravity-assist-flyby-toward-jupiter',
       'nasa-terra-satellite-ends-science-operations-after-27-years',
-      'northrop-grumman-cygnus-xl-arrives-at-iss-with-nasa-science-cargo',
-      'nasa-tess-watches-giant-exoplanet-toi-2535-b-transits-vanish'
+      'northrop-grumman-cygnus-xl-arrives-at-iss-with-nasa-science-cargo'
     ]
   };
 
