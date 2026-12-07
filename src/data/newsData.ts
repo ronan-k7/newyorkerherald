@@ -17,36 +17,36 @@ export const BREAKING_NEWS_ITEMS = [
   {
     id: 'brk-1',
     kicker: 'NEW YORK CITY',
-    headline: 'Mayor Mamdani Completes $50M Brooklyn Porous Pavement Project Absorbing 32M Gallons of Stormwater',
+    headline: 'Mayor Mamdani Secures Emergency Visas From Trump for Families of Flatbush Collapse and Slain Chef Liang',
     time: '6m ago',
-    url: '/us/mamdani-completes-50m-brooklyn-porous-pavement-flood-project'
+    url: '/us/mamdani-secures-emergency-visas-from-trump-for-flatbush-and-chef-liang-families'
   },
   {
     id: 'brk-2',
-    kicker: 'WHITE HOUSE',
-    headline: 'Trump Signs Bipartisan American Affordability and Jobs Act Overhauling Federal Energy Permitting',
+    kicker: 'CAPITOL HILL',
+    headline: 'Chuck Schumer Announces He Will Not Seek Reelection in 2028, Ending Nearly Five-Decade Career',
     time: '18m ago',
-    url: '/politics/trump-signs-bipartisan-american-affordability-and-jobs-act-permitting-overhaul'
+    url: '/politics/chuck-schumer-announces-2028-retirement-at-world-trade-center'
   },
   {
     id: 'brk-3',
     kicker: 'JUSTICE DEPT.',
-    headline: 'DOJ Unseals $5.2M ‘Operation Just a Gigolo’ Bank Fraud and HELOC Identity Theft Indictments in Albany',
+    headline: 'DOJ and FBI Probe Former Megaspeed Executive Alice Huang Over Potential Foreign Agent Violations',
     time: '29m ago',
-    url: '/investigation/doj-unseals-operation-just-a-gigolo-albany-bank-fraud-indictments'
+    url: '/investigation/doj-and-fbi-probe-former-megaspeed-executive-alice-huang-under-fara'
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#BrooklynPorousPavement',
-  '#BAAJAPermittingLaw',
-  '#OperationJustAGigolo',
-  '#Dow51156',
-  '#PostQuantumAI',
-  '#OscarsYouTube415M',
-  '#Rangers10Goals',
-  '#LoriGlazeNASA',
-  '#KhayaVCookCounty'
+  '#MamdaniTrumpVisas',
+  '#Schumer2028Exit',
+  '#AliceHuangFARA',
+  '#JobsShockFedDecision',
+  '#NSACryptoClearance',
+  '#KennedyCenter49',
+  '#Wizards115Knicks112',
+  '#RomanSpaceTelescope',
+  '#CaribbeanStrikes248'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -1592,6 +1592,43 @@ As the Federal Energy Regulatory Commission (FERC) convenes national stakeholder
 export const CATEGORY_ARTICLES: Record<string, Article[]> = {
   'Investigation': [
     {
+            "id": "doj-and-fbi-probe-former-megaspeed-executive-alice-huang-under-fara",
+            "title": "DOJ and FBI Investigate Former Megaspeed Executive Alice Huang Over Potential Foreign Agent Violations",
+            "kicker": "INVESTIGATIVE REPORT • NATIONAL SECURITY",
+            "summary": "Federal prosecutors and the FBI have opened a criminal investigation into former Megaspeed International executive Alice Huang over potential FARA and unregistered foreign-agent violations, separate from ongoing probes into Nvidia AI chip diversions to China.",
+            "category": "Investigation",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "National Security & Justice Bureau",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 7, 2026",
+            "readTime": "7 min read",
+            "imageUrl": "/images/news/doj-and-fbi-probe-former-megaspeed-executive-alice-huang-under-fara.webp",
+            "imageCaption": "Former Megaspeed executive Alice Huang, right, with Nvidia CEO Jensen Huang in an undated photograph cited in federal scrutiny.",
+            "imageCredit": "CBS News Archive / Federal Investigation Desk",
+            "tags": [
+                    "Investigation",
+                    "DOJ",
+                    "FBI",
+                    "Alice Huang",
+                    "Megaspeed",
+                    "FARA",
+                    "National Security",
+                    "Nvidia"
+            ],
+            "bullets": [
+                    "DOJ and FBI investigators are examining whether former Megaspeed International executive Alice Huang acted as an unregistered foreign agent under FARA or 18 U.S.C. 951.",
+                    "The foreign-agent inquiry runs separately from federal export-control probes into whether advanced Nvidia AI accelerators were routed to China through Singapore.",
+                    "Attorney General Todd Blanche stated publicly that the Justice Department currently has no evidence that Nvidia or CEO Jensen Huang committed any crimes."
+            ],
+            "body": "WASHINGTON — The **U.S. Department of Justice (DOJ)** and the **Federal Bureau of Investigation (FBI)** have opened a criminal investigation into **Alice Huang**, a former executive at Singapore-based technology and data firm **Megaspeed International**, focusing on whether she violated federal foreign-agent disclosure laws, according to reporting confirmed over the weekend by CBS News and Reuters.\n\nFederal investigators are examining whether Huang failed to register with the U.S. government under the **Foreign Agents Registration Act (FARA)** or violated **18 U.S.C. 951**, the felony statute barring individuals from acting within the United States as agents of a foreign government without prior notification to the Attorney General.\n\n### Separate Track From Semiconductor Export-Control Probes\n\nLaw enforcement officials familiar with the matter emphasized that the foreign-agent investigation stands apart from existing federal export-control inquiries scrutinizing whether restricted **Nvidia** artificial intelligence chips were improperly funneled to **China** through intermediaries linked to Megaspeed.\n\n- **Two Parallel Legal Tracks:** While Commerce Department and federal export-control prosecutors have focused on semiconductor licensing, end-user verification, and cloud computing supply chains across Southeast Asia, the new DOJ and FBI inquiry examines political, intelligence, and influence questions tied to Huang's activities.\n- **Attorney General’s Clarification on Nvidia:** Addressing questions surrounding the broader technology supply chain, Attorney General **Todd Blanche** stated publicly that the Justice Department currently has no evidence that **Nvidia** or its chief executive, **Jensen Huang**, committed any criminal offenses.\n- **No Charges Filed:** Alice Huang has not been formally charged with any crime, and officials cautioned that an open grand jury or counterintelligence inquiry does not establish criminal liability.\n\n### Senate Banking Scrutiny and Intelligence Questions\n\nThe Justice Department probe follows months of bipartisan scrutiny on Capitol Hill, including testimony and investigative briefings before the **Senate Banking Committee** examining Huang's past professional and personal ties to Nvidia leadership as well as Megaspeed's rapid expansion as a high-density data infrastructure broker.\n\nU.S. intelligence agencies had previously reviewed whether Huang maintained contacts with China's **Ministry of State Security (MSS)**, a question that elevated the case from a routine trade-compliance review into a sensitive counterintelligence matter. Representatives for the Chinese government have dismissed allegations against Huang as baseless, while defense and corporate lawyers have pushed back against conflating commercial cloud procurement in Singapore with state-directed espionage.\n\n### Why FARA and Section 951 Carry High Stakes\n\nIn recent years, federal prosecutors in Washington and New York have aggressively deployed **18 U.S.C. 951** alongside **FARA** to police undisclosed foreign influence operations involving technology executives, policy consultants, and diaspora networks. Unlike traditional export-control cases that turn on technical hardware manifests and customs filings, Section 951 prosecutions center on direction, control, and covert tasking by foreign state officials.\n\nFor Washington policymakers already debating stricter guardrails over sovereign AI compute clusters and cross-border chip financing, the Alice Huang investigation underscores how the boundary between global semiconductor commerce and national security enforcement has narrowed sharply heading into 2027.\n\nSource: CBS News, Reuters, and U.S. Senate Banking Committee public oversight records (Dec. 6, 2026)."
+    },
+    {
         "id": "doj-unseals-operation-just-a-gigolo-albany-bank-fraud-indictments",
         "title": "DOJ Unseals $5.2 Million ‘Operation Just a Gigolo’ Bank Fraud and Identity Theft Indictments in Albany",
         "kicker": "INVESTIGATIVE REPORT • FEDERAL PROSECUTION",
@@ -2385,6 +2422,42 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
     }
   ],
   'US': [
+    {
+            "id": "mamdani-secures-emergency-visas-from-trump-for-flatbush-and-chef-liang-families",
+            "title": "Mayor Mamdani Secures Emergency Visas From Trump for Families of Flatbush Collapse and Slain Chef Liang",
+            "kicker": "NEW YORK CITY • PUBLIC AFFAIRS",
+            "summary": "Following a direct phone call with President Donald Trump, Mayor Zohran Mamdani announced federal approval of emergency visas for grieving relatives of victims of the Flatbush building collapse and slain Brooklyn subway chef Liang Jie Cai.",
+            "category": "US",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "New York City Hall & Metro Bureau",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 7, 2026",
+            "readTime": "6 min read",
+            "imageUrl": "/images/news/mamdani-secures-emergency-visas-from-trump-for-flatbush-and-chef-liang-families.webp",
+            "imageCaption": "President Donald Trump and New York City Mayor Zohran Mamdani at a City Hall seal lectern; the two leaders coordinated by phone to expedite humanitarian visas for grieving Brooklyn families.",
+            "imageCredit": "Newyorkerherald Archive / City Hall Press Pool",
+            "tags": [
+                    "US",
+                    "New York City",
+                    "Zohran Mamdani",
+                    "Donald Trump",
+                    "Flatbush",
+                    "Subway Safety",
+                    "Visas"
+            ],
+            "bullets": [
+                    "Mayor Zohran Mamdani announced that President Donald Trump approved emergency visas for relatives of victims of the Nov. 11 Flatbush building collapse.",
+                    "The federal approval also grants entry to the son and family of Liang Jie Cai ('Jacky'), a 42-year-old chef killed in a Brooklyn subway assault.",
+                    "While welcoming the humanitarian cooperation, City Hall and Washington remain split after Trump offered to send federal help 'almost overnight' for NYC crime."
+            ],
+            "body": "NEW YORK — **Mayor Zohran Mamdani** announced over the weekend that **President Donald Trump** has approved emergency humanitarian visas allowing grieving overseas relatives to travel to New York City following two tragedies that shook Brooklyn neighborhoods this autumn.\n\nSpeaking after a direct phone conversation with the president, Mamdani confirmed that federal immigration authorities cleared entry for family members of victims killed in the **November 11 multi-story building collapse in Flatbush**, as well as for the son and relatives of **Liang Jie Cai**—widely known as Jacky—a 42-year-old immigrant chef who died after a brutal assault on a Brooklyn subway train.\n\n### Rare Bipartisan Cooperation on Humanitarian Visas\n\nIn a public message thanking the White House for expediting the paperwork, Mamdani emphasized that reuniting families for memorials, funerals, and legal proceedings required immediate coordination between City Hall and federal consular officials.\n\n- **The Flatbush Collapse Families:** Structural investigators and city emergency crews spent days combing through debris after the November 11 building failure in Flatbush, leaving several immigrant households struggling to bring next-of-kin to New York under standard consular backlogs.\n- **Justice for Chef Liang Jie Cai:** Prosecutors have charged three teenagers—two boys ages 12 and 17 and a 15-year-old girl—with attempted murder and related counts in connection with the attack on Liang, who subsequently succumbed to his injuries. Bringing Liang's son to the city had become an urgent priority for community advocates and Chinatown and Brooklyn restaurant workers.\n- **Direct Mayor-to-President Channel:** Despite sharp ideological differences over taxation, policing, and sanctuary protections, Mamdani and Trump have maintained a working channel on specific New York operational requests since Mamdani took office.\n\n### Subway Safety Pressure and Trump’s Federal Offer\n\nEven as City Hall praised the visa approvals, the announcement arrived amid heightened debate over transit security and street crime across the five boroughs. On social media, President Trump paired his administration's cooperation with a blunt warning, stating that the federal government stands ready to intervene *\"almost overnight\"* to assist New York City with crime and subway enforcement if Mamdani asks for help.\n\nCity Hall aides pushed back against the premise that the **NYPD** requires federal deployment, pointing to ongoing precinct-level transit patrols and targeted enforcement while acknowledging that high-profile assaults—including the fatal attack on Liang and Saturday's reported assault on a one-year-old girl inside Brooklyn's Kings Plaza Shopping Center—continue to test public confidence.\n\n### Looking Ahead in Brooklyn and City Hall\n\nWith funeral arrangements and court hearings moving forward in Kings County, neighborhood leaders in Flatbush and Sunset Park credited the expedited visas with offering overdue dignity to bereaved families. At the same time, the political contrast could not be sharper: pragmatic humanitarian coordination on the phone, paired with an unresolved struggle over how Washington and New York City share responsibility for urban public safety.\n\nSource: Official statements by NYC Mayor Zohran Mamdani and President Donald Trump; reporting by ANI, The Jerusalem Post, and New York local bureaus (Dec. 6–7, 2026)."
+    },
     {
         "id": "mamdani-completes-50m-brooklyn-porous-pavement-flood-project",
         "title": "Mayor Mamdani Completes $50 Million Brooklyn Porous Pavement Project to Curb Flooding",
@@ -3201,6 +3274,42 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
     }
   ],
   'Politics': [
+    {
+            "id": "chuck-schumer-announces-2028-retirement-at-world-trade-center",
+            "title": "Chuck Schumer Announces He Will Not Seek Reelection in 2028, Ending Half-Century Career",
+            "kicker": "CAPITOL HILL • NEW YORK POLITICS",
+            "summary": "Standing outside 7 World Trade Center in Lower Manhattan on Sunday, Senate Democratic Leader Chuck Schumer announced he will retire when his term ends in January 2029—igniting high-stakes succession battles in New York and the U.S. Senate.",
+            "category": "Politics",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Capitol Hill & Albany Political Bureau",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 7, 2026",
+            "readTime": "7 min read",
+            "imageUrl": "/images/news/chuck-schumer-announces-2028-retirement-at-world-trade-center.webp",
+            "imageCaption": "Senate Democratic Leader Chuck Schumer speaks at a podium flanked by the U.S., New York State, and New York City flags after announcing he will not seek reelection in 2028.",
+            "imageCredit": "AP Photo / Newyorkerherald Wire",
+            "tags": [
+                    "Politics",
+                    "Chuck Schumer",
+                    "U.S. Senate",
+                    "New York",
+                    "2028 Election",
+                    "Democrats",
+                    "Congress"
+            ],
+            "bullets": [
+                    "Sen. Chuck Schumer, 76, announced outside 7 World Trade Center on Dec. 6 that he will not seek a sixth Senate term in 2028.",
+                    "Schumer pledged to serve out his final two years as Senate Democratic leader, focusing on affordability and countering President Trump's agenda.",
+                    "His exit sets off parallel succession contests for New York's Senate seat—where Rep. Alexandria Ocasio-Cortez is widely discussed—and Senate Democratic leadership."
+            ],
+            "body": "NEW YORK — Standing outside **7 World Trade Center** in Lower Manhattan on Sunday, **Senate Democratic Leader Chuck Schumer** announced that he will not seek reelection in **2028**, setting a firm end date for a nearly 50-year political career that reshaped both New York State politics and the modern U.S. Senate.\n\nThe 76-year-old Brooklyn native, first elected to the New York State Assembly in 1974 before winning a House seat in 1980 and toppling Republican Sen. Al D'Amato in 1998, told supporters and reporters that the moment had arrived to *\"pass the baton to the best generation of new Democratic leaders in a half century.\"*\n\n### A Symbolic Setting and a Two-Year Final Sprint\n\nChoosing Lower Manhattan—steps from the rebuilt World Trade Center complex whose federal reconstruction funding Schumer helped shepherd after September 11—the veteran senator framed his decision not as an immediate retreat, but as a two-year closing sprint leading to **January 2029**.\n\n- **Remaining Term as Leader:** Recently re-elected by Senate Democrats to lead their caucus in the incoming Congress following the party's 2026 midterm gains, Schumer pledged to serve out the remaining two years of his term at the helm of Senate Democrats.\n- **Affordability and Trump Pushback:** Schumer said his final stretch in Washington will center on lowering household costs, safeguarding Democratic legislative priorities, confronting President Donald Trump's political movement, and positioning the party to win back the White House and expand congressional majorities in 2028.\n- **Praise From City Hall:** On Monday morning, **Mayor Zohran Mamdani** issued an official statement praising Schumer's decades of service, recalling their joint work securing debt relief for working-class New York City taxi medallion drivers and noting that *\"Chuck Schumer shows up where New Yorkers are.\"*\n\n### Twin Succession Battles in New York and Washington\n\nEven with two full years remaining on the calendar, Schumer's announcement immediately triggered seismic political maneuvering on two separate fronts:\n\n1. **The Race for New York’s Senate Seat:** An open U.S. Senate seat in New York happens once in a generation. Progressive **Rep. Alexandria Ocasio-Cortez** immediately drew intense speculation as a marquee potential contender, alongside a crowded bench of Empire State House members, statewide officials, and mayors weighing a 2028 campaign.\n2. **Senate Democratic Leadership:** In Washington, senior Democratic senators who waited behind Schumer's decade-long tenure atop the caucus now face an open leadership contest for the 2029 Congress—testing ideological balances between institutional moderates and younger populist voices.\n\n### End of a Relentless Empire State Tradition\n\nFor decades, Schumer's annual ritual of visiting all **62 New York counties** made him an inescapable presence from Buffalo diners to Brooklyn town halls. While critics on both the left and right questioned his tactical compromises in recent budget and judicial fights, even rivals acknowledged his unmatched command of legislative procedure and Empire State constituent politics. By announcing his retirement two years early, Schumer has guaranteed that the next chapter of New York and Senate Democratic politics begins in earnest today.\n\nSource: Statements by Sen. Chuck Schumer (Dec. 6, 2026) and NYC Mayor Zohran Mamdani (nyc.gov, Dec. 7, 2026); CNN, NPR, and Time reporting."
+    },
     {
         "id": "trump-signs-bipartisan-american-affordability-and-jobs-act-permitting-overhaul",
         "title": "Trump Signs Bipartisan American Affordability and Jobs Act Overhauling Federal Permitting",
@@ -4161,6 +4270,43 @@ In Washington, national security officials convened in the White House Situation
 
   'Business & Economy': [
     {
+            "id": "wall-street-braces-for-fed-rate-decision-after-shock-6000-job-loss-and-nvidia-slide",
+            "title": "Wall Street Braces for Fed Rate Decision After Shock 6,000-Job Loss and Nvidia 10-Q Slide",
+            "kicker": "MARKETS & ECONOMY • WALL STREET",
+            "summary": "Traders head into Wednesday's Federal Reserve policy meeting rattled by an unexpected 6,000-job contraction in November nonfarm payrolls and an 8% drop in Nvidia after the chipmaker delayed its quarterly Form 10-Q filing.",
+            "category": "Business",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Wall Street & Macroeconomics Desk",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 7, 2026",
+            "readTime": "7 min read",
+            "imageUrl": "/images/news/wall-street-braces-for-fed-rate-decision-after-shock-6000-job-loss-and-nvidia-slide.webp",
+            "imageCaption": "Traders monitor market screens on the floor of the New York Stock Exchange ahead of the Federal Reserve's December policy meeting.",
+            "imageCredit": "New York Stock Exchange / Markets Wire",
+            "tags": [
+                    "Business",
+                    "Wall Street",
+                    "Federal Reserve",
+                    "Jobs Report",
+                    "Nvidia",
+                    "Dow Jones",
+                    "S&P 500",
+                    "Economy"
+            ],
+            "bullets": [
+                    "The U.S. economy unexpectedly shed 6,000 jobs in November alongside 78,000 in downward revisions for September and October, defying forecasts of ~86,000 gains.",
+                    "The Dow fell 390.70 points to 50,766.17, the S&P 500 dropped 1.47% to 7,297.07, and the Nasdaq slid 2.36% to 24,187.18 as Nvidia tumbled nearly 8% on a 10-Q delay.",
+                    "Futures and CME FedWatch pricing still point to a 25-basis-point Federal Reserve rate hike on Dec. 9, though bets on aggressive 2027 tightening cooled."
+            ],
+            "body": "NEW YORK — Wall Street enters Monday's trading session and a pivotal **Federal Reserve** policy week on edge after an unexpected contraction in the U.S. labor market collided with fresh corporate-governance turmoil at artificial intelligence heavyweight **Nvidia**.\n\nEntering the week ahead of the central bank's **December 9** interest-rate decision, institutional desks are recalibrating risk models following Friday's bruising session—one that dragged the **S&P 500** roughly 7% below its October peak and rattled high-multiple technology stocks and digital assets alike.\n\n### A Surprise Payroll Contraction Rattles Economists\n\nAccording to the **U.S. Bureau of Labor Statistics (BLS)** employment report, nonfarm payrolls **fell by 6,000 jobs** in November, stunning Wall Street economists whose consensus forecasts had called for roughly 86,000 to 90,000 new positions.\n\n- **Deep Downward Revisions:** Compounding the headline miss, federal statisticians revised September and October payroll totals down by a combined **78,000 jobs**—cutting September to just 3,000 additions and October to 144,000.\n- **Why Unemployment Ticked Down:** Even as hiring stalled, the headline unemployment rate edged down from 4.1% to **4.0%**, a shift analysts attributed primarily to discouraged workers exiting the labor force rather than renewed hiring momentum.\n- **Sticky Policy Bind:** Despite clear cooling in the \"low-hire\" job market, interest-rate swaps and CME FedWatch contracts continue to price in a near-certain **25-basis-point rate hike** on Wednesday as policymakers confront tariff-linked price pressures, even as traders scaled back expectations for aggressive tightening in early 2027.\n\n### Nvidia 10-Q Delay Triggers Broad Tech Pullback\n\nMacro anxiety was compounded by a sharp reversal in the market's dominant AI trade, sending major benchmarks lower into the weekend:\n\n- **Dow Jones Industrial Average:** Fell **390.70 points (-0.76%)** to close at **50,766.17**.\n- **S&P 500:** Dropped **108.91 points (-1.47%)** to settle at **7,297.07**.\n- **Nasdaq Composite:** Plunged **585.84 points (-2.36%)** to **24,187.18**.\n\n**Nvidia** shares slumped nearly **8%** after the chipmaker disclosed a delay in filing its quarterly **Form 10-Q** with securities regulators, citing an independent board investigation involving CEO Jensen Huang, export-control scrutiny, and acknowledged material weaknesses in internal controls. The disclosure weighed heavily on semiconductor peers and enterprise software names including **Oracle**, while **Bitcoin** and broader crypto markets absorbed steep weekend liquidations alongside risk-off macro sentiment.\n\n### What Investors Are Watching This Week\n\nAs New York trading desks prepare for Monday's opening bell, strategists say liquidity could remain fragile until Federal Reserve Chair and FOMC officials clarify how much weight the central bank places on November's negative payroll print versus persistent goods inflation. For equity bulls hoping for a late-December Santa rally, both the Fed's dot plot and Nvidia's overdue regulatory filing now stand as the market's defining near-term catalysts.\n\nSource: U.S. Bureau of Labor Statistics, CME FedWatch pricing, and Wall Street closing market reports (Dec. 5–7, 2026)."
+    },
+    {
         "id": "dow-snaps-seven-day-win-streak-as-salesforce-tumbles-and-crypto-slides",
         "title": "Dow Snaps Seven-Day Win Streak at 51,156 as Salesforce Slumps and Tech Rotation Lifts Nasdaq",
         "kicker": "WALL STREET • MARKETS",
@@ -5017,6 +5163,43 @@ Sports finance experts note that the move mirrors a broader institutional trend 
   ],
 
   'Tech': [
+    {
+            "id": "nsa-weighs-security-clearances-for-ai-labs-over-cryptography-research",
+            "title": "NSA Weighs Mandatory Security Clearances for AI Labs Over Cryptography Research as Google, Anthropic Pause Work",
+            "kicker": "CYBERSECURITY & AI • NATIONAL SECURITY",
+            "summary": "The U.S. National Security Agency is considering sweeping new mandates requiring security clearances and government 'first-look' oversight for AI labs researching cryptography, after Anthropic and Google voluntarily paused sensitive work.",
+            "category": "Tech",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Technology & Cybersecurity Bureau",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 7, 2026",
+            "readTime": "6 min read",
+            "imageUrl": "/images/news/nsa-weighs-security-clearances-for-ai-labs-over-cryptography-research.webp",
+            "imageCaption": "The seal of the U.S. National Security Agency, which is weighing security clearance mandates and pre-disclosure rules for frontier AI cryptography research.",
+            "imageCredit": "National Security Agency / Tech Wire",
+            "tags": [
+                    "Tech",
+                    "AI",
+                    "NSA",
+                    "Cybersecurity",
+                    "Cryptography",
+                    "OpenAI",
+                    "Anthropic",
+                    "Google"
+            ],
+            "bullets": [
+                    "Draft NSA proposals could require researchers at OpenAI, Anthropic, and Google conducting sensitive cryptography work to hold U.S. government security clearances.",
+                    "The agency is also weighing 'first-look' rules giving intelligence officials advance review of AI-backed code-breaking breakthroughs before public disclosure.",
+                    "Anthropic paused sensitive AI cryptography work in October and Google followed in November as Washington presses for faster migration to NIST post-quantum standards."
+            ],
+            "body": "WASHINGTON — The **U.S. National Security Agency (NSA)** is weighing unprecedented national-security guardrails over artificial intelligence cryptography research—potentially requiring top scientists at **OpenAI, Anthropic, and Google** to hold federal security clearances before probing encryption algorithms, according to industry and intelligence reports emerging over the weekend.\n\nUnder the draft framework under discussion in Washington, commercial AI labs could also face restrictions barring general users from deploying frontier models to probe encryption weaknesses, alongside a mandate granting the NSA a **\"first look\"** at any AI-assisted code-breaking breakthrough prior to public or academic release.\n\n### Voluntary Pauses Already Underway in Silicon Valley\n\nEven before any formal rule is codified, major frontier AI developers have quietly pulled back on sensitive internal security experiments at the agency's request:\n\n- **Anthropic’s October Hold:** Anthropic placed specific AI-powered cryptography research on pause in **October 2026** after internal red-team evaluations showed unreleased models uncovering mathematical vulnerabilities faster than anticipated.\n- **Google’s November Standstill:** Google similarly halted comparable internal cryptography-probing work in **November 2026** while engaging federal cybersecurity officials on coordinated vulnerability disclosure norms.\n- **No Binding Rule Yet:** Officials cautioned that the draft proposals remain under internal review and have not yet been finalized into legally binding export or defense mandates, leaving open sharp questions over statutory authority and academic freedom.\n\n### Fallout From the Legacy Encryption Warning\n\nThe clearance debate intensifies days after **OpenAI, Anthropic, Google, Apple, Microsoft, Amazon, Cloudflare, and Oracle** joined U.S. cyber authorities in urging enterprises to accelerate migration toward **National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC)** standards. While both the NSA and the labs stressed that existing consumer encryption has not been broken, the mere disclosure that frontier models spotted weaknesses in legacy cryptographic assumptions triggered sharp weekend volatility across cryptocurrency markets—with Bitcoin tumbling sharply before Elon Musk and blockchain engineers publicly defended core elliptic-curve protections on December 6.\n\n### Balancing Open Defense Against Classification\n\nFor security researchers and open-source cryptographers, the prospect of NSA classification rules raises a thorny dilemma. Government officials argue that unchecked publication of AI-discovered mathematical exploits could hand foreign adversaries—and autonomous cyberattack frameworks already flagged by the **FBI and CISA**—a blueprint to breach hospitals, banks, and defense contractors within hours. Yet industry cryptographers warn that locking vulnerability research behind security clearances risks slowing the very defensive patches and software upgrades needed to harden global infrastructure before an adversary strikes.\n\nSource: Economic Times, Times of India, Anthropic disclosures, and U.S. cybersecurity policy reporting (Dec. 6, 2026)."
+    },
     {
         "id": "openai-google-apple-microsoft-urge-post-quantum-encryption-over-ai-risks",
         "title": "OpenAI, Google, Apple, and Microsoft Urge Urgent Post-Quantum Encryption Upgrade Over AI Risks",
@@ -5909,6 +6092,42 @@ Aerospace financial analysts estimate that SpaceX's commercial launch and satell
 
   'Entertainment': [
     {
+            "id": "kennedy-center-honors-moves-to-capital-one-arena-for-49th-annual-gala",
+            "title": "49th Kennedy Center Honors Moves to Capital One Arena Tonight to Salute Anka, Garcia, Mamet, Foster and Mandrell",
+            "kicker": "ARTS & CULTURE • WASHINGTON",
+            "summary": "For the first time since 1978, the Kennedy Center Honors leaves its riverfront Opera House for downtown Washington's Capital One Arena tonight to celebrate lifetime achievement honorees Paul Anka, David Foster, Andy Garcia, David Mamet, and Barbara Mandrell.",
+            "category": "Entertainment",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Arts, Stage & Culture Desk",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 7, 2026",
+            "readTime": "5 min read",
+            "imageUrl": "/images/news/kennedy-center-honors-moves-to-capital-one-arena-for-49th-annual-gala.webp",
+            "imageCaption": "Performers on stage during a Kennedy Center Honors tribute gala; tonight's 49th annual ceremony relocates to Capital One Arena in Washington, D.C.",
+            "imageCredit": "Getty Images / CBS News Archive",
+            "tags": [
+                    "Entertainment",
+                    "Kennedy Center Honors",
+                    "Capital One Arena",
+                    "Paul Anka",
+                    "Andy Garcia",
+                    "David Mamet",
+                    "Barbara Mandrell"
+            ],
+            "bullets": [
+                    "The 49th Annual Kennedy Center Honors takes place tonight, Dec. 7, at Capital One Arena—its first move outside the Kennedy Center Opera House since 1978.",
+                    "The relocation follows the September closure of the riverfront Kennedy Center complex amid extensive renovations and ongoing structural and governance disputes.",
+                    "Honorees Paul Anka, David Foster, Andy Garcia, David Mamet, and Barbara Mandrell will be celebrated tonight ahead of a Dec. 27 broadcast on CBS and Paramount+."
+            ],
+            "body": "WASHINGTON — For nearly half a century, the **Kennedy Center Honors** has been synonymous with red-velvet boxes, diplomatic black-tie tradition, and the gilded Opera House overlooking the Potomac River. Tonight, **Monday, December 7, 2026**, that ritual enters uncharted territory as the **49th Annual Kennedy Center Honors** convenes inside downtown Washington's **Capital One Arena**.\n\nThe historic relocation marks the first time since the lifetime achievement awards were established in **1978** that the gala will not be staged inside the **John F. Kennedy Center for the Performing Arts**—a riverfront campus that has remained closed since September amid major renovation work, structural repairs, and protracted legal and governance disputes.\n\n### Five Cultural Icons Take the Arena Stage\n\nDespite the sweeping change in scale from a 2,300-seat opera hall to a 20,000-seat downtown sports and concert arena, organizers pledged to preserve the signature surprise tributes and cross-genre musical medleys celebrating this year's five honorees:\n\n- **Paul Anka:** The Canadian-American singer-songwriter whose catalog spans *\"Diana,\"* *\"Put Your Head on My Shoulder,\"* and the English lyrics to Frank Sinatra's *\"My Way.\"*\n- **David Foster:** The 16-time Grammy-winning composer, arranger, and producer behind decades of chart-topping pop, film, and orchestral recordings.\n- **Andy Garcia:** The Oscar-nominated actor and producer celebrated for iconic roles in *The Godfather Part III*, *The Untouchables*, *Ocean's Eleven*, and *For Love or Country*.\n- **David Mamet:** The Pulitzer Prize-winning playwright and screenwriter whose jagged dialogue in *Glengarry Glen Ross*, *American Buffalo*, and *The Verdict* redefined modern American drama.\n- **Barbara Mandrell:** The Country Music Hall of Fame trailblazer and pioneering multi-instrumentalist whose crossovers helped expand country music's prime-time television reach.\n\n### From Diplomatic Dinners to Holiday Broadcast\n\nWeekend programming in the capital set the stage for tonight's arena taping, bringing honorees, Broadway vocalists, actors, and political figures together ahead of the formal medallion tributes. While the move to Capital One Arena forced production designers to re-engineer acoustics, sightlines, and theatrical staging on a vastly larger footprint, **CBS** and **Paramount+** are set to broadcast the edited special nationwide on **Sunday, December 27, 2026**.\n\nAt the box office meanwhile, Lionsgate's *The Hunger Games: Sunrise on the Reaping* led North American theaters for a third straight weekend with **$21.7 million** to cross **$500 million globally**—underscoring a late-autumn cultural calendar balancing blockbuster franchises with Washington's most storied arts institution adapting to a new stage.\n\nSource: John F. Kennedy Center for the Performing Arts official program, CBS News, and WUSA9 reporting (Dec. 6–7, 2026)."
+    },
+    {
         "id": "oscars-to-move-to-youtube-in-415m-five-year-streaming-deal",
         "title": "Oscars to Move to YouTube in $415 Million Five-Year Deal Starting in 2029, Ending ABC Run",
         "kicker": "HOLLYWOOD • BROADCAST & STREAMING",
@@ -6737,6 +6956,42 @@ Furthermore, cloud streaming platforms and mobile distribution networks have low
   ],
 
   'Sports': [
+    {
+            "id": "wizards-beat-knicks-115-112-at-madison-square-garden-behind-anthony-davis-37",
+            "title": "Anthony Davis Scores 37 as Wizards Stun Knicks 115–112 at Madison Square Garden, Extending Skid to Five",
+            "kicker": "NBA • MADISON SQUARE GARDEN",
+            "summary": "Anthony Davis erupted for 37 points and 16 rebounds as the Washington Wizards snapped a 12-game losing streak against New York with a 115–112 road upset, spoiling Jalen Brunson's 37-point night and handing the Knicks their fifth straight defeat.",
+            "category": "Sports",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "New York Sports Desk",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 7, 2026",
+            "readTime": "6 min read",
+            "imageUrl": "/images/news/wizards-beat-knicks-115-112-at-madison-square-garden-behind-anthony-davis-37.webp",
+            "imageCaption": "New York Knicks guard Landry Shamet (44) challenges a Washington Wizards player at the rim during Sunday's 115–112 Wizards victory at Madison Square Garden.",
+            "imageCredit": "Sportsnet / NBA Photo Desk",
+            "tags": [
+                    "Sports",
+                    "NBA",
+                    "New York Knicks",
+                    "Washington Wizards",
+                    "Madison Square Garden",
+                    "Anthony Davis",
+                    "Jalen Brunson"
+            ],
+            "bullets": [
+                    "Washington defeated New York 115–112 on Dec. 6 before 19,812 fans at Madison Square Garden, snapping a 12-game skid against the Knicks.",
+                    "Anthony Davis posted 37 points, a season-high 16 rebounds, and zero turnovers in 40 minutes, supported by AJ Dybantsa (22) and Trae Young (15 points, 12 assists).",
+                    "Jalen Brunson scored 37 points—including 19 in the fourth quarter—and Karl-Anthony Towns added 20 points and 13 rebounds, but the Knicks fell to 12–11 on a five-game slide."
+            ],
+            "body": "NEW YORK — **Anthony Davis** dominated the paint for 40 relentless minutes at **Madison Square Garden** on Sunday night, pouring in **37 points and a season-high 16 rebounds** to power the **Washington Wizards** to a **115–112** upset over the slumping **New York Knicks**.\n\nPlayed before a sellout crowd of **19,812**, the victory snapped Washington's **12-game losing streak** against New York dating back to February 2023 and delivered interim head coach **Adam Caporn** his first win on the Wizards bench. For the defending champion Knicks, now **12–11**, the defeat marked a frustrating **fifth consecutive loss**—their longest slide since December 2022.\n\n### Davis and Young Orchestrate Washington’s Surge\n\nWashington (8–15) attacked New York's interior defense early and stayed composed down the stretch, shooting **50.6% from the field (41-of-81)** and **39.3% from three-point range (11-of-28)** while controlling the glass with **51 team rebounds**.\n\n- **Davis’s Clean Masterclass:** Making **14-of-23** field goals and **9-of-13** free throws, Davis added four assists, one steal, and one block with **zero turnovers** in 40:00 of action.\n- **Rookie Debut Under the Bright Lights:** Top rookie **AJ Dybantsa** delivered **22 points and 8 rebounds** in his first professional appearance at Madison Square Garden, while **Kyshawn George** added **19 points** (4-of-6 from deep).\n- **Playmaking Precision:** **Trae Young** orchestrated the half-court offense with **15 points and 12 assists**, repeatedly finding Davis and Washington's wings out of high pick-and-rolls.\n\n### Brunson’s Fourth-Quarter Heroics Fall Short\n\nRefusing to fold after trailing 87–83 entering the final frame, **Jalen Brunson** exploded for **19 fourth-quarter points**—matching Davis with a game-high **37 points** (12-of-25 FG, 4-of-9 from three, 7 assists) and drilling a contested buzzer-beating three-pointer that narrowed the final margin to three.\n\n**Karl-Anthony Towns** recorded a **20-point, 13-rebound** double-double on 9-of-15 shooting, while **Josh Hart** and **Landry Shamet** chipped in **15 points** apiece and **Mikal Bridges** added **11**. Yet missed defensive rotations in the third quarter—where Washington outscored New York 32–27—left the Knicks chasing from behind in the closing seconds.\n\n### Tough Sunday Across New York Sports\n\nNew York's rough Sunday extended beyond Seventh Avenue: on the ice, the **New York Rangers** fell **4–3 in overtime** to the Colorado Avalanche, while in the NFL, the **New York Giants** dropped a **33–23** decision to the San Francisco 49ers. For Tom Thibodeau's Knicks, stabilizing the perimeter defense before midweek action is now priority one.\n\nSource: Official NBA game box score, CBS Sports, RealGM, and Sports Illustrated reporting (Dec. 6, 2026)."
+    },
     {
         "id": "new-york-rangers-rout-san-jose-sharks-10-3-at-madison-square-garden",
         "title": "Rangers Rout Sharks 10–3 at Madison Square Garden as Miller, Lafrenière Score Five Points Apiece",
@@ -7586,6 +7841,42 @@ On the stadium infrastructure front, club executives evaluated demonstrations of
   ],
 
   'Science': [
+    {
+            "id": "nasa-unveils-nancy-grace-roman-space-telescope-first-images-at-agu",
+            "title": "NASA to Unveil First Panoramic Deep-Space Images From Nancy Grace Roman Telescope Today",
+            "kicker": "SPACE & ASTROPHYSICS • NASA",
+            "summary": "Stationed at Lagrange Point 2 with a field of view 100 times wider than Hubble's, NASA's Nancy Grace Roman Space Telescope unveils its inaugural science images today at 3:30 p.m. EST during the AGU Annual Meeting alongside the public 'Adopt a Pixel' campaign.",
+            "category": "Science",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Space & Science Desk",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 7, 2026",
+            "readTime": "6 min read",
+            "imageUrl": "/images/news/nasa-unveils-nancy-grace-roman-space-telescope-first-images-at-agu.webp",
+            "imageCaption": "Cleanroom engineers inspect the Nancy Grace Roman Space Telescope spacecraft and deployable solar arrays ahead of its August 2026 launch and today's inaugural deep-space image release.",
+            "imageCredit": "NASA / Goddard Space Flight Center",
+            "tags": [
+                    "Science",
+                    "NASA",
+                    "Nancy Grace Roman Space Telescope",
+                    "Astronomy",
+                    "Dark Energy",
+                    "Exoplanets",
+                    "AGU"
+            ],
+            "bullets": [
+                    "NASA unveils the Roman Space Telescope's first panoramic deep-space views today, Dec. 7, at 3:30 p.m. EST from the AGU Annual Meeting in San Francisco.",
+                    "Launched on August 30, 2026, to Sun-Earth Lagrange Point 2 (L2), Roman boasts a field of view more than 100 times larger than the Hubble Space Telescope's.",
+                    "NASA's interactive 'Adopt a Pixel' program lets members of the public claim a numbered coordinate on Roman's inaugural survey images and receive an official certificate."
+            ],
+            "body": "WASHINGTON — **NASA** will unveil the long-awaited inaugural science-quality images from the **Nancy Grace Roman Space Telescope** today, **Monday, December 7, 2026**, marking the start of a transformative wide-field survey era in infrared astrophysics.\n\nSet to stream live at **3:30 p.m. EST (12:30 p.m. PST)** from the **American Geophysical Union (AGU) Annual Meeting** in San Francisco via `nasa.gov/live`, the milestone broadcast comes just over three months after the observatory's **August 30, 2026** launch and transit to its operational station roughly one million miles away at the **Sun-Earth Lagrange point 2 (L2)**.\n\n### A Cosmic Panoramic Camera 100 Times Wider Than Hubble\n\nWhile the James Webb Space Telescope excels at zooming deep into individual galaxies and exoplanet atmospheres, the Roman Space Telescope—named for NASA's pioneering first chief of astronomy—was engineered as a wide-angle cosmic cartographer.\n\n- **Unmatched Field of View:** Equipped with a 2.4-meter primary mirror and its 300-megapixel Wide Field Instrument, Roman captures patches of sky **more than 100 times larger** than the **Hubble Space Telescope** in a single exposure without sacrificing crisp Hubble-class resolution.\n- **Probing Dark Energy and Dark Matter:** Over its primary mission, Roman will survey millions of galaxies across billions of light-years, measuring subtle gravitational lensing distortions and supernova distances to test why cosmic expansion is accelerating.\n- **Thousands of New Worlds:** Through gravitational microlensing surveys of the Milky Way's central bulge—and technology demonstrations with its Coronagraph Instrument—scientists expect Roman to uncover thousands of previously unseen exoplanets, including cold worlds and rogue planets drifting untethered from stars.\n\n### Public Invited to ‘Adopt a Pixel’ of the Universe\n\nAhead of today's San Francisco reveal, NASA invited citizen astronomers and students worldwide to participate in its **\"Adopt a Pixel\"** campaign at `science.nasa.gov/mission/roman-space-telescope/adopt-a-pixel/`. Registrants receive a personalized certificate tied to a numbered coordinate within Roman's first survey mosaic; once the inaugural imagery is released this afternoon, participants can inspect their exact patch of deep space and download a custom digital trading card detailing what cosmic structures lie inside it.\n\n### A Banner Week for Deep-Space Cartography\n\nRoman's debut follows closely behind the European Space Agency's **Gaia Data Release 4**, creating an extraordinary December convergence for astrometry and extragalactic mapping. For astrophysicists gathered at AGU in San Francisco, today's first images are only a preview: over the next five years, Roman is projected to archive tens of thousands of times more sky area than Hubble's deepest legacy fields.\n\nSource: NASA press release and science.nasa.gov Roman Space Telescope mission updates (Dec. 7, 2026)."
+    },
     {
         "id": "nasa-human-spaceflight-chief-lori-glaze-to-retire-after-19-years",
         "title": "NASA Human Spaceflight Chief Dr. Lori Glaze to Retire After 19 Years Leading Artemis and ISS",
@@ -8453,6 +8744,42 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
   ],
 
   'Opinion': [
+    {
+            "id": "us-caribbean-boat-strikes-legal-and-constitutional-reckoning-at-248-deaths",
+            "title": "At 248 Deaths, Washington’s Caribbean Boat Strikes Demand Legal Accountability and Congressional Oversight",
+            "kicker": "EDITORIAL • NATIONAL SECURITY & LAW",
+            "summary": "A weekend U.S. military strike in the Caribbean pushed the death toll of the administration's maritime anti-cartel campaign to at least 248—raising urgent constitutional and evidentiary questions Congress can no longer ignore.",
+            "category": "Opinion",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Editorial Board",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 7, 2026",
+            "readTime": "6 min read",
+            "imageUrl": "/images/news/us-caribbean-boat-strikes-legal-and-constitutional-reckoning-at-248-deaths.webp",
+            "imageCaption": "An aerial view of the Pentagon, where U.S. defense officials oversee maritime interdiction and kinetic operations across the Caribbean Sea.",
+            "imageCredit": "U.S. Defense Archive / Editorial Desk",
+            "tags": [
+                    "Opinion",
+                    "Editorial",
+                    "Caribbean",
+                    "SOUTHCOM",
+                    "Constitutional Law",
+                    "Congress",
+                    "National Security"
+            ],
+            "bullets": [
+                    "A Dec. 6 U.S. military strike on an alleged smuggling boat in the Caribbean killed two people, raising the campaign's death toll since Sept. 2025 to at least 248.",
+                    "U.S. Southern Command released explosion footage and cited intelligence along trafficking routes, but again offered no public proof of narcotics aboard.",
+                    "Treating maritime criminal interdiction as lethal warfare without congressional authorization or judicial accountability erodes constitutional war powers."
+            ],
+            "body": "WASHINGTON — Over the weekend, **U.S. Southern Command (SOUTHCOM)** confirmed yet another kinetic strike on a small vessel in the **Caribbean Sea**, killing two people aboard what the Pentagon described as an alleged drug-smuggling boat. Like so many dispatches over the past 15 months, the announcement arrived with grainy video footage of an explosion at sea, an assertion that confirmed intelligence placed the vessel along known trafficking corridors, and—crucially—no public evidence demonstrating what cargo the boat actually carried.\n\nWith Sunday's fatalities, the death toll from the Trump administration's maritime campaign targeting suspected cartels—branded in official rhetoric as \"narcoterrorists\"—has reached **at least 248 people** since operations began in **September 2025**. That grim milestone should force an overdue reckoning in Congress and the federal courts.\n\n### Law Enforcement Is Not Battlefield Warfare\n\nCombating transnational fentanyl and cocaine networks is a vital national interest. For decades, however, the United States pursued maritime interdiction through the **U.S. Coast Guard** and partner navies under strict rules of engagement: intercept, board, search, seize contraband, and prosecute suspects in federal court.\n\nReclassifying suspected smuggling crews as enemy combatants subject to summary lethal force blurs the constitutional boundary between war and policing:\n\n- **No Congressional Authorization:** Congress has never enacted an Authorization for Use of Military Force (AUMF) declaring armed conflict against Caribbean or Latin American maritime trafficking crews. Stretching executive Article II authority to authorize recurring lethal strikes on the high seas sidelines the legislative branch entirely.\n- **Unverified Evidentiary Claims:** When military commands release video of a destroyed vessel without presenting physical seizure records, lab verification, or independent oversight findings, the public is asked to accept lethal intelligence judgments purely on faith.\n- **Growing Legal Exposure:** United Nations human rights bodies, international maritime scholars, and families of killed crew members have already challenged the strikes in court as unlawful extrajudicial killings—putting U.S. commanders and policy architects on fragile legal terrain.\n\n### Congress Must Restore Statutory Guardrails\n\nEven lawmakers who support aggressive pressure on transnational cartels should recognize the danger of normalizing warrantless lethal strikes in international waters near American shores. If intelligence truly identifies an armed hostile threat, officials can brief the House and Senate Armed Services and Intelligence committees in closed session and seek explicit statutory authority defining scope, evidentiary thresholds, and independent after-action review.\n\nUntil Congress reasserts its constitutional duty, every new explosion off the Caribbean horizon will deepen the gap between American security policy and the rule of law—leaving 248 deaths as an indictment not only of cartel violence, but of legislative abdication in Washington.\n\nSource: Newyorkerherald Editorial Board analysis based on U.S. Southern Command disclosures and Guardian/AP reporting (Dec. 6, 2026)."
+    },
     {
         "id": "why-the-supreme-court-must-preserve-state-authority-in-khaya-v-cook-county",
         "title": "Why the Supreme Court Must Preserve State Authority Over Assault Weapons in Khaya v. Cook County",
@@ -9619,46 +9946,46 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
   const all = getAllArticles();
   const mapping: Record<string, string[]> = {
     us: [
+      'mamdani-secures-emergency-visas-from-trump-for-flatbush-and-chef-liang-families',
       'mamdani-completes-50m-brooklyn-porous-pavement-flood-project',
       'mamdani-completes-116th-street-bus-bike-safety-overhaul-in-harlem',
-      'mamdani-unveils-6300-mile-nyc-five-year-streets-master-plan',
-      'mamdani-breaks-ground-on-90m-walter-gladwin-recreation-center-in-bronx'
+      'mamdani-unveils-6300-mile-nyc-five-year-streets-master-plan'
     ],
     politics: [
       VAZQUEZ_NOV2019_ID,
+      'trump-signs-bipartisan-american-affordability-and-jobs-act-permitting-overhaul',
       'house-republicans-close-in-on-stricter-three-branch-stock-trading-ban',
-      'supreme-court-hears-second-amendment-arguments-on-ar-15-bans',
-      'supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments'
+      'supreme-court-hears-second-amendment-arguments-on-ar-15-bans'
     ],
     business: [
+      'wall-street-braces-for-fed-rate-decision-after-shock-6000-job-loss-and-nvidia-slide',
       'dow-snaps-seven-day-win-streak-as-salesforce-tumbles-and-crypto-slides',
       'dow-surges-322-points-as-investors-rotate-out-of-tech-into-defensives',
-      'wall-street-opens-december-higher-as-ism-manufacturing-holds-55-4',
-      'wall-street-rebounds-to-end-november-as-markets-brace-for-ism-jobs-and-fed'
+      'wall-street-opens-december-higher-as-ism-manufacturing-holds-55-4'
     ],
     tech: [
+      'nsa-weighs-security-clearances-for-ai-labs-over-cryptography-research',
       'openai-google-apple-microsoft-urge-post-quantum-encryption-over-ai-risks',
       'openai-rolls-out-proactive-dots-ai-agent-to-chatgpt-plus-subscribers',
-      'amazon-and-nvidia-launch-vera-rubin-ultraservers-and-ergo-open-model',
-      'anthropic-delays-next-frontier-ai-pretraining-calls-for-federal-safety-rules'
+      'amazon-and-nvidia-launch-vera-rubin-ultraservers-and-ergo-open-model'
     ],
     entertainment: [
+      'kennedy-center-honors-moves-to-capital-one-arena-for-49th-annual-gala',
       'oscars-to-move-to-youtube-in-415m-five-year-streaming-deal',
       'broadway-shatters-thanksgiving-box-office-record-at-49-million-led-by-hamilton',
-      'olivia-wildes-the-invite-wins-best-feature-at-36th-gotham-awards',
-      'warner-bros-postpones-dune-part-three-la-premiere-amid-storm-warnings'
+      'olivia-wildes-the-invite-wins-best-feature-at-36th-gotham-awards'
     ],
     sports: [
+      'wizards-beat-knicks-115-112-at-madison-square-garden-behind-anthony-davis-37',
       'new-york-rangers-rout-san-jose-sharks-10-3-at-madison-square-garden',
       'bucks-beat-towns-less-knicks-114-103-as-nets-top-thunder-119-111',
-      'new-york-knicks-to-skip-white-house-visit-during-washington-trip',
-      'carolina-hurricanes-blank-new-york-rangers-5-0-behind-bussi-shutout'
+      'new-york-knicks-to-skip-white-house-visit-during-washington-trip'
     ],
     science: [
+      'nasa-unveils-nancy-grace-roman-space-telescope-first-images-at-agu',
       'nasa-human-spaceflight-chief-lori-glaze-to-retire-after-19-years',
       'nasas-europa-clipper-executes-earth-gravity-assist-flyby-toward-jupiter',
-      'nasa-terra-satellite-ends-science-operations-after-27-years',
-      'northrop-grumman-cygnus-xl-arrives-at-iss-with-nasa-science-cargo'
+      'nasa-terra-satellite-ends-science-operations-after-27-years'
     ]
   };
 
