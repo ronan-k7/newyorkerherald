@@ -68,9 +68,52 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const orgJsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'NewsMediaOrganization',
+        '@id': `${SITE_URL}/#organization`,
+        name: 'Newyorkerherald',
+        alternateName: 'Newyorkerherald Media Group',
+        url: SITE_URL,
+        logo: {
+          '@type': 'ImageObject',
+          '@id': `${SITE_URL}/#logo`,
+          url: `${SITE_URL}/icon.png`,
+          contentUrl: `${SITE_URL}/icon.png`,
+          width: 512,
+          height: 512,
+          caption: 'Newyorkerherald',
+        },
+        publishingPrinciples: `${SITE_URL}/editorial-policy`,
+        correctionsPolicy: `${SITE_URL}/editorial-policy`,
+        ownershipFundingInfo: `${SITE_URL}/about`,
+        masthead: `${SITE_URL}/about`,
+        sameAs: [
+          'https://www.instagram.com/newyorker_herald/',
+          'https://www.facebook.com/profile.php?id=61595450824941',
+          'https://medium.com/@newyorkerherald',
+          'https://substack.com/@newyorkerherald1',
+        ],
+      },
+      {
+        '@type': 'WebSite',
+        '@id': `${SITE_URL}/#website`,
+        url: SITE_URL,
+        name: 'Newyorkerherald',
+        publisher: { '@id': `${SITE_URL}/#organization` },
+      },
+    ],
+  };
+
   return (
     <html lang="en" data-theme="light">
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }}
+        />
         <NewsProvider>
           {children}
           <VideoModal />

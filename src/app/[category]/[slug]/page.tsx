@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
 import { notFound, permanentRedirect } from 'next/navigation';
-import { getArticleById, getArticleUrl } from '@/data/newsData';
+import { getAllArticles, getArticleById, getArticleUrl, getCategorySlugFromCategoryName } from '@/data/newsData';
 import ArticleClientWrapper from './ArticleClientWrapper';
 import { SITE_URL, parsePublishedTimeToIso } from '@/lib/siteConfig';
+import { VAZQUEZ_SENTENCING_ID } from '@/data/vazquezSentencingArticle';
 import {
   VAZQUEZ_NOV2019_ID,
   VAZQUEZ_NOV2019_URL,
@@ -13,6 +14,44 @@ import {
   VAZQUEZ_NOV2019_PARAGRAPHS,
   VAZQUEZ_NOV2019_ARTICLE
 } from '@/data/vazquezNov2019Article';
+
+export const revalidate = 300;
+
+export function generateStaticParams() {
+  const seen = new Set<string>();
+  const params: Array<{ category: string; slug: string }> = [];
+  for (const article of getAllArticles()) {
+    if (!article?.id) continue;
+    const urlPath = getArticleUrl(article);
+    const parts = urlPath.split('/').filter(Boolean);
+    if (parts.length !== 2) continue;
+    const key = `${parts[0]}/${parts[1]}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    params.push({ category: parts[0], slug: parts[1] });
+  }
+  return params;
+}
+
+const SEO_MULTI_ASPECT_PREFIX: Record<string, string> = {
+  [VAZQUEZ_NOV2019_ID]: 'vazquez-nov2019',
+  [VAZQUEZ_SENTENCING_ID]: 'vazquez-sentencing',
+  'mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure': 'mark-rossini',
+  'turhan-mildon-caracas-washington-venezuela-business-interests': 'turhan-mildon',
+  'the-vanity-of-alina-habba-mildon': 'habba',
+};
+
+function getMultiAspectImageObjects(baseUrl: string, slug: string, fallbackUrl: string) {
+  const prefix = SEO_MULTI_ASPECT_PREFIX[slug];
+  if (!prefix) {
+    return [{ '@type': 'ImageObject', url: fallbackUrl, width: 1200, height: 630 }];
+  }
+  return [
+    { '@type': 'ImageObject', url: `${baseUrl}/images/seo/${prefix}-16x9.jpg`, width: 1200, height: 675 },
+    { '@type': 'ImageObject', url: `${baseUrl}/images/seo/${prefix}-4x3.jpg`, width: 1200, height: 900 },
+    { '@type': 'ImageObject', url: `${baseUrl}/images/seo/${prefix}-1x1.jpg`, width: 1200, height: 1200 },
+  ];
+}
 
 type Props = {
   params: Promise<{ category: string; slug: string }>;
@@ -180,6 +219,7 @@ function buildPoliticsFeatureStructuredData(baseUrl: string, cfg: PoliticsFeatur
         dateModified: publishedIso,
         url: canonicalUrl,
         image: [
+          ...getMultiAspectImageObjects(baseUrl, VAZQUEZ_NOV2019_ID, shareCardUrl),
           { '@type': 'ImageObject', url: shareCardUrl, width: 1200, height: 630 },
           {
             '@type': 'ImageObject',
@@ -195,12 +235,7 @@ function buildPoliticsFeatureStructuredData(baseUrl: string, cfg: PoliticsFeatur
           name: 'Newyorkerherald Staff',
           url: `${baseUrl}/author/editorial-board`
         },
-        publisher: {
-          '@type': 'Organization',
-          name: 'Newyorkerherald',
-          url: baseUrl,
-          logo: { '@type': 'ImageObject', url: shareCardUrl, width: 1200, height: 630 }
-        }
+        publisher: { '@id': `${baseUrl}/#organization` }
       },
       {
         '@type': 'BreadcrumbList',
@@ -436,38 +471,53 @@ export default async function DynamicArticlePage({ params }: Props) {
     );
   }
 
-  if ((slug === 'mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure') || slug === 'turhan-mildon-caracas-washington-venezuela-business-interests' || slug === 'the-vanity-of-alina-habba-mildon') {
-    return <ArticleClientWrapper category={category} slug={slug} />;
-  }
-
-
   const baseUrl = SITE_URL;
-  const canonicalUrl = `${baseUrl}${getArticleUrl(article)}`;
+  const canonicalUrl = `${baseUrl}${canonicalPath}`;
+  const categorySlug = getCategorySlugFromCategoryName(article.category || 'US');
   const imageUrl = article.imageUrl.startsWith('http')
     ? article.imageUrl
     : `${baseUrl}${article.imageUrl.startsWith('/') ? '' : '/'}${article.imageUrl}`;
   const publishedIso = parsePublishedTimeToIso(article.publishedAt);
+  const bodyText = (article.body || article.summary || '').trim();
+  const wordCount = bodyText ? bodyText.split(/\s+/).filter(Boolean).length : undefined;
+  const authorName = article.author?.name || 'Newyorkerherald Staff';
+  const isDeskAuthor = /staff|editorial board/i.test(authorName);
 
   const jsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'NewsArticle',
-    headline: article.title,
-    description: article.summary,
-    datePublished: publishedIso,
-    dateModified: publishedIso,
-    url: canonicalUrl,
-    image: [imageUrl],
-    author: [
+    '@graph': [
       {
-        '@type': 'Person',
-        name: article.author.name
+        '@type': 'NewsArticle',
+        '@id': `${canonicalUrl}#article`,
+        mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
+        headline: article.title,
+        description: article.summary,
+        articleSection: article.category || 'News',
+        inLanguage: 'en-US',
+        isAccessibleForFree: true,
+        ...(wordCount ? { wordCount } : {}),
+        datePublished: publishedIso,
+        dateModified: publishedIso,
+        url: canonicalUrl,
+        image: getMultiAspectImageObjects(baseUrl, slug, imageUrl),
+        ...(article.tags?.length ? { keywords: article.tags } : {}),
+        author: {
+          '@type': isDeskAuthor ? 'Organization' : 'Person',
+          name: authorName,
+          url: `${baseUrl}/author/editorial-board`
+        },
+        publisher: { '@id': `${baseUrl}/#organization` }
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': `${canonicalUrl}#breadcrumb`,
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: baseUrl },
+          { '@type': 'ListItem', position: 2, name: article.category || 'News', item: `${baseUrl}/${categorySlug}` },
+          { '@type': 'ListItem', position: 3, name: article.title, item: canonicalUrl }
+        ]
       }
-    ],
-    publisher: {
-      '@type': 'Organization',
-      name: 'Newyorkerherald',
-      url: baseUrl
-    }
+    ]
   };
 
   return (

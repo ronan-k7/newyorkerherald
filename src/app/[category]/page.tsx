@@ -4,7 +4,9 @@ import { CATEGORIES_META } from '@/data/newsData';
 import CategoryPageClient from './CategoryPageClient';
 import { SITE_URL } from '@/lib/siteConfig';
 
-const VALID_CATEGORIES = new Set([
+export const revalidate = 300;
+
+const CANONICAL_CATEGORIES = [
   'us',
   'politics',
   'business',
@@ -14,6 +16,14 @@ const VALID_CATEGORIES = new Set([
   'science',
   'opinion',
   'investigation',
+];
+
+export function generateStaticParams() {
+  return CANONICAL_CATEGORIES.map((category) => ({ category }));
+}
+
+const VALID_CATEGORIES = new Set([
+  ...CANONICAL_CATEGORIES,
   'tech-ai',
   'health-science'
 ]);

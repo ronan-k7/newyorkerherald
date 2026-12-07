@@ -8,7 +8,6 @@ import {
   getArticleUrl, 
   SECONDARY_LEAD_STORIES, 
   WIRE_STORIES, 
-  PINNED_WIRE_STORY,
   TRENDING_RANKED_ARTICLES, 
   getAllArticles,
   getAuthorSlugFromName 
@@ -45,12 +44,19 @@ export default function CurvedBentoHero() {
     allArts.find(a => a.id === 'tech-2') || allArts[8]
   ].filter(Boolean);
 
-  // Fast Wire Stream (Only 2 cards)
-  // First card is permanently pinned to the new Vázquez opinion article
+  // Fast Wire Stream (Only 2 cards) — fresh dispatches not already featured in Lead or Secondary slots
   const wireFeed = [
-    PINNED_WIRE_STORY,
-    ...WIRE_STORIES.filter(w => w.id !== PINNED_WIRE_STORY.id)
-  ].slice(0, 2);
+    CATEGORY_ARTICLES['Opinion']?.[0],
+    CATEGORY_ARTICLES['Investigation']?.[1],
+    ...WIRE_STORIES
+  ]
+    .filter(
+      (a): a is typeof heroLead =>
+        Boolean(a) &&
+        a!.id !== heroLead.id &&
+        !secondaryStories.slice(0, 2).some(s => s.id === a!.id)
+    )
+    .slice(0, 2);
 
   // Bottom Highlights Grid (4 items with clean spacing)
   
