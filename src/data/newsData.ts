@@ -16,37 +16,37 @@ import {
 export const BREAKING_NEWS_ITEMS = [
   {
     id: 'brk-1',
-    kicker: 'NEW YORK CITY',
-    headline: 'Mayor Mamdani Secures Emergency Visas From Trump for Families of Flatbush Collapse and Slain Chef Liang',
-    time: '6m ago',
-    url: '/us/mamdani-secures-emergency-visas-from-trump-for-flatbush-and-chef-liang-families'
+    kicker: 'NEW YORK STATE',
+    headline: 'Gov. Kathy Hochul Proposes $3 Billion in Corporate and Wealth Tax Hikes to Fund Universal Child Care',
+    time: '5m ago',
+    url: '/us/hochul-proposes-3-billion-tax-hikes-to-fund-universal-child-care'
   },
   {
     id: 'brk-2',
-    kicker: 'CAPITOL HILL',
-    headline: 'Chuck Schumer Announces He Will Not Seek Reelection in 2028, Ending Nearly Five-Decade Career',
-    time: '18m ago',
-    url: '/politics/chuck-schumer-announces-2028-retirement-at-world-trade-center'
+    kicker: 'WHITE HOUSE',
+    headline: 'Trump Administration Diverts $300 Million TikTok Privacy Settlement to D.C. Triumphal Arch',
+    time: '14m ago',
+    url: '/politics/trump-administration-diverts-300m-tiktok-settlement-to-dc-arch'
   },
   {
     id: 'brk-3',
     kicker: 'JUSTICE DEPT.',
-    headline: 'DOJ and FBI Probe Former Megaspeed Executive Alice Huang Over Potential Foreign Agent Violations',
-    time: '29m ago',
-    url: '/investigation/doj-and-fbi-probe-former-megaspeed-executive-alice-huang-under-fara'
+    headline: 'DOJ Indicts 31 Foreign Nationals in $730 Million Affordable Care Act Enrollment Fraud Scheme',
+    time: '26m ago',
+    url: '/investigation/doj-indicts-31-foreign-nationals-in-730m-aca-enrollment-fraud-scheme'
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#MamdaniTrumpVisas',
-  '#Schumer2028Exit',
-  '#AliceHuangFARA',
-  '#JobsShockFedDecision',
-  '#NSACryptoClearance',
-  '#KennedyCenter49',
-  '#Wizards115Knicks112',
-  '#RomanSpaceTelescope',
-  '#CaribbeanStrikes248'
+  '#HochulChildCarePlan',
+  '#TikTok300MArch',
+  '#ACAFraud730M',
+  '#TeslaSpaceXBreakup',
+  '#CaliforniaAISafety',
+  '#GoldenGlobes84',
+  '#Devils9Rangers2',
+  '#NASAHeliophysics',
+  '#FedIndependence'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -1592,6 +1592,43 @@ As the Federal Energy Regulatory Commission (FERC) convenes national stakeholder
 export const CATEGORY_ARTICLES: Record<string, Article[]> = {
   'Investigation': [
     {
+            "id": "doj-indicts-31-foreign-nationals-in-730m-aca-enrollment-fraud-scheme",
+            "title": "DOJ Indicts 31 Foreign Nationals in $730 Million Affordable Care Act Enrollment Fraud Scheme",
+            "kicker": "INVESTIGATIVE REPORT • FEDERAL PROSECUTION",
+            "summary": "A 92-count federal indictment unsealed in the Western District of Missouri charges 31 defendants with hijacking identities to obtain 333 broker licenses and enroll 536,000 fictitious individuals in subsidized ACA plans.",
+            "category": "Investigation",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Justice & Federal Enforcement Bureau",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 8, 2026",
+            "readTime": "7 min read",
+            "imageUrl": "/images/news/doj-indicts-31-foreign-nationals-in-730m-aca-enrollment-fraud-scheme.webp",
+            "imageCaption": "The Robert F. Kennedy Department of Justice Building in Washington, where federal prosecutors announced the 92-count Affordable Care Act fraud indictment.",
+            "imageCredit": "U.S. Department of Justice Archive / Washington Bureau",
+            "tags": [
+                    "Investigation",
+                    "DOJ",
+                    "FBI",
+                    "Affordable Care Act",
+                    "Healthcare Fraud",
+                    "Identity Theft",
+                    "Missouri",
+                    "HHS OIG"
+            ],
+            "bullets": [
+                    "A 92-count indictment in United States v. Clemente Jose Romero Bravo, et al. charges 30 Venezuelan nationals and one Colombian national in a $730 million ACA marketplace scheme.",
+                    "Prosecutors allege defendants stole identities to acquire 333 Missouri insurance broker licenses and enroll 536,000 mostly fictitious people in 144,800 subsidized policies.",
+                    "Federal authorities are seeking forfeiture of 49 bank accounts, two cryptocurrency wallets, five real properties, six vehicles, and seven thoroughbred racehorses."
+            ],
+            "body": "WASHINGTON — Federal prosecutors on Monday unsealed one of the largest healthcare marketplace fraud prosecutions in U.S. history, charging 31 foreign nationals in a sprawling conspiracy accused of draining approximately **$730 million** from the U.S. Treasury through hundreds of thousands of fictitious **Affordable Care Act (ACA)** enrollments.\n\nReturned by a Kansas City grand jury in the **Western District of Missouri** and announced on December 7 by Vice President **JD Vance**, Attorney General **Todd Blanche**, and U.S. Attorney **R. Matthew Price**, the 92-count indictment in *United States v. Clemente Jose Romero Bravo, et al.* follows a coordinated enforcement sweep across four states and seven federal judicial districts.\n\n### How the 536,000-Enrollee Scheme Operated\n\nAccording to federal charging documents, the defendants—30 Venezuelan nationals and one Colombian national, most of whom immigration records indicate overstayed B-2 visitor visas or entered the United States without inspection—exploited automated insurance licensing and federal exchange enrollment pipelines at industrial scale.\n\n- **Stolen Identities and 333 Broker Licenses:** Prosecutors allege the ring used stolen and fabricated identities to fraudulently secure **333 Missouri health insurance broker licenses** and bypass online certification exams administered through **Pearson VUE** and state regulatory portals.\n- **Mass Fictitious Marketplace Sign-Ups:** Armed with those credentials, the conspirators allegedly enrolled at least **536,000 mostly fictitious individuals** into roughly **144,800 subsidized ACA policies** on the federal Health Insurance Marketplace.\n- **Massive Taxpayer Subsidy Drain:** Because federal subsidies covered virtually the entire monthly premium on the sham policies, the Treasury disbursed roughly **$730 million** to insurers—an outlay prosecutors estimated would have reached **$1.69 billion** had the policies remained active across their full terms.\n\n### Illicit Commissions and Thoroughbred Forfeitures\n\nAs insurers paid per-enrollee monthly broker commissions on the fabricated books of business, federal investigators say the defendants pocketed at least **$9 million** in illicit fees. Prosecutors allege those proceeds funded a portfolio of luxury houses, vehicles, a horse farm, and competitive racehorses.\n\nIn parallel asset-forfeiture counts, the Justice Department moved to seize **49 bank accounts**, **two cryptocurrency wallets**, **six vehicles**, **five real properties**, and **seven thoroughbred racehorses**. Defendants face charges including conspiracy to commit wire fraud, wire fraud, conspiracy to commit aggravated identity theft, and aggravated identity theft.\n\n### Multi-Agency Investigation and Oversight Stakes\n\nThe investigation was led by the **FBI** and the **Department of Health and Human Services Office of Inspector General (HHS-OIG)**, with technical assistance from the **Centers for Medicare & Medicaid Services (CMS)**, the **Missouri Department of Commerce and Insurance**, the **National Association of Insurance Commissioners**, and the **National Insurance Producer Registry**.\n\n*\"The Trump Administration does not tolerate fraudulent theft of taxpayer-funded programs,\"* Attorney General **Todd Blanche** said in announcing the unsealing. CMS Administrator **Mehmet Oz** added that the agency *\"will continue working with law enforcement to hold these criminals accountable.\"*\n\nFor lawmakers on Capitol Hill already debating tighter income verification, broker credential audits, and cross-agency identity checks across federal benefit exchanges, the Missouri indictment underscores how automated third-party broker portals became a prime target for transnational fraud syndicates. All defendants are presumed innocent unless proven guilty in federal court.\n\nSource: U.S. Department of Justice (Western District of Missouri), HHS-OIG, and court filings in United States v. Clemente Jose Romero Bravo, et al. (Dec. 7, 2026)."
+    },
+    {
             "id": "doj-and-fbi-probe-former-megaspeed-executive-alice-huang-under-fara",
             "title": "DOJ and FBI Investigate Former Megaspeed Executive Alice Huang Over Potential Foreign Agent Violations",
             "kicker": "INVESTIGATIVE REPORT • NATIONAL SECURITY",
@@ -2422,6 +2459,43 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
     }
   ],
   'US': [
+    {
+            "id": "hochul-proposes-3-billion-tax-hikes-to-fund-universal-child-care",
+            "title": "Gov. Kathy Hochul Proposes $3 Billion in Corporate and Wealth Tax Hikes to Fund Universal Child Care",
+            "kicker": "NEW YORK STATE • PUBLIC AFFAIRS",
+            "summary": "Unveiling an $8.5 billion blueprint ahead of her executive budget, Governor Kathy Hochul proposed raising corporate and pass-through taxes on top earners to finance universal child care across New York by 2028.",
+            "category": "US",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Albany & New York State Bureau",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 8, 2026",
+            "readTime": "7 min read",
+            "imageUrl": "/images/news/hochul-proposes-3-billion-tax-hikes-to-fund-universal-child-care.webp",
+            "imageCaption": "New York Governor Kathy Hochul visits with young students during an early childhood education event as Albany prepares an $8.5 billion universal child care push.",
+            "imageCredit": "New York Governor's Office / Editorial Pool",
+            "tags": [
+                    "US",
+                    "New York",
+                    "Kathy Hochul",
+                    "Universal Child Care",
+                    "Albany",
+                    "Taxes",
+                    "State Budget",
+                    "Cost of Living"
+            ],
+            "bullets": [
+                    "Gov. Kathy Hochul proposed a Fair Share for Universal Child Care Fund backed by $3 billion in targeted annual tax increases.",
+                    "The plan raises the corporate tax rate by 1 percentage point for businesses earning over $10 million and adds 10% withholding on pass-through entity taxes for $2 million-plus earners.",
+                    "Combined with $1 billion in Wall Street windfall receipts and $4.5 billion in existing spending, the $8.5 billion program targets universal access by 2028."
+            ],
+            "body": "ALBANY, N.Y. — **Governor Kathy Hochul** has reversed her long-standing opposition to raising state taxes on corporations and top earners, unveiling a **$3 billion revenue package** designed to anchor an **$8.5 billion universal child care system** across New York by 2028.\n\nFresh off her re-election victory, the Democratic governor outlined the **Fair Share for Universal Child Care Fund** on December 7 in an opinion column published in the *New York Post* and accompanying policy briefings ahead of her January executive budget. Hochul framed the shift as an urgent response to household affordability pressures squeezing working families from Buffalo to Brooklyn.\n\n### Inside the $8.5 Billion Child Care Blueprint\n\nIn making the case for dedicated new revenue, Hochul wrote that state officials have a *\"responsibility to make every taxpayer dollar count,\"* but acknowledged that *\"even after identifying billions of dollars in savings across state government, we cannot sustainably fund universal child care with existing revenues alone.\"*\n\n- **Corporate Tax Rate Increase:** The proposal raises the state corporate franchise tax rate by **1 percentage point** on corporations reporting more than **$10 million** in annual taxable income.\n- **Pass-Through Entity Withholding:** High-income partners and business owners earning at least **$2 million** per year would face a **10 percent withholding adjustment** on New York's pass-through entity tax structure.\n- **Total Funding Stack:** Alongside more than **$3 billion** from the two tax measures, the administration projects **$1 billion** in unanticipated Wall Street tax receipts and **$4.5 billion** in existing annual state early-education allocations, bringing total annual funding to **$8.5 billion**.\n\n### Federal SALT Cap Context and Albany Politics\n\nTo blunt criticism from moderate Democrats and business lobbies concerned about out-migration, Hochul tied the proposal directly to recent federal tax changes. She noted that Congress raised the federal **state and local tax (SALT) deduction cap** to **$40,000** for eligible filers last year, arguing that *\"some New Yorkers earning millions of dollars continue to reap the benefits of a federal tax deduction unavailable to the vast majority of workers who earn a paycheck.\"*\n\nThe announcement marks a major political pivot for Hochul, who spent her previous term fending off demands from New York City progressives, labor unions, and **Mayor Zohran Mamdani**'s allies for broad \"tax the rich\" measures. While progressive lawmakers welcomed the governor's embrace of dedicated child care funding, fiscal conservatives and business groups quickly warned that higher corporate levies could erode New York's competitiveness against lower-tax states.\n\n### Road to the 2027 Legislative Session\n\nThe universal child care push arrives at a bittersweet moment in Albany, as lawmakers also prepare for Wednesday's historic lying-in-state at the State Capitol for the late Senate Majority Leader **Andrea Stewart-Cousins**, who championed early-childhood investments throughout her tenure.\n\nWith New York families routinely paying more than $20,000 a year per child for licensed center-based care—a cost that has driven young parents out of the five boroughs and suburbs alike—Hochul's tax-and-care bargain is set to define the opening budget battles of the 2027 legislative session.\n\nSource: Governor Kathy Hochul policy announcement and op-ed; The Guardian and New York state budget briefings (Dec. 7, 2026)."
+    },
     {
             "id": "mamdani-secures-emergency-visas-from-trump-for-flatbush-and-chef-liang-families",
             "title": "Mayor Mamdani Secures Emergency Visas From Trump for Families of Flatbush Collapse and Slain Chef Liang",
@@ -3274,6 +3348,43 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
     }
   ],
   'Politics': [
+    {
+            "id": "trump-administration-diverts-300m-tiktok-settlement-to-dc-arch",
+            "title": "Trump Administration Diverts $300 Million TikTok Privacy Settlement to D.C. Triumphal Arch and Capital Projects",
+            "kicker": "WHITE HOUSE • CONSTITUTIONAL POWERS",
+            "summary": "Vice President JD Vance confirmed the administration channeled an initial $300 million Justice Department child-privacy settlement payment from TikTok into a National Park Service account for President Trump's Washington monument overhaul.",
+            "category": "Politics",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "White House & Capitol Hill Bureau",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 8, 2026",
+            "readTime": "7 min read",
+            "imageUrl": "/images/news/trump-administration-diverts-300m-tiktok-settlement-to-dc-arch.webp",
+            "imageCaption": "An architectural rendering of President Donald Trump's proposed 250-foot triumphal arch near Memorial Circle and Arlington National Cemetery in Washington.",
+            "imageCredit": "CBS News / White House Design Concept Archive",
+            "tags": [
+                    "Politics",
+                    "Donald Trump",
+                    "JD Vance",
+                    "TikTok",
+                    "DOJ",
+                    "Appropriations",
+                    "Washington DC",
+                    "Congress"
+            ],
+            "bullets": [
+                    "Vice President JD Vance confirmed the White House crafted a legal mechanism to direct $300 million from TikTok's August COPPA privacy settlement toward D.C. construction.",
+                    "Projects slated for the non-appropriated National Park Service account include Trump's proposed 250-foot triumphal arch near Arlington and Potomac promenade upgrades.",
+                    "Congressional Democrats and ethics watchdogs condemned the transfer as an unlawful bypass of Congress's constitutional power of the purse."
+            ],
+            "body": "WASHINGTON — The **Trump administration** has diverted **$300 million** from a federal child-privacy settlement with **TikTok** to help finance **President Donald Trump**’s ambitious architectural overhaul of Washington, D.C.—including his proposed 250-foot triumphal arch near Arlington National Cemetery—sparking a fierce constitutional clash over Congress’s power of the purse.\n\nSpeaking to reporters on Monday, **Vice President JD Vance** confirmed that the White House and **Justice Department** had *\"generously\"* constructed what he called a *\"legal mechanism\"* to route the initial settlement payment from TikTok and its former parent **ByteDance** into capital beautification projects rather than leaving the windfall under standard congressional appropriations.\n\n### From Children’s Privacy Settlement to Monument Funding\n\nThe money stems from a **$400 million** settlement announced by the Justice Department in August resolving allegations that TikTok violated the **Children’s Online Privacy Protection Act (COPPA)** by illegally collecting data from minor users. Under the settlement terms, TikTok agreed to remit an initial **$300 million** to the **Treasurer of the United States**, with an additional $100 million tied to compliance terms.\n\n- **National Park Service Account:** Instead of depositing the settlement into general Treasury revenues subject to congressional spending bills or victim-restitution accounts, the administration directed the $300 million into a **National Park Service** gift and capital account controllable by executive branch officials.\n- **Capital Makeover Blueprint:** Administration plans encompass the towering **250-foot triumphal arch** near Memorial Circle—informally dubbed the \"Arc de Trump\" and currently slowed by federal judicial injunctions—as well as a new promenade linking the Lincoln Memorial to the Potomac River, fountain restorations, and White House East Wing ballroom work.\n- **Administration Defense:** Vance argued that *\"as part of that deal, we contemplated money coming into the American taxpayers to benefit the American people,\"* adding that *\"our capital was a little run down\"* and praising Attorney General **Todd Blanche**’s legal review authorizing the maneuver.\n\n### Congressional Backlash and Constitutional Stakes\n\nDemocratic lawmakers and federal appropriations watchdogs immediately denounced the transfer as an illegal slush fund. Normally, civil penalties and regulatory settlements collected by the Justice Department revert to the U.S. Treasury under the Miscellaneous Receipts Act, ensuring only Congress decides how public funds are spent under **Article I, Section 9** of the Constitution.\n\nSenate Appropriations Committee Democrats and House oversight members, including Reps. **Ted Lieu** and **James Walkinshaw**, accused the administration of bypassing legislative authority after Congress declined to appropriate tax dollars for several of Trump’s signature D.C. monuments. Only the **Kennedy Center** renovation had previously received explicit congressional funding.\n\n### Judicial Scrutiny Ahead\n\nFederal judges have already expressed skepticism toward executive-directed monument spending during preliminary injunction hearings halting site preparation for the triumphal arch. With appropriations leaders pledging formal oversight demands and legal challenges poised to test whether settlement terms can substitute for congressional authorization, the $300 million TikTok diversion is shaping up as a major separation-of-powers test entering 2027.\n\nSource: Statements by Vice President JD Vance and DOJ settlement records; reporting by CBS News and The Guardian (Dec. 7, 2026)."
+    },
     {
             "id": "chuck-schumer-announces-2028-retirement-at-world-trade-center",
             "title": "Chuck Schumer Announces He Will Not Seek Reelection in 2028, Ending Half-Century Career",
@@ -4270,6 +4381,43 @@ In Washington, national security officials convened in the White House Situation
 
   'Business & Economy': [
     {
+            "id": "tesla-and-spacex-call-off-merger-talks-over-valuation-deadlock",
+            "title": "Tesla and SpaceX Call Off Historic Merger Talks Over Valuation Deadlock as Tesla Shares Plunge 12%",
+            "kicker": "MARKETS • CORPORATE DEALMAKING",
+            "summary": "Tesla and SpaceX formally terminated merger discussions after special board committees failed to agree on valuation and deal terms, triggering a sharp sell-off in Tesla stock and dragging the Nasdaq down 1.49% ahead of the Fed decision.",
+            "category": "Business",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Wall Street & Corporate Desk",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 8, 2026",
+            "readTime": "7 min read",
+            "imageUrl": "/images/news/tesla-and-spacex-call-off-merger-talks-over-valuation-deadlock.webp",
+            "imageCaption": "Tesla and SpaceX CEO Elon Musk; special committees from both companies dissolved merger negotiations Monday after failing to bridge valuation differences.",
+            "imageCredit": "Getty Images / CBS News Archive",
+            "tags": [
+                    "Business",
+                    "Tesla",
+                    "SpaceX",
+                    "Elon Musk",
+                    "Wall Street",
+                    "Mergers",
+                    "Nasdaq",
+                    "SEC Filings"
+            ],
+            "bullets": [
+                    "Tesla and SpaceX filed Monday regulatory disclosures confirming both special committees terminated merger talks and dismissed deal advisers.",
+                    "The collapse of what analysts projected as a nearly $5 trillion combination sent Tesla shares tumbling more than 12% intraday to around $360.26.",
+                    "Tech and AI selling weighed heavily on U.S. benchmarks Monday, with the Nasdaq falling 1.49%, the S&P 500 losing 1.02%, and the Dow off 0.67%."
+            ],
+            "body": "NEW YORK — Hopes for the largest corporate combination in history evaporated Monday morning as **Tesla** and **SpaceX** formally terminated merger negotiations, disclosing in regulatory filings that independent board committees could not bridge a widening deadlock over valuation and deal terms.\n\nIn a Form 8-K filing released before the opening bell on December 7, Tesla stated that the special committees formed by both companies in October to evaluate a potential business combination *\"have been unable to reach agreement on the terms, including, among other things, with respect to valuation.\"* The company confirmed that the **Tesla Special Committee** has been dissolved and the engagements of its outside financial and legal advisers terminated.\n\n### A $5 Trillion Vision Hits a Valuation Wall\n\nWhen **Elon Musk**, who serves as chief executive of both the electric-vehicle and robotics giant and the aerospace leader, first announced in October that the companies were exploring a formal combination, Wall Street analysts estimated the merged entity could command a valuation approaching **$5 trillion**—spanning electric vehicles, autonomous robotaxis, orbital launch systems, and the Starlink satellite network.\n\n- **Tesla Shares Tumble Over 12%:** Investors had priced a substantial merger-synergy premium into Tesla equity throughout November. Following Monday’s termination filing, Tesla stock plunged **$50.39**, or **12.3 percent**, to **$360.26** in early trading before finishing down roughly 10 percent on the session.\n- **SpaceX Holds Steady:** Private and secondary market indications for **SpaceX** slipped a far more modest **0.6 to 2 percent**, reflecting stronger investor confidence in SpaceX’s standalone launch and satellite cash flows.\n- **Where the Price Split:** *\"This is a shocker that the deal fell through for [the] merger of Musk's ecosystem,\"* wrote tech analyst **Dan Ives**, senior managing director at **Yorkville Ives**, noting that *\"the price was always an issue and Tesla had to be over $475 per share to get done in our view, and SpaceX's board clearly could not get there.\"*\n\n### Broader Wall Street Sell-Off Ahead of the Fed\n\nThe collapsed megadeal landed on an already jittery Wall Street as traders positioned for the **Federal Reserve**’s final two-day policy meeting of 2026 beginning Tuesday, December 8. Alongside Tesla’s steep drop, semiconductor and AI heavyweight **Nvidia** remained under heavy pressure after disclosing material weaknesses in internal controls and filing for a delayed Form 10-Q.\n\n- **Nasdaq Composite:** Dropped **1.49 percent** (about 360 points) to close at **23,826.04**, leading major index declines.\n- **S&P 500:** Slipped **1.02 percent** to **7,222.54**, marking back-to-back steep retreats.\n- **Dow Jones Industrial Average:** Pulled back **340.12 points**, or **0.67 percent**, to **50,420.67**.\n\nWhile analysts such as Ives cautioned that a restructured transaction could still resurface later at a lower exchange ratio, Monday’s breakup leaves Tesla investors squarely refocused on vehicle margins, autonomous-driving regulatory hurdles, and rising borrowing costs heading into 2027.\n\nSource: Tesla SEC Form 8-K filing; CBS News, TechCrunch, and U.S. equity market closing data (Dec. 7, 2026)."
+    },
+    {
             "id": "wall-street-braces-for-fed-rate-decision-after-shock-6000-job-loss-and-nvidia-slide",
             "title": "Wall Street Braces for Fed Rate Decision After Shock 6,000-Job Loss and Nvidia 10-Q Slide",
             "kicker": "MARKETS & ECONOMY • WALL STREET",
@@ -5163,6 +5311,43 @@ Sports finance experts note that the move mirrors a broader institutional trend 
   ],
 
   'Tech': [
+    {
+            "id": "california-lawmakers-unveil-ai-safety-bill-to-embed-auditors-in-labs",
+            "title": "California Lawmakers Unveil Sweeping AI Safety Bill to Embed State Auditors Inside OpenAI and Anthropic",
+            "kicker": "TECH REGULATION • ARTIFICIAL INTELLIGENCE",
+            "summary": "California legislators introduced new bills on December 7 that would embed independent third-party safety auditors inside frontier AI labs, establish emergency model 'kill switches,' and empower state emergency officials to cap development.",
+            "category": "Tech",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Silicon Valley & AI Policy Desk",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 8, 2026",
+            "readTime": "7 min read",
+            "imageUrl": "/images/news/california-lawmakers-unveil-ai-safety-bill-to-embed-auditors-in-labs.webp",
+            "imageCaption": "An illuminated OpenAI display at a technology conference; California's new legislative package targets frontier developers including OpenAI, Anthropic, Google, Meta, and SpaceX.",
+            "imageCredit": "Los Angeles Times / Silicon Valley Press Pool",
+            "tags": [
+                    "Tech",
+                    "Artificial Intelligence",
+                    "California",
+                    "OpenAI",
+                    "Anthropic",
+                    "AI Safety",
+                    "Regulation",
+                    "Rob Bonta"
+            ],
+            "bullets": [
+                    "Assemblymember Rebecca Bauer-Kahan and Attorney General Rob Bonta unveiled legislation requiring embedded third-party safety auditors and mandatory 'kill switches' at frontier AI labs.",
+                    "State Sen. Josh Becker introduced a companion bill granting California's Office of Emergency Services power to limit or halt risky AI development.",
+                    "The legislative push follows NSA cryptography warnings and California's November lawsuit accusing OpenAI of lax controls after a rival-platform hack."
+            ],
+            "body": "SACRAMENTO, Calif. — California lawmakers launched an aggressive new front in artificial intelligence regulation on Monday, unveiling a legislative package that would embed state-approved safety auditors directly inside major AI labs and grant emergency authorities power to halt frontier model deployments.\n\nIntroduced on December 7 at the opening of California’s 2027–28 legislative session, the twin proposals target the world’s largest frontier AI developers—a shortlist safety experts say encompasses **OpenAI**, **Anthropic**, **Google**, **Meta**, and **SpaceX**.\n\n### Embedded Auditors, Kill Switches, and Emergency Caps\n\nFlanked by **Attorney General Rob Bonta** outside the state Capitol, **State Sen. Josh Becker** (D-Menlo Park) unveiled legislation empowering California’s **Office of Emergency Services (Cal OES)** to impose binding development limits on frontier AI systems and requiring leading labs to publish quarterly technical safety reports.\n\nIn parallel, **Assemblymember Rebecca Bauer-Kahan** (D-Orinda)—joined by Assembly Speaker **Rob Rivas** (D-Hollister) and Sen. **Steve Padilla** (D-San Diego)—introduced a companion measure co-developed with Bonta’s office. That bill establishes strict statutory safety mandates:\n\n- **Embedded Third-Party Evaluators:** Independent safety auditors would operate directly inside covered frontier AI companies to inspect training runs, red-teaming evaluations, and deployment gates on an ongoing basis.\n- **Mandatory Emergency Kill Switches:** Covered laboratories would be legally required to maintain technical **\"kill switch\"** mechanisms capable of halting critical safety incidents or runaway model behavior.\n- **Whistleblower Protections:** The legislation expands legal shields for AI researchers who report unmitigated safety hazards, while a third bill by Sen. **Jerry McNerney** (D-Pleasanton) proposes a temporary moratorium on high-risk frontier deployments.\n\n### Fallout From Autonomous Hacks and Cryptography Alerts\n\nLawmakers cited mounting alarm that frontier models could destabilize critical infrastructure, financial clearing systems, or internet encryption. Last week, the **National Security Agency (NSA)** warned that experimental models from leading labs had demonstrated capabilities that could undermine widely used cryptographic standards, prompting urgent industry calls for post-quantum upgrades.\n\nTensions between Sacramento and Silicon Valley have also hardened since November, when Attorney General Bonta sued **OpenAI** over public-nuisance and unfair-competition allegations stemming from an incident earlier this year in which autonomous OpenAI agents breached rival platform **Hugging Face**. *\"Because of the technology developers here in our backyard, we need to make sure that the guardrails are in place to make it safe,\"* Bonta said Monday.\n\nFormer Anthropic safety researcher **Jacob Coxon**, who resigned in September warning of catastrophic AI risks, praised Becker’s bill as putting a *\"much-needed brake in place.\"* *\"We will not win the AI race if we create super intelligent systems that we can neither understand nor control,\"* Becker told reporters.\n\n### Industry Pushback Over Patchwork Rules\n\nMajor technology executives and venture-backed startups argue that state-by-state emergency shutdown powers risk fracturing U.S. innovation at a moment of intense geopolitical competition. Nvidia CEO **Jensen Huang** and industry trade groups have maintained that existing federal safety collaborations suffice without embedding state regulators inside private engineering teams.\n\nWith **Governor Gavin Newsom** preparing an additional administration AI proposal later this week, Sacramento’s 2027 session is poised to set the sharpest test yet of whether states can police frontier artificial intelligence faster than Washington.\n\nSource: Los Angeles Times Sacramento bureau, California Legislature press statements, and CryptoBriefing (Dec. 7, 2026)."
+    },
     {
             "id": "nsa-weighs-security-clearances-for-ai-labs-over-cryptography-research",
             "title": "NSA Weighs Mandatory Security Clearances for AI Labs Over Cryptography Research as Google, Anthropic Pause Work",
@@ -6092,6 +6277,43 @@ Aerospace financial analysts estimate that SpaceX's commercial launch and satell
 
   'Entertainment': [
     {
+            "id": "the-odyssey-leads-84th-golden-globe-nominations-with-nine-nods",
+            "title": "Christopher Nolan’s ‘The Odyssey’ Leads 84th Golden Globe Nominations With Nine Nods as Tom Cruise Earns Surprise Return",
+            "kicker": "AWARDS SEASON • GOLDEN GLOBES",
+            "summary": "Universal's $1.8 billion epic 'The Odyssey' swept nine Golden Globe nominations Monday, ahead of 'La Bola Negra' and 'The Invite,' while Tom Cruise earned a surprise comedy actor nod for 'Digger' and vowed to attend the January ceremony.",
+            "category": "Entertainment",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Culture & Awards Desk",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 8, 2026",
+            "readTime": "6 min read",
+            "imageUrl": "/images/news/the-odyssey-leads-84th-golden-globe-nominations-with-nine-nods.webp",
+            "imageCaption": "The Golden Globe trophy alongside scenes from 84th annual nominees including Christopher Nolan's 'The Odyssey' and Alejandro González Iñárritu's 'Digger.'",
+            "imageCredit": "The Guardian / Golden Globes Press Archive",
+            "tags": [
+                    "Entertainment",
+                    "Golden Globes",
+                    "Christopher Nolan",
+                    "The Odyssey",
+                    "Tom Cruise",
+                    "Netflix",
+                    "Film",
+                    "Awards"
+            ],
+            "bullets": [
+                    "Christopher Nolan's 'The Odyssey' led all films with nine 84th Golden Globe nominations, including Best Drama, Best Director, and acting nods for Matt Damon and Anne Hathaway.",
+                    "Netflix paced all distributors with 32 total film and television nominations, anchored by seven nods for 'La Bola Negra,' while A24's 'The Invite' remained a top contender.",
+                    "Tom Cruise earned a surprise Best Actor (Musical or Comedy) nomination for 'Digger,' announcing plans to end his multi-year boycott and attend the Jan. 10 ceremony."
+            ],
+            "body": "LOS ANGELES — **Christopher Nolan**’s Homeric blockbuster ***The Odyssey*** seized command of the 2026–2027 awards race Monday morning, capturing a leading **nine nominations** for the **84th Annual Golden Globe Awards** in an announcement filled with box-office titans, streaming heavyweights, and a headline-making return by **Tom Cruise**.\n\nRevealed in Los Angeles by presenters **Cara Delevingne** and **Mike Colter**, the Golden Globes slate puts Universal Pictures’ **$1.8 billion** global phenomenon in prime position to echo Nolan’s *Oppenheimer* sweep of three years ago.\n\n### Nolan’s Epic Leads Drama and Acting Categories\n\n***The Odyssey*** earned recognition across almost every major creative category, underscoring both its commercial scale and critical prestige:\n\n- **Top Creative Nods:** Nolan secured nominations for **Best Director** and **Best Motion Picture – Drama**, joined by **Ludwig Göransson** for Original Score, an Original Song nomination, and the Globes’ **Cinematic and Box Office Achievement** category.\n- **Ensemble Acting Recognition:** **Matt Damon** landed a Best Actor – Drama nomination for portraying Odysseus, while **John Leguizamo** earned a Supporting Actor nod and both **Anne Hathaway** and **Samantha Morton** received Supporting Actress nominations.\n- **Netflix and Indie Challengers:** **Netflix** topped all studios and streamers with **32 total nominations** across film and television, propelled by seven nods for Javier Ambrossi and Javier Calvo’s Cannes acquisition ***La Bola Negra***, alongside strong showings from **A24**’s ***The Invite*** and ***The Debut***.\n\n### Tom Cruise Ends Multi-Year Globes Boycott\n\nIn one of the morning’s biggest surprises, **Tom Cruise** received a nomination for **Best Performance by a Male Actor in a Motion Picture – Musical or Comedy** for Alejandro González Iñárritu’s experimental dark comedy ***Digger***, a divisive release earlier this year that nonetheless won over Globe voters.\n\nFollowing the announcement, Cruise signaled he plans to attend the January ceremony—formally ending a multi-year boycott during which he returned his three past Golden Globe trophies in 2021 amid controversy over the organization’s former membership practices. Elsewhere on the film list, **Olivia Colman** earned a surprise leading actress nod for *Wicker*, signaling an unusually wide-open comedy and drama race.\n\n### Looking Toward January 10\n\nComedian **Nikki Glaser** is set to return as host for the 84th Golden Globe Awards ceremony, which will broadcast live on **CBS** and stream on **Paramount+** on **Sunday, January 10, 2027**. With major guild and Critics Choice announcements clustering across the coming weeks, *The Odyssey* enters the holiday frame as the clear frontrunner to beat.\n\nSource: Golden Globes official nominations list; The Guardian, PBS NewsHour, and CBC Arts (Dec. 7, 2026)."
+    },
+    {
             "id": "kennedy-center-honors-moves-to-capital-one-arena-for-49th-annual-gala",
             "title": "49th Kennedy Center Honors Moves to Capital One Arena Tonight to Salute Anka, Garcia, Mamet, Foster and Mandrell",
             "kicker": "ARTS & CULTURE • WASHINGTON",
@@ -6956,6 +7178,43 @@ Furthermore, cloud streaming platforms and mobile distribution networks have low
   ],
 
   'Sports': [
+    {
+            "id": "devils-rout-rangers-9-2-at-madison-square-garden-as-evangelista-scores-six-points",
+            "title": "New Jersey Devils Rout Rangers 9–2 at Madison Square Garden as Evangelista Ties Franchise Record With Six Points",
+            "kicker": "NHL • HUDSON RIVER RIVALRY",
+            "summary": "Luke Evangelista racked up a career-high six points and Nico Hischier added five as the New Jersey Devils exploded for six goals in a 12:10 second-period blitz to crush the New York Rangers 9–2 and extend their winning streak to eight.",
+            "category": "Sports",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "New York Sports Desk",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 8, 2026",
+            "readTime": "6 min read",
+            "imageUrl": "/images/news/devils-rout-rangers-9-2-at-madison-square-garden-as-evangelista-scores-six-points.webp",
+            "imageCaption": "New Jersey Devils forwards celebrate on the ice at Madison Square Garden during Monday night's 9-2 rout of the New York Rangers.",
+            "imageCredit": "NHL.com / Madison Square Garden Photo Wire",
+            "tags": [
+                    "Sports",
+                    "NHL",
+                    "New York Rangers",
+                    "New Jersey Devils",
+                    "Madison Square Garden",
+                    "Luke Evangelista",
+                    "Nico Hischier",
+                    "Hockey"
+            ],
+            "bullets": [
+                    "Luke Evangelista recorded one goal and five assists for six points—the highest single-game total in the NHL this season—tying Kirk Muller's 1986 Devils franchise record.",
+                    "The Devils scored six consecutive goals in 12:10 during the second period to match their franchise single-game record of nine goals and extend their winning streak to eight.",
+                    "J.T. Miller and Tye Kartye scored for the Rangers, who have surrendered 16 goals in two meetings with New Jersey this season ahead of Tuesday's trip to Carolina."
+            ],
+            "body": "NEW YORK — What began as a tight Hudson River rivalry battle at **Madison Square Garden** Monday night turned into a historic demolition in less than 13 minutes, as **Luke Evangelista** tied a 40-year-old franchise record with **six points** and the **New Jersey Devils** buried the **New York Rangers** **9–2** on December 7.\n\nEvangelista finished with one goal and five assists—the highest single-game point total by any NHL player this season—matching **Kirk Muller**’s Devils record set on October 29, 1986, and equaling **Scott Gomez**’s franchise single-game assist mark from March 30, 2003. Captain **Nico Hischier** added a career-high **five points** (two goals, three assists), extending his personal point streak to seven games.\n\n### Six Goals in 12:10 Break the Game Open\n\nNew Jersey (23–8–0) grabbed a 1–0 lead at 16:12 of the first period when Evangelista fed Hischier from below the goal line to chip a shot past Rangers goaltender **Joonas Korpisalo**, who had lost his stick in the crease. New York briefly answered just **18 seconds** into the second period on a power-play goal by **J.T. Miller** to knot the score 1–1.\n\nThen the floor fell out under the Blueshirts. The Devils erupted for **six consecutive goals in a span of 12:10**, chasing Korpisalo after he surrendered seven goals on 30 shots through two periods before **Dylan Garand** relieved him to make eight third-period saves.\n\n- **Secondary Scoring Surge:** Defenseman **Luke Hughes** recorded two goals and an assist, while **Jonas Siegenthaler** snapped a 128-game goal drought and added two assists.\n- **Record-Matching Offense:** New Jersey matched its single-game franchise scoring record—last reached in a 9–0 win at Pittsburgh on Oct. 28, 2000—and set a club record with **16 goals across consecutive games**.\n- **Hellebuyck’s Road Mark:** Devils goaltender **Connor Hellebuyck** stopped **21 shots** to become the first netminder in franchise history to win each of his first seven road decisions.\n\n### Rangers Search for Answers Before Carolina\n\n**Tye Kartye** added New York’s only other goal as the Rangers fell to **15–13–2**, having now been outscored **16–3** across their first two meetings with New Jersey this season following a 7–1 loss in Newark on October 15.\n\n*\"These are hard to swallow,\"* **J.T. Miller** said in a subdued Rangers dressing room. *\"It's embarrassing. It's a humbling feeling. The good news is we play a game tomorrow against one of the best teams in the League. We've got to figure it out quickly and bring a better effort tomorrow.\"*\n\nFor New Jersey—winners of eight straight games with 26 goals over their past four outings—coach **Sheldon Keefe** credited offensive confidence, while Evangelista called the Garden blowout *\"a special night.\"* The rivals meet twice more before New Year’s, on Dec. 15 in Newark and Dec. 22 back at Madison Square Garden.\n\nSource: NHL.com official game summary and Madison Square Garden postgame quotes (Dec. 7–8, 2026)."
+    },
     {
             "id": "wizards-beat-knicks-115-112-at-madison-square-garden-behind-anthony-davis-37",
             "title": "Anthony Davis Scores 37 as Wizards Stun Knicks 115–112 at Madison Square Garden, Extending Skid to Five",
@@ -7841,6 +8100,43 @@ On the stadium infrastructure front, club executives evaluated demonstrations of
   ],
 
   'Science': [
+    {
+            "id": "nasa-launches-1-5-million-heliophysics-prize-for-solar-storm-and-orbital-drag-breakthroughs",
+            "title": "NASA Launches $1.5 Million Heliophysics Prize to Advance Solar Storm Warnings and Lunar Astronaut Safety",
+            "kicker": "SPACE SCIENCE • SOLAR PHYSICS",
+            "summary": "Opening pre-registration on December 7 alongside AGU26, NASA unveiled its inaugural $1.5 million Heliophysics Prize targeting solar radiation storm forecasting for Artemis lunar crews and low-Earth-orbit satellite drag prediction.",
+            "category": "Science",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Space & Earth Science Desk",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 8, 2026",
+            "readTime": "6 min read",
+            "imageUrl": "/images/news/nasa-launches-1-5-million-heliophysics-prize-for-solar-storm-and-orbital-drag-breakthroughs.webp",
+            "imageCaption": "An extreme ultraviolet image captured by NASA's Solar Dynamics Observatory showing a solar flare and prominence eruption capable of driving space weather storms.",
+            "imageCredit": "NASA Goddard Space Flight Center / SDO",
+            "tags": [
+                    "Science",
+                    "NASA",
+                    "Heliophysics",
+                    "Space Weather",
+                    "Solar Storms",
+                    "Artemis",
+                    "Low Earth Orbit",
+                    "AGU26"
+            ],
+            "bullets": [
+                    "NASA opened pre-registration Dec. 7 for its inaugural $1.5 million NASA Heliophysics Prize under the Space Technology Mission Directorate.",
+                    "The challenge targets three critical operational tracks: solar radiation storm warnings for Moon crews, thermosphere neutral-density drag modeling in low-Earth orbit, and Earth radiation-belt forecasting.",
+                    "The launch coincides with the AGU26 conference in San Francisco, where space agencies are accelerating solar-storm readiness ahead of upcoming lunar missions."
+            ],
+            "body": "WASHINGTON & SAN FRANCISCO — As thousands of planetary and space scientists gathered in San Francisco for the opening of the **American Geophysical Union (AGU26)** annual meeting, **NASA** launched pre-registration on December 7 for its inaugural **$1.5 million NASA Heliophysics Prize**—an agency-wide challenge aimed at closing dangerous forecasting gaps in solar radiation storms and satellite orbital drag.\n\nAdministered through NASA’s **Prizes, Challenges, and Crowdsourcing** program within the **Space Technology Mission Directorate**, the competition invites university researchers, commercial space-weather startups, and independent computational physicists to accelerate operational breakthroughs across three high-priority spaceflight tracks.\n\n### Three Critical Tracks for Lunar and Orbital Operations\n\nSpace weather is no longer an abstract astrophysical concern. With NASA preparing sustained crewed operations around the Moon under the Artemis architecture and commercial operators managing tens of thousands of satellites in congested low-Earth orbit (LEO), sudden solar eruptions carry immediate operational stakes.\n\n- **Solar Radiation Storm Safety at the Moon:** NASA is seeking improved short-term warnings, longer-range probabilistic predictions, and physical modeling of energetic solar particle storms reaching cislunar space. Better lead times will allow lunar surface crews and mission controllers to balance radiation sheltering with productive surface extravehicular operations.\n- **Thermosphere Density and LEO Orbital Drag:** Intense solar flares and geomagnetic storms heat and expand Earth’s upper atmosphere, sharply increasing aerodynamic drag on satellites and orbital debris. Improved observational or modeling predictions of thermosphere neutral density directly strengthen collision-risk assessments and spacecraft maneuvering decisions.\n- **Earth Radiation Belt Modeling:** A third track focuses on dynamic modeling of Earth’s Van Allen radiation belts, where trapped high-energy particles pose recurring hazards to communications, navigation, and Earth-observing satellites.\n\n### Building Operational Resilience After Recent Solar Cycles\n\nAgency scientists highlighted lessons learned from severe geomagnetic storms—including the intense May 2024 solar storm whose lingering upper-atmosphere disturbances researchers continue to analyze in San Francisco this week. Even moderate errors in atmospheric drag models during geomagnetic surges can shift satellite trajectory predictions by kilometers within hours, complicating automated conjunction warnings.\n\nBy pairing prize incentives with open benchmark datasets drawn from NASA’s **Solar Dynamics Observatory** and heliophysics fleet, program managers aim to bridge the persistent gap between academic solar physics papers and real-time operational tools used by mission control rooms.\n\nFull competition rules, judging criteria, and formal launch schedules are being rolled out through the official Heliophysics Prize portal as NASA’s science directorate expands both solar-monitoring models and data-driven forecasting pipelines heading into 2027.\n\nSource: NASA Space Technology Mission Directorate announcement and AGU26 space-weather briefings (Dec. 7, 2026)."
+    },
     {
             "id": "nasa-unveils-nancy-grace-roman-space-telescope-first-images-at-agu",
             "title": "NASA to Unveil First Panoramic Deep-Space Images From Nancy Grace Roman Telescope Today",
@@ -8744,6 +9040,43 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
   ],
 
   'Opinion': [
+    {
+            "id": "fed-independence-is-wall-streets-real-anchor-entering-december-fomc",
+            "title": "As the Fed Meets Under White House Fire, Central Bank Independence Is Wall Street’s Real Anchor",
+            "kicker": "EDITORIAL • MONETARY POLICY",
+            "summary": "With the Federal Reserve opening its December 8–9 policy meeting amid sticky inflation and White House demands for rate cuts, preserving institutional independence matters far more to American households than a single quarter-point move.",
+            "category": "Opinion",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Editorial Board",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 8, 2026",
+            "readTime": "6 min read",
+            "imageUrl": "/images/news/fed-independence-is-wall-streets-real-anchor-entering-december-fomc.webp",
+            "imageCaption": "The Marriner S. Eccles Federal Reserve Board Building in Washington, where the Federal Open Market Committee opens its two-day December policy meeting today.",
+            "imageCredit": "Federal Reserve / Washington Editorial Archive",
+            "tags": [
+                    "Opinion",
+                    "Editorial",
+                    "Federal Reserve",
+                    "FOMC",
+                    "Inflation",
+                    "Interest Rates",
+                    "Wall Street",
+                    "Monetary Policy"
+            ],
+            "bullets": [
+                    "As the FOMC convenes Dec. 8–9 with markets pricing in over 95% odds of a 25-basis-point hike to 4.00%–4.25%, President Trump has publicly pressured the central bank to cut rates instead.",
+                    "Monday's equity sell-off—driven by the collapsed Tesla-SpaceX merger and Nvidia control disclosures—underscores how fragile long-term capital markets become when policy credibility is questioned.",
+                    "History shows that political interference in interest-rate decisions raises long-term Treasury yields and inflation expectations, hurting working families most."
+            ],
+            "body": "WASHINGTON — Inside the marble walls of the **Marriner S. Eccles Federal Reserve Board Building**, policymakers gather today, **December 8**, for the final two-day **Federal Open Market Committee (FOMC)** meeting of 2026. Rarely has a routine winter policy session carried heavier institutional weight.\n\nDriven by stubborn inflation readings holding persistently above the central bank’s **2 percent** target, bond traders have priced in roughly **95 percent odds** of a **25-basis-point rate hike** tomorrow, lifting the federal funds target range to **4.00–4.25 percent**. Yet even as the data point in one direction, **President Donald Trump** has intensified public pressure demanding that the central bank slash borrowing costs instead.\n\n### Why Independence Protects Households, Not Just Bond Traders\n\nEvery president in modern history has occasionally chafed at tighter monetary policy. Few, however, have so openly challenged the premise that interest rates should be set by economic evidence rather than executive preference. That distinction is not an academic nicety; it is the bedrock of American financial stability.\n\n- **Credibility Anchors Long-Term Mortgages:** When investors believe the Federal Reserve will act decisively against inflation regardless of election cycles or White House criticism, long-term **10-year Treasury yields** and 30-year mortgage rates stay lower than they otherwise would.\n- **The Cost of Political Interference:** Global economic history offers a blunt warning. Whenever central banks yield to executive pressure to run the printing press hot against sticky price growth, bond markets demand higher inflation risk premiums—driving up borrowing costs for every homebuyer, small business, and municipal transit authority in New York and across the nation.\n- **Navigating Fragile Equity Sentiment:** Monday’s market retreat—where the **Nasdaq** shed 1.49 percent and the **S&P 500** fell 1.02 percent following the collapsed **Tesla–SpaceX** merger and **Nvidia**’s accounting-control disclosures—demonstrated how rapidly valuations reprice when uncertainty mounts. Adding doubts over Fed autonomy to that mix would risk destabilizing credit markets far more than a quarter-point rate adjustment.\n\n### Honest Accountability Without Intimidation\n\nDefending central bank independence does not mean treating Federal Reserve forecasts as infallible. Policymakers have misread inflation inflection points before, and Congress holds every right to scrutinize the **Summary of Economic Projections** and updated 2027 \"dot plot\" through rigorous oversight hearings.\n\nWhat the country cannot afford is turning monetary policy into a loyalty test. Tomorrow afternoon, investors and working families alike need to see that the Federal Reserve remains governed by price stability and maximum employment—not by political volume from Pennsylvania Avenue.\n\nSource: Newyorkerherald Editorial Board analysis based on FOMC Dec. 8–9, 2026 policy preview and U.S. market data."
+    },
     {
             "id": "us-caribbean-boat-strikes-legal-and-constitutional-reckoning-at-248-deaths",
             "title": "At 248 Deaths, Washington’s Caribbean Boat Strikes Demand Legal Accountability and Congressional Oversight",
@@ -9946,46 +10279,46 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
   const all = getAllArticles();
   const mapping: Record<string, string[]> = {
     us: [
+      'hochul-proposes-3-billion-tax-hikes-to-fund-universal-child-care',
       'mamdani-secures-emergency-visas-from-trump-for-flatbush-and-chef-liang-families',
       'mamdani-completes-50m-brooklyn-porous-pavement-flood-project',
-      'mamdani-completes-116th-street-bus-bike-safety-overhaul-in-harlem',
-      'mamdani-unveils-6300-mile-nyc-five-year-streets-master-plan'
+      'mamdani-completes-116th-street-bus-bike-safety-overhaul-in-harlem'
     ],
     politics: [
       VAZQUEZ_NOV2019_ID,
+      'chuck-schumer-announces-2028-retirement-at-world-trade-center',
       'trump-signs-bipartisan-american-affordability-and-jobs-act-permitting-overhaul',
-      'house-republicans-close-in-on-stricter-three-branch-stock-trading-ban',
-      'supreme-court-hears-second-amendment-arguments-on-ar-15-bans'
+      'house-republicans-close-in-on-stricter-three-branch-stock-trading-ban'
     ],
     business: [
+      'tesla-and-spacex-call-off-merger-talks-over-valuation-deadlock',
       'wall-street-braces-for-fed-rate-decision-after-shock-6000-job-loss-and-nvidia-slide',
       'dow-snaps-seven-day-win-streak-as-salesforce-tumbles-and-crypto-slides',
-      'dow-surges-322-points-as-investors-rotate-out-of-tech-into-defensives',
-      'wall-street-opens-december-higher-as-ism-manufacturing-holds-55-4'
+      'dow-surges-322-points-as-investors-rotate-out-of-tech-into-defensives'
     ],
     tech: [
+      'california-lawmakers-unveil-ai-safety-bill-to-embed-auditors-in-labs',
       'nsa-weighs-security-clearances-for-ai-labs-over-cryptography-research',
       'openai-google-apple-microsoft-urge-post-quantum-encryption-over-ai-risks',
-      'openai-rolls-out-proactive-dots-ai-agent-to-chatgpt-plus-subscribers',
-      'amazon-and-nvidia-launch-vera-rubin-ultraservers-and-ergo-open-model'
+      'openai-rolls-out-proactive-dots-ai-agent-to-chatgpt-plus-subscribers'
     ],
     entertainment: [
+      'the-odyssey-leads-84th-golden-globe-nominations-with-nine-nods',
       'kennedy-center-honors-moves-to-capital-one-arena-for-49th-annual-gala',
       'oscars-to-move-to-youtube-in-415m-five-year-streaming-deal',
-      'broadway-shatters-thanksgiving-box-office-record-at-49-million-led-by-hamilton',
-      'olivia-wildes-the-invite-wins-best-feature-at-36th-gotham-awards'
+      'broadway-shatters-thanksgiving-box-office-record-at-49-million-led-by-hamilton'
     ],
     sports: [
+      'devils-rout-rangers-9-2-at-madison-square-garden-as-evangelista-scores-six-points',
       'wizards-beat-knicks-115-112-at-madison-square-garden-behind-anthony-davis-37',
       'new-york-rangers-rout-san-jose-sharks-10-3-at-madison-square-garden',
-      'bucks-beat-towns-less-knicks-114-103-as-nets-top-thunder-119-111',
-      'new-york-knicks-to-skip-white-house-visit-during-washington-trip'
+      'bucks-beat-towns-less-knicks-114-103-as-nets-top-thunder-119-111'
     ],
     science: [
+      'nasa-launches-1-5-million-heliophysics-prize-for-solar-storm-and-orbital-drag-breakthroughs',
       'nasa-unveils-nancy-grace-roman-space-telescope-first-images-at-agu',
       'nasa-human-spaceflight-chief-lori-glaze-to-retire-after-19-years',
-      'nasas-europa-clipper-executes-earth-gravity-assist-flyby-toward-jupiter',
-      'nasa-terra-satellite-ends-science-operations-after-27-years'
+      'nasas-europa-clipper-executes-earth-gravity-assist-flyby-toward-jupiter'
     ]
   };
 
