@@ -10,11 +10,11 @@ export default function CurvedFooter() {
   };
 
   const topCategories = [
-    { name: 'U.S. News', href: '/us' },
-    { name: 'Politics & Policy', href: '/politics' },
-    { name: 'Business & Markets', href: '/business' },
-    { name: 'Tech', href: '/tech' },
-    { name: 'Culture & Entertainment', href: '/entertainment' },
+    { name: 'New York & Metro', href: '/us' },
+    { name: 'Government & Public Institutions', href: '/politics' },
+    { name: 'Business, Labor & Technology', href: '/business' },
+    { name: 'Courts & Accountability', href: '/courts' },
+    { name: 'Opinion', href: '/opinion' },
   ];
 
   const institutional = [

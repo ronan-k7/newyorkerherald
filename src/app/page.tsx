@@ -3,7 +3,6 @@ import CurvedHeader from '@/components/Header/CurvedHeader';
 import CurvedBentoHero from '@/components/Hero/CurvedBentoHero';
 import ExecutiveDigest from '@/components/Sections/ExecutiveDigest';
 import CurvedDepartmentPortals from '@/components/CategorySection/CurvedDepartmentPortals';
-import InvestigativeDossier from '@/components/Sections/InvestigativeDossier';
 import PhotojournalismGallery from '@/components/Sections/PhotojournalismGallery';
 import WeekendLongReads from '@/components/Sections/WeekendLongReads';
 import CurvedOpinionStream from '@/components/Opinion/CurvedOpinionStream';
@@ -28,13 +27,10 @@ export default function HomePage() {
         {/* 2. Top Stories: Executive Speed-Read Briefing */}
         <ExecutiveDigest />
 
-        {/* 3. Core Department Portals: U.S., Politics, Business & Economy, Tech, Entertainment, Sports, Science */}
+        {/* 3. Core Department Portals: New York & Metro, Government & Public Institutions, Business & Tech, Courts */}
         <CurvedDepartmentPortals />
 
-        {/* 4. Investigation: Deep-Dive Investigative Dossier */}
-        <InvestigativeDossier />
-
-        {/* 5. Photojournalism & Visual Field Essays */}
+        {/* 4. Photojournalism & Visual Field Essays */}
         <PhotojournalismGallery />
 
         {/* 6. Weekend Long-Reads & Literary Essays */}

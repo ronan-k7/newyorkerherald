@@ -1,5 +1,6 @@
 import { getAllArticles, getArticleUrl } from '@/data/newsData';
 import { SITE_URL, parsePublishedTimeToIso } from '@/lib/siteConfig';
+import { isNoindexArticle } from '@/lib/editorialPolicyRules';
 
 export const revalidate = 300;
 
@@ -24,7 +25,7 @@ export async function GET() {
       const publishedMs = Date.parse(iso);
       return { article, iso, publishedMs };
     })
-    .filter(({ article, publishedMs }) => Boolean(article?.id) && Number.isFinite(publishedMs) && publishedMs >= cutoffMs)
+    .filter(({ article, publishedMs }) => Boolean(article?.id) && !isNoindexArticle(article.id) && Number.isFinite(publishedMs) && publishedMs >= cutoffMs)
     .sort((a, b) => b.publishedMs - a.publishedMs)
     .filter(({ article }) => {
       const url = `${SITE_URL}${getArticleUrl(article)}`;

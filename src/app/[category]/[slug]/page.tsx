@@ -3,6 +3,7 @@ import { notFound, permanentRedirect } from 'next/navigation';
 import { getAllArticles, getArticleById, getArticleUrl, getCategorySlugFromCategoryName } from '@/data/newsData';
 import ArticleClientWrapper from './ArticleClientWrapper';
 import { SITE_URL, parsePublishedTimeToIso } from '@/lib/siteConfig';
+import { isNoindexArticle } from '@/lib/editorialPolicyRules';
 import { VAZQUEZ_SENTENCING_ID } from '@/data/vazquezSentencingArticle';
 import {
   VAZQUEZ_NOV2019_ID,
@@ -412,6 +413,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: {
       canonical: canonicalUrl,
     },
+    ...(isNoindexArticle(slug) ? { robots: { index: false, follow: false } } : {}),
     openGraph: {
       title: article.title,
       description: article.summary,

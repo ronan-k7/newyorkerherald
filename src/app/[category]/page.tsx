@@ -1,22 +1,13 @@
 import type { Metadata } from 'next';
 import { notFound, permanentRedirect } from 'next/navigation';
 import { CATEGORIES_META } from '@/data/newsData';
+import { ACTIVE_CATEGORY_SLUGS } from '@/lib/editorialPolicyRules';
 import CategoryPageClient from './CategoryPageClient';
 import { SITE_URL } from '@/lib/siteConfig';
 
 export const revalidate = 300;
 
-const CANONICAL_CATEGORIES = [
-  'us',
-  'politics',
-  'business',
-  'tech',
-  'entertainment',
-  'sports',
-  'science',
-  'opinion',
-  'investigation',
-];
+const CANONICAL_CATEGORIES = [...ACTIVE_CATEGORY_SLUGS];
 
 export function generateStaticParams() {
   return CANONICAL_CATEGORIES.map((category) => ({ category }));
@@ -24,8 +15,8 @@ export function generateStaticParams() {
 
 const VALID_CATEGORIES = new Set([
   ...CANONICAL_CATEGORIES,
+  'tech',
   'tech-ai',
-  'health-science'
 ]);
 
 type Props = {
@@ -35,10 +26,10 @@ type Props = {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { category } = await params;
   const catLower = category?.toLowerCase();
-  const resolvedSlug = catLower === 'tech-ai' ? 'tech' : catLower === 'health-science' ? 'science' : catLower;
+  const resolvedSlug = catLower === 'tech-ai' || catLower === 'tech' ? 'business' : catLower;
   const meta = CATEGORIES_META[resolvedSlug] || CATEGORIES_META[catLower];
   const displayName = meta?.name || (catLower ? catLower.toUpperCase() : 'News');
-  const description = meta?.description || `In-depth ${displayName} reporting, real-time intelligence, and verified news dispatches.`;
+  const description = meta?.description || `Focused ${displayName} coverage on New York policy, markets, and public institutions.`;
   const canonicalUrl = `${SITE_URL}/${resolvedSlug}`;
   const categoryImageUrl = resolvedSlug === 'us'
     ? `${SITE_URL}/images/news/alina-habba-image.webp`
@@ -85,7 +76,7 @@ export default async function CategoryDirectPage({ params }: Props) {
     notFound();
   }
 
-  const resolvedSlug = catLower === 'tech-ai' ? 'tech' : catLower === 'health-science' ? 'science' : catLower;
+  const resolvedSlug = catLower === 'tech-ai' || catLower === 'tech' ? 'business' : catLower;
   if (resolvedSlug !== catLower) {
     permanentRedirect(`/${resolvedSlug}`);
   }

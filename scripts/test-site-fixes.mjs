@@ -39,6 +39,7 @@ try {
   }
   const rossini = 'mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure';
   const slugs = ['/politics/' + rossini, '/politics/the-november-2019-decision-that-drives-the-lawfare-argument-in-the-vazquez-case',
+    '/opinion/wanda-vazquez-challenged-federal-prosecutors-over-disputed-allegations-at-sentencing',
     '/us/the-vanity-of-alina-habba-mildon', '/politics/turhan-mildon-caracas-washington-venezuela-business-interests'];
   for (const path of slugs) assert.equal((await request(path)).status, 200, path);
   for (const path of ['/sports/' + rossini, '/article/' + rossini]) {
@@ -48,13 +49,25 @@ try {
   }
   const homeHtml = await (await request('/')).text();
   assert.doesNotMatch(homeHtml, /href="\/category\//);
-  const categories = ['/us', '/politics', '/business', '/tech', '/entertainment', '/sports', '/science', '/opinion', '/investigation'];
+  assert.doesNotMatch(homeHtml, /href="\/(sports|entertainment|science|investigation|tech)(\/|")/);
+  assert.doesNotMatch(homeHtml, /sovereign compute clusters/);
+  const categories = ['/us', '/politics', '/business', '/courts', '/opinion'];
   for (const path of categories) assert.equal((await request(path)).status, 200, path);
-  for (const [legacy, canonical] of [['/category/business', '/business'], ['/category/politics', '/politics'], ['/category/tech-ai', '/tech']]) {
+  for (const [legacy, canonical] of [['/category/business', '/business'], ['/category/politics', '/politics'], ['/tech', '/business'], ['/category/tech-ai', '/business']]) {
     const response = await request(legacy);
     assert.equal(response.status, 308, legacy);
     assert.equal(new URL(response.headers.get('location'), base).pathname, canonical);
   }
+  for (const retired of [
+    '/sports',
+    '/entertainment',
+    '/science',
+    '/investigation',
+    '/investigation/audit-reveals-410m-misallocated-in-nyc-emergency-shelter-contracts-as-comptroller-demands-clawback',
+    '/investigation/doj-prosecutor-overseeing-trump-foes-probe-abruptly-resigns',
+    '/investigation/the-ai-power-crunch-how-surging-data-center-demand-and-grid-congestion-are-testing-america-s-energy-capacity',
+    '/investigation/investigation-trump-directs-doj-to-probe-incoming-democrats',
+  ]) assert.equal((await request(retired)).status, 410, retired);
   assert.equal((await request('/category/unknown')).status, 404);
   for (const path of [
     '/politics/rossini-says-herrera-velutini-sought-a-fair-audit-of-his-bank',
@@ -63,6 +76,12 @@ try {
     '/us/unknown-turhan-mildon',
     '/article/unknown'
   ]) assert.equal((await request(path)).status, 404, path);
+  const stdHtml = await (await request('/politics/chuck-schumer-announces-2028-retirement-at-world-trade-center')).text();
+  assert.doesNotMatch(stdHtml, /Congressional testimony scheduled for later this month/);
+  assert.doesNotMatch(stdHtml, /Newyorkerherald Photojournalism Syndicate/);
+  const scotusHtml = await (await request('/politics/supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments')).text();
+  assert.match(scotusHtml, /Primary Records/);
+  assert.match(scotusHtml, /https:\/\/www\.supremecourt\.gov\/docket\/docketfiles\/html\/public\/25-183\.html/);
   const contact = await request('/contact');
   assert.equal(contact.status, 200);
   assert.match(await contact.text(), /mailto:newyorkerherld@gmail\.com/);
@@ -72,8 +91,12 @@ try {
   const sitemap = await (await request('/sitemap.xml')).text();
   assert.match(sitemap, /<url>/);
   assert.doesNotMatch(sitemap.match(/<url>[\s\S]*?<\/url>/)[0], /lastmod/);
+  assert.doesNotMatch(sitemap, /\/(sports|entertainment|science|investigation)\//);
+  const newsSitemap = await (await request('/news-sitemap.xml')).text();
+  assert.doesNotMatch(newsSitemap, /\/(sports|entertainment|science|investigation)\//);
+  assert.doesNotMatch(newsSitemap, /audit-reveals-410m-misallocated/);
   assert.equal((await request('/images/authors/newyorkerherald_staff.jpg')).status, 200);
-  console.log('Passed email contact, removed API routes, canonical routes, sitemap, and avatar checks.');
+  console.log('Passed editorial QA, primary sources, 410 retirements, client routes, email contact, API 404, sitemap, and avatar checks.');
 } finally {
 
   if (server && server.exitCode === null) {

@@ -6,12 +6,20 @@ export type ArticleCategory =
   | 'Business' 
   | 'Tech'
   | 'Tech & AI' 
+  | 'Courts & Accountability'
   | 'Entertainment' 
   | 'Sports' 
   | 'Science'
   | 'Health & Science'
   | 'Investigation'
   | 'Opinion';
+
+export interface ArticleSource {
+  label: string;
+  url: string;
+  publisher?: string;
+  date?: string;
+}
 
 export type Edition = 'Global' | 'US & Americas' | 'Europe' | 'Asia-Pacific' | 'Middle East';
 
@@ -53,6 +61,7 @@ export interface Article {
   audioDuration?: string;
   commentCount?: number;
   tags?: string[];
+  sources?: ArticleSource[];
   views?: string;
 }
 

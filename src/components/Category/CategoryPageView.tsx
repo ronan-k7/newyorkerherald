@@ -18,11 +18,11 @@ export default function CategoryPage() {
 
   const categoryArticles = getArticlesByCategorySlug(slug);
   const articles = categoryArticles.length > 0 ? categoryArticles : allArts;
-  const resolvedSlug = slug === 'tech-ai' ? 'tech' : slug === 'health-science' ? 'science' : slug;
+  const resolvedSlug = slug === 'tech-ai' || slug === 'tech' ? 'business' : slug === 'health-science' ? 'science' : slug;
   const categoryMeta = CATEGORIES_META[resolvedSlug] || CATEGORIES_META[slug];
   const info = {
     name: categoryMeta?.name || slug.replace(/-/g, ' ').toUpperCase(),
-    description: categoryMeta?.description || 'Curated field reporting, investigative analyses, and primary-source verified journalism from the Newyorkerherald global newsroom.',
+    description: categoryMeta?.description || 'Focused coverage of New York policy, markets, public institutions, and courts.',
     accentColor: categoryMeta?.accentColor || 'var(--brand-primary)'
   };
 
@@ -31,7 +31,7 @@ export default function CategoryPage() {
   const sidebarDispatches = articles.length > 4 ? articles.slice(4, 8) : allArts.filter(a => a.id !== lead.id && !streamStories.some(s => s.id === a.id)).slice(0, 4);
   const bottomArchive = articles.length > 8 ? articles.slice(8) : articles.slice(1);
 
-  const filterTabs = ['All Reporting', 'Investigations', 'Policy Briefs', 'Spotlights', 'Full Archive'];
+  const filterTabs = ['All Reporting', 'Policy & Legislation', 'Markets & Labor', 'Courts & Filings'];
 
   return (
     <main style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
@@ -57,7 +57,7 @@ export default function CategoryPage() {
         }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'flex-end', marginBottom: '6px' }}>
             <span style={{ fontSize: '0.72rem', color: 'var(--text-muted)', fontWeight: 600 }}>
-              {articles.length} Verified Dispatches • Live Wire Active
+              {articles.length} Dispatches • Section Archive
             </span>
           </div>
 
@@ -117,7 +117,7 @@ export default function CategoryPage() {
                 </div>
               </Link>
               <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.66rem', color: 'var(--text-muted)' }}>
-                <span>Lead Investigation Photo • Newyorkerherald Wire</span>
+                <span>{lead.imageCaption || ''}</span>
                 <span>Verified Primary Dispatch</span>
               </div>
             </div>

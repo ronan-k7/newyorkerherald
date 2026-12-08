@@ -1,5 +1,9 @@
 import { Article, OpinionColumn, FactCheckItem, PhotoStory, VideoItem, PodcastEpisode } from '@/types/news';
 import {
+  isArticleRemovedOrPaused,
+  COURTS_CURATED_IDS,
+} from '@/lib/editorialPolicyRules';
+import {
   VAZQUEZ_SENTENCING_ID,
   VAZQUEZ_SENTENCING_TITLE,
   VAZQUEZ_SENTENCING_DECK,
@@ -228,6 +232,18 @@ Yet behind the glamour of Washington, the prestige of presidential proximity and
       "Infrastructure",
       "Congress",
       "Transit Funding"
+    ],
+    "sources": [
+      {
+        "label": "Office of the Mayor of New York City — Official News",
+        "publisher": "NYC.gov",
+        "url": "https://www.nyc.gov/office-of-the-mayor/news.page"
+      },
+      {
+        "label": "NYC Department of Transportation (NYC DOT)",
+        "publisher": "NYC.gov",
+        "url": "https://www.nyc.gov/html/dot/html/home/home.shtml"
+      }
     ]
   },
   {
@@ -2525,6 +2541,18 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
                     "Subway Safety",
                     "Visas"
             ],
+            "sources": [
+                    {
+                            "label": "Office of the Mayor of New York City — Official News",
+                            "publisher": "NYC.gov",
+                            "url": "https://www.nyc.gov/office-of-the-mayor/news.page"
+                    },
+                    {
+                            "label": "The White House — Official Briefing Room",
+                            "publisher": "WhiteHouse.gov",
+                            "url": "https://www.whitehouse.gov/briefing-room/"
+                    }
+            ],
             "bullets": [
                     "Mayor Zohran Mamdani announced that President Donald Trump approved emergency visas for relatives of victims of the Nov. 11 Flatbush building collapse.",
                     "The federal approval also grants entry to the son and family of Liang Jie Cai ('Jacky'), a 42-year-old chef killed in a Brooklyn subway assault.",
@@ -2632,6 +2660,18 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
             "Public Transit",
             "Bike Lanes",
             "Urban Policy"
+        ],
+        "sources": [
+            {
+                "label": "NYC Department of Transportation — Official Portal",
+                "publisher": "NYC.gov",
+                "url": "https://www.nyc.gov/html/dot/html/home/home.shtml"
+            },
+            {
+                "label": "Office of the Mayor of New York City — Official News",
+                "publisher": "NYC.gov",
+                "url": "https://www.nyc.gov/office-of-the-mayor/news.page"
+            }
         ],
         "bullets": [
             "Mayor Zohran Mamdani and DOT Commissioner Mike Flynn unveiled 'Around the World in 6,300 Miles,' New York City's legally mandated five-year Streets Master Plan for 2027–2031.",
@@ -2996,6 +3036,18 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
         "Infrastructure",
         "Congress",
         "Transit Funding"
+      ],
+      "sources": [
+        {
+          "label": "Office of the Mayor of New York City — Official News",
+          "publisher": "NYC.gov",
+          "url": "https://www.nyc.gov/office-of-the-mayor/news.page"
+        },
+        {
+          "label": "NYC Department of Transportation (NYC DOT)",
+          "publisher": "NYC.gov",
+          "url": "https://www.nyc.gov/html/dot/html/home/home.shtml"
+        }
       ]
     },
     {
@@ -3378,6 +3430,18 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
                     "Washington DC",
                     "Congress"
             ],
+            "sources": [
+                    {
+                            "label": "U.S. Department of Justice — Office of Public Affairs",
+                            "publisher": "Justice.gov",
+                            "url": "https://www.justice.gov/opa"
+                    },
+                    {
+                            "label": "The White House — Official Briefing Room",
+                            "publisher": "WhiteHouse.gov",
+                            "url": "https://www.whitehouse.gov/briefing-room/"
+                    }
+            ],
             "bullets": [
                     "Vice President JD Vance confirmed the White House crafted a legal mechanism to direct $300 million from TikTok's August COPPA privacy settlement toward D.C. construction.",
                     "Projects slated for the non-appropriated National Park Service account include Trump's proposed 250-foot triumphal arch near Arlington and Potomac promenade upgrades.",
@@ -3522,6 +3586,23 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
             "Constitutional Law",
             "Gun Policy"
         ],
+        "sources": [
+            {
+                "label": "U.S. Supreme Court Docket No. 25-238 (Khaya v. Cook County)",
+                "publisher": "SupremeCourt.gov",
+                "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-238.html"
+            },
+            {
+                "label": "U.S. Supreme Court Docket No. 25-566 (Grant v. Higgins)",
+                "publisher": "SupremeCourt.gov",
+                "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-566.html"
+            },
+            {
+                "label": "U.S. Supreme Court Oral Argument Transcripts (2026 Term)",
+                "publisher": "SupremeCourt.gov",
+                "url": "https://www.supremecourt.gov/oral_arguments/argument_transcript/2026"
+            }
+        ],
         "bullets": [
             "The U.S. Supreme Court heard oral arguments on December 2, 2026, in consolidated cases Khaya v. Cook County (25-238) and Grant v. Higgins (25-566).",
             "Challengers and Solicitor General D. John Sauer argue AR-15 rifles are in common lawful use nationwide and protected under Heller and Bruen.",
@@ -3556,6 +3637,18 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
             "Crowther v. Board of Regents",
             "Higher Education",
             "Civil Rights"
+        ],
+        "sources": [
+            {
+                "label": "U.S. Supreme Court Docket No. 25-183 (Crowther v. Board of Regents)",
+                "publisher": "SupremeCourt.gov",
+                "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-183.html"
+            },
+            {
+                "label": "U.S. Supreme Court Oral Argument Transcripts (2026 Term)",
+                "publisher": "SupremeCourt.gov",
+                "url": "https://www.supremecourt.gov/oral_arguments/argument_transcript/2026"
+            }
         ],
         "bullets": [
             "The Supreme Court heard oral arguments Nov. 30, 2026, in Crowther v. Board of Regents of the University System of Georgia (Docket No. 25-183).",
@@ -4446,6 +4539,13 @@ In Washington, national security officials convened in the White House Situation
                     "Dow Jones",
                     "S&P 500",
                     "Economy"
+            ],
+            "sources": [
+                    {
+                            "label": "Federal Reserve FOMC Calendars & Monetary Policy Statements",
+                            "publisher": "FederalReserve.gov",
+                            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+                    }
             ],
             "bullets": [
                     "The U.S. economy unexpectedly shed 6,000 jobs in November alongside 78,000 in downward revisions for September and October, defying forecasts of ~86,000 gains.",
@@ -9070,6 +9170,18 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
                     "Wall Street",
                     "Monetary Policy"
             ],
+            "sources": [
+                    {
+                            "label": "Federal Reserve FOMC Calendars & Monetary Policy Statements",
+                            "publisher": "FederalReserve.gov",
+                            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+                    },
+                    {
+                            "label": "The White House — Official Briefing Room",
+                            "publisher": "WhiteHouse.gov",
+                            "url": "https://www.whitehouse.gov/briefing-room/"
+                    }
+            ],
             "bullets": [
                     "As the FOMC convenes Dec. 8–9 with markets pricing in over 95% odds of a 25-basis-point hike to 4.00%–4.25%, President Trump has publicly pressured the central bank to cut rates instead.",
                     "Monday's equity sell-off—driven by the collapsed Tesla-SpaceX merger and Nvidia control disclosures—underscores how fragile long-term capital markets become when policy credibility is questioned.",
@@ -9959,93 +10071,53 @@ export const CATEGORIES_META: Record<string, {
 }> = {
   'us': {
     slug: 'us',
-    name: 'U.S. News & National Affairs',
-    tagline: 'Domestic Dispatches, Regional Enterprise, Public Safety & American Life',
-    description: 'Authoritative dispatches on American civil affairs, domestic aviation, public emergencies, investigative profiles, and local enterprise across the nation.',
+    name: 'New York & Metro',
+    tagline: 'New York City & State Policy, Infrastructure, Civic Governance',
+    description: 'Focused reporting on New York City and state government, regional infrastructure, housing policy, public finance, and metro affairs.',
     accentColor: 'var(--brand-primary)',
-    topics: ['Alina Habba Inquiry', 'Florida Aviation', 'Colorado Floods', 'Public Safety', 'Domestic Enterprise'],
+    topics: ['New York City Policy', 'Transit & Infrastructure', 'State Budget', 'Public Safety', 'Housing'],
     editorInChief: 'Newyorkerherald Staff',
-    bureau: 'National News Desk'
+    bureau: 'New York Metro Desk'
   },
   'politics': {
     slug: 'politics',
-    name: 'Politics & Government',
-    tagline: 'Capitol Hill, 2026 Midterms, White House & Judiciary',
-    description: 'Comprehensive coverage of legislative battles, the 2026 midterm elections, federal regulatory agencies, and constitutional jurisprudence.',
+    name: 'Government & Public Institutions',
+    tagline: 'Capitol Hill, Federal Agencies, Legislative Oversight & Policy',
+    description: 'Coverage of legislative governance, federal regulatory oversight, constitutional institutions, and public policy.',
     accentColor: 'var(--brand-primary)',
-    topics: ['2026 Midterms', 'Early Voting', 'Capitol Hill', 'Supreme Court', 'Election Jurisprudence'],
+    topics: ['Capitol Hill', 'Federal Agencies', 'Regulatory Oversight', 'Elections', 'Governance'],
     editorInChief: 'Newyorkerherald Staff',
     bureau: 'Washington D.C. Bureau'
   },
   'business': {
     slug: 'business',
-    name: 'Business & Economy',
-    tagline: 'Global Markets, Trade Policy, Energy & Macroeconomics',
-    description: 'In-depth intelligence on international trade, central bank interest rate forecasts, energy commodities, and corporate capital restructuring.',
+    name: 'Business, Labor & Technology',
+    tagline: 'Markets, Corporate Governance, Labor & Tech Regulation',
+    description: 'Reporting on capital markets, central bank policy, corporate governance, labor markets, AI safety regulation, and financial technology.',
     accentColor: 'var(--accent-amber)',
-    topics: ['U.S.-Canada Trade', 'Crude Oil', 'Payment Swipe Fees', 'Corporate Spin-offs', 'Federal Reserve'],
+    topics: ['Capital Markets', 'Federal Reserve', 'Corporate Governance', 'Labor', 'Tech Regulation'],
     editorInChief: 'Newyorkerherald Staff',
     bureau: 'New York Financial Bureau'
   },
-  'tech': {
-    slug: 'tech',
-    name: 'Tech',
-    tagline: 'Artificial Intelligence, Semis, Cloud Compute & Aerospace',
-    description: 'Authoritative reporting on artificial intelligence infrastructure, semiconductor export policy, commercial spaceflight, and digital sovereignty.',
-    accentColor: 'var(--accent-cobalt)',
-    topics: ['AI Infrastructure Spend', 'Nvidia Geopolitics', 'Community Pushback', 'SpaceX Starlink', 'Open-Source AI'],
+  'courts': {
+    slug: 'courts',
+    name: 'Courts & Accountability',
+    tagline: 'Federal & State Dockets, Judicial Rulings & Enforcement',
+    description: 'Documented reporting on Supreme Court arguments, federal appellate decisions, regulatory enforcement, and court filings.',
+    accentColor: 'var(--brand-primary)',
+    topics: ['Supreme Court', 'Federal Courts', 'First Amendment', 'Constitutional Oversight', 'Legal Dockets'],
     editorInChief: 'Newyorkerherald Staff',
-    bureau: 'San Francisco Tech Bureau'
-  },
-  'entertainment': {
-    slug: 'entertainment',
-    name: 'Culture & Entertainment',
-    tagline: 'Hollywood IP, Interactive Gaming, Media Streaming & Box Office',
-    description: 'Critical coverage of studio mergers, intellectual property convergence, interactive video gaming, and global cultural trends.',
-    accentColor: 'var(--accent-plum)',
-    topics: ['Paramount Skydance', 'Interactive Gaming', 'Streaming Economics', 'Hollywood Creative Guilds'],
-    editorInChief: 'Newyorkerherald Staff',
-    bureau: 'Los Angeles Bureau'
-  },
-  'sports': {
-    slug: 'sports',
-    name: 'Sports & Athletics',
-    tagline: 'Marathons, NFL, NBA, Sports Analytics & League Business',
-    description: 'Fast-paced reporting on premier athletic championships, pro league standings, athlete biomechanics, and sports franchise investments.',
-    accentColor: 'var(--accent-emerald)',
-    topics: ['NYC Marathon 2026', 'NFL Week 9', 'NBA Action', 'MLB Tech Summit', 'Franchise Valuation'],
-    editorInChief: 'Newyorkerherald Staff',
-    bureau: 'National Sports Desk'
-  },
-  'science': {
-    slug: 'science',
-    name: 'Science',
-    tagline: 'Earth Science, Chronobiology, Clean Tech & Clinical Innovation',
-    description: 'Rigorous reporting on geophysics discoveries, sleep medicine research, energy storage breakthroughs, and environmental public health.',
-    accentColor: 'var(--accent-emerald)',
-    topics: ['Daylight Saving Time', 'Yellowstone Volcanology', 'Solid-State Batteries', 'Circadian Medicine'],
-    editorInChief: 'Newyorkerherald Staff',
-    bureau: 'National Science Desk'
+    bureau: 'Courts & Legal Desk'
   },
   'opinion': {
     slug: 'opinion',
-    name: 'Opinion & Editorial Columns',
-    tagline: 'Independent Analysis, Geopolitical Realism & Democratic Perspectives',
-    description: 'Distinguished columnists and contributors deliver incisive perspectives on divided governance, foreign policy, and technological sovereignty.',
+    name: 'Opinion',
+    tagline: 'Clearly Labeled Commentary & Analysis',
+    description: 'Separated commentary, institutional essays, and legal analysis.',
     accentColor: 'var(--brand-primary)',
-    topics: ['2026 Election Closing Arguments', 'Naval Deterrence', 'Open Source AI', 'Tariff Impacts'],
+    topics: ['Governance', 'Markets', 'Constitutional Law', 'Public Policy'],
     editorInChief: 'Newyorkerherald Staff',
     bureau: 'Editorial Board'
-  },
-  'investigation': {
-    slug: 'investigation',
-    name: 'In-Depth Investigations',
-    tagline: 'Deep-Dive Data Journalism & Enterprise Inquiries',
-    description: 'Exhaustive investigative series examining critical infrastructure limits, grid congestion, and technological transition bottlenecks across America.',
-    accentColor: 'var(--brand-primary)',
-    topics: ['The AI Power Crunch', 'Grid Transmission Bottlenecks', 'Nuclear Power Contracts', 'Ratepayer Equity'],
-    editorInChief: 'Newyorkerherald Staff',
-    bureau: 'Investigative Desk'
   }
 };
 
@@ -10098,7 +10170,7 @@ export function getAllArticles(): Article[] {
   const all: Article[] = [];
 
   const add = (a: Article) => {
-    if (a && a.id && !seen.has(a.id)) {
+    if (a && a.id && !seen.has(a.id) && !isArticleRemovedOrPaused(a)) {
       seen.add(a.id);
       all.push(a);
     }
@@ -10122,8 +10194,8 @@ export function getCategorySlugFromCategoryName(name: string): string {
   if (!name) return 'us';
   if (name === 'US' || name.startsWith('U.S.') || name.includes('U.S. News') || name === 'U.S.') return 'us';
   if (name.includes('Politics')) return 'politics';
-  if (name.includes('Business')) return 'business';
-  if (name.toLowerCase() === 'tech' || name.includes('Tech') || name.includes('AI')) return 'tech';
+  if (name.includes('Business') || name.toLowerCase() === 'tech' || name.includes('Tech') || name.includes('AI')) return 'business';
+  if (name.includes('Courts')) return 'courts';
   if (name.includes('Entertainment')) return 'entertainment';
   if (name.includes('Sports')) return 'sports';
   if (name.toLowerCase() === 'science' || name.includes('Science') || name.includes('Health')) return 'science';
@@ -10172,28 +10244,16 @@ export function getArticlesByCategorySlug(slug: string): Article[] {
   if (slug === 'politics') {
     return all.filter(a => a.category === 'Politics' || a.tags?.includes('Politics'));
   }
-  if (slug === 'business') {
-    return all.filter(a => a.category === 'Business');
+  if (slug === 'business' || slug === 'tech' || slug === 'tech-ai') {
+    return all.filter(a => a.category === 'Business' || a.category === 'Tech' || a.category === 'Tech & AI');
   }
-  if (slug === 'tech-ai' || slug === 'tech') {
-    return all.filter(a => a.category === 'Tech' || a.category === 'Tech & AI');
-  }
-  if (slug === 'entertainment') {
-    return all.filter(a => a.category === 'Entertainment');
-  }
-  if (slug === 'sports') {
-    return all.filter(a => a.category === 'Sports');
-  }
-  if (slug === 'health-science' || slug === 'science') {
-    return all.filter(a => a.category === 'Science' || a.category === 'Health & Science');
+  if (slug === 'courts') {
+    return all.filter(a => a.category === 'Courts & Accountability' || COURTS_CURATED_IDS.has(a.id));
   }
   if (slug === 'opinion') {
     return all.filter(a => a.category === 'Opinion');
   }
-  if (slug === 'investigation') {
-    return all.filter(a => a.isInvestigative || a.category === 'Investigation' || a.id.includes('power-crunch') || a.id.includes('habba'));
-  }
-  return all.filter(a => a.category === 'US');
+  return [];
 }
 
 export function getArticlesByAuthorSlug(slug: string): Article[] {
@@ -10268,8 +10328,8 @@ export function getHomepageExecutiveBriefing(): Article[] {
   const ids = [
     'senator-chris-murphy-hospitalized-after-stroke-bipartisan-well-wishes',
     'crude-oil-climbs-toward-90-as-global-supply-concerns-mount-over-stalled-middle-east-talks',
-    'spacex-releases-landmark-financial-disclosures-as-starlink-orbital-network-surpasses-6-000-satellites',
-    'new-york-city-marathon-2026-chepkirui-almgren-historic-victories-central-park'
+    'hochul-and-mta-press-congress-for-billions-in-transit-funds',
+    'dow-plunges-848-points-as-ai-valuation-anxiety-grips-markets'
   ];
   const all = getAllArticles();
   return ids.map(id => all.find(a => a.id === id)).filter(Boolean) as Article[];
@@ -10279,10 +10339,10 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
   const all = getAllArticles();
   const mapping: Record<string, string[]> = {
     us: [
-      'hochul-proposes-3-billion-tax-hikes-to-fund-universal-child-care',
       'mamdani-secures-emergency-visas-from-trump-for-flatbush-and-chef-liang-families',
       'mamdani-completes-50m-brooklyn-porous-pavement-flood-project',
-      'mamdani-completes-116th-street-bus-bike-safety-overhaul-in-harlem'
+      'mamdani-completes-116th-street-bus-bike-safety-overhaul-in-harlem',
+      'mamdani-unveils-6300-mile-nyc-five-year-streets-master-plan'
     ],
     politics: [
       VAZQUEZ_NOV2019_ID,
@@ -10291,34 +10351,16 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
       'house-republicans-close-in-on-stricter-three-branch-stock-trading-ban'
     ],
     business: [
-      'tesla-and-spacex-call-off-merger-talks-over-valuation-deadlock',
       'wall-street-braces-for-fed-rate-decision-after-shock-6000-job-loss-and-nvidia-slide',
       'dow-snaps-seven-day-win-streak-as-salesforce-tumbles-and-crypto-slides',
-      'dow-surges-322-points-as-investors-rotate-out-of-tech-into-defensives'
-    ],
-    tech: [
-      'california-lawmakers-unveil-ai-safety-bill-to-embed-auditors-in-labs',
       'nsa-weighs-security-clearances-for-ai-labs-over-cryptography-research',
-      'openai-google-apple-microsoft-urge-post-quantum-encryption-over-ai-risks',
-      'openai-rolls-out-proactive-dots-ai-agent-to-chatgpt-plus-subscribers'
+      'openai-google-apple-microsoft-urge-post-quantum-encryption-over-ai-risks'
     ],
-    entertainment: [
-      'the-odyssey-leads-84th-golden-globe-nominations-with-nine-nods',
-      'kennedy-center-honors-moves-to-capital-one-arena-for-49th-annual-gala',
-      'oscars-to-move-to-youtube-in-415m-five-year-streaming-deal',
-      'broadway-shatters-thanksgiving-box-office-record-at-49-million-led-by-hamilton'
-    ],
-    sports: [
-      'devils-rout-rangers-9-2-at-madison-square-garden-as-evangelista-scores-six-points',
-      'wizards-beat-knicks-115-112-at-madison-square-garden-behind-anthony-davis-37',
-      'new-york-rangers-rout-san-jose-sharks-10-3-at-madison-square-garden',
-      'bucks-beat-towns-less-knicks-114-103-as-nets-top-thunder-119-111'
-    ],
-    science: [
-      'nasa-launches-1-5-million-heliophysics-prize-for-solar-storm-and-orbital-drag-breakthroughs',
-      'nasa-unveils-nancy-grace-roman-space-telescope-first-images-at-agu',
-      'nasa-human-spaceflight-chief-lori-glaze-to-retire-after-19-years',
-      'nasas-europa-clipper-executes-earth-gravity-assist-flyby-toward-jupiter'
+    courts: [
+      'supreme-court-hears-second-amendment-arguments-on-ar-15-bans',
+      'supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments',
+      'first-amendment-shield-holds-why-judge-alikhan-injunction-protects-every-newsroom',
+      'section-241-and-executive-order-14438-why-curbing-congressional-oversight-invites-constitutional-crisis'
     ]
   };
 

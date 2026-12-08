@@ -4,14 +4,10 @@ const CATEGORY_REDIRECTS: Record<string, string> = {
   us: '/us',
   politics: '/politics',
   business: '/business',
-  tech: '/tech',
-  entertainment: '/entertainment',
-  sports: '/sports',
-  science: '/science',
+  tech: '/business',
+  'tech-ai': '/business',
+  courts: '/courts',
   opinion: '/opinion',
-  investigation: '/investigation',
-  'tech-ai': '/tech',
-  'health-science': '/science'
 };
 
 type Props = {

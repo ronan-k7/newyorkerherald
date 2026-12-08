@@ -30,7 +30,7 @@ export default function CurvedBentoHero() {
   
   // Secondary stories (2 items with good height & spacing)
   const secondaryStories = [
-    CATEGORY_ARTICLES['Investigation']?.[0],
+    CATEGORY_ARTICLES['Business']?.[0],
     CATEGORY_ARTICLES['Politics']?.[0],
     ...SECONDARY_LEAD_STORIES
   ].filter(
@@ -44,10 +44,10 @@ export default function CurvedBentoHero() {
     allArts.find(a => a.id === 'tech-2') || allArts[8]
   ].filter(Boolean);
 
-  // Fast Wire Stream (Only 2 cards) — fresh dispatches not already featured in Lead or Secondary slots
+  // Fast Wire Stream (Only 2 cards) — fresh active dispatches not already featured in Lead or Secondary slots
   const wireFeed = [
     CATEGORY_ARTICLES['Opinion']?.[0],
-    CATEGORY_ARTICLES['Investigation']?.[1],
+    CATEGORY_ARTICLES['Tech']?.[0],
     ...WIRE_STORIES
   ]
     .filter(

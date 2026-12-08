@@ -112,18 +112,14 @@ export default function CurvedHeader({ activeCategory = 'All', onSelectCategory 
     };
   }, []);
 
-  // EXACT same categories as the primary site
+  // Trust-first editorial navigation aligned with New York business, policy, courts, and commentary
   const categories = [
     { name: 'Home', slug: '', href: '/' },
-    { name: 'U.S.', slug: 'us', href: '/us' },
-    { name: 'Politics', slug: 'politics', href: '/politics' },
-    { name: 'Business & Economy', slug: 'business', href: '/business' },
-    { name: 'Tech', slug: 'tech', href: '/tech' },
-    { name: 'Entertainment', slug: 'entertainment', href: '/entertainment' },
-    { name: 'Sports', slug: 'sports', href: '/sports' },
-    { name: 'Science', slug: 'science', href: '/science' },
+    { name: 'New York & Metro', slug: 'us', href: '/us' },
+    { name: 'Government & Public Institutions', slug: 'politics', href: '/politics' },
+    { name: 'Business, Labor & Technology', slug: 'business', href: '/business' },
+    { name: 'Courts & Accountability', slug: 'courts', href: '/courts' },
     { name: 'Opinion', slug: 'opinion', href: '/opinion' },
-    { name: 'Investigation', slug: 'investigation', href: '/investigation' },
   ];
 
   return (

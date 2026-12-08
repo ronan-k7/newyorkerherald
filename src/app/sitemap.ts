@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import { getAllArticles, CATEGORIES_META, AUTHORS_DATA, getArticleUrl } from '@/data/newsData';
 import { SITE_URL, parsePublishedTimeToIso } from '@/lib/siteConfig';
+import { isNoindexArticle } from '@/lib/editorialPolicyRules';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_URL;
@@ -59,7 +60,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const articleRoutes: MetadataRoute.Sitemap = [];
 
   for (const article of articles) {
-    if (!article.id) continue;
+    if (!article.id || isNoindexArticle(article.id)) continue;
     const articleUrlPath = getArticleUrl(article);
     const fullUrl = `${baseUrl}${articleUrlPath}`;
     if (seenUrls.has(fullUrl)) continue;

@@ -1,0 +1,82 @@
+export const CLIENT_ARTICLE_IDS = new Set<string>([
+  'the-vanity-of-alina-habba-mildon',
+  'turhan-mildon-caracas-washington-venezuela-business-interests',
+  'mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure',
+  'wanda-vazquez-challenged-federal-prosecutors-over-disputed-allegations-at-sentencing',
+  'the-november-2019-decision-that-drives-the-lawfare-argument-in-the-vazquez-case',
+]);
+
+/**
+ * Unsubstantiated or high-risk articles unpublished with HTTP 410 Gone pending primary verification.
+ */
+export const REMOVED_UNVERIFIED_ARTICLE_IDS = new Set<string>([
+  'audit-reveals-410m-misallocated-in-nyc-emergency-shelter-contracts-as-comptroller-demands-clawback',
+  'doj-prosecutor-overseeing-trump-foes-probe-abruptly-resigns',
+  'the-ai-power-crunch-how-surging-data-center-demand-and-grid-congestion-are-testing-america-s-energy-capacity',
+  'investigation-trump-directs-doj-to-probe-incoming-democrats',
+]);
+
+/**
+ * Optional holdout set for pages kept live temporarily with `noindex, nofollow` and excluded from sitemaps.
+ */
+export const QUARANTINED_NOINDEX_IDS = new Set<string>([]);
+
+/**
+ * Off-topic or unverified categories paused from navigation, homepage, sitemaps, and public crawl (HTTP 410 Gone).
+ */
+export const PAUSED_CATEGORY_SLUGS = new Set<string>([
+  'entertainment',
+  'sports',
+  'science',
+  'health-science',
+  'investigation',
+]);
+
+export const PAUSED_CATEGORY_NAMES = new Set<string>([
+  'Entertainment',
+  'Sports',
+  'Science',
+  'Health & Science',
+  'Investigation',
+]);
+
+/**
+ * Trust-first canonical categories aligned with New York business, policy, courts, and commentary.
+ */
+export const ACTIVE_CATEGORY_SLUGS = [
+  'us',
+  'politics',
+  'business',
+  'courts',
+  'opinion',
+] as const;
+
+/**
+ * Existing verified judicial, constitutional, and enforcement dockets surfaced in Courts & Accountability (/courts).
+ */
+export const COURTS_CURATED_IDS = new Set<string>([
+  'supreme-court-hears-second-amendment-arguments-on-ar-15-bans',
+  'supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments',
+  'first-amendment-shield-holds-why-judge-alikhan-injunction-protects-every-newsroom',
+  'section-241-and-executive-order-14438-why-curbing-congressional-oversight-invites-constitutional-crisis',
+  'us-caribbean-boat-strikes-legal-and-constitutional-reckoning-at-248-deaths',
+]);
+
+export function isClientArticle(id: string | undefined | null): boolean {
+  return Boolean(id && CLIENT_ARTICLE_IDS.has(id));
+}
+
+export function isArticleRemovedOrPaused(
+  article: { id?: string; category?: string } | undefined | null
+): boolean {
+  if (!article?.id) return true;
+  if (CLIENT_ARTICLE_IDS.has(article.id)) return false;
+  if (REMOVED_UNVERIFIED_ARTICLE_IDS.has(article.id)) return true;
+  if (article.category && PAUSED_CATEGORY_NAMES.has(article.category)) return true;
+  return false;
+}
+
+export function isNoindexArticle(id: string | undefined | null): boolean {
+  if (!id || CLIENT_ARTICLE_IDS.has(id)) return false;
+  return QUARANTINED_NOINDEX_IDS.has(id);
+}

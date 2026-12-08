@@ -17,8 +17,22 @@ import {
 } from 'lucide-react';
 
 function renderInlineMarkdown(text: string): React.ReactNode[] {
-  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*\s][^*]*\*)/g);
+  const parts = text.split(/(\[[^\]]+\]\(https?:\/\/[^)\s]+\)|\*\*[^*]+\*\*|\*[^*\s][^*]*\*)/g);
   return parts.map((part, idx) => {
+    const linkMatch = part.match(/^\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)$/);
+    if (linkMatch) {
+      return (
+        <a
+          key={idx}
+          href={linkMatch[2]}
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{ color: 'var(--brand-primary)', textDecoration: 'underline', textUnderlineOffset: '3px', fontWeight: 600 }}
+        >
+          {linkMatch[1]}
+        </a>
+      );
+    }
     if (part.startsWith('**') && part.endsWith('**') && part.length > 4) {
       return <strong key={idx}>{part.slice(2, -2)}</strong>;
     }
@@ -246,10 +260,12 @@ export default function ArticleDetailPage() {
               <div className="aura-img-wrap" style={{ height: 'clamp(280px, 52vw, 560px)', width: '100%', marginBottom: '6px' }}>
                 <img src={article.imageUrl} alt={article.title} className="aura-card-img" style={{ objectPosition: 'center 20%' }} />
               </div>
-              <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.68rem', color: 'var(--text-muted)' }}>
-                <span>{article.imageCaption || 'Newyorkerherald Photojournalism Syndicate / AP Wire'}</span>
-                <span>{article.imageCredit || 'Archival Transmission • Verified Dispatch'}</span>
-              </div>
+              {(article.imageCaption || article.imageCredit) && (
+                <div style={{ display: 'flex', justifyContent: 'space-between', gap: '12px', flexWrap: 'wrap', fontSize: '0.68rem', color: 'var(--text-muted)' }}>
+                  <span>{article.imageCaption || ''}</span>
+                  <span>{article.imageCredit || ''}</span>
+                </div>
+              )}
             </div>
 
             {/* Key Takeaways Box */}
@@ -281,35 +297,45 @@ export default function ArticleDetailPage() {
               {article.body ? (
                 renderArticleBody(article.body)
               ) : (
-                <>
-                  <p style={{ marginBottom: '18px' }}>
-                    {article.summary}
-                  </p>
-
-                  <p style={{ marginBottom: '20px' }}>
-                    Senior policy advisers and technical analysts across the national security and industrial technology apparatus have underscored the strategic implications of these shifts. As regulatory frameworks adapt to unprecedented computing demands and geopolitical competition, institutional stakeholders are accelerating procurement cycles.
-                  </p>
-
-                  {/* Left-Aligned Pull Quote */}
-                  <blockquote style={{
-                    borderLeft: '3px solid var(--border-strong)',
-                    padding: '10px 0 10px 18px',
-                    margin: '24px 0',
-                    fontFamily: 'var(--font-heading)',
-                    fontSize: '1.2rem',
-                    fontWeight: 800,
-                    lineHeight: 1.35,
-                    color: 'var(--text-primary)',
-                    textAlign: 'left'
-                  }}>
-                    &ldquo;The sheer scale of infrastructure deployment required over the next twenty-four months exceeds any peacetime industrial mobilization of the past four decades.&rdquo;
-                  </blockquote>
-                </>
+                <p style={{ marginBottom: '18px' }}>
+                  {article.summary}
+                </p>
               )}
-              <p style={{ marginBottom: '18px' }}>
-                Congressional testimony scheduled for later this month is expected to address cross-agency coordination, focusing specifically on supply chain resiliency, sovereign compute clusters, and long-term capital allocation strategies designed to safeguard domestic competitiveness.
-              </p>
             </div>
+
+            {/* Verified Primary Sources & Documents */}
+            {article.sources && article.sources.length > 0 && (
+              <section
+                aria-label="Primary Records and Sources"
+                style={{
+                  marginBottom: '28px',
+                  padding: '16px 18px',
+                  backgroundColor: 'var(--bg-surface-elevated)',
+                  border: '1px solid var(--border-rule)',
+                  borderLeft: '3px solid var(--border-strong)'
+                }}
+              >
+                <h2 className="font-heading" style={{ fontSize: '0.8rem', fontWeight: 900, textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--text-primary)', margin: '0 0 10px 0' }}>
+                  Primary Records &amp; Official Sources
+                </h2>
+                <ul style={{ margin: 0, paddingLeft: '18px', display: 'grid', gap: '7px', fontSize: '0.84rem', lineHeight: 1.45 }}>
+                  {article.sources.map((src, sIdx) => (
+                    <li key={sIdx}>
+                      <a
+                        href={src.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        style={{ color: 'var(--brand-primary)', fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: '3px' }}
+                      >
+                        {src.label}
+                      </a>
+                      {src.publisher ? <span style={{ color: 'var(--text-secondary)' }}> — {src.publisher}</span> : null}
+                      {src.date ? <span style={{ color: 'var(--text-muted)' }}> ({src.date})</span> : null}
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            )}
 
             {/* End of Article Share Bar */}
             <div style={{
