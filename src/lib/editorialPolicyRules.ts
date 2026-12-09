@@ -4,6 +4,7 @@ export const CLIENT_ARTICLE_IDS = new Set<string>([
   'mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure',
   'wanda-vazquez-challenged-federal-prosecutors-over-disputed-allegations-at-sentencing',
   'the-november-2019-decision-that-drives-the-lawfare-argument-in-the-vazquez-case',
+  'anuel-aa-pardon-and-court-record-behind-lawfare-debate',
 ]);
 
 /**

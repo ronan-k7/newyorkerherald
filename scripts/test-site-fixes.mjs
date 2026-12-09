@@ -40,8 +40,31 @@ try {
   const rossini = 'mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure';
   const slugs = ['/politics/' + rossini, '/politics/the-november-2019-decision-that-drives-the-lawfare-argument-in-the-vazquez-case',
     '/opinion/wanda-vazquez-challenged-federal-prosecutors-over-disputed-allegations-at-sentencing',
+    '/opinion/anuel-aa-pardon-and-court-record-behind-lawfare-debate',
     '/us/the-vanity-of-alina-habba-mildon', '/politics/turhan-mildon-caracas-washington-venezuela-business-interests'];
   for (const path of slugs) assert.equal((await request(path)).status, 200, path);
+  const ed4Html = await (await request('/opinion/anuel-aa-pardon-and-court-record-behind-lawfare-debate')).text();
+  assert.doesNotMatch(ed4Html, /docket/i);
+  assert.doesNotMatch(ed4Html, /https:\/\/en\.wikipedia\.org\/wiki\/Anuel_AA/);
+  assert.match(ed4Html, /https:\/\/en\.wikipedia\.org\/wiki\/Julio_Herrera_Velutini/);
+  assert.match(ed4Html, /https:\/\/en\.wikipedia\.org\/wiki\/Wanda_V%C3%A1zquez_Garced/);
+  assert.match(ed4Html, /3:25-cr-00297/);
+  assert.match(ed4Html, /3:25-cr-00296/);
+  assert.match(ed4Html, /\/images\/news\/editorial4-julio-herrera-velutini\.webp/);
+  assert.match(ed4Html, /\/images\/news\/editorial4-wanda-vazquez-garced\.webp/);
+  assert.equal((await request('/images/news/editorial4-julio-herrera-velutini.webp')).status, 200);
+  assert.equal((await request('/images/news/editorial4-wanda-vazquez-garced.webp')).status, 200);
+  assert.equal((await request('/images/news/anuel-aa-pardon-court-record.webp')).status, 200);
+  const ed4InternalHrefs = [...new Set([...ed4Html.matchAll(/href="(\/[^"#]*)"/g)].map(m => m[1]))].filter(p => !p.startsWith('/_next/'));
+  for (const href of ed4InternalHrefs) {
+    assert.equal((await request(href)).status, 200, `Editorial 4 internal href ${href}`);
+  }
+  const breadcrumbHtml = ed4Html.match(/<nav aria-label="Breadcrumb"[\s\S]*?<\/nav>/)?.[0] || '';
+  assert.doesNotMatch(breadcrumbHtml, /Courts &amp; Accountability/);
+  const courtsHtml = await (await request('/courts')).text();
+  assert.doesNotMatch(courtsHtml, /anuel-aa-pardon-and-court-record-behind-lawfare-debate/);
+  const opinionHtml = await (await request('/opinion')).text();
+  assert.match(opinionHtml, /anuel-aa-pardon-and-court-record-behind-lawfare-debate/);
   for (const path of ['/sports/' + rossini, '/article/' + rossini]) {
     const response = await request(path);
     assert.equal(response.status, 308, path);

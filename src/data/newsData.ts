@@ -16,6 +16,7 @@ import {
   VAZQUEZ_NOV2019_URL,
   VAZQUEZ_NOV2019_ARTICLE
 } from '@/data/vazquezNov2019Article';
+import { EDITORIAL4_ARTICLE } from '@/data/editorial4CourtRecordArticle';
 
 export const BREAKING_NEWS_ITEMS = [
   {
@@ -9322,6 +9323,7 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
   ],
 
   'Opinion': [
+    EDITORIAL4_ARTICLE,
     {
             "id": "why-congress-rightly-blocked-pentagon-department-of-war-rebrand-in-ndaa",
             "title": "Why Congress Rightly Stripped the ‘Department of War’ Rebrand From the $1.14 Trillion Defense Bill",

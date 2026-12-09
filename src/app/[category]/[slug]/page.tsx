@@ -5,6 +5,7 @@ import ArticleClientWrapper from './ArticleClientWrapper';
 import { SITE_URL, parsePublishedTimeToIso } from '@/lib/siteConfig';
 import { isNoindexArticle } from '@/lib/editorialPolicyRules';
 import { VAZQUEZ_SENTENCING_ID } from '@/data/vazquezSentencingArticle';
+import { EDITORIAL4_ID } from '@/data/editorial4CourtRecordArticle';
 import {
   VAZQUEZ_NOV2019_ID,
   VAZQUEZ_NOV2019_URL,
@@ -37,6 +38,7 @@ export function generateStaticParams() {
 const SEO_MULTI_ASPECT_PREFIX: Record<string, string> = {
   [VAZQUEZ_NOV2019_ID]: 'vazquez-nov2019',
   [VAZQUEZ_SENTENCING_ID]: 'vazquez-sentencing',
+  [EDITORIAL4_ID]: 'editorial4-court-record',
   'mark-rossini-receives-second-full-pardon-as-federal-case-moves-toward-closure': 'mark-rossini',
   'turhan-mildon-caracas-washington-venezuela-business-interests': 'turhan-mildon',
   'the-vanity-of-alina-habba-mildon': 'habba',
