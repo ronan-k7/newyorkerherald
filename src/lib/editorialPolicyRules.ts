@@ -55,6 +55,7 @@ export const ACTIVE_CATEGORY_SLUGS = [
  * Existing verified judicial, constitutional, and enforcement dockets surfaced in Courts & Accountability (/courts).
  */
 export const COURTS_CURATED_IDS = new Set<string>([
+  'ninth-circuit-reaffirms-ruling-blocking-end-of-venezuelan-tps-protections',
   'supreme-court-hears-second-amendment-arguments-on-ar-15-bans',
   'supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments',
   'first-amendment-shield-holds-why-judge-alikhan-injunction-protects-every-newsroom',

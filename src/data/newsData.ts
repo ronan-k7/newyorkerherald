@@ -20,37 +20,37 @@ import {
 export const BREAKING_NEWS_ITEMS = [
   {
     id: 'brk-1',
-    kicker: 'NEW YORK STATE',
-    headline: 'Gov. Kathy Hochul Proposes $3 Billion in Corporate and Wealth Tax Hikes to Fund Universal Child Care',
+    kicker: 'NEW YORK CITY',
+    headline: 'Mayor Mamdani Unveils $8 Billion Tax-the-Rich Plan for Child Care, Housing, and Free Buses',
     time: '5m ago',
-    url: '/us/hochul-proposes-3-billion-tax-hikes-to-fund-universal-child-care'
+    url: '/us/mamdani-unveils-8-billion-tax-the-rich-plan-for-child-care-and-transit'
   },
   {
     id: 'brk-2',
-    kicker: 'WHITE HOUSE',
-    headline: 'Trump Administration Diverts $300 Million TikTok Privacy Settlement to D.C. Triumphal Arch',
-    time: '14m ago',
-    url: '/politics/trump-administration-diverts-300m-tiktok-settlement-to-dc-arch'
+    kicker: 'CAPITOL HILL',
+    headline: 'Senate Narrowly Rejects Resolution Blocking Saudi Civilian Nuclear Pact in 50–49 Vote',
+    time: '16m ago',
+    url: '/politics/senate-narrowly-rejects-resolution-blocking-saudi-civilian-nuclear-pact'
   },
   {
     id: 'brk-3',
-    kicker: 'JUSTICE DEPT.',
-    headline: 'DOJ Indicts 31 Foreign Nationals in $730 Million Affordable Care Act Enrollment Fraud Scheme',
-    time: '26m ago',
-    url: '/investigation/doj-indicts-31-foreign-nationals-in-730m-aca-enrollment-fraud-scheme'
+    kicker: 'COURTS',
+    headline: 'Ninth Circuit Reaffirms Ruling Blocking DHS From Ending Venezuelan TPS Protections',
+    time: '27m ago',
+    url: '/courts/ninth-circuit-reaffirms-ruling-blocking-end-of-venezuelan-tps-protections'
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#HochulChildCarePlan',
-  '#TikTok300MArch',
-  '#ACAFraud730M',
-  '#TeslaSpaceXBreakup',
-  '#CaliforniaAISafety',
-  '#GoldenGlobes84',
-  '#Devils9Rangers2',
-  '#NASAHeliophysics',
-  '#FedIndependence'
+  '#MamdaniTaxPlan',
+  '#SaudiNuclearVote',
+  '#Dow50738',
+  '#NinthCircuitTPS',
+  '#NDAADefenseBill',
+  '#FOMCDecisionDay',
+  '#HochulChildCare',
+  '#DMAGatekeepers',
+  '#NYCBudget2027'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -2476,6 +2476,51 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
   ],
   'US': [
     {
+            "id": "mamdani-unveils-8-billion-tax-the-rich-plan-for-child-care-and-transit",
+            "title": "Mayor Mamdani Unveils $8 Billion ‘Tax the Rich’ Plan to Fund Universal Child Care, Housing, and Free Buses",
+            "kicker": "NEW YORK CITY • FISCAL POLICY",
+            "summary": "Seeking more than $8 billion in new municipal revenue alongside recurring state aid, Mayor Zohran Mamdani proposed tiered income tax hikes on New Yorkers earning over $1 million and higher Business Corporation Tax rates on top firms.",
+            "category": "US",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "City Hall & Metro Bureau",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 9, 2026",
+            "readTime": "7 min read",
+            "imageUrl": "/images/news/mamdani-unveils-8-billion-tax-the-rich-plan-for-child-care-and-transit.webp",
+            "imageCaption": "New York City Mayor Zohran Mamdani speaks during a City Hall briefing on his $8 billion municipal tax proposal to finance child care, housing, and fare-free bus service.",
+            "imageCredit": "AP Photo / City Hall Pool",
+            "tags": [
+                    "US",
+                    "New York City",
+                    "Zohran Mamdani",
+                    "Tax Policy",
+                    "Universal Child Care",
+                    "MTA",
+                    "Affordable Housing",
+                    "Albany"
+            ],
+            "sources": [
+                    {
+                            "label": "Mayor Mamdani Calls to Tax The Rich to Cut Our Costs",
+                            "url": "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-calls-to-tax-the-rich-to-cut-our-costs--",
+                            "publisher": "NYC Office of the Mayor (nyc.gov)",
+                            "date": "Dec 8, 2026"
+                    }
+            ],
+            "bullets": [
+                    "Mayor Zohran Mamdani proposed tiered city Personal Income Tax increases raising rates from 3.876% to 5.876% on $1M–$2.5M earners and 6.876% above $2.5M, affecting under 1% of filers.",
+                    "The package raises New York City's top Business Corporation Tax rate from 8.85% to 10.85% (11% for financial firms) and lifts the Unincorporated Business Tax from 4% to 5% above $1M.",
+                    "City Hall estimates the changes would generate over $8 billion annually to pair with state aid for universal child care, housing, and fast, fare-free buses."
+            ],
+            "body": "NEW YORK — Stepping up pressure on Albany one day after Governor Kathy Hochul floated a $3 billion statewide tax package, **Mayor Zohran Mamdani** on Tuesday unveiled an ambitious **$8 billion** municipal **“Tax the Rich”** blueprint aimed at overhauling New York City’s flat income tax structure and raising corporate levies to fund universal child care, affordable housing, and fare-free buses.\n\nIn a policy rollout released through City Hall on December 8, Mamdani argued that New York’s fiscal rules currently force middle-class workers and billionaires into the same municipal bracket—noting that residents earning **$90,000** pay the exact same top city income tax rate (**3.876 percent**) as households earning **$1 million** or more.\n\n### Inside City Hall’s Tiered Tax Increases\n\nAccording to City Hall fiscal projections, the proposed municipal adjustments would affect fewer than **1 percent** of New York City taxpayers while targeting the top tier of corporate and partnership income:\n\n- **Personal Income Tax Brackets:** The plan proposes a **2-percentage-point** hike (from **3.876% to 5.876%**) for city taxpayers earning between **$1 million and $2.5 million** annually, and a **3-percentage-point** increase (to **6.876%**) on income exceeding **$2.5 million**.\n- **Business Corporation Tax (BCT):** City Hall calls for raising the top corporate rate by **2 percentage points**, from **8.85% to 10.85%**, and from **9% to 11%** for financial corporations, while preserving lower rates for small businesses and qualified manufacturers. City officials noted that just **515 corporations**—roughly **0.3 percent** of corporate taxpayers—generate **81 percent** of BCT collections.\n- **Unincorporated Business Tax (UBT):** Large partnerships, hedge funds, and law firms with net income above **$1 million** would see their UBT rate increase by **1 percentage point**, from **4% to 5%**.\n\n### Inequality Data and the Capital Flight Debate\n\n*\"We should measure our progress not by fortunes accumulated, but by the inequality we banish from a city where nearly 40 percent of all income goes to the top 1 percent while 2 million New Yorkers live below the poverty line,\"* Mamdani said in the announcement. City figures cite data showing the top 1 percent captured **37 percent** of all city income in 2024—compared with **22 percent** nationally—while families with young children remain twice as likely to leave New York due to living costs.\n\nAnticipating business-lobby warnings of capital flight, City Hall pointed to New York State’s 2021 millionaire tax increase of up to 2 percentage points, noting that the state’s millionaire filer count subsequently climbed from **70,000 to 99,000** while generating **$4 billion** in added annual revenue. Administration economists also projected that universal child care and fare-free transit could generate up to **$827 million** in broader economic output and support **3,900 jobs**.\n\n### Setting Up an Albany Budget Showdown\n\nBecause New York City cannot enact personal income or major business tax changes without authorization from the State Legislature and the governor’s signature, Mamdani’s rollout sets the stage for intense negotiations in Albany next month. Labor backers including **UAW Region 9A**, **PSC/CUNY**, and **NYSNA** welcomed Governor Hochul’s parallel $3 billion corporate and pass-through child care plan while pressing lawmakers to back Mamdani’s income tax tiers as well.\n\nWith both City Hall and the Executive Mansion now proposing multi-billion-dollar revenue increases on top earners and major corporations, the 2027 budget debate will hinge on how far moderate Albany Democrats are willing to go to reshape New York’s tax base.\n\nPrimary Source: [NYC Office of the Mayor Official Release (nyc.gov)](https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-calls-to-tax-the-rich-to-cut-our-costs--) (Dec. 8, 2026)."
+    },
+    {
             "id": "hochul-proposes-3-billion-tax-hikes-to-fund-universal-child-care",
             "title": "Gov. Kathy Hochul Proposes $3 Billion in Corporate and Wealth Tax Hikes to Fund Universal Child Care",
             "kicker": "NEW YORK STATE • PUBLIC AFFAIRS",
@@ -3399,7 +3444,99 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
       tags: ['US', 'Daylight Saving Time', 'Public Health', 'Congress', 'Lifestyle']
     }
   ],
+  'Courts & Accountability': [
+    {
+            "id": "ninth-circuit-reaffirms-ruling-blocking-end-of-venezuelan-tps-protections",
+            "title": "Ninth Circuit Reaffirms Ruling Blocking DHS From Ending Venezuelan TPS Protections for 600,000 Migrants",
+            "kicker": "FEDERAL APPEALS • IMMIGRATION LAW",
+            "summary": "Following a Supreme Court remand in National TPS Alliance v. Mullin, a unanimous Ninth Circuit panel ruled December 8 that Congress never authorized the Homeland Security Secretary to 'vacate' an already-granted TPS extension.",
+            "category": "Courts & Accountability",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Federal Courts & Appellate Desk",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 9, 2026",
+            "readTime": "7 min read",
+            "imageUrl": "/images/news/ninth-circuit-reaffirms-ruling-blocking-end-of-venezuelan-tps-protections.webp",
+            "imageCaption": "Courtroom 1 inside the James R. Browning U.S. Court of Appeals Building in San Francisco, headquarters of the Ninth Circuit.",
+            "imageCredit": "Wikimedia Commons / Ninth Circuit Archive",
+            "tags": [
+                    "Courts & Accountability",
+                    "Ninth Circuit",
+                    "Supreme Court",
+                    "TPS",
+                    "Venezuela",
+                    "DHS",
+                    "Immigration Law",
+                    "Federal Courts"
+            ],
+            "sources": [
+                    {
+                            "label": "National TPS Alliance v. Mullin — Published Opinion (Nos. 25-5724, 26-187)",
+                            "url": "https://cdn.ca9.uscourts.gov/datastore/opinions/2026/12/08/26-187.pdf",
+                            "publisher": "U.S. Court of Appeals for the Ninth Circuit (ca9.uscourts.gov)",
+                            "date": "Dec 8, 2026"
+                    }
+            ],
+            "bullets": [
+                    "In a published Dec. 8 opinion authored by Judge Kim McLane Wardlaw, a unanimous Ninth Circuit panel reaffirmed summary judgment blocking DHS from vacating Venezuela's TPS extension.",
+                    "Acting on an Oct. 5 Supreme Court remand following Mullin v. Dahlia Doe, the panel held that 8 U.S.C. § 1254a(b)(5)(A) does not shield an ultra vires 'vacatur' power absent from the statute.",
+                    "The ruling leaves legal protections and work authorizations intact for roughly 600,000 Venezuelans while setting up an anticipated follow-on Supreme Court appeal."
+            ],
+            "body": "SAN FRANCISCO — A unanimous three-judge panel of the **U.S. Court of Appeals for the Ninth Circuit** ruled December 8 that the **Department of Homeland Security (DHS)** exceeded its statutory authority when it attempted to abruptly wipe out **Temporary Protected Status (TPS)** protections for roughly **600,000 Venezuelan nationals**, teeing up a high-stakes return to the **U.S. Supreme Court**.\n\nAuthored by Circuit Judge **Kim McLane Wardlaw** and joined by Judges **Salvador Mendoza Jr.** and **Anthony D. Johnstone**, the published opinion in *National TPS Alliance v. Mullin* (Nos. 25-5724 and 26-187) marks the appeals court’s first major test of a Supreme Court remand issued two months ago.\n\n### Navigating the Supreme Court’s *Dahlia Doe* Precedent\n\nIn October, the Supreme Court vacated the Ninth Circuit’s earlier injunction against the administration and ordered the panel to reconsider the dispute in light of *Mullin v. Dahlia Doe* (609 U.S. 324)—a June 2026 decision in which the high court held that **8 U.S.C. § 1254a(b)(5)(A)** broadly strips federal courts of jurisdiction over non-constitutional challenges to DHS TPS designations, extensions, and terminations.\n\nOn remand, however, Judge Wardlaw’s panel drew a sharp statutory distinction between Congress’s enumerated TPS actions and an invented power to **“vacate”** a prior administration’s extension:\n\n- **No Statutory ‘Vacatur’ Power:** The panel held that while Congress barred judicial review of formal TPS determinations—designating, extending, or terminating a country’s status—the **Immigration and Nationality Act (INA)** confers no authority on a DHS Secretary to retroactively *vacate* an extension that had already been lawfully issued through October 2, 2026.\n- **Ultra Vires Exception Intact:** Because a “vacatur” is neither an authorized procedure nor a covered statutory determination under Section 1254a, the Ninth Circuit concluded that *Dahlia Doe* did not strip federal courts of jurisdiction to set aside an action taken wholly outside Congress’s grant of authority.\n- **Invalidated Early Termination:** With the prior extension legally intact, the panel held that DHS’s subsequent move to cut off protections early violated statutory timing rules prohibiting termination before an active extension expires.\n\n### Impact on 600,000 Workers and Next Legal Steps\n\nThe ruling preserves a federal district court’s summary judgment order blocking the early revocation of work permits and deportation protections for hundreds of thousands of Venezuelan TPS holders—many of whom reside and work across New York, Florida, and major metropolitan labor markets.\n\nStill, legal analysts noted that administrative stays remain in play as Justice Department lawyers weigh whether to seek an emergency stay or petition for certiorari back to the Supreme Court, setting up a decisive 2027 clash over how far statutory jurisdiction-stripping bars insulate executive agency reversals.\n\nPrimary Source: [U.S. Court of Appeals for the Ninth Circuit Published Opinion — National TPS Alliance v. Mullin (PDF)](https://cdn.ca9.uscourts.gov/datastore/opinions/2026/12/08/26-187.pdf) (Dec. 8, 2026)."
+    }
+  ],
   'Politics': [
+    {
+            "id": "senate-narrowly-rejects-resolution-blocking-saudi-civilian-nuclear-pact",
+            "title": "Senate Narrowly Rejects Resolution to Block Trump’s 30-Year Saudi Civilian Nuclear Pact in 50–49 Vote",
+            "kicker": "CAPITOL HILL • FOREIGN POLICY",
+            "summary": "Despite three Republican defections over proliferation safeguards and classified side letters, the Senate voted 50–49 Tuesday to block S.J. Res. 221, keeping President Trump's 30-year U.S.–Saudi civil nuclear agreement on track.",
+            "category": "Politics",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Capitol Hill & National Security Bureau",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 9, 2026",
+            "readTime": "7 min read",
+            "imageUrl": "/images/news/senate-narrowly-rejects-resolution-blocking-saudi-civilian-nuclear-pact.webp",
+            "imageCaption": "The East Front of the United States Capitol in Washington, where the Senate rejected S.J. Res. 221 by a single-vote margin on December 8, 2026.",
+            "imageCredit": "Architect of the Capitol / Wikimedia Commons",
+            "tags": [
+                    "Politics",
+                    "U.S. Senate",
+                    "Saudi Arabia",
+                    "Nuclear Policy",
+                    "S.J. Res. 221",
+                    "Donald Trump",
+                    "Capitol Hill",
+                    "Foreign Policy"
+            ],
+            "sources": [
+                    {
+                            "label": "S.J.Res. 221 — Joint Resolution Disapproving U.S.–Saudi Civil Nuclear Agreement",
+                            "url": "https://www.congress.gov/search?q=%7B%22source%22%3A%22legislation%22%2C%22search%22%3A%22S.J.Res.221%22%7D",
+                            "publisher": "Congress.gov Legislative Records",
+                            "date": "Dec 8, 2026"
+                    }
+            ],
+            "bullets": [
+                    "On Dec. 8, the U.S. Senate voted 50–49 against advancing S.J. Res. 221, blocking a bipartisan effort to halt the Trump administration's 30-year Section 123 civil nuclear agreement with Saudi Arabia.",
+                    "Republican Senators Rand Paul (R-KY), Susan Collins (R-ME), and John Kennedy (R-LA) crossed the aisle to back disapproval, while Sen. Chris Murphy (D-CT) was absent recovering from a stroke.",
+                    "Opponents warned the pact omits 'gold standard' nonproliferation bans on domestic uranium enrichment and spent-fuel reprocessing ahead of its Dec. 14 effective window."
+            ],
+            "body": "WASHINGTON — The **U.S. Senate** narrowly defeated an effort Tuesday to block **President Donald Trump**’s proposed 30-year civilian nuclear cooperation agreement with **Saudi Arabia**, voting **50–49** against advancing a resolution of disapproval after a tense floor debate over nuclear proliferation safeguards and congressional oversight.\n\nBy rejecting the procedural motion to take up **S.J. Res. 221**—spearheaded by Democratic Senators **Jeff Merkley** (D-OR), **Ed Markey** (D-MA), **Tim Kaine** (D-VA), and independent **Bernie Sanders** (I-VT)—the chamber cleared the final major legislative hurdle before the **Section 123 agreement** under the Atomic Energy Act is scheduled to take legal effect on December 14.\n\n### Razor-Thin Margin and Three GOP Defections\n\nThe **49–50** procedural tally underscored deep bipartisan unease over sharing U.S. nuclear reactors, fuel services, and reactor technology with Riyadh without binding nonproliferation bars:\n\n- **Republican Crossovers:** Three GOP senators—**Rand Paul** (R-KY), **Susan Collins** (R-ME), and **John Kennedy** (R-LA)—broke with leadership to vote alongside Democrats in favor of advancing the disapproval resolution.\n- **Key Absence and Holdout:** Democratic Senator **Chris Murphy** (D-CT), who remains hospitalized recovering from a stroke, was absent for the roll call, while Republican Senator **Todd Young** (R-IN) voted against the motion to proceed after earlier scrutiny, giving the White House its one-vote margin.\n- **Automatic Effective Window:** Under the statutory clock governing Section 123 civil nuclear pacts, Congress must enact a joint resolution of disapproval across both chambers within a 90-day continuous review period to stop an agreement from entering force.\n\n### Nonproliferation ‘Gold Standard’ Under Dispute\n\nCritics of the 30-year accord focused sharply on its omission of the strict **“gold standard”** prohibitions embedded in the 2009 U.S. nuclear agreement with the United Arab Emirates. Specifically, opponents warned that the Trump administration’s pact does not legally bind Saudi Arabia to permanently forswear **domestic uranium enrichment** or **spent-fuel reprocessing**, nor does it require Riyadh to ratify the International Atomic Energy Agency’s (IAEA) **Additional Protocol** providing intrusive snap inspections.\n\nSenators supporting S.J. Res. 221 also raised alarms over **classified side letters** and commercial licensing arrangements accompanying the submission, arguing lawmakers were being asked to approve a generational strategic commitment without full public transparency.\n\n### Strategic Competition Argument Carries the Day\n\nSupporters of the deal countered that locking American nuclear engineering firms out of Saudi Arabia’s emerging civilian power market would simply hand Riyadh’s reactor contracts—and long-term geopolitical leverage—to **China** or **Russia**, both of which have aggressively courted Middle Eastern energy partnerships without Washington’s oversight protocols.\n\nWith Tuesday’s procedural vote blocking S.J. Res. 221 from reaching the Senate floor, U.S. nuclear vendors move closer to competing for multi-billion-dollar Saudi civil reactor projects, even as incoming Democratic committee chairs vow heightened oversight hearings once the new Congress convenes in January.\n\nPrimary Source: [Congress.gov Legislative Docket — S.J.Res. 221](https://www.congress.gov/search?q=%7B%22source%22%3A%22legislation%22%2C%22search%22%3A%22S.J.Res.221%22%7D) and Senate roll call reporting (Dec. 8, 2026)."
+    },
     {
             "id": "trump-administration-diverts-300m-tiktok-settlement-to-dc-arch",
             "title": "Trump Administration Diverts $300 Million TikTok Privacy Settlement to D.C. Triumphal Arch and Capital Projects",
@@ -4473,6 +4610,51 @@ In Washington, national security officials convened in the White House Situation
   ],
 
   'Business & Economy': [
+    {
+            "id": "dow-rebounds-318-points-as-microsoft-surges-ahead-of-fed-decision",
+            "title": "Dow Rebounds 318 Points as Microsoft Jumps 4% on AI Safety Framework Ahead of Fed Decision",
+            "kicker": "WALL STREET • MONETARY POLICY",
+            "summary": "U.S. equities snapped a multi-day slide Tuesday as Microsoft rallied 4% and Apple gained 1.3%, lifting the Dow 318.19 points to 50,738.80 even as Nvidia dipped further and Brussels designated AWS and Azure as EU gatekeepers.",
+            "category": "Business",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Wall Street & Markets Desk",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 9, 2026",
+            "readTime": "7 min read",
+            "imageUrl": "/images/news/dow-rebounds-318-points-as-microsoft-surges-ahead-of-fed-decision.webp",
+            "imageCaption": "Broad Street and the New York Stock Exchange facade in Lower Manhattan as Wall Street equities rebounded Tuesday ahead of Wednesday's Federal Reserve policy announcement.",
+            "imageCredit": "Wikimedia Commons / Financial District Archive",
+            "tags": [
+                    "Business",
+                    "Wall Street",
+                    "Dow Jones",
+                    "S&P 500",
+                    "Nasdaq",
+                    "Microsoft",
+                    "Federal Reserve",
+                    "Nvidia"
+            ],
+            "sources": [
+                    {
+                            "label": "Federal Reserve FOMC Calendar & Monetary Policy Releases",
+                            "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+                            "publisher": "Board of Governors of the Federal Reserve System",
+                            "date": "Dec 8, 2026"
+                    }
+            ],
+            "bullets": [
+                    "The Dow rose 318.19 points (+0.63%) to 50,738.80, the S&P 500 gained 0.48% to 7,257.08, and the Nasdaq climbed 0.84% to 24,026.10 on Tuesday, Dec. 8.",
+                    "Microsoft surged roughly 4% after proposing a congressional AI safety framework, while telecom and enterprise leaders Charter (+11.48%), Comcast (+8.55%), and IBM (+6.76%) rallied.",
+                    "Semiconductors remained under pressure—Nvidia slipped 0.8% after SDNY unsealed a Megaspeed export-control superseding indictment—as the FOMC opened its two-day meeting with 10-year Treasury yields near 5.01%."
+            ],
+            "body": "NEW YORK — U.S. stocks shook off back-to-back losses Tuesday as software, telecommunications, and mega-cap technology shares staged an afternoon rebound, lifting Wall Street benchmarks even as semiconductor scrutiny intensified and **Federal Reserve** policymakers opened their final rate-setting meeting of 2026.\n\nAt Tuesday’s closing bell on December 8, the **Dow Jones Industrial Average** climbed **318.19 points**, or **0.63 percent**, to **50,738.80**. The **S&P 500** gained **34.54 points** (**+0.48%**) to finish at **7,257.08**, while the **Nasdaq Composite** advanced **200.07 points** (**+0.84%**) to **24,026.10**. The small-cap **Russell 2000** lagged, dipping **0.33 percent** to **2,716.49**.\n\n### Microsoft Leads Tech Bounce While Chipmakers Trail\n\nMarket leadership split sharply between enterprise software platforms and artificial intelligence hardware makers:\n\n- **Microsoft and Apple Rebound:** **Microsoft (MSFT)** climbed roughly **4 percent** after submitting an artificial intelligence safety and governance framework to Congress, calming investor jitters over sudden state-level regulatory patchwork. **Apple (AAPL)** added **1.3 percent**, while **IBM** surged **6.76 percent** on hybrid-cloud and enterprise AI demand.\n- **Telecom Rally:** Cable and broadband giants posted standout gains, with **Charter Communications (CHTR)** jumping **11.48 percent** and **Comcast (CMCSA)** advancing **8.55 percent**. Conversely, **AutoZone (AZO)** dropped **6.74 percent** despite topping quarterly earnings estimates as analysts questioned retail margin trajectories.\n- **Semiconductor Drag:** Hardware names stayed on the defensive. **Nvidia (NVDA)** edged down **0.8 percent** following Monday’s **5.7 percent** slide, after the Justice Department unsealed a Manhattan superseding indictment tying Singapore-based **Megaspeed** to alleged illegal diversions of Nvidia AI servers to China amid scrutiny of delayed Form 10-Q controls. **Advanced Micro Devices (AMD)** fell **2.3 percent** and **Micron Technology** lost **1.9 percent**.\n\n### Brussels Targets Cloud ‘Gatekeepers’ as FOMC Convenes\n\nRegulatory headwinds also surfaced in Europe on Tuesday, where the **European Commission** formally designated **Amazon Web Services (AWS)** and **Microsoft Azure** as “gatekeepers” under the **Digital Markets Act (DMA)**—citing AI cloud lock-in and giving both firms six months to comply, a ruling Amazon vowed to challenge in European courts.\n\nMeanwhile, bond traders kept **10-year U.S. Treasury yields** anchored near **5.01 percent** and gold near **$3,783.80** an ounce as the **Federal Open Market Committee (FOMC)** convened its December 8–9 session. With markets pricing in high odds of a quarter-point hike Wednesday afternoon amid persistent inflation, Wall Street’s focus rests squarely on Chair and committee projections for the 2027 rate path.\n\nPrimary Source: [Board of Governors of the Federal Reserve System — FOMC Calendars](https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm) and U.S. equity closing market data (Dec. 8, 2026)."
+    },
     {
             "id": "tesla-and-spacex-call-off-merger-talks-over-valuation-deadlock",
             "title": "Tesla and SpaceX Call Off Historic Merger Talks Over Valuation Deadlock as Tesla Shares Plunge 12%",
@@ -9141,6 +9323,51 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
 
   'Opinion': [
     {
+            "id": "why-congress-rightly-blocked-pentagon-department-of-war-rebrand-in-ndaa",
+            "title": "Why Congress Rightly Stripped the ‘Department of War’ Rebrand From the $1.14 Trillion Defense Bill",
+            "kicker": "EDITORIAL • CIVILIAN OVERSIGHT",
+            "summary": "By omitting President Trump's proposed statutory renaming of the Pentagon from the compromise FY27 NDAA text, lawmakers affirmed that national defense posture is governed by law and strategic clarity—not unilateral executive branding.",
+            "category": "Opinion",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Editorial Board",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 9, 2026",
+            "readTime": "6 min read",
+            "imageUrl": "/images/news/why-congress-rightly-blocked-pentagon-department-of-war-rebrand-in-ndaa.webp",
+            "imageCaption": "An aerial view of the Pentagon in Arlington, Virginia; congressional negotiators dropped a statutory 'Department of War' rebrand from the compromise FY27 NDAA released Tuesday.",
+            "imageCredit": "U.S. Department of Defense / Wikimedia Commons",
+            "tags": [
+                    "Opinion",
+                    "Editorial",
+                    "NDAA",
+                    "Pentagon",
+                    "Congress",
+                    "Defense Policy",
+                    "National Security",
+                    "Civilian Oversight"
+            ],
+            "sources": [
+                    {
+                            "label": "House Armed Services Committee — FY27 NDAA Legislation",
+                            "url": "https://armedservices.house.gov/",
+                            "publisher": "U.S. House Committee on Armed Services",
+                            "date": "Dec 8, 2026"
+                    }
+            ],
+            "bullets": [
+                    "The 4,100-page, $1.141 trillion FY27 National Defense Authorization Act compromise released Tuesday evening dropped provisions that would have permanently renamed the Department of Defense as the 'Department of War.'",
+                    "While the omission leaves President Trump's 2025 executive order allowing informal use of the label untouched, keeping 'Department of Defense' in federal statute preserves institutional continuity.",
+                    "As Ranking Member Adam Smith noted, real accountability in the defense bill still hinges on Congress asserting its constitutional war powers and appropriations discipline."
+            ],
+            "body": "WASHINGTON — Buried inside the **4,100-page** compromise text of the **$1.141 trillion** fiscal 2027 **National Defense Authorization Act (NDAA)** released Tuesday evening by House and Senate armed services negotiators is a quiet but vital act of institutional restraint: Congress stripped out the Trump administration’s bid to permanently rename the **Department of Defense** as the **“Department of War.”**\n\nWhile omitting the statutory rebrand does not revoke **President Donald Trump**’s 2025 executive order authorizing informal use of “Department of War” and “Secretary of War” inside executive communications, refusing to etch that slogan into **Title 10 of the United States Code** was the right call. Words in federal statute are not mere theater; they define the constitutional mission of the armed forces.\n\n### Why Statutory Names Matter\n\nWhen Congress unified the armed services under the National Security Act amendments of 1949 and created the Department of Defense, lawmakers were not indulging euphemism. They were codifying a post-1945 strategic doctrine rooted in deterrence, alliance stability, and civilian unification across land, sea, and air commands.\n\n- **Deterrence Over Theatrics:** Renaming the world’s largest defense establishment the “Department of War” signals a posture of perpetual offensive belligerence to allies and adversaries alike while accomplishing nothing for military readiness, shipbuilding timelines, or munitions stockpiles.\n- **Preventing Wasteful Rebranding:** Replacing statutory seals, global treaty references, military manuals, and procurement signage across thousands of bases worldwide would have diverted time and taxpayer money away from genuine industrial-base bottlenecks.\n- **Unfinished War-Powers Business:** Stripping a symbolic title from the NDAA is only the smallest test of legislative backbone. As House Armed Services Ranking Member **Rep. Adam Smith** (D-WA) warned in withholding his support from the draft bill, the compromise package still lacks binding congressional guardrails over ongoing military operations in **Iran**—even as it mandates cost reporting.\n\n### Appropriations Discipline Starts in January\n\nWith House Armed Services Chairman **Rep. Mike Rogers** (R-AL) and Senate Chairman **Sen. Roger Wicker** (R-MS) pushing the authorization blueprint toward final passage—while actual spending authority remains deferred to the incoming 120th Congress’s appropriations committees—lawmakers face far heavier questions than what name hangs above the Pentagon’s River Entrance.\n\nDelivering a $1.14 trillion defense budget without disciplined oversight, procurement reform, and clear **Article I** authorization for overseas hostilities invites strategic drift. By declining to codify the “Department of War” stunt into permanent law, Congress preserved an important baseline of institutional seriousness. Now it must apply that same seriousness to the war powers and budget lines inside the bill itself.\n\nPrimary Source: [U.S. House Committee on Armed Services](https://armedservices.house.gov/) and FY27 NDAA compromise text reporting (Dec. 8, 2026)."
+    },
+    {
             "id": "fed-independence-is-wall-streets-real-anchor-entering-december-fomc",
             "title": "As the Fed Meets Under White House Fire, Central Bank Independence Is Wall Street’s Real Anchor",
             "kicker": "EDITORIAL • MONETARY POLICY",
@@ -10339,28 +10566,28 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
   const all = getAllArticles();
   const mapping: Record<string, string[]> = {
     us: [
+      'hochul-proposes-3-billion-tax-hikes-to-fund-universal-child-care',
       'mamdani-secures-emergency-visas-from-trump-for-flatbush-and-chef-liang-families',
       'mamdani-completes-50m-brooklyn-porous-pavement-flood-project',
-      'mamdani-completes-116th-street-bus-bike-safety-overhaul-in-harlem',
-      'mamdani-unveils-6300-mile-nyc-five-year-streets-master-plan'
+      'mamdani-completes-116th-street-bus-bike-safety-overhaul-in-harlem'
     ],
     politics: [
       VAZQUEZ_NOV2019_ID,
+      'trump-administration-diverts-300m-tiktok-settlement-to-dc-arch',
       'chuck-schumer-announces-2028-retirement-at-world-trade-center',
-      'trump-signs-bipartisan-american-affordability-and-jobs-act-permitting-overhaul',
-      'house-republicans-close-in-on-stricter-three-branch-stock-trading-ban'
+      'trump-signs-bipartisan-american-affordability-and-jobs-act-permitting-overhaul'
     ],
     business: [
+      'dow-rebounds-318-points-as-microsoft-surges-ahead-of-fed-decision',
+      'tesla-and-spacex-call-off-merger-talks-over-valuation-deadlock',
       'wall-street-braces-for-fed-rate-decision-after-shock-6000-job-loss-and-nvidia-slide',
-      'dow-snaps-seven-day-win-streak-as-salesforce-tumbles-and-crypto-slides',
-      'nsa-weighs-security-clearances-for-ai-labs-over-cryptography-research',
-      'openai-google-apple-microsoft-urge-post-quantum-encryption-over-ai-risks'
+      'nsa-weighs-security-clearances-for-ai-labs-over-cryptography-research'
     ],
     courts: [
+      'ninth-circuit-reaffirms-ruling-blocking-end-of-venezuelan-tps-protections',
       'supreme-court-hears-second-amendment-arguments-on-ar-15-bans',
       'supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments',
-      'first-amendment-shield-holds-why-judge-alikhan-injunction-protects-every-newsroom',
-      'section-241-and-executive-order-14438-why-curbing-congressional-oversight-invites-constitutional-crisis'
+      'first-amendment-shield-holds-why-judge-alikhan-injunction-protects-every-newsroom'
     ]
   };
 
