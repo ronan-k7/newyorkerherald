@@ -10480,7 +10480,9 @@ export function getArticlesByCategorySlug(slug: string): Article[] {
     return all.filter(a => a.category === 'Courts & Accountability' || COURTS_CURATED_IDS.has(a.id));
   }
   if (slug === 'opinion') {
-    return all.filter(a => a.category === 'Opinion');
+    const curated = (CATEGORY_ARTICLES['Opinion'] || []).filter((a) => !isArticleRemovedOrPaused(a));
+    const curatedIds = new Set(curated.map((a) => a.id));
+    return [...curated, ...all.filter((a) => a.category === 'Opinion' && !curatedIds.has(a.id))];
   }
   return [];
 }

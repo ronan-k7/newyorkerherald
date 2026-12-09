@@ -52,6 +52,8 @@ try {
   assert.match(ed4Html, /3:25-cr-00296/);
   assert.match(ed4Html, /\/images\/news\/editorial4-julio-herrera-velutini\.webp/);
   assert.match(ed4Html, /\/images\/news\/editorial4-wanda-vazquez-garced\.webp/);
+  const ed4Main = ed4Html.match(/<main[\s\S]*<\/main>/)?.[0] || '';
+  assert.doesNotMatch(ed4Main, /anuel-aa-pardon-court-record/);
   assert.equal((await request('/images/news/editorial4-julio-herrera-velutini.webp')).status, 200);
   assert.equal((await request('/images/news/editorial4-wanda-vazquez-garced.webp')).status, 200);
   assert.equal((await request('/images/news/anuel-aa-pardon-court-record.webp')).status, 200);
@@ -65,12 +67,14 @@ try {
   assert.doesNotMatch(courtsHtml, /anuel-aa-pardon-and-court-record-behind-lawfare-debate/);
   const opinionHtml = await (await request('/opinion')).text();
   assert.match(opinionHtml, /anuel-aa-pardon-and-court-record-behind-lawfare-debate/);
+  assert.match(opinionHtml, /\/images\/news\/anuel-aa-pardon-court-record\.webp/);
   for (const path of ['/sports/' + rossini, '/article/' + rossini]) {
     const response = await request(path);
     assert.equal(response.status, 308, path);
     assert.equal(new URL(response.headers.get('location'), base).pathname, slugs[0]);
   }
   const homeHtml = await (await request('/')).text();
+  assert.match(homeHtml, /\/images\/news\/anuel-aa-pardon-court-record\.webp/);
   assert.doesNotMatch(homeHtml, /href="\/category\//);
   assert.doesNotMatch(homeHtml, /href="\/(sports|entertainment|science|investigation|tech)(\/|")/);
   assert.doesNotMatch(homeHtml, /sovereign compute clusters/);
