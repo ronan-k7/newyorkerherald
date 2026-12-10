@@ -22,36 +22,36 @@ export const BREAKING_NEWS_ITEMS = [
   {
     id: 'brk-1',
     kicker: 'NEW YORK CITY',
-    headline: 'Mayor Mamdani Unveils $8 Billion Tax-the-Rich Plan for Child Care, Housing, and Free Buses',
-    time: '5m ago',
-    url: '/us/mamdani-unveils-8-billion-tax-the-rich-plan-for-child-care-and-transit'
+    headline: 'Mamdani Faces Pressure to Expand Subway Force After City Adds 100 Daily Transit Officers',
+    time: '6m ago',
+    url: '/us/mamdani-faces-pressure-to-expand-subway-policing-after-ny-adds-100-transit-officers'
   },
   {
     id: 'brk-2',
-    kicker: 'CAPITOL HILL',
-    headline: 'Senate Narrowly Rejects Resolution Blocking Saudi Civilian Nuclear Pact in 50–49 Vote',
-    time: '16m ago',
-    url: '/politics/senate-narrowly-rejects-resolution-blocking-saudi-civilian-nuclear-pact'
+    kicker: 'FEDERAL RESERVE',
+    headline: 'Fed Raises Rates 25 Basis Points to 4.00%–4.25% in Unanimous 12–0 Vote Under Chair Kevin Warsh',
+    time: '15m ago',
+    url: '/business/fed-raises-rates-25-bps-to-4-25-percent-under-chair-kevin-warsh'
   },
   {
     id: 'brk-3',
-    kicker: 'COURTS',
-    headline: 'Ninth Circuit Reaffirms Ruling Blocking DHS From Ending Venezuelan TPS Protections',
-    time: '27m ago',
-    url: '/courts/ninth-circuit-reaffirms-ruling-blocking-end-of-venezuelan-tps-protections'
+    kicker: 'SUPREME COURT',
+    headline: 'Divided Justices Weigh Third-Country Deportations and 24-Hour Notice in DHS v. D.V.D.',
+    time: '24m ago',
+    url: '/courts/divided-supreme-court-weighs-third-country-deportations-in-dhs-v-dvd'
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#MamdaniTaxPlan',
-  '#SaudiNuclearVote',
-  '#Dow50738',
-  '#NinthCircuitTPS',
-  '#NDAADefenseBill',
-  '#FOMCDecisionDay',
-  '#HochulChildCare',
-  '#DMAGatekeepers',
-  '#NYCBudget2027'
+  '#FedRateHike',
+  '#KevinWarsh',
+  '#NYCSubwaySafety',
+  '#DHSvDVD',
+  '#ConnectedVehicles',
+  '#SEQRAHousing',
+  '#HR8730',
+  '#MamdaniNYPD',
+  '#FOMC2027'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -2477,6 +2477,51 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
   ],
   'US': [
     {
+            "id": "mamdani-faces-pressure-to-expand-subway-policing-after-ny-adds-100-transit-officers",
+            "title": "Mamdani Faces Pressure to Expand Subway Force After City Adds 100 Daily Transit Officers",
+            "kicker": "NEW YORK CITY • TRANSIT SAFETY",
+            "summary": "Following the fatal Brooklyn subway assault on chef Jie Cai Liang, City Hall added 100 daily NYPD transit officers and Governor Hochul deployed National Guard patrols to 200 stations—yet Council Speaker Julie Menin and Albany leaders say more force is needed.",
+            "category": "US",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "City Hall & Transit Bureau",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 10, 2026",
+            "readTime": "7 min read",
+            "imageUrl": "/images/news/mamdani-faces-pressure-to-expand-subway-policing-after-ny-adds-100-transit-officers.webp",
+            "imageCaption": "An NYPD Transit Bureau officer on patrol along a Manhattan subway platform alongside transit officials.",
+            "imageCredit": "MTA / Wikimedia Commons",
+            "tags": [
+                    "US",
+                    "New York City",
+                    "Zohran Mamdani",
+                    "NYPD",
+                    "Subway Safety",
+                    "Kathy Hochul",
+                    "MTA",
+                    "City Council"
+            ],
+            "sources": [
+                    {
+                            "label": "NYPD Transit Bureau & Daily Subway Deployment Updates",
+                            "url": "https://www.nyc.gov/site/nypd/bureaus/transit-housing/transit.page",
+                            "publisher": "New York City Police Department (nyc.gov)",
+                            "date": "Dec 9, 2026"
+                    }
+            ],
+            "bullets": [
+                    "Mayor Zohran Mamdani confirmed the NYPD has allocated an additional 100 officers to daily subway transit patrols while Governor Kathy Hochul expanded National Guard deployment to 200 stations.",
+                    "City Council Speaker Julie Menin and Queens Council Member Phil Wong pressed Mamdani to expand overall NYPD headcount by 580 officers following the fatal beating of 42-year-old chef Jie Cai Liang.",
+                    "Mamdani rejected President Donald Trump's offer to deploy federal law enforcement in the subways, pledging instead to explore non-police transit ambassadors alongside AAPI community leaders."
+            ],
+            "body": "NEW YORK — **Mayor Zohran Mamdani** is confronting mounting political pressure from Albany and the City Council to permanently expand the **NYPD**’s ranks after the fatal beating of 42-year-old chef **Jie Cai Liang** on a Brooklyn subway platform reignited citywide debate over transit security.\n\nAddressing the killing in depth for the first time at a Wednesday press conference, Mamdani emphasized that New York City and the state had already surged uniformed personnel underground—pointing to **100 additional NYPD officers** assigned to daily transit patrols alongside **Governor Kathy Hochul**’s expansion of state **National Guard** deployments across **35 more stations**, bringing Guard coverage to **200 subway hubs** citywide.\n\n### City Council and Albany Press for More Officers\n\nYet those immediate reallocations did not quiet calls for structural police expansion following Liang’s death on Friday and a Saturday march across the Brooklyn Bridge organized by East Asian New Yorkers. Prosecutors have charged a 17-year-old and a 13-year-old suspect—who was 12 at the time of the attack—with murder.\n\n- **Governor Calls for More:** *\"I appreciate that action but we need more,\"* Governor Hochul said Tuesday, underscoring the divide between state leadership and City Hall over whether redeploying existing officers suffices without new academy classes.\n- **Speaker Menin’s 580-Officer Push:** **City Council Speaker Julie Menin** renewed calls for a **580-officer increase** to total NYPD headcount—a target Mamdani briefly embraced during this year’s budget negotiations before keeping overall department staffing flat—while Queens Council Member **Phil Wong** pressed for heavier precinct presence.\n- **Federal Offer Declined:** Mamdani confirmed Wednesday he had declined **President Donald Trump**’s public offer to send federal law enforcement into New York’s subways, keeping transit policing squarely under local command.\n\n### Balancing Enforcement With Transit Ambassadors\n\nMamdani, who campaigned in 2025 on the limits of punitive subway policing and proposed a civilian-led **Department of Community Safety**, told reporters Wednesday that the 100-officer transit surge was *\"in no way the end of the response to this.\"*\n\nThe mayor said City Hall is actively revisiting his campaign proposal for non-police **transit ambassadors** to de-escalate crises on platforms, adding that *\"what New Yorkers need to see – and also what Asian American New Yorkers need to see – is a reckoning with the wide variety of concerns that have been brought forward.\"*\n\nLater Wednesday afternoon, Mamdani convened an hour-long roundtable with **Asian American and Pacific Islander (AAPI)** civil rights, faith, and social service leaders focused on combating anti-Asian violence and strengthening neighborhood safety networks. *\"(Asian Americans) deserve to be safe in this city, and they should not have to worry or be anxious of the fact of simply existing in public life,\"* Mamdani said, as Speaker Menin and Council Member **Susan Zhuang** prepared to host a public safety town hall in Sunset Park.\n\nPrimary Source: [NYPD Transit Bureau (nyc.gov)](https://www.nyc.gov/site/nypd/bureaus/transit-housing/transit.page) and City Hall press briefings reported by City & State New York (Dec. 9, 2026)."
+    },
+    {
             "id": "mamdani-unveils-8-billion-tax-the-rich-plan-for-child-care-and-transit",
             "title": "Mayor Mamdani Unveils $8 Billion ‘Tax the Rich’ Plan to Fund Universal Child Care, Housing, and Free Buses",
             "kicker": "NEW YORK CITY • FISCAL POLICY",
@@ -3447,6 +3492,51 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
   ],
   'Courts & Accountability': [
     {
+            "id": "divided-supreme-court-weighs-third-country-deportations-in-dhs-v-dvd",
+            "title": "Divided Supreme Court Weighs Statutory and Due Process Limits on Third-Country Deportations in DHS v. D.V.D.",
+            "kicker": "SUPREME COURT • IMMIGRATION & DUE PROCESS",
+            "summary": "During nearly two hours of oral argument on December 9 in DHS v. D.V.D., justices pressed Solicitor General D. John Sauer over whether a 24-hour notice window satisfies Fifth Amendment due process while conservative members questioned federal court jurisdiction.",
+            "category": "Courts & Accountability",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Supreme Court & Constitutional Desk",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 10, 2026",
+            "readTime": "8 min read",
+            "imageUrl": "/images/news/divided-supreme-court-weighs-third-country-deportations-in-dhs-v-dvd.webp",
+            "imageCaption": "The U.S. Supreme Court Building in Washington, where justices heard nearly two hours of oral argument in Department of Homeland Security v. D.V.D. on December 9, 2026.",
+            "imageCredit": "SCOTUSblog / Kevin Carter via Getty Images",
+            "tags": [
+                    "Courts & Accountability",
+                    "Supreme Court",
+                    "DHS v. D.V.D.",
+                    "Due Process",
+                    "Immigration Law",
+                    "8 U.S.C. 1252",
+                    "Fifth Amendment",
+                    "Constitutional Law"
+            ],
+            "sources": [
+                    {
+                            "label": "Oral Argument Transcript — Department of Homeland Security v. D.V.D. (No. 26-426)",
+                            "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/26-426_g2bh.pdf",
+                            "publisher": "Supreme Court of the United States (supremecourt.gov)",
+                            "date": "Dec 9, 2026"
+                    }
+            ],
+            "bullets": [
+                    "In nearly two hours of Dec. 9 arguments in DHS v. D.V.D. (No. 26-426), Justice Brett Kavanaugh pressed Solicitor General D. John Sauer on why DHS offers only 24 hours' notice rather than 72 hours.",
+                    "Justices Sonia Sotomayor, Elena Kagan, and Ketanji Brown Jackson raised sharp concerns over due process and 'chain refoulement' to countries where deportees risk torture.",
+                    "Justices Samuel Alito, Amy Coney Barrett, and Neil Gorsuch probed whether 8 U.S.C. §§ 1252(g) and 1252(f)(1) bar district-court class relief altogether."
+            ],
+            "body": "WASHINGTON — A deeply divided **U.S. Supreme Court** wrestled Wednesday with the Trump administration’s authority to deport immigrants with final removal orders to **third countries** never named in their original proceedings, exposing sharp tensions between Fifth Amendment due process and statutory limits on judicial review.\n\nIn nearly two hours of oral argument in ***Department of Homeland Security v. D.V.D.* (No. 26-426)** on December 9, justices across the ideological spectrum questioned both **U.S. Solicitor General D. John Sauer** and challengers’ counsel **Matthew Adams** over what Justice **Neil Gorsuch** described as *\"a big sprawling case with lots of different moving parts.\"*\n\n### The 24-Hour Notice Clash and ‘Chain Refoulement’\n\nUnder **DHS** guidance issued to implement President Trump’s second-term removal directives, immigration authorities may deport individuals who cannot be returned home—often because they demonstrated a likelihood of torture there—to alternative third countries. Where a receiving nation has not offered blanket diplomatic assurances, DHS provides **24 hours’ notice** to raise a torture fear; where blanket assurances exist, detainees receive neither advance notice nor a hearing.\n\nU.S. District Judge **Brian Murphy** struck down the policy—a ruling upheld largely by the **First Circuit**—requiring written notice, a *\"meaningful opportunity\"* to object, and 15 days to seek reopening. On Wednesday, several justices honed in on that timeline:\n\n- **Kavanaugh Questions 24 Hours:** Justice **Brett Kavanaugh** asked Sauer directly why due process wouldn’t at least require **72 hours**, telling the Solicitor General he was *\"not really seeing\"* why two extra days posed a *\"huge problem.\"*\n- **Sotomayor and Kagan Warn of Torture Risks:** Justice **Sonia Sotomayor** questioned how detainees in custody could *\"find a lawyer, find the information necessary... and then file a lawsuit\"* inside 24 hours, while she and Justice **Elena Kagan** pressed Sauer on **\"chain refoulement\"**—where a third country forwards deportees straight to nations where they face torture.\n- **Alito and Roberts Cite Diplomacy:** Justice **Samuel Alito** warned that prolonged court challenges could unravel delicate diplomatic removal pacts, while Chief Justice **John Roberts** pointed to *Munaf v. Geren* (2008) in flagging concerns over courts *\"second-guessing the executive decisions\"* in foreign affairs.\n\n### The Jurisdictional Gate: Sections 1252(g) and 1252(f)(1)\n\nEven as Justice **Amy Coney Barrett** called the procedural questions *\"very difficult,\"* she and conservative colleagues focused heavily on whether federal courts have power to hear the class action at all.\n\nAlito read aloud from **8 U.S.C. § 1252(g)**, suggesting claims challenging removal procedures arise directly from decisions to *\"execute removal orders\"*—an argument Justice **Ketanji Brown Jackson** rejected by noting precedent interprets Section 1252(g) narrowly so systemic policy challenges remain reviewable. Meanwhile, Gorsuch floated resolving the case under **8 U.S.C. § 1252(f)(1)** by holding that plaintiffs must pursue claims individually rather than via class-wide relief.\n\nA final decision in *DHS v. D.V.D.* is expected by late June or early July 2027.\n\nPrimary Source: [Supreme Court Oral Argument Transcript — DHS v. D.V.D., No. 26-426 (PDF)](https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/26-426_g2bh.pdf) and SCOTUSblog argument reporting (Dec. 9, 2026)."
+    },
+    {
             "id": "ninth-circuit-reaffirms-ruling-blocking-end-of-venezuelan-tps-protections",
             "title": "Ninth Circuit Reaffirms Ruling Blocking DHS From Ending Venezuelan TPS Protections for 600,000 Migrants",
             "kicker": "FEDERAL APPEALS • IMMIGRATION LAW",
@@ -3493,6 +3583,57 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
     }
   ],
   'Politics': [
+    {
+            "id": "house-passes-connected-vehicle-security-act-banning-chinese-made-cars",
+            "title": "House Passes Connected Vehicle Security Act Banning Chinese-Made Cars and Adversarial Software",
+            "kicker": "CAPITOL HILL • NATIONAL SECURITY",
+            "summary": "Passing unanimously by voice vote on December 9, H.R. 8730 bars imports and U.S. sales of vehicles tied to China and other foreign adversaries starting in 2027, with sponsors pushing to attach the ban to year-end defense legislation.",
+            "category": "Politics",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Capitol Hill & Trade Policy Bureau",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 10, 2026",
+            "readTime": "7 min read",
+            "imageUrl": "/images/news/house-passes-connected-vehicle-security-act-banning-chinese-made-cars.webp",
+            "imageCaption": "Rows of newly imported passenger vehicles staged at a U.S. automotive terminal as the House passed H.R. 8730 to block adversarial connected-vehicle hardware and software.",
+            "imageCredit": "NPR / Michigan Public Archive",
+            "tags": [
+                    "Politics",
+                    "Congress",
+                    "Connected Vehicles",
+                    "H.R. 8730",
+                    "China",
+                    "Auto Industry",
+                    "National Security",
+                    "NDAA"
+            ],
+            "sources": [
+                    {
+                            "label": "House Select Committee on China — Connected Vehicle Security Act Passage",
+                            "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-s-bill-to-ban-chinese-vehicles-from-the-united-states",
+                            "publisher": "U.S. House Select Committee on the CCP (house.gov)",
+                            "date": "Dec 9, 2026"
+                    },
+                    {
+                            "label": "H.R. 8730 Bill Text — Connected Vehicle Security Act of 2026",
+                            "url": "https://www.govinfo.gov/app/details/BILLS-119hr8730ih",
+                            "publisher": "U.S. Government Publishing Office (govinfo.gov)",
+                            "date": "Dec 9, 2026"
+                    }
+            ],
+            "bullets": [
+                    "The U.S. House passed the bipartisan Connected Vehicle Security Act of 2026 (H.R. 8730) unanimously by voice vote on Wednesday, Dec. 9.",
+                    "Sponsored by Reps. John Moolenaar (R-MI) and Debbie Dingell (D-MI), the measure bans U.S. sales and imports of vehicles made in China, Russia, Iran, and North Korea.",
+                    "Vehicle and software restrictions take effect in early 2027, with hardware bans phasing in by Jan. 1, 2030, and penalties lasting at least 15 years."
+            ],
+            "body": "WASHINGTON — The **U.S. House of Representatives** voted unanimously by voice vote Wednesday to pass sweeping bipartisan legislation banning the import and sale of Chinese-made vehicles and shutting foreign-adversary connected automotive software and hardware out of American roads.\n\nTitled the **Connected Vehicle Security Act of 2026 (H.R. 8730)** and co-sponsored by Michigan Reps. **John Moolenaar** (R-MI), chair of the House Select Committee on China, and **Debbie Dingell** (D-MI), the bill clears the House just as lawmakers race to finalize year-end defense and national security legislation before the 119th Congress adjourns.\n\n### Phased Bans on Imports, Software, and Hardware\n\nUnder the House-passed text, vehicles primarily designed, manufactured, or controlled by entities linked to **China**, **Russia**, **Iran**, or **North Korea** face multi-stage prohibitions backed by escalated civil enforcement penalties:\n\n- **2027 Import and Software Cutoff:** Prohibitions on importing or introducing covered foreign-adversary vehicles into U.S. interstate commerce begin in **January 2027**, alongside software restrictions taking effect starting with **model year 2027**.\n- **2030 Hardware Ban:** Broader connected hardware restrictions phase in on **January 1, 2030**, giving domestic and allied automakers time to purge adversarial telematics, lidar, and cellular modules from supply chains.\n- **15-Year Statutory Horizon:** The restrictions remain binding for **15 years** following enactment—through at least 2042—subject to extension by the U.S. Department of Commerce.\n\n### ‘Rolling Data Collection Devices’ and Industrial Stakes\n\nProponents framed the measure as an urgent fusion of counterintelligence protection and domestic manufacturing survival. *\"These connected vehicles are basically rolling data collection devices around our key infrastructure, around military installations,\"* Moolenaar said after passage. *\"We just can't allow that to happen from a national security standpoint.\"*\n\nDingell pointed to acute commercial pressure across global auto markets, noting that **Ford** recently moved to close a plant in Germany and cut **2,300 jobs** amid surging low-cost Chinese vehicle exports into Europe and Latin America. Labor and industry groups—including the **United Auto Workers (UAW)**, the **National Association of Manufacturers**, and **United Steelworkers** International President **Roxanne Brown**—endorsed the bill as essential protection for domestic auto workers and component suppliers.\n\n### Next Stop: Senate Unanimous Consent or NDAA Attachment\n\nWith Wednesday’s unanimous House passage complete, Moolenaar and bipartisan supporters are pressing Senate leaders either to clear **H.R. 8730** by unanimous consent before holiday adjournment or fold its statutory language into the year-end **National Defense Authorization Act (NDAA)** package.\n\nPrimary Sources: [U.S. House Select Committee Release (house.gov)](https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-s-bill-to-ban-chinese-vehicles-from-the-united-states) and [H.R. 8730 Bill Text (govinfo.gov)](https://www.govinfo.gov/app/details/BILLS-119hr8730ih) (Dec. 9, 2026)."
+    },
     {
             "id": "senate-narrowly-rejects-resolution-blocking-saudi-civilian-nuclear-pact",
             "title": "Senate Narrowly Rejects Resolution to Block Trump’s 30-Year Saudi Civilian Nuclear Pact in 50–49 Vote",
@@ -4611,6 +4752,57 @@ In Washington, national security officials convened in the White House Situation
   ],
 
   'Business & Economy': [
+    {
+            "id": "fed-raises-rates-25-bps-to-4-25-percent-under-chair-kevin-warsh",
+            "title": "Fed Raises Rates 25 Basis Points to 4.00%–4.25% in Unanimous 12–0 Vote Under Chair Kevin Warsh",
+            "kicker": "FEDERAL RESERVE • MONETARY POLICY",
+            "summary": "Defying White House demands for rate cuts, Chair Kevin Warsh led a unanimous 12–0 FOMC vote Wednesday to lift the benchmark rate to 4.00%–4.25% while signaling sticky inflation and AI-driven financial risks.",
+            "category": "Business",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Wall Street & Central Bank Desk",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 10, 2026",
+            "readTime": "7 min read",
+            "imageUrl": "/images/news/fed-raises-rates-25-bps-to-4-25-percent-under-chair-kevin-warsh.webp",
+            "imageCaption": "The Federal Reserve Bank of New York headquarters at 33 Liberty Street in Lower Manhattan as the FOMC raised benchmark rates to 4.00%–4.25% on December 9, 2026.",
+            "imageCredit": "Wikimedia Commons / Financial District Archive",
+            "tags": [
+                    "Business",
+                    "Federal Reserve",
+                    "Kevin Warsh",
+                    "FOMC",
+                    "Interest Rates",
+                    "Inflation",
+                    "Wall Street",
+                    "Stock Market"
+            ],
+            "sources": [
+                    {
+                            "label": "FOMC Statement — December 9, 2026 Interest Rate Decision",
+                            "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                            "publisher": "Board of Governors of the Federal Reserve System",
+                            "date": "Dec 9, 2026"
+                    },
+                    {
+                            "label": "FOMC Summary of Economic Projections (Dec. 9, 2026)",
+                            "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+                            "publisher": "Board of Governors of the Federal Reserve System",
+                            "date": "Dec 9, 2026"
+                    }
+            ],
+            "bullets": [
+                    "The Federal Open Market Committee voted 12–0 on Dec. 9 to raise the federal funds target range by 25 bps to 4.00%–4.25%, its second rate increase of 2026.",
+                    "Chair Kevin Warsh cited elevated inflation and resilient domestic spending, while warning that rapid 'super intelligence' advances carry financial disruption risks.",
+                    "After dropping over 400 points intraday, the Dow recovered to close nearly flat at 50,735.17 (-3.63), while the S&P 500 edged up 0.01% to 7,258.07 and the Nasdaq gained 0.16% to 24,063.38."
+            ],
+            "body": "WASHINGTON & NEW YORK — The **Federal Reserve** raised benchmark borrowing costs for the second time this year on Wednesday, voting **12–0** under Chair **Kevin Warsh** to lift the federal funds target range by **25 basis points** to **4.00%–4.25%** in a firm assertion of inflation-fighting resolve despite public criticism from the White House.\n\nReleased at 2:00 p.m. EST on December 9, the **Federal Open Market Committee (FOMC)** statement declared that *\"economic activity is expanding at a strong pace\"* with resilient domestic spending, robust capital investment, and low unemployment—even as inflation remains stubbornly above the central bank’s **2 percent** goal.\n\n### Warsh’s Tightrope Between Inflation and Jobs\n\nFor Warsh, who succeeded Jerome Powell as Fed Chair in May amid expectations from **President Donald Trump** that new leadership would cut borrowing costs, Wednesday’s unanimous hike underscores how persistent price pressures—and an updated **Summary of Economic Projections** pointing to at least two more potential hikes through 2027—have reshaped the policy path.\n\n- **Two Hikes in Three Months:** Following September’s quarter-point move to **3.75%–4.00%**, Wednesday’s increase matched the near-95 percent probability priced into **CME FedWatch** futures ahead of Thursday morning’s consumer inflation release.\n- **Tighter Conditions Ahead:** *\"Since our policy action in September, it’s clear that financial conditions have tightened for some businesses and households,\"* Warsh acknowledged at his post-meeting press conference, noting that officials remain attentive to recent labor cooling after November’s unexpected **6,000-job** payroll contraction.\n- **AI Disruption Warning:** Addressing surging capital spending across technology markets, Warsh noted that *\"advances in super intelligence are having a significant effect on our economy,\"* warning that *\"bad actors are using these new technologies to disrupt the US financial system\"* and pledging Fed vigilance.\n\n### Wall Street Recovers Intraday Plunge to Finish Mixed\n\nU.S. equities initially tumbled more than **400 points** on the Dow after the hawkish 2027 dot plot crossed trading desks, before dip-buyers erased nearly all losses into the closing bell:\n\n- **Dow Jones Industrial Average:** Closed virtually unchanged, off **3.63 points (-0.01%)** at **50,735.17**.\n- **S&P 500:** Edged up **0.99 points (+0.01%)** to **7,258.07**.\n- **Nasdaq Composite:** Advanced **37.28 points (+0.16%)** to **24,063.38** as chipmakers and mega-cap software recovered late in the session.\n\nWith the central bank pledging unambiguously that *\"the Committee will deliver price stability,\"* bond and equity desks now turn to Thursday’s inflation print for clues on whether tightening extends deeper into 2027.\n\nPrimary Sources: [Federal Reserve FOMC Statement](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) and [FOMC Economic Projections](https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm) (Dec. 9, 2026)."
+    },
     {
             "id": "dow-rebounds-318-points-as-microsoft-surges-ahead-of-fed-decision",
             "title": "Dow Rebounds 318 Points as Microsoft Jumps 4% on AI Safety Framework Ahead of Fed Decision",
@@ -9325,6 +9517,51 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
   'Opinion': [
     EDITORIAL4_ARTICLE,
     {
+            "id": "new-york-seqra-housing-sprint-proves-permitting-reform-unlocks-4400-homes",
+            "title": "New York’s SEQRA Sprint Proves Permitting Reform Unlocks Homes — Now Albany Must Tackle Zoning",
+            "kicker": "EDITORIAL • HOUSING & LAND USE",
+            "summary": "Wednesday's joint announcement by Governor Hochul and Mayor Mamdani that SEQRA exemptions accelerated 26 projects and 4,400 homes in six months shows what happens when Albany trims duplicative red tape—now lawmakers must finish the job on local zoning.",
+            "category": "Opinion",
+            "edition": [
+                    "US & Americas",
+                    "Global"
+            ],
+            "author": {
+                    "name": "Newyorkerherald Staff",
+                    "role": "Editorial Board",
+                    "avatar": "/images/authors/newyorkerherald_staff.jpg"
+            },
+            "publishedAt": "Dec 10, 2026",
+            "readTime": "6 min read",
+            "imageUrl": "/images/news/new-york-seqra-housing-sprint-proves-permitting-reform-unlocks-4400-homes.webp",
+            "imageCaption": "Newly completed apartment housing in Long Island City, Queens; Governor Hochul and Mayor Mamdani announced Wednesday that SEQRA exemptions accelerated 4,400 new homes in six months.",
+            "imageCredit": "Wikimedia Commons / New York Urbanism Archive",
+            "tags": [
+                    "Opinion",
+                    "Editorial",
+                    "Housing",
+                    "SEQRA",
+                    "Kathy Hochul",
+                    "Zohran Mamdani",
+                    "Zoning",
+                    "New York City"
+            ],
+            "sources": [
+                    {
+                            "label": "Governor Hochul and Mayor Mamdani Announce Major Progress Expediting New Housing",
+                            "url": "https://www.governor.ny.gov/news/governor-hochul-and-mayor-mamdani-announce-major-progress-expediting-new-housing-environmental",
+                            "publisher": "Office of the Governor of New York (governor.ny.gov)",
+                            "date": "Dec 9, 2026"
+                    }
+            ],
+            "bullets": [
+                    "Joint Dec. 9 figures from Governor Kathy Hochul and Mayor Zohran Mamdani show 'Let Them Build' SEQRA exemptions accelerated 26 projects totaling up to 5,600 homes (4,400 reaching public review), saving 11 years and over $300 million.",
+                    "NYC City Planning's new Sprint Team aims to cut pre-certification housing review from two years down to six months.",
+                    "While City Hall and Albany clash over multi-billion-dollar tax hikes, faster permitting proves supply-side deregulation delivers affordability without driving capital away."
+            ],
+            "body": "ALBANY & NEW YORK — Amid sharp disagreements between **Governor Kathy Hochul** and **Mayor Zohran Mamdani** over how aggressively New York should raise taxes on high earners and corporations, the two leaders delivered rare, tangible proof of shared governing success on Wednesday: cutting regulatory red tape actually gets apartments built.\n\nIn a joint December 9 announcement, Hochul and Mamdani reported that in just six months since the enacted FY27 budget modernized the **State Environmental Quality Review Act (SEQRA)**, targeted exemptions under the governor’s **“Let Them Build”** package have accelerated **26 housing projects** representing up to **5,600 total homes**—including more than 20 developments creating **4,400 homes** (roughly **1,200 affordable**) that reached public review months or years ahead of schedule.\n\n### Eleven Years and $300 Million Saved Without Compromising Safety\n\nFor decades, SEQRA was routinely weaponized against urban infill housing—forcing apartment projects in already-dense, transit-served neighborhoods to spend years and millions of dollars studying hypothetical traffic or shadow impacts on paved blocks steps from subway lines.\n\n- **Measured Time and Cost Relief:** By exempting qualifying projects of up to **250 units citywide** and **500 units in medium- and high-density districts** that pose no significant environmental harm, state officials estimate the reforms have already saved **more than 11 years** of cumulative delay and over **$300 million** in carrying and compliance costs.\n- **City Planning’s Six-Month Sprint:** Complementing state statutory relief, City Hall’s newly launched Department of City Planning **“Sprint Team”** is compressing pre-certification bottlenecks from a sluggish two-year wait down to **six months**.\n- **Rare Political Alignment:** As Mamdani noted Wednesday, *\"New Yorkers deserve a government that delivers housing at the speed and the scale of the need.\"* That acknowledgment from a mayor otherwise focused on taxing wealth underscores a basic economic truth: tax revenue alone cannot conjure apartments if municipal and state approvals take half a decade.\n\n### Why Permitting Reform Must Go Further in 2027\n\nImpressive as 4,400 accelerated homes are, New York’s housing deficit runs into the hundreds of thousands of units. Environmental review exemptions do not override exclusionary **floor-area-ratio caps**, arbitrary parking minimums, or suburban single-family zoning across Long Island, Westchester, and outer-borough transit corridors.\n\nIn the 2027 legislative session starting next month, Albany lawmakers should treat SEQRA’s six-month track record as a template rather than a finish line: pair environmental streamlining with mandatory **transit-oriented upzoning** near commuter rail and subway stations, predictable tax incentives for mixed-income construction, and disciplined permitting clocks across every municipal agency. Lowering the cost of building is the surest affordability policy New York possesses.\n\nPrimary Source: [Office of the Governor of New York Release (governor.ny.gov)](https://www.governor.ny.gov/news/governor-hochul-and-mayor-mamdani-announce-major-progress-expediting-new-housing-environmental) (Dec. 9, 2026)."
+    },
+    {
             "id": "why-congress-rightly-blocked-pentagon-department-of-war-rebrand-in-ndaa",
             "title": "Why Congress Rightly Stripped the ‘Department of War’ Rebrand From the $1.14 Trillion Defense Bill",
             "kicker": "EDITORIAL • CIVILIAN OVERSIGHT",
@@ -10570,28 +10807,28 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
   const all = getAllArticles();
   const mapping: Record<string, string[]> = {
     us: [
+      'mamdani-unveils-8-billion-tax-the-rich-plan-for-child-care-and-transit',
       'hochul-proposes-3-billion-tax-hikes-to-fund-universal-child-care',
       'mamdani-secures-emergency-visas-from-trump-for-flatbush-and-chef-liang-families',
-      'mamdani-completes-50m-brooklyn-porous-pavement-flood-project',
-      'mamdani-completes-116th-street-bus-bike-safety-overhaul-in-harlem'
+      'mamdani-completes-50m-brooklyn-porous-pavement-flood-project'
     ],
     politics: [
       VAZQUEZ_NOV2019_ID,
+      'senate-narrowly-rejects-resolution-blocking-saudi-civilian-nuclear-pact',
       'trump-administration-diverts-300m-tiktok-settlement-to-dc-arch',
-      'chuck-schumer-announces-2028-retirement-at-world-trade-center',
-      'trump-signs-bipartisan-american-affordability-and-jobs-act-permitting-overhaul'
+      'chuck-schumer-announces-2028-retirement-at-world-trade-center'
     ],
     business: [
+      'fed-raises-rates-25-bps-to-4-25-percent-under-chair-kevin-warsh',
       'dow-rebounds-318-points-as-microsoft-surges-ahead-of-fed-decision',
       'tesla-and-spacex-call-off-merger-talks-over-valuation-deadlock',
-      'wall-street-braces-for-fed-rate-decision-after-shock-6000-job-loss-and-nvidia-slide',
-      'nsa-weighs-security-clearances-for-ai-labs-over-cryptography-research'
+      'wall-street-braces-for-fed-rate-decision-after-shock-6000-job-loss-and-nvidia-slide'
     ],
     courts: [
+      'divided-supreme-court-weighs-third-country-deportations-in-dhs-v-dvd',
       'ninth-circuit-reaffirms-ruling-blocking-end-of-venezuelan-tps-protections',
       'supreme-court-hears-second-amendment-arguments-on-ar-15-bans',
-      'supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments',
-      'first-amendment-shield-holds-why-judge-alikhan-injunction-protects-every-newsroom'
+      'supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments'
     ]
   };
 
