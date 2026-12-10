@@ -10,7 +10,7 @@ export default function CurvedFooter() {
   };
 
   const topCategories = [
-    { name: 'New York & Metro', href: '/us' },
+    { name: 'U.S. & New York', href: '/us' },
     { name: 'Government & Public Institutions', href: '/politics' },
     { name: 'Business, Labor & Technology', href: '/business' },
     { name: 'Courts & Accountability', href: '/courts' },
@@ -20,6 +20,7 @@ export default function CurvedFooter() {
   const institutional = [
     { name: 'About Us', href: '/about' },
     { name: 'Editorial Policy', href: '/editorial-policy' },
+    { name: 'Corrections Log', href: '/corrections' },
     { name: 'Contact Us', href: '/contact' },
     { name: 'Privacy Policy', href: '/privacy-policy' },
     { name: 'Terms & Conditions', href: '/terms-and-conditions' },

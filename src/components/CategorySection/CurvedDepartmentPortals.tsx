@@ -8,7 +8,7 @@ import { ArrowRight } from 'lucide-react';
 export default function CurvedDepartmentPortals() {
   const sections = [
     {
-      title: 'New York & Metro',
+      title: 'U.S. & New York',
       href: '/us',
       total: getArticlesByCategorySlug('us').length,
       items: getHomepageDepartmentArticles('us').slice(0, 4),

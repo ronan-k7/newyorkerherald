@@ -27,15 +27,22 @@ const MONTHS: Record<string, string> = {
 };
 
 /**
- * Converts editorial display dates (e.g. "Nov 24, 2026", "Today") into a
- * timezone-stable UTC noon ISO timestamp.
+ * Converts editorial display dates (e.g. "Dec 10, 2026" or ISO timestamps)
+ * into a non-future UTC ISO timestamp (05:00Z = 00:00 EST / 10:30 IST).
  */
 export function parsePublishedTimeToIso(dateStr?: string): string {
-  if (!dateStr) return '2026-11-24T12:00:00.000Z';
+  if (!dateStr) return '2026-11-24T05:00:00.000Z';
   const trimmed = dateStr.trim();
   const lower = trimmed.toLowerCase();
-  if (lower === 'today') return '2026-11-24T12:00:00.000Z';
-  if (lower === 'yesterday') return '2026-11-23T12:00:00.000Z';
+  if (lower === 'today') return '2026-11-24T05:00:00.000Z';
+  if (lower === 'yesterday') return '2026-11-23T05:00:00.000Z';
+
+  if (/T\d{2}:\d{2}/.test(trimmed)) {
+    const parsed = new Date(trimmed);
+    if (!isNaN(parsed.getTime())) {
+      return parsed.toISOString();
+    }
+  }
 
   const match = trimmed.match(/([A-Za-z]+)\s+(\d{1,2}),?\s+(\d{4})/);
   if (match) {
@@ -43,7 +50,7 @@ export function parsePublishedTimeToIso(dateStr?: string): string {
     const mm = MONTHS[mStr] || '11';
     const dd = match[2].padStart(2, '0');
     const yyyy = match[3];
-    return `${yyyy}-${mm}-${dd}T12:00:00.000Z`;
+    return `${yyyy}-${mm}-${dd}T05:00:00.000Z`;
   }
 
   try {
@@ -52,10 +59,10 @@ export function parsePublishedTimeToIso(dateStr?: string): string {
       const yyyy = d.getUTCFullYear();
       const mm = String(d.getUTCMonth() + 1).padStart(2, '0');
       const dd = String(d.getUTCDate()).padStart(2, '0');
-      return `${yyyy}-${mm}-${dd}T12:00:00.000Z`;
+      return `${yyyy}-${mm}-${dd}T05:00:00.000Z`;
     }
   } catch {
     // Fall through to default date
   }
-  return '2026-11-24T12:00:00.000Z';
+  return '2026-11-24T05:00:00.000Z';
 }

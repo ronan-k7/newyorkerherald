@@ -115,7 +115,7 @@ export default function CurvedHeader({ activeCategory = 'All', onSelectCategory 
   // Trust-first editorial navigation aligned with New York business, policy, courts, and commentary
   const categories = [
     { name: 'Home', slug: '', href: '/' },
-    { name: 'New York & Metro', slug: 'us', href: '/us' },
+    { name: 'U.S. & New York', slug: 'us', href: '/us' },
     { name: 'Government & Public Institutions', slug: 'politics', href: '/politics' },
     { name: 'Business, Labor & Technology', slug: 'business', href: '/business' },
     { name: 'Courts & Accountability', slug: 'courts', href: '/courts' },

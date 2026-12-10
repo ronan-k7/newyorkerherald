@@ -4878,6 +4878,13 @@ In Washington, national security officials convened in the White House Situation
                     "Nasdaq",
                     "SEC Filings"
             ],
+            "sources": [
+                    {
+                            "label": "SEC EDGAR — Tesla, Inc. Public Filings",
+                            "publisher": "SEC.gov",
+                            "url": "https://www.sec.gov/edgar/browse/?CIK=0001318605"
+                    }
+            ],
             "bullets": [
                     "Tesla and SpaceX filed Monday regulatory disclosures confirming both special committees terminated merger talks and dismissed deal advisers.",
                     "The collapse of what analysts projected as a nearly $5 trillion combination sent Tesla shares tumbling more than 12% intraday to around $360.26.",
@@ -10537,7 +10544,7 @@ export const CATEGORIES_META: Record<string, {
 }> = {
   'us': {
     slug: 'us',
-    name: 'New York & Metro',
+    name: 'U.S. & New York',
     tagline: 'New York City & State Policy, Infrastructure, Civic Governance',
     description: 'Focused reporting on New York City and state government, regional infrastructure, housing policy, public finance, and metro affairs.',
     accentColor: 'var(--brand-primary)',

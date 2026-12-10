@@ -63,6 +63,11 @@ export const COURTS_CURATED_IDS = new Set<string>([
   'first-amendment-shield-holds-why-judge-alikhan-injunction-protects-every-newsroom',
   'section-241-and-executive-order-14438-why-curbing-congressional-oversight-invites-constitutional-crisis',
   'us-caribbean-boat-strikes-legal-and-constitutional-reckoning-at-248-deaths',
+  'federal-appeals-court-revives-trump-effort-to-transfer-manhattan-criminal-case-to-federal-court',
+  'supreme-court-rejects-emergency-challenge-over-20-000-california-ballots-as-judge-bars-federal-election-interference',
+  'brooklyn-appeals-court-clears-500m-pied-a-terre-luxury-tax-backed-by-hochul-and-mamdani',
+  'why-the-supreme-court-must-preserve-state-authority-in-khaya-v-cook-county',
+  'why-court-decision-on-reporter-records-protects-press-freedom',
 ]);
 
 export function isClientArticle(id: string | undefined | null): boolean {
