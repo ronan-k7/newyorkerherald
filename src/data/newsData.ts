@@ -50,8 +50,8 @@ export const TRENDING_TAGS = [
   '#VenezuelanTPS',
   '#SDNYFraudTaskForce',
   '#FrontierAISecurity',
-  '#DreamgirlsBroadway',
-  '#EuropaClipper'
+  '#FOMCHike',
+  '#DHSvDVD'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -1608,53 +1608,6 @@ As the Federal Energy Regulatory Commission (FERC) convenes national stakeholder
 
 export const CATEGORY_ARTICLES: Record<string, Article[]> = {
   'Investigation': [
-  {
-    id: 'doj-sdny-launch-health-care-fraud-task-force-dec-2026',
-    title: 'DOJ and SDNY Launch Joint Health Care Fraud Task Force Targeting Corporate Schemes',
-    kicker: 'INVESTIGATION',
-    summary: 'The Justice Department and the U.S. Attorney’s Office for the Southern District of New York unveiled a dedicated task force to prosecute large-scale medical billing and corporate fraud.',
-    body: `NEW YORK — The U.S. Department of Justice and the U.S. Attorney’s Office for the Southern District of New York (SDNY) jointly announced the creation of a new Health Care Fraud Task Force on December 10, 2026, signaling an aggressive expansion of white-collar enforcement across Manhattan and the broader tri-state region.
-
-Federal officials said the unit will pool prosecutors from SDNY’s Civil and Criminal Divisions alongside investigators from the FBI, the Department of Health and Human Services Office of Inspector General, and state Medicaid fraud units.
-
-### Targeting Systemic Billing and Kickback Schemes
-
-According to the Justice Department, the task force will focus on complex corporate health care schemes, including fraudulent Medicare Advantage risk-adjustment coding, illegal kickbacks tied to specialty pharmaceuticals, and shell-company billing networks that siphon millions from federal health programs.
-
-- Jointly operated by DOJ Criminal Division and SDNY prosecutors in Lower Manhattan.
-- Prioritizes data-driven detection of anomalous Medicare, Medicaid, and private-insurer billing.
-- Expands parallel civil False Claims Act and criminal wire-fraud investigations.
-
-"Health care fraud is not a victimless paperwork offense—it drains public resources meant for patients and drives up costs for working families," a senior SDNY official said during the announcement.
-
-### Wall Street and Private Equity Scrutiny
-
-Legal analysts noted that the task force’s mandate also extends to corporate governance and private-equity-backed medical groups, where aggressive revenue targets have increasingly drawn federal whistleblower lawsuits.
-
-"When corporate executives or outside investors structure compensation around volume rather than patient care, they cross into federal enforcement territory," said a former federal prosecutor specializing in health care compliance.
-
-### Whistleblower Incentives and Next Steps
-
-Officials emphasized that the new unit will fast-track tips submitted under the False Claims Act, which allows insiders to receive a share of recovered funds. Several active grand jury subpoenas in the Southern District are expected to be consolidated under the task force’s oversight in early 2027.
-
-Source: U.S. Department of Justice; U.S. Attorney’s Office for the Southern District of New York, December 10, 2026.`,
-    category: 'Investigation',
-    edition: ['US & Americas'],
-    author: { name: 'Newyorkerherald Staff', role: 'Investigative Desk', avatar: '' },
-    publishedAt: 'Dec 10, 2026',
-    readTime: '5 min read',
-    imageUrl: '/images/news/doj-sdny-launch-health-care-fraud-task-force-dec-2026.webp',
-    imageCaption: 'The Department of Justice and SDNY announced a new joint task force targeting corporate health care fraud.',
-    imageCredit: 'U.S. Department of Justice',
-    isInvestigative: true,
-    commentCount: 28,
-    bullets: [
-      'DOJ and SDNY form dedicated Health Care Fraud Task Force in New York.',
-      'Unit targets Medicare Advantage coding schemes, kickbacks, and shell billing.',
-      'Parallel criminal and civil False Claims Act probes will be fast-tracked.'
-    ],
-    tags: ['DOJ', 'SDNY', 'Health Care Fraud', 'Investigation', 'New York']
-  },
     {
       "id": "doj-indicts-31-foreign-nationals-in-730m-aca-enrollment-fraud-scheme",
       "title": "DOJ Indicts 31 Foreign Nationals in $730 Million Affordable Care Act Enrollment Fraud Scheme",
@@ -2530,14 +2483,14 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
     summary: 'Congressional leaders raced against an 11:59 p.m. EST deadline Friday as stopgap funding talks stalled over defense anomalies, disaster aid, and outgoing-session legislative riders.',
     body: `WASHINGTON — Federal agencies across the country prepared for a potential partial government shutdown on Friday as congressional leaders remained deadlocked hours before current stopgap funding was set to expire at 11:59 p.m. EST on December 11, 2026.
 
-With the House having already approved a narrow continuing resolution to extend federal operations through March 19, 2027, attention shifted to the Senate, where Majority Leader John Thune pressed for floor action while rank-and-file lawmakers clashed over whether to attach broader year-end priorities.
+With the House having already approved a narrow continuing resolution—the *Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027*—by a **344–74** vote on December 9 to extend 10 of 12 annual appropriations bills through March 19, 2027 while enacting full-year funding for Legislative Branch and Military Construction-Veterans Affairs, attention shifted to the Senate, where Majority Leader John Thune pressed for floor action while lawmakers clashed over broader year-end priorities.
 
 ### Defense and Operational Warnings
 
 The standoff intensified after President Donald Trump and Defense Secretary Pete Hegseth warned that a funding lapse could disrupt military readiness, complicate overseas troop deployments, and halt critical defense and intelligence assistance.
 
 - Current stopgap funding expires at 11:59 p.m. EST on Friday, December 11, 2026.
-- The House-passed continuing resolution extends agency funding through March 19, 2027, with targeted defense anomalies and Medicare extenders.
+- The House-passed continuing resolution (344–74) extends 10 appropriations bills through March 19, 2027, with full-year Legislative Branch and Military Construction-VA funding.
 - Several senators sought to bundle the Fiscal Year 2027 National Defense Authorization Act, disaster relief, and a farm bill extension into the package.
 
 "A lapse in appropriations at this moment sends the wrong signal to our adversaries and places unnecessary strain on service members and federal workers," Hegseth said in a statement urging swift Senate passage.
@@ -2552,15 +2505,23 @@ Senate Democrats largely signaled support for passing a clean stopgap measure to
 
 In New York and across the Northeast, federal contractors, airport security operations, and social safety-net administrators monitored the Capitol Hill negotiations closely. While essential services such as air traffic control and law enforcement would continue operating without pay during a lapse, non-essential regulatory reviews, small-business loan processing, and national park operations faced immediate suspension if lawmakers failed to beat the midnight clock.
 
-Source: Congressional Budget Office; Office of Management and Budget; and Capitol Hill reporting, December 11, 2026.`,
+Primary Source: [U.S. House Committee on Appropriations — Continuing Appropriations & Extensions Act, 2027](https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year) (Dec. 9, 2026).`,
     category: 'US',
     edition: ['US & Americas'],
-    author: { name: 'Newyorkerherald Staff', role: 'Washington Bureau', avatar: '' },
+    author: { name: 'Newyorkerherald Staff', role: 'Washington Bureau', avatar: '/images/authors/newyorkerherald_staff.jpg' },
     publishedAt: 'Dec 11, 2026',
     readTime: '5 min read',
     imageUrl: '/images/news/us-federal-shutdown-deadline-stopgap-funding-dec-2026.webp',
-    imageCaption: 'Lawmakers on Capitol Hill face a midnight Friday deadline to prevent a partial federal government shutdown.',
-    imageCredit: 'CRFB / Washington Bureau',
+    imageCaption: 'The U.S. Capitol in Washington as lawmakers face a midnight Friday deadline to prevent a partial federal government shutdown.',
+    imageCredit: 'Architect of the Capitol / Wikimedia Commons',
+    sources: [
+      {
+        label: 'Bipartisan Measure to Keep Government Open and Enact Two Full-Year Appropriations Bills',
+        url: 'https://appropriations.house.gov/news/press-releases/committee-releases-bipartisan-measure-keep-government-open-enact-two-full-year',
+        publisher: 'U.S. House Committee on Appropriations (appropriations.house.gov)',
+        date: 'Dec 9, 2026'
+      }
+    ],
     commentCount: 42,
     bullets: [
       'Stopgap federal funding expires at 11:59 p.m. EST on December 11, 2026.',
@@ -3588,20 +3549,20 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
     id: 'solicitor-general-urges-supreme-court-pause-venezuelan-tps-ruling',
     title: 'Solicitor General Urges Supreme Court to Pause Ninth Circuit Venezuelan TPS Ruling',
     kicker: 'SUPREME COURT',
-    summary: 'Solicitor General D. John Sauer filed an emergency application asking the justices to stay a lower-court order that preserved Temporary Protected Status for Venezuelan nationals.',
-    body: `WASHINGTON — Solicitor General D. John Sauer filed an urgent application with the U.S. Supreme Court on December 10, 2026, asking the justices to pause or overturn a Ninth Circuit Court of Appeals ruling that kept Temporary Protected Status (TPS) protections in place for hundreds of thousands of Venezuelan nationals.
+    summary: 'Solicitor General D. John Sauer filed an emergency application in Mullin v. National TPS Alliance (No. 26A841) asking the justices to stay a lower-court order preserving Venezuelan TPS protections.',
+    body: `WASHINGTON — Solicitor General D. John Sauer filed an emergency application with the U.S. Supreme Court on December 10, 2026—***Mullin v. National TPS Alliance* (No. 26A841)**—asking Justice Elena Kagan and the full Court to stay or summarily reverse a Ninth Circuit Court of Appeals ruling before its administrative stay expires on **December 15, 2026**.
 
-The emergency filing escalates a high-stakes legal battle over executive authority in immigration policy, coming just one day after the Supreme Court heard oral arguments in a separate deportation dispute, Department of Homeland Security v. D.V.D.
+The urgent filing escalates a high-stakes legal battle over executive authority in immigration policy, coming just one day after the Supreme Court heard oral arguments in a separate deportation dispute, *Department of Homeland Security v. D.V.D.*
 
-### The Ninth Circuit’s Injunction
+### The Ninth Circuit’s December 8 Ruling
 
-Earlier this year, the administration moved to terminate the Venezuelan TPS designation, arguing that country conditions and U.S. foreign-policy priorities no longer warranted blanket humanitarian protection. A federal district court blocked the termination, and the Ninth Circuit declined to lift that injunction, finding that challengers were likely to succeed on claims under the Administrative Procedure Act.
+On December 8, a unanimous three-judge Ninth Circuit panel ruled that the Department of Homeland Security exceeded its statutory authority when it moved to vacate and terminate Temporary Protected Status (TPS) protections for hundreds of thousands of Venezuelan nationals, keeping a temporary administrative stay in effect until December 15.
 
-- Solicitor General D. John Sauer asked the Supreme Court for an immediate stay of the Ninth Circuit order.
-- The case affects work permits and deportation protections for Venezuelan TPS holders nationwide, including thousands in New York City.
-- The administration argues lower courts are improperly second-guessing executive foreign-policy determinations.
+- Solicitor General D. John Sauer asked the Supreme Court in No. 26A841 for an immediate administrative stay and stay of the Ninth Circuit judgment.
+- Without high-court intervention before December 15, the lower-court ruling would take effect and restore TPS protections and work permits.
+- The administration argues the appeals court defied prior Supreme Court precedent limiting judicial review of TPS determinations.
 
-"The Constitution and federal immigration statutes vest the Secretary of Homeland Security—not federal district judges—with the discretion to evaluate country conditions and terminate TPS designations," the Solicitor General’s brief argued.
+"The Constitution and federal immigration statutes vest the Secretary of Homeland Security—not federal district judges—with the discretion to evaluate country conditions and terminate TPS designations," the Solicitor General’s brief argued, warning that allowing the ruling to take effect would disrupt removal operations.
 
 ### Impact on New York and Immigrant Communities
 
@@ -3611,24 +3572,93 @@ In New York City, where tens of thousands of Venezuelan migrants have settled si
 
 ### High Court Docket Pressure
 
-The Supreme Court’s response to the emergency application is expected in the coming weeks, alongside its deliberations in Salazar v. Paramount Global and DHS v. D.V.D.
+The Supreme Court’s response to application No. 26A841 is expected ahead of the December 15 expiration date, alongside its ongoing deliberations in *DHS v. D.V.D.*
 
-Source: Supreme Court of the United States docket filings; SCOTUSblog reporting, December 10, 2026.`,
+Primary Sources: [Supreme Court Emergency Application Docket — Mullin v. National TPS Alliance (No. 26A841)](https://www.supremecourt.gov/docket/docketfiles/html/public/26A841.html) and [Office of the Solicitor General (justice.gov)](https://www.justice.gov/osg) (Dec. 10, 2026).`,
     category: 'Courts & Accountability',
     edition: ['US & Americas'],
-    author: { name: 'Newyorkerherald Staff', role: 'Legal Affairs Bureau', avatar: '' },
+    author: { name: 'Newyorkerherald Staff', role: 'Legal Affairs Bureau', avatar: '/images/authors/newyorkerherald_staff.jpg' },
     publishedAt: 'Dec 10, 2026',
     readTime: '5 min read',
     imageUrl: '/images/news/solicitor-general-urges-supreme-court-pause-venezuelan-tps-ruling.webp',
-    imageCaption: 'The U.S. Supreme Court is weighing an emergency request from the Solicitor General on Venezuelan TPS protections.',
-    imageCredit: 'SCOTUSblog / Supreme Court Archive',
+    imageCaption: 'The U.S. Supreme Court Building in Washington, where Solicitor General D. John Sauer filed emergency application No. 26A841 on Venezuelan TPS protections.',
+    imageCredit: 'Carol M. Highsmith / Library of Congress',
+    sources: [
+      {
+        label: 'Supreme Court Docket — Mullin v. National TPS Alliance (No. 26A841)',
+        url: 'https://www.supremecourt.gov/docket/docketfiles/html/public/26A841.html',
+        publisher: 'Supreme Court of the United States (supremecourt.gov)',
+        date: 'Dec 10, 2026'
+      },
+      {
+        label: 'Office of the Solicitor General',
+        url: 'https://www.justice.gov/osg',
+        publisher: 'U.S. Department of Justice (justice.gov)',
+        date: 'Dec 10, 2026'
+      }
+    ],
     commentCount: 37,
     bullets: [
-      'Solicitor General D. John Sauer seeks emergency stay of Ninth Circuit TPS ruling.',
-      'Administration argues courts cannot override DHS discretion on country conditions.',
-      'Outcome will directly affect work permits for Venezuelan nationals in New York.'
+      'Solicitor General D. John Sauer seeks emergency stay in Mullin v. National TPS Alliance (No. 26A841) before Dec. 15.',
+      'Administration argues courts cannot override DHS discretion on TPS determinations.',
+      'Outcome will directly affect work permits for hundreds of thousands of Venezuelan nationals, including many in New York.'
     ],
     tags: ['Supreme Court', 'TPS', 'Immigration', 'Ninth Circuit', 'Courts']
+  },
+  {
+    id: 'doj-sdny-launch-health-care-fraud-task-force-dec-2026',
+    title: 'DOJ and SDNY Launch Joint Health Care Fraud Task Force Targeting Corporate Schemes',
+    kicker: 'COURTS & ENFORCEMENT',
+    summary: 'The Justice Department’s Health Care Fraud Section and the U.S. Attorney’s Office for the Southern District of New York unveiled a joint task force in Manhattan to prosecute corporate medical billing fraud and related financial crimes.',
+    body: `NEW YORK — The U.S. Department of Justice’s National Fraud Enforcement Division Health Care Fraud Section and the U.S. Attorney’s Office for the Southern District of New York (SDNY) jointly announced the creation of a new Health Care Fraud Task Force on December 10, 2026, signaling an aggressive expansion of white-collar enforcement across Manhattan and the broader tri-state region.
+
+Representing the newest location under the Health Care Fraud Section’s Strike Force Program, the unit is the second specialized task force housed within SDNY, aligning alongside the office’s prominent Securities and Commodities Fraud Task Force.
+
+### Targeting Systemic Billing and Financial Schemes
+
+According to the Justice Department, the task force pairs SDNY’s white-collar and financial crime prosecution experience with the Health Care Fraud Section’s national reach to target large-scale corporate health care schemes, including fraudulent Medicare Advantage risk-adjustment coding, illegal kickbacks tied to specialty pharmaceuticals, and financial crimes affecting public markets and federal benefit programs.
+
+- Jointly operated by the DOJ Health Care Fraud Section and SDNY prosecutors in Lower Manhattan.
+- Marks the second specialized task force inside SDNY alongside its Securities and Commodities Fraud Task Force.
+- Expands parallel civil False Claims Act and criminal enforcement across Medicare, Medicaid, and corporate health care entities.
+
+"Health care fraud is not a victimless paperwork offense—it drains public resources meant for patients and drives up costs for working families," a senior SDNY official said during the announcement.
+
+### Wall Street and Private Equity Scrutiny
+
+Legal analysts noted that the task force’s mandate also extends to corporate governance and private-equity-backed medical groups, where aggressive revenue targets have increasingly drawn federal whistleblower lawsuits.
+
+"When corporate executives or outside investors structure compensation around volume rather than patient care, they cross into federal enforcement territory," said a former federal prosecutor specializing in health care compliance.
+
+### Whistleblower Incentives and Next Steps
+
+Officials emphasized that the new unit will fast-track tips submitted under the False Claims Act, which allows insiders to receive a share of recovered funds, as part of whole-of-government efforts to curb fraud, waste, and abuse in federal benefit programs.
+
+Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SDNY Announce Health Care Fraud Task Force](https://www.justice.gov/opa/pr/justice-departments-health-care-fraud-section-and-sdny-announce-health-care-fraud-task-force) (Dec. 10, 2026).`,
+    category: 'Courts & Accountability',
+    edition: ['US & Americas'],
+    author: { name: 'Newyorkerherald Staff', role: 'Courts & Legal Desk', avatar: '/images/authors/newyorkerherald_staff.jpg' },
+    publishedAt: 'Dec 10, 2026',
+    readTime: '5 min read',
+    imageUrl: '/images/news/doj-sdny-launch-health-care-fraud-task-force-dec-2026.webp',
+    imageCaption: 'The Daniel Patrick Moynihan U.S. Courthouse at 500 Pearl Street in Lower Manhattan, home to the Southern District of New York.',
+    imageCredit: 'Wikimedia Commons / Foley Square Archive',
+    sources: [
+      {
+        label: 'Justice Department’s Health Care Fraud Section and SDNY Announce Health Care Fraud Task Force',
+        url: 'https://www.justice.gov/opa/pr/justice-departments-health-care-fraud-section-and-sdny-announce-health-care-fraud-task-force',
+        publisher: 'U.S. Department of Justice (justice.gov)',
+        date: 'Dec 10, 2026'
+      }
+    ],
+    isInvestigative: false,
+    commentCount: 28,
+    bullets: [
+      'DOJ Health Care Fraud Section and SDNY launch joint Health Care Fraud Task Force in Manhattan.',
+      'Joins SDNY’s Securities and Commodities Fraud Task Force as the office’s second specialized task force.',
+      'Targets corporate medical billing schemes, kickbacks, and financial crimes tied to federal health programs.'
+    ],
+    tags: ['DOJ', 'SDNY', 'Health Care Fraud', 'Courts & Accountability', 'New York']
   },
     {
       "id": "divided-supreme-court-weighs-third-country-deportations-in-dhs-v-dvd",
@@ -3727,7 +3757,7 @@ Source: Supreme Court of the United States docket filings; SCOTUSblog reporting,
     title: 'House Passes Bipartisan War Powers Resolution 213-208 Challenging Iran Operations',
     kicker: 'POLITICS',
     summary: 'Four Republicans joined all voting Democrats in a 213-208 House vote demanding an end to unauthorized U.S. military operations and the naval blockade against Iran.',
-    body: `WASHINGTON — The House of Representatives voted 213–208 on Thursday, December 10, 2026, to approve a bipartisan war powers resolution aimed at forcing President Donald Trump to end U.S. military operations and the naval blockade against Iran.
+    body: `WASHINGTON — The House of Representatives voted **213–208** on Thursday, December 10, 2026, to approve a bipartisan war powers resolution (**H. Con. Res. 126**) aimed at forcing President Donald Trump to end unauthorized U.S. military operations and the naval blockade against Iran.
 
 Sponsored by Republican Rep. Thomas Massie of Kentucky and Democratic Rep. Ro Khanna of California, the measure drew unanimous support from voting Democrats alongside four GOP lawmakers—Massie, Brian Fitzpatrick, Nancy Mace, and Warren Davidson.
 
@@ -3735,9 +3765,9 @@ Sponsored by Republican Rep. Thomas Massie of Kentucky and Democratic Rep. Ro Kh
 
 It marked the fourth war powers resolution the House has passed regarding the Iran conflict, underscoring growing congressional unease over open-ended military commitments without a formal authorization for the use of military force (AUMF).
 
-- Final House vote: 213 in favor, 208 opposed, with four Republicans crossing the aisle.
+- Final House vote on H. Con. Res. 126: 213 in favor, 208 opposed, with four Republicans crossing the aisle.
 - Measure invokes the 1973 War Powers Resolution to demand withdrawal from hostilities.
-- As a concurrent resolution, it does not require the president’s signature but carries significant political weight.
+- As a concurrent resolution, it does not require the president’s signature but advances to the Senate for consideration.
 
 "The Constitution gives Congress—not the White House—the sole power to declare war," Khanna said on the House floor. "No president should wage an undeclared conflict without coming to the people’s representatives."
 
@@ -3751,15 +3781,23 @@ The White House strongly opposed the resolution, arguing that it unconstitutiona
 
 With Democrats set to take control of both chambers in January 2027, congressional aides said the vote previews a sharper clash over executive war powers and defense appropriations in the new year.
 
-Source: U.S. House of Representatives roll call; White House press briefing, December 10, 2026.`,
+Primary Source: [Office of the Clerk, U.S. House of Representatives — Roll Call Vote 354 (H. Con. Res. 126)](https://clerk.house.gov/Votes/2026354) (Dec. 10, 2026).`,
     category: 'Politics',
     edition: ['US & Americas', 'Global'],
-    author: { name: 'Newyorkerherald Staff', role: 'Capitol Hill Bureau', avatar: '' },
+    author: { name: 'Newyorkerherald Staff', role: 'Capitol Hill Bureau', avatar: '/images/authors/newyorkerherald_staff.jpg' },
     publishedAt: 'Dec 10, 2026',
     readTime: '5 min read',
     imageUrl: '/images/news/house-passes-war-powers-resolution-iran-operations-dec-2026.webp',
-    imageCaption: 'The House of Representatives passed a bipartisan war powers resolution on Iran in a 213–208 vote.',
-    imageCredit: 'The Guardian / Capitol Hill Pool',
+    imageCaption: 'Rep. Thomas Massie (R-Ky.), co-sponsor of the bipartisan House war powers resolution (H. Con. Res. 126) that passed 213–208.',
+    imageCredit: 'Capitol Hill Pool',
+    sources: [
+      {
+        label: 'House Roll Call Vote 354 — H. Con. Res. 126 (War Powers Resolution)',
+        url: 'https://clerk.house.gov/Votes/2026354',
+        publisher: 'Office of the Clerk, U.S. House of Representatives (clerk.house.gov)',
+        date: 'Dec 10, 2026'
+      }
+    ],
     commentCount: 54,
     bullets: [
       'House passes war powers resolution 213–208 with four Republicans joining Democrats.',
@@ -4942,17 +4980,17 @@ In Washington, national security officials convened in the White House Situation
     title: 'Dow Plunges Nearly 1,600 Points After Stubborn 3.7% CPI Inflation Data Rattles Wall Street',
     kicker: 'MARKETS',
     summary: 'U.S. equities suffered their sharpest sell-off in months on December 10 after November inflation held at 3.7%, reinforcing the Federal Reserve’s hawkish rate-hike outlook.',
-    body: `NEW YORK — Wall Street suffered a steep, broad-based sell-off on Thursday, December 10, 2026, after government data showed U.S. inflation remained stubbornly elevated at 3.7% in November, compounding fears of higher-for-longer interest rates and cooling enthusiasm for artificial intelligence infrastructure spending.
+    body: `NEW YORK — Wall Street suffered a steep, broad-based sell-off on Thursday, December 10, 2026, after government data showed U.S. inflation remained stubbornly elevated at **3.7%** year-over-year in November, compounding fears of higher-for-longer interest rates and cooling enthusiasm for artificial intelligence infrastructure spending.
 
 The Dow Jones Industrial Average tumbled nearly 1,600 points—a 3.13% drop to close at 49,149—while the S&P 500 slid 2.91% to 7,047 and the Nasdaq Composite fell 3.03% to 23,334.
 
 ### Inflation Data Validates Fed’s Hawkish Turn
 
-The Bureau of Labor Statistics reported that headline Consumer Price Index (CPI) inflation rose 3.7% year-over-year in November, with core CPI—excluding food and energy—climbing 2.9%. The figures landed just one day after the Federal Open Market Committee voted 12–0 under Chair Kevin Warsh to raise the benchmark federal funds rate by 25 basis points to a range of 4.00%–4.25%.
+The Bureau of Labor Statistics reported that headline Consumer Price Index (CPI) inflation rose **3.7%** over the last 12 months (non-seasonally adjusted), even as the monthly index dipped **0.1%** on a 4.6% drop in energy prices (with gasoline down 8.6%) that partially offset increases in food (+0.5%) and shelter (+0.4%). Core CPI—excluding food and energy—rose **0.2%** on the month and **2.9%** year-over-year. The figures landed one day after the Federal Open Market Committee voted 12–0 under Chair Kevin Warsh to lift the benchmark federal funds rate by 25 basis points to **4.00%–4.25%**.
 
 - Dow Jones Industrial Average fell 3.13% (nearly 1,600 points) to 49,149.
 - S&P 500 dropped 2.91% to 7,047; Nasdaq Composite lost 3.03% to 23,334.
-- November headline CPI printed at 3.7% year-over-year, with core CPI at 2.9%.
+- November headline CPI printed at 3.7% year-over-year (-0.1% monthly), with core CPI at 2.9% (+0.2% monthly).
 
 "The market was hoping for a clear disinflationary trend that would let the Fed pause," said a chief market strategist in Midtown Manhattan. "Instead, 3.7% headline inflation tells investors that two more hikes in 2027 are very much on the table."
 
@@ -4962,15 +5000,29 @@ Tech stocks took an additional hit after Nvidia-backed data center developer Nsc
 
 Major financial institutions also retreated, with the KBW Bank Index falling roughly 3% as tighter credit conditions and higher rate projections weighed on lending margins. Bitcoin followed risk assets lower, sliding toward the $46,000 level.
 
-Source: Bureau of Labor Statistics; Federal Reserve; NYSE market close data, December 10, 2026.`,
+Primary Sources: [U.S. Bureau of Labor Statistics — Consumer Price Index, November 2026 (PDF)](https://www.bls.gov/news.release/pdf/cpi.pdf) and [Federal Reserve FOMC Statement (Dec. 9, 2026)](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm).`,
     category: 'Business',
     edition: ['US & Americas', 'Global'],
-    author: { name: 'Newyorkerherald Staff', role: 'Markets & Economy Desk', avatar: '' },
+    author: { name: 'Newyorkerherald Staff', role: 'Markets & Economy Desk', avatar: '/images/authors/newyorkerherald_staff.jpg' },
     publishedAt: 'Dec 10, 2026',
     readTime: '5 min read',
     imageUrl: '/images/news/dow-plunges-1600-points-after-stubborn-cpi-inflation-dec-2026.webp',
     imageCaption: 'Traders on the New York Stock Exchange floor reacted to a 3.7% CPI report and a nearly 1,600-point Dow drop.',
-    imageCredit: 'CNN / NYSE Archive',
+    imageCredit: 'NYSE Floor Archive',
+    sources: [
+      {
+        label: 'Consumer Price Index News Release — November 2026 (PDF)',
+        url: 'https://www.bls.gov/news.release/pdf/cpi.pdf',
+        publisher: 'U.S. Bureau of Labor Statistics (bls.gov)',
+        date: 'Dec 10, 2026'
+      },
+      {
+        label: 'FOMC Statement — December 9, 2026 Interest Rate Decision',
+        url: 'https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm',
+        publisher: 'Board of Governors of the Federal Reserve System (federalreserve.gov)',
+        date: 'Dec 9, 2026'
+      }
+    ],
     commentCount: 63,
     bullets: [
       'Dow plunges 3.13% (nearly 1,600 points) following 3.7% November CPI report.',
@@ -6049,15 +6101,23 @@ Cybersecurity analysts pointed to recent global incidents—including automated 
 
 Enterprise leaders are also accelerating timelines to adopt post-quantum encryption standards following joint warnings from major U.S. technology firms and federal agencies, while lawmakers in Washington face renewed pressure to establish guardrails for autonomous AI agents.
 
-Source: Capgemini Research Institute; Rapid7 2027 Security Outlook, December 10, 2026.`,
+Primary Source: [Capgemini Research Institute — Frontier AI and Cybersecurity Report](https://www.capgemini.com/news/press-releases/ai-is-exposing-cyber-vulnerabilities-faster-than-nearly-three-in-four-organizations-can-fix-them/) (Dec. 10, 2026).`,
     category: 'Tech',
     edition: ['US & Americas', 'Global'],
-    author: { name: 'Newyorkerherald Staff', role: 'Technology & Security Desk', avatar: '' },
+    author: { name: 'Newyorkerherald Staff', role: 'Technology & Security Desk', avatar: '/images/authors/newyorkerherald_staff.jpg' },
     publishedAt: 'Dec 10, 2026',
     readTime: '5 min read',
     imageUrl: '/images/news/capgemini-report-frontier-ai-cybersecurity-patch-gap-dec-2026.webp',
     imageCaption: 'Enterprise security teams are racing to adopt machine-speed defenses against AI-accelerated cyber threats.',
-    imageCredit: 'Help Net Security',
+    imageCredit: 'Wikimedia Commons / Data Center Archive',
+    sources: [
+      {
+        label: 'AI Is Exposing Cyber Vulnerabilities Faster Than Nearly Three in Four Organizations Can Fix Them',
+        url: 'https://www.capgemini.com/news/press-releases/ai-is-exposing-cyber-vulnerabilities-faster-than-nearly-three-in-four-organizations-can-fix-them/',
+        publisher: 'Capgemini Research Institute',
+        date: 'Dec 10, 2026'
+      }
+    ],
     commentCount: 19,
     bullets: [
       'Capgemini study finds 85% of firms fear AI-driven vulnerability overload.',
@@ -7059,12 +7119,12 @@ Meanwhile, Broadway Cares/Equity Fights AIDS reported raising $6.57 million duri
 Source: Broadway News; Essence; Broadhurst Theatre production announcement, December 10, 2026.`,
     category: 'Entertainment',
     edition: ['US & Americas'],
-    author: { name: 'Newyorkerherald Staff', role: 'Arts & Culture Desk', avatar: '' },
+    author: { name: 'Newyorkerherald Staff', role: 'Arts & Culture Desk', avatar: '/images/authors/newyorkerherald_staff.jpg' },
     publishedAt: 'Dec 10, 2026',
     readTime: '4 min read',
     imageUrl: '/images/news/jennifer-hudson-announces-broadway-revival-dreamgirls-dec-2026.webp',
-    imageCaption: 'Jennifer Hudson announced a reimagined Broadway revival of Dreamgirls set to open at the Broadhurst Theatre.',
-    imageCredit: 'Broadway News',
+    imageCaption: 'EGOT winner Jennifer Hudson will serve as producer on a reimagined Broadway revival of Dreamgirls opening at the Broadhurst Theatre in October 2027.',
+    imageCredit: 'Wikimedia Commons / Red Carpet Archive',
     commentCount: 24,
     bullets: [
       'Jennifer Hudson joins as producer for 2027 Broadway revival of Dreamgirls.',
@@ -8003,12 +8063,12 @@ Elsewhere in the NFL on Thursday night, the Minnesota Vikings edged the New Engl
 Source: NBA box score; CBS Sports; Madison Square Garden postgame reports, December 10, 2026.`,
     category: 'Sports',
     edition: ['US & Americas'],
-    author: { name: 'Newyorkerherald Staff', role: 'Sports Desk', avatar: '' },
+    author: { name: 'Newyorkerherald Staff', role: 'Sports Desk', avatar: '/images/authors/newyorkerherald_staff.jpg' },
     publishedAt: 'Dec 10, 2026',
     readTime: '4 min read',
     imageUrl: '/images/news/knicks-rally-defeat-hornets-snap-five-game-skid-dec-2026.webp',
-    imageCaption: 'Karl-Anthony Towns and Jalen Brunson powered the Knicks to a 114–103 comeback win over Charlotte.',
-    imageCredit: 'CBS Sports',
+    imageCaption: 'Madison Square Garden in New York; Karl-Anthony Towns and Jalen Brunson powered the Knicks to a 114–103 comeback win over Charlotte.',
+    imageCredit: 'Wikimedia Commons / Madison Square Garden Archive',
     commentCount: 31,
     bullets: [
       'Knicks erase 13-point deficit to beat Hornets 114–103 and end five-game losing streak.',
@@ -8964,15 +9024,23 @@ The Europa Clipper release capped a series of major NASA milestones in early Dec
 
 Closer to home, NASA and the Italian Space Agency also signed an agreement for the Multi-Purpose Habitation module, a pressurized lunar habitat designed to support 30-day astronaut stays near the Moon’s South Pole as part of the Artemis program.
 
-Source: NASA Jet Propulsion Laboratory; ScienceDaily, December 10, 2026.`,
+Primary Source: [NASA Science — Europa Clipper Captures Earth in Infrared During Flyby](https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/) (Dec. 10, 2026).`,
     category: 'Science',
     edition: ['US & Americas', 'Global'],
-    author: { name: 'Newyorkerherald Staff', role: 'Science & Space Desk', avatar: '' },
+    author: { name: 'Newyorkerherald Staff', role: 'Science & Space Desk', avatar: '/images/authors/newyorkerherald_staff.jpg' },
     publishedAt: 'Dec 10, 2026',
     readTime: '4 min read',
     imageUrl: '/images/news/nasa-europa-clipper-infrared-views-earth-flyby-dec-2026.webp',
     imageCaption: 'NASA’s Europa Clipper captured infrared views of Earth during its December 3 gravity-assist flyby.',
     imageCredit: 'NASA / JPL-Caltech',
+    sources: [
+      {
+        label: 'NASA’s Europa Clipper Captures Earth in Infrared During Flyby',
+        url: 'https://science.nasa.gov/photojournal/nasas-europa-clipper-captures-earth-in-infrared-during-flyby/',
+        publisher: 'NASA Jet Propulsion Laboratory (science.nasa.gov)',
+        date: 'Dec 10, 2026'
+      }
+    ],
     commentCount: 18,
     bullets: [
       'Europa Clipper’s E-THEMIS instrument captures infrared thermal views of Earth.',
@@ -11232,9 +11300,9 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
     ],
     courts: [
       'solicitor-general-urges-supreme-court-pause-venezuelan-tps-ruling',
+      'doj-sdny-launch-health-care-fraud-task-force-dec-2026',
       'divided-supreme-court-weighs-third-country-deportations-in-dhs-v-dvd',
-      'ninth-circuit-reaffirms-ruling-blocking-end-of-venezuelan-tps-protections',
-      'supreme-court-hears-second-amendment-arguments-on-ar-15-bans'
+      'ninth-circuit-reaffirms-ruling-blocking-end-of-venezuelan-tps-protections'
     ]
   };
 

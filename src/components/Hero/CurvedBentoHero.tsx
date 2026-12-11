@@ -30,7 +30,7 @@ export default function CurvedBentoHero() {
   
   // Secondary stories (2 items with good height & spacing)
   const secondaryStories = [
-    CATEGORY_ARTICLES['Business']?.[0],
+    CATEGORY_ARTICLES['Business & Economy']?.[0],
     CATEGORY_ARTICLES['Politics']?.[0],
     ...SECONDARY_LEAD_STORIES
   ].filter(
