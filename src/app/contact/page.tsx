@@ -11,31 +11,31 @@ export default function ContactPage() {
     {
       icon: Mail,
       title: 'General & Newsroom Inquiries',
-      email: 'newyorkerherld@gmail.com',
+      email: 'newyorkerherald@gmail.com',
       desc: 'Questions about our content, editorial standards, partnerships, or general readership matters.'
     },
     {
       icon: Newspaper,
       title: 'News Tips & Story Leads',
-      email: 'newyorkerherld@gmail.com',
+      email: 'newyorkerherald@gmail.com',
       desc: 'Have a story we should investigate? Share tips, documents, and leads directly with our editors.'
     },
     {
       icon: AlertCircle,
       title: 'Corrections & Accuracy Desk',
-      email: 'newyorkerherld@gmail.com',
+      email: 'newyorkerherald@gmail.com',
       desc: 'If you notice a factual error, provide the headline, article URL, and evidence for editorial review.'
     },
     {
       icon: MessageSquare,
       title: 'Media & Press Inquiries',
-      email: 'newyorkerherld@gmail.com',
+      email: 'newyorkerherald@gmail.com',
       desc: 'Journalists and media outlets seeking interviews, statements, or editorial commentary.'
     },
     {
       icon: Megaphone,
       title: 'Advertising & Partnerships',
-      email: 'newyorkerherld@gmail.com',
+      email: 'newyorkerherald@gmail.com',
       desc: 'Inquiries regarding corporate sponsorships, syndication licenses, and brand partnerships.'
     }
   ];
@@ -45,7 +45,7 @@ export default function ContactPage() {
       <CurvedHeader />
 
       <div className="aura-container" style={{ padding: '24px 20px 56px 20px', flex: 1 }}>
-        
+
         {/* Breadcrumb */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '16px', fontSize: '0.72rem', color: 'var(--text-muted)' }}>
           <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: '4px', color: 'var(--text-muted)', textDecoration: 'none', fontWeight: 600 }}>
@@ -78,7 +78,7 @@ export default function ContactPage() {
           </h1>
 
           <p style={{ fontSize: '1.05rem', color: 'var(--text-secondary)', maxWidth: '820px', lineHeight: 1.55, margin: 0 }}>
-            At Newyorkerherald, we value our readers, sources, contributors, and partners. Whether you have a news tip, feedback about our reporting, a correction request, or a business inquiry, reach out directly at <strong style={{ color: 'var(--text-primary)' }}>newyorkerherld@gmail.com</strong>.
+            At Newyorkerherald, we value our readers, sources, contributors, and partners. Whether you have a news tip, feedback about our reporting, a correction request, or a business inquiry, reach out directly at <strong style={{ color: 'var(--text-primary)' }}>newyorkerherald@gmail.com</strong>.
           </p>
         </div>
 
@@ -89,7 +89,7 @@ export default function ContactPage() {
           gap: '40px',
           alignItems: 'start'
         }}>
-          
+
           {/* Left Column: Direct Inquiries Form */}
           <div>
             <div style={{
@@ -107,10 +107,10 @@ export default function ContactPage() {
                 Send a Direct Message
               </h2>
               <p style={{ fontSize: '0.84rem', color: 'var(--text-secondary)', marginBottom: '20px' }}>
-                We strive to respond to all inquiries within 2–5 business days. Direct inbox: <strong style={{ color: 'var(--brand-primary)' }}>newyorkerherld@gmail.com</strong>
+                We strive to respond to all inquiries within 2–5 business days. Direct inbox: <strong style={{ color: 'var(--brand-primary)' }}>newyorkerherald@gmail.com</strong>
               </p>
 
-              <a href="mailto:newyorkerherld@gmail.com" style={{ color: 'var(--brand-primary)', textDecoration: 'underline' }}>Email the newsroom</a>
+              <a href="mailto:newyorkerherald@gmail.com" style={{ color: 'var(--brand-primary)', textDecoration: 'underline' }}>Email the newsroom</a>
             </div>
 
             {/* Corrections Instructions Card */}
@@ -126,7 +126,7 @@ export default function ContactPage() {
                 Submitting a Correction
               </h3>
               <p style={{ fontSize: '0.82rem', color: 'var(--text-secondary)', lineHeight: 1.5, margin: '0 0 8px 0' }}>
-                When submitting an error or factual dispute to <strong style={{ color: 'var(--brand-primary)' }}>newyorkerherld@gmail.com</strong>, please include:
+                When submitting an error or factual dispute to <strong style={{ color: 'var(--brand-primary)' }}>newyorkerherald@gmail.com</strong>, please include:
               </p>
               <ul style={{ fontSize: '0.78rem', color: 'var(--text-secondary)', margin: 0, paddingLeft: '18px', display: 'flex', flexDirection: 'column', gap: '4px' }}>
                 <li>The exact article headline</li>

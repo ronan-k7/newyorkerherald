@@ -65,7 +65,7 @@ export default function PrivacyPolicyPage() {
       <CurvedHeader />
 
       <div className="aura-container" style={{ padding: '24px 20px 56px 20px', flex: 1 }}>
-        
+
         {/* Breadcrumb */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '16px', fontSize: '0.72rem', color: 'var(--text-muted)' }}>
           <Link href="/" style={{ display: 'flex', alignItems: 'center', gap: '4px', color: 'var(--text-muted)', textDecoration: 'none', fontWeight: 600 }}>
@@ -109,7 +109,7 @@ export default function PrivacyPolicyPage() {
           gap: '48px',
           alignItems: 'start'
         }}>
-          
+
           {/* Main Sections */}
           <div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '28px' }}>
@@ -173,7 +173,7 @@ export default function PrivacyPolicyPage() {
                 By using Newyorkerherald, you acknowledge and agree to the practices described in this Privacy Policy. We remain committed to protecting user privacy and maintaining complete transparency in how information is collected, used, and safeguarded.
               </p>
               <p style={{ fontSize: '0.85rem', color: 'var(--text-muted)', margin: 0 }}>
-                Questions? Direct your privacy questions to <a href="mailto:newyorkerherld@gmail.com" style={{ color: 'var(--brand-primary)', textDecoration: 'underline' }}>newyorkerherld@gmail.com</a>.
+                Questions? Direct your privacy questions to <a href="mailto:newyorkerherald@gmail.com" style={{ color: 'var(--brand-primary)', textDecoration: 'underline' }}>newyorkerherald@gmail.com</a>.
               </p>
             </div>
           </div>
