@@ -21,37 +21,37 @@ import { EDITORIAL4_ARTICLE } from '@/data/editorial4CourtRecordArticle';
 export const BREAKING_NEWS_ITEMS = [
   {
     id: 'brk-1',
-    kicker: 'NEW YORK CITY',
-    headline: 'Mamdani Faces Pressure to Expand Subway Force After City Adds 100 Daily Transit Officers',
-    time: '6m ago',
-    url: '/us/mamdani-faces-pressure-to-expand-subway-policing-after-ny-adds-100-transit-officers'
+    kicker: 'CAPITOL HILL',
+    headline: 'Federal Government Faces Midnight Shutdown Deadline as Stopgap Funding Talks Stall',
+    time: '8m ago',
+    url: '/us/us-federal-shutdown-deadline-stopgap-funding-dec-2026'
   },
   {
     id: 'brk-2',
-    kicker: 'FEDERAL RESERVE',
-    headline: 'Fed Raises Rates 25 Basis Points to 4.00%–4.25% in Unanimous 12–0 Vote Under Chair Kevin Warsh',
-    time: '15m ago',
-    url: '/business/fed-raises-rates-25-bps-to-4-25-percent-under-chair-kevin-warsh'
+    kicker: 'WALL STREET',
+    headline: 'Dow Plunges Nearly 1,600 Points After Stubborn 3.7% CPI Inflation Data Rattles Markets',
+    time: '19m ago',
+    url: '/business/dow-plunges-1600-points-after-stubborn-cpi-inflation-dec-2026'
   },
   {
     id: 'brk-3',
     kicker: 'SUPREME COURT',
-    headline: 'Divided Justices Weigh Third-Country Deportations and 24-Hour Notice in DHS v. D.V.D.',
-    time: '24m ago',
-    url: '/courts/divided-supreme-court-weighs-third-country-deportations-in-dhs-v-dvd'
+    headline: 'Solicitor General Urges Supreme Court to Pause Ninth Circuit Venezuelan TPS Ruling',
+    time: '31m ago',
+    url: '/courts/solicitor-general-urges-supreme-court-pause-venezuelan-tps-ruling'
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#FedRateHike',
-  '#KevinWarsh',
-  '#NYCSubwaySafety',
-  '#DHSvDVD',
-  '#ConnectedVehicles',
-  '#SEQRAHousing',
-  '#HR8730',
-  '#MamdaniNYPD',
-  '#FOMC2027'
+  '#ShutdownDeadline',
+  '#CPIInflation',
+  '#DowSellOff',
+  '#WarPowersVote',
+  '#VenezuelanTPS',
+  '#SDNYFraudTaskForce',
+  '#FrontierAISecurity',
+  '#DreamgirlsBroadway',
+  '#EuropaClipper'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -1608,6 +1608,53 @@ As the Federal Energy Regulatory Commission (FERC) convenes national stakeholder
 
 export const CATEGORY_ARTICLES: Record<string, Article[]> = {
   'Investigation': [
+  {
+    id: 'doj-sdny-launch-health-care-fraud-task-force-dec-2026',
+    title: 'DOJ and SDNY Launch Joint Health Care Fraud Task Force Targeting Corporate Schemes',
+    kicker: 'INVESTIGATION',
+    summary: 'The Justice Department and the U.S. Attorney’s Office for the Southern District of New York unveiled a dedicated task force to prosecute large-scale medical billing and corporate fraud.',
+    body: `NEW YORK — The U.S. Department of Justice and the U.S. Attorney’s Office for the Southern District of New York (SDNY) jointly announced the creation of a new Health Care Fraud Task Force on December 10, 2026, signaling an aggressive expansion of white-collar enforcement across Manhattan and the broader tri-state region.
+
+Federal officials said the unit will pool prosecutors from SDNY’s Civil and Criminal Divisions alongside investigators from the FBI, the Department of Health and Human Services Office of Inspector General, and state Medicaid fraud units.
+
+### Targeting Systemic Billing and Kickback Schemes
+
+According to the Justice Department, the task force will focus on complex corporate health care schemes, including fraudulent Medicare Advantage risk-adjustment coding, illegal kickbacks tied to specialty pharmaceuticals, and shell-company billing networks that siphon millions from federal health programs.
+
+- Jointly operated by DOJ Criminal Division and SDNY prosecutors in Lower Manhattan.
+- Prioritizes data-driven detection of anomalous Medicare, Medicaid, and private-insurer billing.
+- Expands parallel civil False Claims Act and criminal wire-fraud investigations.
+
+"Health care fraud is not a victimless paperwork offense—it drains public resources meant for patients and drives up costs for working families," a senior SDNY official said during the announcement.
+
+### Wall Street and Private Equity Scrutiny
+
+Legal analysts noted that the task force’s mandate also extends to corporate governance and private-equity-backed medical groups, where aggressive revenue targets have increasingly drawn federal whistleblower lawsuits.
+
+"When corporate executives or outside investors structure compensation around volume rather than patient care, they cross into federal enforcement territory," said a former federal prosecutor specializing in health care compliance.
+
+### Whistleblower Incentives and Next Steps
+
+Officials emphasized that the new unit will fast-track tips submitted under the False Claims Act, which allows insiders to receive a share of recovered funds. Several active grand jury subpoenas in the Southern District are expected to be consolidated under the task force’s oversight in early 2027.
+
+Source: U.S. Department of Justice; U.S. Attorney’s Office for the Southern District of New York, December 10, 2026.`,
+    category: 'Investigation',
+    edition: ['US & Americas'],
+    author: { name: 'Newyorkerherald Staff', role: 'Investigative Desk', avatar: '' },
+    publishedAt: 'Dec 10, 2026',
+    readTime: '5 min read',
+    imageUrl: '/images/news/doj-sdny-launch-health-care-fraud-task-force-dec-2026.webp',
+    imageCaption: 'The Department of Justice and SDNY announced a new joint task force targeting corporate health care fraud.',
+    imageCredit: 'U.S. Department of Justice',
+    isInvestigative: true,
+    commentCount: 28,
+    bullets: [
+      'DOJ and SDNY form dedicated Health Care Fraud Task Force in New York.',
+      'Unit targets Medicare Advantage coding schemes, kickbacks, and shell billing.',
+      'Parallel criminal and civil False Claims Act probes will be fast-tracked.'
+    ],
+    tags: ['DOJ', 'SDNY', 'Health Care Fraud', 'Investigation', 'New York']
+  },
     {
       "id": "doj-indicts-31-foreign-nationals-in-730m-aca-enrollment-fraud-scheme",
       "title": "DOJ Indicts 31 Foreign Nationals in $730 Million Affordable Care Act Enrollment Fraud Scheme",
@@ -2476,6 +2523,52 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
     }
   ],
   'US': [
+  {
+    id: 'us-federal-shutdown-deadline-stopgap-funding-dec-2026',
+    title: 'Federal Government Faces Midnight Shutdown Deadline as Stopgap Funding Talks Stall',
+    kicker: 'NATIONAL',
+    summary: 'Congressional leaders raced against an 11:59 p.m. EST deadline Friday as stopgap funding talks stalled over defense anomalies, disaster aid, and outgoing-session legislative riders.',
+    body: `WASHINGTON — Federal agencies across the country prepared for a potential partial government shutdown on Friday as congressional leaders remained deadlocked hours before current stopgap funding was set to expire at 11:59 p.m. EST on December 11, 2026.
+
+With the House having already approved a narrow continuing resolution to extend federal operations through March 19, 2027, attention shifted to the Senate, where Majority Leader John Thune pressed for floor action while rank-and-file lawmakers clashed over whether to attach broader year-end priorities.
+
+### Defense and Operational Warnings
+
+The standoff intensified after President Donald Trump and Defense Secretary Pete Hegseth warned that a funding lapse could disrupt military readiness, complicate overseas troop deployments, and halt critical defense and intelligence assistance.
+
+- Current stopgap funding expires at 11:59 p.m. EST on Friday, December 11, 2026.
+- The House-passed continuing resolution extends agency funding through March 19, 2027, with targeted defense anomalies and Medicare extenders.
+- Several senators sought to bundle the Fiscal Year 2027 National Defense Authorization Act, disaster relief, and a farm bill extension into the package.
+
+"A lapse in appropriations at this moment sends the wrong signal to our adversaries and places unnecessary strain on service members and federal workers," Hegseth said in a statement urging swift Senate passage.
+
+### Senate Strategy Ahead of January Transition
+
+Senate Democrats largely signaled support for passing a clean stopgap measure to keep agencies open, arguing that major policy battles should wait until the new Congress convenes in January, when Democrats are set to assume control of both chambers.
+
+"Nobody wants a holiday-season shutdown that hurts families, air travelers, and small businesses," said a senior Democratic appropriator. "The responsible path is a clean extension that keeps the lights on without poison-pill riders."
+
+### Impact on Federal Agencies and New York
+
+In New York and across the Northeast, federal contractors, airport security operations, and social safety-net administrators monitored the Capitol Hill negotiations closely. While essential services such as air traffic control and law enforcement would continue operating without pay during a lapse, non-essential regulatory reviews, small-business loan processing, and national park operations faced immediate suspension if lawmakers failed to beat the midnight clock.
+
+Source: Congressional Budget Office; Office of Management and Budget; and Capitol Hill reporting, December 11, 2026.`,
+    category: 'US',
+    edition: ['US & Americas'],
+    author: { name: 'Newyorkerherald Staff', role: 'Washington Bureau', avatar: '' },
+    publishedAt: 'Dec 11, 2026',
+    readTime: '5 min read',
+    imageUrl: '/images/news/us-federal-shutdown-deadline-stopgap-funding-dec-2026.webp',
+    imageCaption: 'Lawmakers on Capitol Hill face a midnight Friday deadline to prevent a partial federal government shutdown.',
+    imageCredit: 'CRFB / Washington Bureau',
+    commentCount: 42,
+    bullets: [
+      'Stopgap federal funding expires at 11:59 p.m. EST on December 11, 2026.',
+      'House-passed continuing resolution would fund agencies through March 19, 2027.',
+      'Senate leaders debate clean passage versus attaching NDAA and disaster aid.'
+    ],
+    tags: ['Congress', 'Government Shutdown', 'Federal Budget', 'Capitol Hill', 'US']
+  },
     {
       "id": "mamdani-faces-pressure-to-expand-subway-policing-after-ny-adds-100-transit-officers",
       "title": "Mamdani Faces Pressure to Expand Subway Force After City Adds 100 Daily Transit Officers",
@@ -3491,6 +3584,52 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
     }
   ],
   'Courts & Accountability': [
+  {
+    id: 'solicitor-general-urges-supreme-court-pause-venezuelan-tps-ruling',
+    title: 'Solicitor General Urges Supreme Court to Pause Ninth Circuit Venezuelan TPS Ruling',
+    kicker: 'SUPREME COURT',
+    summary: 'Solicitor General D. John Sauer filed an emergency application asking the justices to stay a lower-court order that preserved Temporary Protected Status for Venezuelan nationals.',
+    body: `WASHINGTON — Solicitor General D. John Sauer filed an urgent application with the U.S. Supreme Court on December 10, 2026, asking the justices to pause or overturn a Ninth Circuit Court of Appeals ruling that kept Temporary Protected Status (TPS) protections in place for hundreds of thousands of Venezuelan nationals.
+
+The emergency filing escalates a high-stakes legal battle over executive authority in immigration policy, coming just one day after the Supreme Court heard oral arguments in a separate deportation dispute, Department of Homeland Security v. D.V.D.
+
+### The Ninth Circuit’s Injunction
+
+Earlier this year, the administration moved to terminate the Venezuelan TPS designation, arguing that country conditions and U.S. foreign-policy priorities no longer warranted blanket humanitarian protection. A federal district court blocked the termination, and the Ninth Circuit declined to lift that injunction, finding that challengers were likely to succeed on claims under the Administrative Procedure Act.
+
+- Solicitor General D. John Sauer asked the Supreme Court for an immediate stay of the Ninth Circuit order.
+- The case affects work permits and deportation protections for Venezuelan TPS holders nationwide, including thousands in New York City.
+- The administration argues lower courts are improperly second-guessing executive foreign-policy determinations.
+
+"The Constitution and federal immigration statutes vest the Secretary of Homeland Security—not federal district judges—with the discretion to evaluate country conditions and terminate TPS designations," the Solicitor General’s brief argued.
+
+### Impact on New York and Immigrant Communities
+
+In New York City, where tens of thousands of Venezuelan migrants have settled since 2022, legal aid organizations warned that lifting the stay would immediately jeopardize work authorizations and strain municipal shelter systems.
+
+"A sudden termination would strip legal status from people who have been vetted, employed, and paying taxes in our communities," said an immigration attorney representing plaintiffs in the litigation.
+
+### High Court Docket Pressure
+
+The Supreme Court’s response to the emergency application is expected in the coming weeks, alongside its deliberations in Salazar v. Paramount Global and DHS v. D.V.D.
+
+Source: Supreme Court of the United States docket filings; SCOTUSblog reporting, December 10, 2026.`,
+    category: 'Courts & Accountability',
+    edition: ['US & Americas'],
+    author: { name: 'Newyorkerherald Staff', role: 'Legal Affairs Bureau', avatar: '' },
+    publishedAt: 'Dec 10, 2026',
+    readTime: '5 min read',
+    imageUrl: '/images/news/solicitor-general-urges-supreme-court-pause-venezuelan-tps-ruling.webp',
+    imageCaption: 'The U.S. Supreme Court is weighing an emergency request from the Solicitor General on Venezuelan TPS protections.',
+    imageCredit: 'SCOTUSblog / Supreme Court Archive',
+    commentCount: 37,
+    bullets: [
+      'Solicitor General D. John Sauer seeks emergency stay of Ninth Circuit TPS ruling.',
+      'Administration argues courts cannot override DHS discretion on country conditions.',
+      'Outcome will directly affect work permits for Venezuelan nationals in New York.'
+    ],
+    tags: ['Supreme Court', 'TPS', 'Immigration', 'Ninth Circuit', 'Courts']
+  },
     {
       "id": "divided-supreme-court-weighs-third-country-deportations-in-dhs-v-dvd",
       "title": "Divided Supreme Court Weighs Statutory and Due Process Limits on Third-Country Deportations in DHS v. D.V.D.",
@@ -3583,6 +3722,52 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
     }
   ],
   'Politics': [
+  {
+    id: 'house-passes-war-powers-resolution-iran-operations-dec-2026',
+    title: 'House Passes Bipartisan War Powers Resolution 213-208 Challenging Iran Operations',
+    kicker: 'POLITICS',
+    summary: 'Four Republicans joined all voting Democrats in a 213-208 House vote demanding an end to unauthorized U.S. military operations and the naval blockade against Iran.',
+    body: `WASHINGTON — The House of Representatives voted 213–208 on Thursday, December 10, 2026, to approve a bipartisan war powers resolution aimed at forcing President Donald Trump to end U.S. military operations and the naval blockade against Iran.
+
+Sponsored by Republican Rep. Thomas Massie of Kentucky and Democratic Rep. Ro Khanna of California, the measure drew unanimous support from voting Democrats alongside four GOP lawmakers—Massie, Brian Fitzpatrick, Nancy Mace, and Warren Davidson.
+
+### A Rare Bipartisan Rebuke
+
+It marked the fourth war powers resolution the House has passed regarding the Iran conflict, underscoring growing congressional unease over open-ended military commitments without a formal authorization for the use of military force (AUMF).
+
+- Final House vote: 213 in favor, 208 opposed, with four Republicans crossing the aisle.
+- Measure invokes the 1973 War Powers Resolution to demand withdrawal from hostilities.
+- As a concurrent resolution, it does not require the president’s signature but carries significant political weight.
+
+"The Constitution gives Congress—not the White House—the sole power to declare war," Khanna said on the House floor. "No president should wage an undeclared conflict without coming to the people’s representatives."
+
+### White House Pushback
+
+The White House strongly opposed the resolution, arguing that it unconstitutionally infringes upon the president’s Article II authority as Commander-in-Chief. President Trump also pushed back publicly on social media, insisting that U.S. operations must continue to prevent Iran from acquiring a nuclear weapon.
+
+"Weakening our posture in the middle of active deterrence only emboldens Tehran," a White House spokesperson said following the vote.
+
+### Looking Ahead to the New Congress
+
+With Democrats set to take control of both chambers in January 2027, congressional aides said the vote previews a sharper clash over executive war powers and defense appropriations in the new year.
+
+Source: U.S. House of Representatives roll call; White House press briefing, December 10, 2026.`,
+    category: 'Politics',
+    edition: ['US & Americas', 'Global'],
+    author: { name: 'Newyorkerherald Staff', role: 'Capitol Hill Bureau', avatar: '' },
+    publishedAt: 'Dec 10, 2026',
+    readTime: '5 min read',
+    imageUrl: '/images/news/house-passes-war-powers-resolution-iran-operations-dec-2026.webp',
+    imageCaption: 'The House of Representatives passed a bipartisan war powers resolution on Iran in a 213–208 vote.',
+    imageCredit: 'The Guardian / Capitol Hill Pool',
+    commentCount: 54,
+    bullets: [
+      'House passes war powers resolution 213–208 with four Republicans joining Democrats.',
+      'Measure targets U.S. military operations and naval blockade against Iran.',
+      'White House rejects the vote as an infringement on Commander-in-Chief powers.'
+    ],
+    tags: ['Congress', 'War Powers', 'Iran', 'Politics', 'White House']
+  },
     {
       "id": "house-passes-connected-vehicle-security-act-banning-chinese-made-cars",
       "title": "House Passes Connected Vehicle Security Act Banning Chinese-Made Cars and Adversarial Software",
@@ -4752,6 +4937,48 @@ In Washington, national security officials convened in the White House Situation
   ],
 
   'Business & Economy': [
+  {
+    id: 'dow-plunges-1600-points-after-stubborn-cpi-inflation-dec-2026',
+    title: 'Dow Plunges Nearly 1,600 Points After Stubborn 3.7% CPI Inflation Data Rattles Wall Street',
+    kicker: 'MARKETS',
+    summary: 'U.S. equities suffered their sharpest sell-off in months on December 10 after November inflation held at 3.7%, reinforcing the Federal Reserve’s hawkish rate-hike outlook.',
+    body: `NEW YORK — Wall Street suffered a steep, broad-based sell-off on Thursday, December 10, 2026, after government data showed U.S. inflation remained stubbornly elevated at 3.7% in November, compounding fears of higher-for-longer interest rates and cooling enthusiasm for artificial intelligence infrastructure spending.
+
+The Dow Jones Industrial Average tumbled nearly 1,600 points—a 3.13% drop to close at 49,149—while the S&P 500 slid 2.91% to 7,047 and the Nasdaq Composite fell 3.03% to 23,334.
+
+### Inflation Data Validates Fed’s Hawkish Turn
+
+The Bureau of Labor Statistics reported that headline Consumer Price Index (CPI) inflation rose 3.7% year-over-year in November, with core CPI—excluding food and energy—climbing 2.9%. The figures landed just one day after the Federal Open Market Committee voted 12–0 under Chair Kevin Warsh to raise the benchmark federal funds rate by 25 basis points to a range of 4.00%–4.25%.
+
+- Dow Jones Industrial Average fell 3.13% (nearly 1,600 points) to 49,149.
+- S&P 500 dropped 2.91% to 7,047; Nasdaq Composite lost 3.03% to 23,334.
+- November headline CPI printed at 3.7% year-over-year, with core CPI at 2.9%.
+
+"The market was hoping for a clear disinflationary trend that would let the Fed pause," said a chief market strategist in Midtown Manhattan. "Instead, 3.7% headline inflation tells investors that two more hikes in 2027 are very much on the table."
+
+### AI Infrastructure and Banking Pressures
+
+Tech stocks took an additional hit after Nvidia-backed data center developer Nscale paused construction on a major U.S. facility due to financing constraints, sparking fresh scrutiny over whether massive AI capital expenditures will deliver near-term returns.
+
+Major financial institutions also retreated, with the KBW Bank Index falling roughly 3% as tighter credit conditions and higher rate projections weighed on lending margins. Bitcoin followed risk assets lower, sliding toward the $46,000 level.
+
+Source: Bureau of Labor Statistics; Federal Reserve; NYSE market close data, December 10, 2026.`,
+    category: 'Business',
+    edition: ['US & Americas', 'Global'],
+    author: { name: 'Newyorkerherald Staff', role: 'Markets & Economy Desk', avatar: '' },
+    publishedAt: 'Dec 10, 2026',
+    readTime: '5 min read',
+    imageUrl: '/images/news/dow-plunges-1600-points-after-stubborn-cpi-inflation-dec-2026.webp',
+    imageCaption: 'Traders on the New York Stock Exchange floor reacted to a 3.7% CPI report and a nearly 1,600-point Dow drop.',
+    imageCredit: 'CNN / NYSE Archive',
+    commentCount: 63,
+    bullets: [
+      'Dow plunges 3.13% (nearly 1,600 points) following 3.7% November CPI report.',
+      'Data reinforces Federal Reserve’s 25 bps rate hike under Chair Kevin Warsh.',
+      'AI data-center financing pause and bank stock losses deepen market sell-off.'
+    ],
+    tags: ['Wall Street', 'CPI', 'Inflation', 'Federal Reserve', 'Markets']
+  },
     {
       "id": "fed-raises-rates-25-bps-to-4-25-percent-under-chair-kevin-warsh",
       "title": "Fed Raises Rates 25 Basis Points to 4.00%–4.25% in Unanimous 12–0 Vote Under Chair Kevin Warsh",
@@ -5793,6 +6020,52 @@ Sports finance experts note that the move mirrors a broader institutional trend 
   ],
 
   'Tech': [
+  {
+    id: 'capgemini-report-frontier-ai-cybersecurity-patch-gap-dec-2026',
+    title: 'Capgemini Report Warns Frontier AI Is Finding Security Flaws Faster Than Enterprises Can Patch',
+    kicker: 'CYBERSECURITY',
+    summary: 'A new Capgemini Research Institute study finds 85% of organizations fear being overwhelmed by AI-accelerated vulnerability discovery as attackers chain flaws at machine speed.',
+    body: `NEW YORK — Frontier artificial intelligence models are discovering software vulnerabilities and probing cryptographic weaknesses far faster than corporate security teams can patch them, according to a major Capgemini Research Institute report released on December 10, 2026.
+
+The study, titled "Frontier AI and Cybersecurity: Building Machine-Speed Defense in the Agentic Era," surveyed enterprise security leaders and found that roughly 85% of organizations fear being overwhelmed by the sheer volume of newly surfaced vulnerabilities.
+
+### The 48-Hour Patch Gap
+
+While nearly two-thirds of enterprises still require up to 48 hours to deploy patches for critical flaws, autonomous AI agents used by threat actors can chain minor weaknesses together in minutes, the report warned.
+
+- 85% of surveyed organizations fear being overwhelmed by vulnerability management.
+- Nearly two-thirds of enterprises still need up to 48 hours to patch critical flaws.
+- Security teams are shifting from static dashboards to behavior-led threat detection.
+
+"Traditional defenses were built around the time constraints of human hackers," the report noted. "When AI makes launching and chaining attacks cheaper and nearly instantaneous, static perimeter controls lose their value."
+
+### Industry Shifts Toward Machine-Speed Defense
+
+The findings echoed warnings from Rapid7’s 2027 security outlook, also presented on December 10, which urged chief information security officers to abandon trust-based labels in favor of continuous exposure assessment and behavioral anomaly detection.
+
+Cybersecurity analysts pointed to recent global incidents—including automated penetration-testing attacks on hospitality booking platforms and active exploitation of web-server flaws—as early evidence that autonomous AI tooling is already reshaping the threat landscape.
+
+### Post-Quantum and Regulatory Urgency
+
+Enterprise leaders are also accelerating timelines to adopt post-quantum encryption standards following joint warnings from major U.S. technology firms and federal agencies, while lawmakers in Washington face renewed pressure to establish guardrails for autonomous AI agents.
+
+Source: Capgemini Research Institute; Rapid7 2027 Security Outlook, December 10, 2026.`,
+    category: 'Tech',
+    edition: ['US & Americas', 'Global'],
+    author: { name: 'Newyorkerherald Staff', role: 'Technology & Security Desk', avatar: '' },
+    publishedAt: 'Dec 10, 2026',
+    readTime: '5 min read',
+    imageUrl: '/images/news/capgemini-report-frontier-ai-cybersecurity-patch-gap-dec-2026.webp',
+    imageCaption: 'Enterprise security teams are racing to adopt machine-speed defenses against AI-accelerated cyber threats.',
+    imageCredit: 'Help Net Security',
+    commentCount: 19,
+    bullets: [
+      'Capgemini study finds 85% of firms fear AI-driven vulnerability overload.',
+      'Nearly two-thirds of enterprises still take up to 48 hours to patch critical flaws.',
+      'Security leaders urge shift to behavioral detection and continuous exposure checks.'
+    ],
+    tags: ['AI', 'Cybersecurity', 'Capgemini', 'Tech', 'Enterprise Security']
+  },
     {
       "id": "california-lawmakers-unveil-ai-safety-bill-to-embed-auditors-in-labs",
       "title": "California Lawmakers Unveil Sweeping AI Safety Bill to Embed State Auditors Inside OpenAI and Anthropic",
@@ -6758,6 +7031,48 @@ Aerospace financial analysts estimate that SpaceX's commercial launch and satell
   ],
 
   'Entertainment': [
+  {
+    id: 'jennifer-hudson-announces-broadway-revival-dreamgirls-dec-2026',
+    title: 'Jennifer Hudson Announces Reimagined Broadway Revival of Dreamgirls for 2027',
+    kicker: 'BROADWAY',
+    summary: 'EGOT winner Jennifer Hudson will produce a new Broadway staging of Dreamgirls directed and choreographed by Camille A. Brown, opening at the Broadhurst Theatre in October 2027.',
+    body: `NEW YORK — EGOT winner Jennifer Hudson announced on December 10, 2026, that a reimagined Broadway revival of the landmark musical "Dreamgirls" will officially open at the Broadhurst Theatre on October 21, 2027, with preview performances beginning September 23.
+
+Hudson, who won an Academy Award for her iconic portrayal of Effie White in the 2006 film adaptation, is joining the production as a producer. Five-time Tony nominee Camille A. Brown will direct and choreograph the revival, marking the first Broadway staging of "Dreamgirls" with a new director and choreographer since its original 1981 debut.
+
+### A Landmark Return to the Great White Way
+
+"Dreamgirls," which features music by Henry Krieger and book and lyrics by Tom Eyen, originally opened on Broadway in December 1981 under the direction of Michael Bennett and won six Tony Awards.
+
+- Previews begin September 23, 2027, ahead of an October 21, 2027 opening night.
+- Staged at the Broadhurst Theatre in Midtown Manhattan.
+- Camille A. Brown becomes the first new director-choreographer for the show on Broadway since 1981.
+
+"This show changed my life, and bringing a fresh, bold vision of Dreamgirls back to Broadway for a new generation is a dream come true," Hudson said in announcing the project on her talk show.
+
+### Busy Broadway Development Slate
+
+The announcement capped a bustling week for New York theatre news. Producers of the upcoming Broadway musical adaptation of "10 Things I Hate About You" confirmed that Lena Dunham has transitioned into a producer role due to scheduling conflicts, leaving Jessica Huang as sole book writer alongside music and lyrics by Carly Rae Jepsen and Ethan Gruska.
+
+Meanwhile, Broadway Cares/Equity Fights AIDS reported raising $6.57 million during its Fall Red Bucket campaign, underscoring strong audience turnout across Manhattan’s theatre district heading into the holiday season and setting an optimistic tone for upcoming 2027 revivals.
+
+Source: Broadway News; Essence; Broadhurst Theatre production announcement, December 10, 2026.`,
+    category: 'Entertainment',
+    edition: ['US & Americas'],
+    author: { name: 'Newyorkerherald Staff', role: 'Arts & Culture Desk', avatar: '' },
+    publishedAt: 'Dec 10, 2026',
+    readTime: '4 min read',
+    imageUrl: '/images/news/jennifer-hudson-announces-broadway-revival-dreamgirls-dec-2026.webp',
+    imageCaption: 'Jennifer Hudson announced a reimagined Broadway revival of Dreamgirls set to open at the Broadhurst Theatre.',
+    imageCredit: 'Broadway News',
+    commentCount: 24,
+    bullets: [
+      'Jennifer Hudson joins as producer for 2027 Broadway revival of Dreamgirls.',
+      'Camille A. Brown will direct and choreograph at the Broadhurst Theatre.',
+      'Previews begin September 23, 2027, with opening night set for October 21.'
+    ],
+    tags: ['Broadway', 'Dreamgirls', 'Jennifer Hudson', 'Theater', 'New York']
+  },
     {
       "id": "the-odyssey-leads-84th-golden-globe-nominations-with-nine-nods",
       "title": "Christopher Nolan’s ‘The Odyssey’ Leads 84th Golden Globe Nominations With Nine Nods as Tom Cruise Earns Surprise Return",
@@ -7660,6 +7975,48 @@ Furthermore, cloud streaming platforms and mobile distribution networks have low
   ],
 
   'Sports': [
+  {
+    id: 'knicks-rally-defeat-hornets-snap-five-game-skid-dec-2026',
+    title: 'Knicks Rally From 13-Point Deficit to Defeat Hornets 114-103 and Snap Five-Game Skid',
+    kicker: 'NBA',
+    summary: 'Karl-Anthony Towns scored 33 points and Jalen Brunson added 18 of his 22 in the second half as New York erased a double-digit deficit on December 10.',
+    body: `NEW YORK — The New York Knicks snapped a five-game losing streak on Thursday night, December 10, 2026, rallying from a 13-point deficit to defeat the Charlotte Hornets 114–103 behind dominant second-half performances from Karl-Anthony Towns and Jalen Brunson.
+
+Playing without forward OG Anunoby, who was sidelined with hamstring tightness, New York trailed early before tightening its perimeter defense and outscoring Charlotte decisively after halftime.
+
+### Towns and Brunson Take Over
+
+Towns led all scorers with 33 points and 10 rebounds, anchoring the paint while stretching the floor against Charlotte’s interior defense. Brunson, who struggled to find his rhythm early, erupted for 18 of his 22 points in the second half to seal the victory.
+
+- Final score: New York Knicks 114, Charlotte Hornets 103.
+- Karl-Anthony Towns: 33 points, 10 rebounds.
+- Jalen Brunson: 22 points (18 in the second half) as Knicks snap a five-game skid.
+
+"We stayed composed when shots weren’t falling early," Brunson said after the game. "Our defense gave us life in the third quarter, and from there we played Knicks basketball. Getting a road-tested win like this restores confidence across the entire locker room."
+
+### Trade Deadline Chatter Intensifies
+
+The win provided a much-needed boost ahead of the league’s December 15 trade-restriction lift, when recently signed players become eligible to be dealt. League sources indicated that Knicks guard Miles McBride has drawn interest in early trade discussions, while front-office talks around long-term extensions for Towns and Josh Hart remain a focal point.
+
+Elsewhere in the NFL on Thursday night, the Minnesota Vikings edged the New England Patriots 10–9 in Week 14 action behind a decisive touchdown from running back Jordan Mason, while the New York Jets and New York Giants prepared for Sunday matchups against Denver and Seattle, respectively, as the postseason race tightens.
+
+Source: NBA box score; CBS Sports; Madison Square Garden postgame reports, December 10, 2026.`,
+    category: 'Sports',
+    edition: ['US & Americas'],
+    author: { name: 'Newyorkerherald Staff', role: 'Sports Desk', avatar: '' },
+    publishedAt: 'Dec 10, 2026',
+    readTime: '4 min read',
+    imageUrl: '/images/news/knicks-rally-defeat-hornets-snap-five-game-skid-dec-2026.webp',
+    imageCaption: 'Karl-Anthony Towns and Jalen Brunson powered the Knicks to a 114–103 comeback win over Charlotte.',
+    imageCredit: 'CBS Sports',
+    commentCount: 31,
+    bullets: [
+      'Knicks erase 13-point deficit to beat Hornets 114–103 and end five-game losing streak.',
+      'Karl-Anthony Towns posts 33 points and 10 rebounds; Jalen Brunson scores 22.',
+      'OG Anunoby sat out with hamstring tightness ahead of December 15 trade-window lift.'
+    ],
+    tags: ['Knicks', 'NBA', 'Karl-Anthony Towns', 'Jalen Brunson', 'Sports']
+  },
     {
       "id": "devils-rout-rangers-9-2-at-madison-square-garden-as-evangelista-scores-six-points",
       "title": "New Jersey Devils Rout Rangers 9–2 at Madison Square Garden as Evangelista Ties Franchise Record With Six Points",
@@ -8582,6 +8939,48 @@ On the stadium infrastructure front, club executives evaluated demonstrations of
   ],
 
   'Science': [
+  {
+    id: 'nasa-europa-clipper-infrared-views-earth-flyby-dec-2026',
+    title: 'NASA Releases Europa Clipper Infrared Views of Earth Captured During Gravity-Assist Flyby',
+    kicker: 'SPACE & SCIENCE',
+    summary: 'New thermal and crescent images from Europa Clipper’s December 3 Earth flyby validate the spacecraft’s E-THEMIS instrument ahead of its journey to Jupiter’s icy moon.',
+    body: `PASADENA, Calif. — NASA has released striking infrared and crescent views of Earth captured by the Europa Clipper spacecraft during its December 3, 2026 gravity-assist flyby, offering scientists a critical real-world test of the probe’s thermal imaging instruments on its way to Jupiter.
+
+The images, highlighted by NASA and science outlets on December 10, were taken by the Europa Thermal Emission Imaging System (E-THEMIS), which measures invisible heat radiation across planetary surfaces.
+
+### Validating Instruments for Europa’s Icy Shell
+
+By observing Earth’s oceans, continents, and cloud decks in infrared wavelengths, mission engineers confirmed that E-THEMIS is calibrated and ready to detect subtle temperature variations on Europa—where warm spots could signal fractures or subsurface liquid-water plumes beneath the moon’s thick ice crust.
+
+- Captured during Europa Clipper’s December 3, 2026 Earth gravity-assist flyby.
+- E-THEMIS instrument mapped Earth’s thermal radiation to calibrate for Europa’s icy surface.
+- Spacecraft remains on trajectory toward the Jovian system.
+
+"Seeing our own planet through E-THEMIS gives us confidence that we can spot the faintest thermal signatures when we arrive at Europa," a mission scientist at NASA’s Jet Propulsion Laboratory said.
+
+### A Busy Week for NASA Missions
+
+The Europa Clipper release capped a series of major NASA milestones in early December. Mission engineers confirmed that Voyager 1 resumed transmitting engineering data on December 8 following a brief November pause, while the newly commissioned Nancy Grace Roman Space Telescope delivered early high-resolution views of the Galactic Center and galaxy NGC 1316.
+
+Closer to home, NASA and the Italian Space Agency also signed an agreement for the Multi-Purpose Habitation module, a pressurized lunar habitat designed to support 30-day astronaut stays near the Moon’s South Pole as part of the Artemis program.
+
+Source: NASA Jet Propulsion Laboratory; ScienceDaily, December 10, 2026.`,
+    category: 'Science',
+    edition: ['US & Americas', 'Global'],
+    author: { name: 'Newyorkerherald Staff', role: 'Science & Space Desk', avatar: '' },
+    publishedAt: 'Dec 10, 2026',
+    readTime: '4 min read',
+    imageUrl: '/images/news/nasa-europa-clipper-infrared-views-earth-flyby-dec-2026.webp',
+    imageCaption: 'NASA’s Europa Clipper captured infrared views of Earth during its December 3 gravity-assist flyby.',
+    imageCredit: 'NASA / JPL-Caltech',
+    commentCount: 18,
+    bullets: [
+      'Europa Clipper’s E-THEMIS instrument captures infrared thermal views of Earth.',
+      'Flyby data validates thermal calibration needed to study Europa’s icy shell.',
+      'Release follows Voyager 1 data resumption and Roman Space Telescope first images.'
+    ],
+    tags: ['NASA', 'Europa Clipper', 'Space', 'Science', 'Astronomy']
+  },
     {
       "id": "nasa-launches-1-5-million-heliophysics-prize-for-solar-storm-and-orbital-drag-breakthroughs",
       "title": "NASA Launches $1.5 Million Heliophysics Prize to Advance Solar Storm Warnings and Lunar Astronaut Safety",
@@ -10814,28 +11213,28 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
   const all = getAllArticles();
   const mapping: Record<string, string[]> = {
     us: [
+      'us-federal-shutdown-deadline-stopgap-funding-dec-2026',
       'mamdani-unveils-8-billion-tax-the-rich-plan-for-child-care-and-transit',
       'hochul-proposes-3-billion-tax-hikes-to-fund-universal-child-care',
-      'mamdani-secures-emergency-visas-from-trump-for-flatbush-and-chef-liang-families',
-      'mamdani-completes-50m-brooklyn-porous-pavement-flood-project'
+      'mamdani-secures-emergency-visas-from-trump-for-flatbush-and-chef-liang-families'
     ],
     politics: [
+      'house-passes-war-powers-resolution-iran-operations-dec-2026',
       VAZQUEZ_NOV2019_ID,
       'senate-narrowly-rejects-resolution-blocking-saudi-civilian-nuclear-pact',
-      'trump-administration-diverts-300m-tiktok-settlement-to-dc-arch',
-      'chuck-schumer-announces-2028-retirement-at-world-trade-center'
+      'trump-administration-diverts-300m-tiktok-settlement-to-dc-arch'
     ],
     business: [
+      'dow-plunges-1600-points-after-stubborn-cpi-inflation-dec-2026',
       'fed-raises-rates-25-bps-to-4-25-percent-under-chair-kevin-warsh',
       'dow-rebounds-318-points-as-microsoft-surges-ahead-of-fed-decision',
-      'tesla-and-spacex-call-off-merger-talks-over-valuation-deadlock',
-      'wall-street-braces-for-fed-rate-decision-after-shock-6000-job-loss-and-nvidia-slide'
+      'tesla-and-spacex-call-off-merger-talks-over-valuation-deadlock'
     ],
     courts: [
+      'solicitor-general-urges-supreme-court-pause-venezuelan-tps-ruling',
       'divided-supreme-court-weighs-third-country-deportations-in-dhs-v-dvd',
       'ninth-circuit-reaffirms-ruling-blocking-end-of-venezuelan-tps-protections',
-      'supreme-court-hears-second-amendment-arguments-on-ar-15-bans',
-      'supreme-court-weighs-title-ix-workplace-protections-in-crowther-arguments'
+      'supreme-court-hears-second-amendment-arguments-on-ar-15-bans'
     ]
   };
 
