@@ -3865,8 +3865,8 @@ Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SD
       "publishedAt": "Dec 13, 2026",
       "readTime": "3 min read",
       "imageUrl": "/images/news/louisiana-house-runoffs-firment-miguez-win.webp",
-      "imageCaption": "Voters in Shreveport, Louisiana, on October 20, the first day of early voting.",
-      "imageCredit": "Sue Dorfman/Zuma Press Wire/Shutterstock via The Guardian",
+      "imageCaption": "Gabe Firment in Washington, D.C., on November 12, 2026. He won the runoff in Louisiana’s Fifth Congressional District.",
+      "imageCredit": "Andrew Harnik / Getty Images via CBS News",
       "sources": [
         {
           "label": "Republicans stave off Democratic challenges in two Louisiana congressional runoffs",
