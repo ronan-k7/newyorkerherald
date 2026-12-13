@@ -20,38 +20,34 @@ import { EDITORIAL4_ARTICLE } from '@/data/editorial4CourtRecordArticle';
 
 export const BREAKING_NEWS_ITEMS = [
   {
-    id: 'brk-1',
-    kicker: 'CAPITOL HILL',
-    headline: 'Federal Government Faces Midnight Shutdown Deadline as Stopgap Funding Talks Stall',
-    time: '8m ago',
-    url: '/us/us-federal-shutdown-deadline-stopgap-funding-dec-2026'
+    "id": "brk-1",
+    "kicker": "NEW YORK",
+    "headline": "New Yorkers march for Jacky Liang as his family arrives in US",
+    "time": "Dec 13",
+    "url": "/us/nyc-liang-rally-foley-square-transit-safety"
   },
   {
-    id: 'brk-2',
-    kicker: 'WALL STREET',
-    headline: 'Dow Plunges Nearly 1,600 Points After Stubborn 3.7% CPI Inflation Data Rattles Markets',
-    time: '19m ago',
-    url: '/business/dow-plunges-1600-points-after-stubborn-cpi-inflation-dec-2026'
+    "id": "brk-2",
+    "kicker": "MILWAUKEE",
+    "headline": "Milwaukee mosque reopens food bank as attack inquiry continues",
+    "time": "Dec 13",
+    "url": "/courts/milwaukee-dawah-center-attack-investigation-food-bank"
   },
   {
-    id: 'brk-3',
-    kicker: 'SUPREME COURT',
-    headline: 'Solicitor General Urges Supreme Court to Pause Ninth Circuit Venezuelan TPS Ruling',
-    time: '31m ago',
-    url: '/courts/solicitor-general-urges-supreme-court-pause-venezuelan-tps-ruling'
+    "id": "brk-3",
+    "kicker": "ELECTIONS",
+    "headline": "Firment and Miguez win Louisiana’s final two House races",
+    "time": "Dec 13",
+    "url": "/politics/louisiana-house-runoffs-firment-miguez-win"
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#ShutdownDeadline',
-  '#CPIInflation',
-  '#DowSellOff',
-  '#WarPowersVote',
-  '#VenezuelanTPS',
-  '#SDNYFraudTaskForce',
-  '#FrontierAISecurity',
-  '#FOMCHike',
-  '#DHSvDVD'
+  '#JackyLiang',
+  '#Milwaukee',
+  '#LouisianaRunoffs',
+  '#AIandWages',
+  '#EastPotomac'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -1609,6 +1605,38 @@ As the Federal Energy Regulatory Commission (FERC) convenes national stakeholder
 export const CATEGORY_ARTICLES: Record<string, Article[]> = {
   'Investigation': [
     {
+      "id": "milwaukee-dawah-center-attack-investigation-food-bank",
+      "title": "Milwaukee mosque reopens food bank as attack inquiry continues",
+      "kicker": "MILWAUKEE",
+      "summary": "Volunteers carried boxes out to folding tables on the edge of the Milwaukee Islamic Dawah Center parking lot Saturday, returning to the spot where a deadly attack had interrupted Friday prayers. The mosque went ahead with its daily food distribution and prayers as investigators worked to establish what led to the attack.",
+      "body": "MILWAUKEE — Volunteers carried boxes out to folding tables on the edge of the Milwaukee Islamic Dawah Center parking lot Saturday, returning to the spot where a deadly attack had interrupted Friday prayers. The mosque went ahead with its daily food distribution and prayers as investigators worked to establish what led to the attack.\n\nOne person was killed and another wounded. Milwaukee police described the violence as a “targeted attack” on the Muslim community, according to The Associated Press. The 19-year-old suspect also died. Police said a civilian intervened and shot him.\n\n### What investigators have disclosed\n\nTwo law enforcement officials briefed on the inquiry identified the suspect to the AP as Kaiden Fitterer. The officials spoke anonymously because they lacked authorization to discuss an active investigation. The AP said it had been unable to reach members of his family for comment on Friday.\n\nThe news agency also obtained a document written before the attack by someone using Fitterer’s name. It described racial grievances and claimed months of planning. The account raises questions about when the author formed those plans and whether anyone else knew of them. Police released few additional details on Saturday, according to the AP.\n\nThe distinction between what police have established and what the writer claimed matters for the inquiry. The document offers an account of motive from a person identifying himself as the suspect. Investigators still have to establish its authorship and check that account against the evidence they collect.\n\n### A first day of service\n\nMuslim community leaders who had spoken with the family identified the man killed as David Alston, 21. At the center, people knew him as Dawud. His stepfather serves there as an imam, according to Jaylani Hussein, executive director of the Minnesota chapter of the Council on American-Islamic Relations.\n\nHussein told the AP that Alston was volunteering as a security guard for the first time on Friday. He remembered him as “a very gentle soul” who cared deeply about the people around him.\n\nImam Mohamed Camara asked worshippers to pray for Alston and urged them to keep coming to the mosque. The center is one of the Milwaukee area’s oldest mosques, according to Ahmed Quereshi, a board member of the Islamic Society of Milwaukee.\n\nBy late Saturday morning, board president Burhan Clark was directing the volunteers unloading supplies. A crowd gathered near a police barricade, while people across the street held signs condemning racism. A speaker asked demonstrators to keep the rally quiet so the center could continue its work.",
+      "category": "Courts & Accountability",
+      "edition": [
+        "US & Americas"
+      ],
+      "author": {
+        "name": "Newyorkerherald Staff",
+        "role": "News Desk"
+      },
+      "publishedAt": "Dec 13, 2026",
+      "readTime": "3 min read",
+      "imageUrl": "/images/news/milwaukee-dawah-center-attack-investigation-food-bank.webp",
+      "imageCaption": "Volunteers at the Milwaukee Islamic Dawah Center after Friday’s attack.",
+      "imageCredit": "Associated Press via ABC News",
+      "sources": [
+        {
+          "label": "Milwaukee mosque urges members not to give in to fear as it opens doors a day after deadly attack",
+          "url": "https://abcnews.com/US/wireStory/milwaukee-mosque-urges-members-give-fear-opens-doors-138875304",
+          "publisher": "Associated Press via ABC News",
+          "date": "Dec 12, 2026"
+        }
+      ],
+      "tags": [
+        "Milwaukee"
+      ],
+      "isInvestigative": true
+    },
+    {
       "id": "doj-indicts-31-foreign-nationals-in-730m-aca-enrollment-fraud-scheme",
       "title": "DOJ Indicts 31 Foreign Nationals in $730 Million Affordable Care Act Enrollment Fraud Scheme",
       "kicker": "INVESTIGATIVE REPORT • FEDERAL PROSECUTION",
@@ -2476,6 +2504,43 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
     }
   ],
   'US': [
+    {
+      "id": "nyc-liang-rally-foley-square-transit-safety",
+      "title": "New Yorkers march for Jacky Liang as his family arrives in US",
+      "kicker": "NEW YORK",
+      "summary": "Mourners tied yellow ribbons to the fences of City Hall Park on Saturday as a march for Jacky Liang, a chef who died after an attack on his subway ride home from work, brought thousands of people to Lower Manhattan. His family arrived in the United States the same day, CBS News reported.",
+      "body": "NEW YORK — Mourners tied yellow ribbons to the fences of City Hall Park on Saturday as a march for Jacky Liang, a chef who died after an attack on his subway ride home from work, brought thousands of people to Lower Manhattan. His family arrived in the United States the same day, CBS News reported.\n\nThe procession began at Foley Square, where several hundred people gathered near City Hall. By the time marchers reached the park, the crowd had grown to more than 3,000, according to a reporter for The Guardian. Posters calling for unity went up beside the ribbons. A chant of “No more silence” followed the marchers through the streets.\n\n### A family prepares for a funeral\n\nPresident Donald Trump announced the family’s arrival on Saturday and said the relatives would attend Liang’s funeral on Friday. In a post quoted by CBS, he thanked Chinese President Xi Jinping for helping arrange the trip. Liang was 42.\n\nFor many who turned out, the ordinary circumstances of Liang’s commute made his death especially hard to absorb. He was a restaurant worker trying to get home after a shift. In cities across the country, people gathered to remember him, while restaurants offered specials to help raise money for his family.\n\n### A divide over what the city should do\n\nCity Council member Susan Zhuang led a call for justice at Foley Square. Some in the crowd pressed for changes to the way New York handles serious cases involving children. One of the boys charged in connection with Liang’s death was 12 at the time of the attack, The Guardian reported. A second teenager, 17, faces charges including second-degree murder. The charges are allegations.\n\nThe age of the younger defendant has become a focus of the demonstrations. In Washington, some marchers carried signs demanding tougher treatment of young offenders. Others wanted young people themselves to have a voice in the debate over what accountability should look like.\n\nThu Nguyen, executive director of OCA-Asian Pacific American Advocates, called for full funding for public transportation, more investment in schools and youth programs and additional police training, according to The Guardian. Those demands would put decisions about budgets alongside the debate over criminal penalties.\n\nIn Manhattan, marchers brought those questions to the doorstep of city government. The ribbons remained on the park fence beside a message that read “Unity over division.”",
+      "category": "US",
+      "edition": [
+        "US & Americas"
+      ],
+      "author": {
+        "name": "Newyorkerherald Staff",
+        "role": "News Desk"
+      },
+      "publishedAt": "Dec 13, 2026",
+      "readTime": "3 min read",
+      "imageUrl": "/images/news/nyc-liang-rally-foley-square-transit-safety.webp",
+      "imageCaption": "Demonstrators carried portraits of Jacky Liang at a rally in New York.",
+      "imageCredit": "CBS News",
+      "sources": [
+        {
+          "label": "Jacky Liang's family arrives in U.S. as supporters rally nationwide",
+          "url": "https://www.cbsnews.com/news/jacky-liang-family-arrives-us-subway-attack-rallies/",
+          "publisher": "CBS News",
+          "date": "Dec 12, 2026"
+        },
+        {
+          "label": "More than 70 protests under way in honor of Jacky Jie Cai Liang, who was fatally attacked on New York subway",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/national-protests-jacky-jie-cai-liang",
+          "publisher": "The Guardian",
+          "date": "Dec 12, 2026"
+        }
+      ],
+      "tags": [
+        "Transit safety"
+      ]
+    },
   {
     id: 'us-federal-shutdown-deadline-stopgap-funding-dec-2026',
     title: 'Federal Government Faces Midnight Shutdown Deadline as Stopgap Funding Talks Stall',
@@ -3545,6 +3610,37 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
     }
   ],
   'Courts & Accountability': [
+    {
+      "id": "judge-keeps-east-potomac-park-golf-course-open",
+      "title": "Judge orders East Potomac Park and golf course to stay open",
+      "kicker": "FEDERAL COURTS",
+      "summary": "A federal judge ordered the government on Saturday to keep East Potomac Park and its public golf course open while a legal challenge proceeds over President Donald Trump’s plan to build a championship course on the Washington waterfront.",
+      "body": "WASHINGTON — A federal judge ordered the government on Saturday to keep East Potomac Park and its public golf course open while a legal challenge proceeds over President Donald Trump’s plan to build a championship course on the Washington waterfront.\n\nU.S. District Judge Ana Reyes granted a preliminary injunction requested by the D.C. Preservation League and two golfers, CBS News reported. The decision extends protection for public access beyond an earlier temporary order that prevented the government from closing the site in November.\n\n### What the order requires\n\nReyes directed the Interior Department and the National Park Service to “maintain and operate” the course in keeping with its past practices, according to the opinion quoted by CBS. That instruction gives the agencies responsibility for keeping the facility usable while the lawsuit continues.\n\nThe order leaves room for the kinds of short closures golfers ordinarily encounter as the seasons change. Officials can also restrict access when they identify an imminent danger to the public. A shutdown to make way for construction would fall outside those ordinary exceptions.\n\nThe ruling matters to visitors who never pick up a club. East Potomac Park occupies the peninsula Washington residents know as Hains Point. The closure Trump announced in October would have affected the park as well as the golf facilities.\n\n### Three courses would give way to one\n\nTrump had set November 15 as the date to close the site. His proposal would replace the three existing courses with a single 18-hole layout designed by Tom Fazio and capable of hosting a major tournament such as the U.S. Open, CBS reported.\n\nThe preservation group challenged the explanations federal officials had given for closing the park. In court filings, the plaintiffs argued that the government had changed its rationale and that the explanations offered did not justify shutting off access.\n\n### A dispute over the court’s powers\n\nJustice Department lawyers argued that a provision in a recently enacted permitting law limited the court’s ability to issue an injunction over alleged violations of federal historic preservation protections. The lawyers also told the court that the administration was conducting reviews required under environmental and preservation laws.\n\nReyes set out her decision in a 68-page opinion. The injunction governs what the agencies must do while the parties litigate the case. The underlying challenge to the redevelopment plan remains before the court. For now, the practical consequence for visitors is that the park and public golf facilities must continue to operate.",
+      "category": "Courts & Accountability",
+      "edition": [
+        "US & Americas"
+      ],
+      "author": {
+        "name": "Newyorkerherald Staff",
+        "role": "News Desk"
+      },
+      "publishedAt": "Dec 13, 2026",
+      "readTime": "3 min read",
+      "imageUrl": "/images/news/judge-keeps-east-potomac-park-golf-course-open.webp",
+      "imageCaption": "Golfers at East Potomac in Washington, D.C.",
+      "imageCredit": "CBS News",
+      "sources": [
+        {
+          "label": "Judge orders D.C. golf course and park to remain open indefinitely",
+          "url": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/",
+          "publisher": "CBS News",
+          "date": "Dec 13, 2026"
+        }
+      ],
+      "tags": [
+        "East Potomac"
+      ]
+    },
   {
     id: 'solicitor-general-urges-supreme-court-pause-venezuelan-tps-ruling',
     title: 'Solicitor General Urges Supreme Court to Pause Ninth Circuit Venezuelan TPS Ruling',
@@ -3752,6 +3848,43 @@ Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SD
     }
   ],
   'Politics': [
+    {
+      "id": "louisiana-house-runoffs-firment-miguez-win",
+      "title": "Firment and Miguez win Louisiana’s final two House races",
+      "kicker": "ELECTIONS",
+      "summary": "Republicans Gabe Firment and Blake Miguez won Louisiana’s two congressional runoffs Saturday, settling the last outstanding House races of the midterm elections. CBS News projected both victories, putting the incoming House at 260 Democrats and 175 Republicans when lawmakers convene in January.",
+      "body": "Republicans Gabe Firment and Blake Miguez won Louisiana’s two congressional runoffs Saturday, settling the last outstanding House races of the midterm elections. CBS News projected both victories, putting the incoming House at 260 Democrats and 175 Republicans when lawmakers convene in January.\n\nThe two results give Republicans a net gain of one seat in Louisiana. Firment will succeed a fellow Republican in the Fifth District. Miguez will take over a Sixth District that a Democrat represents today and that state lawmakers substantially redrew in May.\n\n### Two open seats with different histories\n\nFirment defeated Democratic state lawmaker Pat Moore in the Fifth. The incumbent, Republican Julia Letlow, won election to the Senate, leaving voters to choose a successor in the House.\n\nIn the Sixth, Miguez, a Republican state senator, defeated Chauna Banks, a mental health counselor and former member of the Baton Rouge council. Democratic Rep. Cleo Fields opted to retire after legislators changed the boundaries of his district, CBS reported.\n\nThe other four Louisiana House races ended in November. Three Republican incumbents and one Democrat won reelection. With Saturday’s results, the state will send five Republicans and one Democrat to the new House.\n\n### Why Louisiana voted twice\n\nOn November 3, voters in each of the two unsettled districts saw candidates from several parties on a single ballot. Republicans together drew more votes than Democrats in both contests, according to CBS. But the threshold applied to individual candidates. Nobody received more than half the votes in either race, sending the top finishers back to voters in December.\n\nThe extra round extended the congressional election calendar by nearly six weeks. By Saturday, Democrats had already secured control of the House. The Louisiana contests determined the size of their majority and who would represent two districts under the state’s new map.\n\n### A map redrawn between elections\n\nAn April Supreme Court ruling on the Voting Rights Act cleared the way for Louisiana lawmakers to revise the congressional map. In May they eliminated one of the state’s two majority-Black districts, changing the electoral prospects of the seat held by Fields.\n\nThe Guardian reported that applying the new lines to the 2024 presidential returns would give Donald Trump a margin of at least 30 percentage points in each of the two runoff districts. That calculation illustrates how strongly the new constituencies favored Republicans going into Saturday. The clearest change in representation comes in the Sixth, where Miguez will take the seat Fields is leaving.",
+      "category": "Politics",
+      "edition": [
+        "US & Americas"
+      ],
+      "author": {
+        "name": "Newyorkerherald Staff",
+        "role": "News Desk"
+      },
+      "publishedAt": "Dec 13, 2026",
+      "readTime": "3 min read",
+      "imageUrl": "/images/news/louisiana-house-runoffs-firment-miguez-win.webp",
+      "imageCaption": "Voters in Shreveport, Louisiana, on October 20, the first day of early voting.",
+      "imageCredit": "Sue Dorfman/Zuma Press Wire/Shutterstock via The Guardian",
+      "sources": [
+        {
+          "label": "Republicans stave off Democratic challenges in two Louisiana congressional runoffs",
+          "url": "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections",
+          "publisher": "The Guardian",
+          "date": "Dec 13, 2026"
+        },
+        {
+          "label": "GOP win last 2 House seats of midterms in Louisiana runoffs, CBS News projects",
+          "url": "https://www.cbsnews.com/news/louisiana-house-runoffs-republicans-win-midterm-seats/",
+          "publisher": "CBS News",
+          "date": "Dec 12, 2026"
+        }
+      ],
+      "tags": [
+        "Louisiana runoffs"
+      ]
+    },
   {
     id: 'house-passes-war-powers-resolution-iran-operations-dec-2026',
     title: 'House Passes Bipartisan War Powers Resolution 213-208 Challenging Iran Operations',
@@ -4975,6 +5108,37 @@ In Washington, national security officials convened in the White House Situation
   ],
 
   'Business & Economy': [
+    {
+      "id": "vance-ai-productivity-worker-pay-doral",
+      "title": "Vance urges CEOs to share AI productivity gains with workers",
+      "kicker": "LABOR",
+      "summary": "Vice President JD Vance told corporate executives Saturday that workers should see the benefits of artificial intelligence in their paychecks, warning that companies risk a political backlash if they keep the gains from rising productivity to themselves.",
+      "body": "DORAL, Fla. — Vice President JD Vance told corporate executives Saturday that workers should see the benefits of artificial intelligence in their paychecks, warning that companies risk a political backlash if they keep the gains from rising productivity to themselves.\n\nSpeaking at a Business Roundtable gathering in Doral ahead of the G20 summit in Miami, Vance asked business leaders to give employees “good wages, good paychecks and an opportunity to advance,” according to The Guardian. Executives from IBM, Anthropic and JPMorgan Chase were among the audience.\n\n### Who gets the benefit of an hour saved?\n\nVance’s argument began with the expectation that artificial intelligence will allow employees to produce more in an hour of work. He told executives that a surge in output could leave the country with an exceptionally angry workforce if wages failed to keep up.\n\nThe difference turns on decisions companies make after a new technology starts saving time. A business that can process more orders with the same staff, for example, may earn more on each hour of labor. How much of that additional revenue finds its way into wages depends in part on the pay and promotion decisions Vance urged executives to consider.\n\nHe put the political consequences in stark terms. Unless industry leaders allow workers to share in the wealth they help create, he said, “we’re going to get socialism.”\n\n### Affordability after the midterms\n\nThe remarks followed an interview with The Wall Street Journal on Friday in which Vance raised concerns about the concentration of wealth and the difficulty Americans face in getting ahead. The Guardian reported that his renewed emphasis on living costs comes after Republicans suffered heavy losses in November’s midterm elections.\n\nHealth insurance has figured prominently in his recent appeals to fellow Republicans. Vance has warned that voters struggling with premiums will turn to candidates who offer relief, even if they disagree with those candidates on other issues. Some Republicans have questioned how his proposals on inequality fit with the party’s traditional economic positions.\n\n### The question facing employers\n\nThe Miami summit puts artificial intelligence on the agenda alongside economic growth and regulation. On Saturday, Vance directed his appeal to the people who make hiring and compensation decisions inside some of the country’s biggest companies.\n\nFor workers, the measures he singled out are ones they can track over time. A company can report higher output each quarter. Employees can compare those figures with their own raises and the opportunities they have to move into better-paid roles.",
+      "category": "Business",
+      "edition": [
+        "US & Americas"
+      ],
+      "author": {
+        "name": "Newyorkerherald Staff",
+        "role": "News Desk"
+      },
+      "publishedAt": "Dec 13, 2026",
+      "readTime": "3 min read",
+      "imageUrl": "/images/news/vance-ai-productivity-worker-pay-doral.webp",
+      "imageCaption": "Vice President JD Vance at the G20 Business Roundtable in Doral, Florida, on Saturday.",
+      "imageCredit": "Chandan Khanna/AFP/Getty Images via The Guardian",
+      "sources": [
+        {
+          "label": "JD Vance warns CEOs that growing economic inequality will lead to US socialism",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+          "publisher": "The Guardian",
+          "date": "Dec 13, 2026"
+        }
+      ],
+      "tags": [
+        "AI and wages"
+      ]
+    },
   {
     id: 'dow-plunges-1600-points-after-stubborn-cpi-inflation-dec-2026',
     title: 'Dow Plunges Nearly 1,600 Points After Stubborn 3.7% CPI Inflation Data Rattles Wall Street',
@@ -11268,6 +11432,8 @@ export const FACT_CHECKS = [
 
 export function getHomepageExecutiveBriefing(): Article[] {
   const ids = [
+    'white-house-withdraws-heidi-overton-nomination-to-lead-fda',
+    'white-house-orders-agencies-to-curb-congressional-testimony',
     'senator-chris-murphy-hospitalized-after-stroke-bipartisan-well-wishes',
     'crude-oil-climbs-toward-90-as-global-supply-concerns-mount-over-stalled-middle-east-talks',
     'hochul-and-mta-press-congress-for-billions-in-transit-funds',
@@ -11281,25 +11447,25 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
   const all = getAllArticles();
   const mapping: Record<string, string[]> = {
     us: [
-      'us-federal-shutdown-deadline-stopgap-funding-dec-2026',
+      CATEGORY_ARTICLES['US'][1]?.id,
       'mamdani-unveils-8-billion-tax-the-rich-plan-for-child-care-and-transit',
       'hochul-proposes-3-billion-tax-hikes-to-fund-universal-child-care',
       'mamdani-secures-emergency-visas-from-trump-for-flatbush-and-chef-liang-families'
     ],
     politics: [
-      'house-passes-war-powers-resolution-iran-operations-dec-2026',
+      CATEGORY_ARTICLES['Politics'][0]?.id,
       VAZQUEZ_NOV2019_ID,
       'senate-narrowly-rejects-resolution-blocking-saudi-civilian-nuclear-pact',
       'trump-administration-diverts-300m-tiktok-settlement-to-dc-arch'
     ],
     business: [
-      'dow-plunges-1600-points-after-stubborn-cpi-inflation-dec-2026',
+      CATEGORY_ARTICLES['Business & Economy'][0]?.id,
       'fed-raises-rates-25-bps-to-4-25-percent-under-chair-kevin-warsh',
       'dow-rebounds-318-points-as-microsoft-surges-ahead-of-fed-decision',
       'tesla-and-spacex-call-off-merger-talks-over-valuation-deadlock'
     ],
     courts: [
-      'solicitor-general-urges-supreme-court-pause-venezuelan-tps-ruling',
+      CATEGORY_ARTICLES['Courts & Accountability'][0]?.id,
       'doj-sdny-launch-health-care-fraud-task-force-dec-2026',
       'divided-supreme-court-weighs-third-country-deportations-in-dhs-v-dvd',
       'ninth-circuit-reaffirms-ruling-blocking-end-of-venezuelan-tps-protections'

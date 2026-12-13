@@ -30,12 +30,14 @@ export default function CurvedBentoHero() {
   
   // Secondary stories (2 items with good height & spacing)
   const secondaryStories = [
-    CATEGORY_ARTICLES['Business & Economy']?.[0],
-    CATEGORY_ARTICLES['Politics']?.[0],
+    CATEGORY_ARTICLES['Investigation']?.[0],
+    CATEGORY_ARTICLES['Politics']?.[1],
+    CATEGORY_ARTICLES['Tech']?.[1],
     ...SECONDARY_LEAD_STORIES
   ].filter(
     (a): a is typeof heroLead =>
-      Boolean(a) && a!.id !== heroLead.id && a!.id !== 'the-vanity-of-alina-habba-mildon'
+      Boolean(a) && allArts.some(article => article.id === a?.id) &&
+      a!.id !== heroLead.id && a!.id !== 'the-vanity-of-alina-habba-mildon'
   );
 
   // Sub-lead companion stories below lead (2 items)
