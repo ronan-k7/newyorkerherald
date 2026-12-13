@@ -56,6 +56,8 @@ export const ACTIVE_CATEGORY_SLUGS = [
  * Existing verified judicial, constitutional, and enforcement dockets surfaced in Courts & Accountability (/courts).
  */
 export const COURTS_CURATED_IDS = new Set<string>([
+  'solicitor-general-urges-supreme-court-pause-venezuelan-tps-ruling',
+  'doj-sdny-launch-health-care-fraud-task-force-dec-2026',
   'divided-supreme-court-weighs-third-country-deportations-in-dhs-v-dvd',
   'ninth-circuit-reaffirms-ruling-blocking-end-of-venezuelan-tps-protections',
   'supreme-court-hears-second-amendment-arguments-on-ar-15-bans',
