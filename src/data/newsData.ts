@@ -1619,6 +1619,7 @@ export const CATEGORY_ARTICLES: Record<string, Article[]> = {
         "role": "News Desk"
       },
       "publishedAt": "Dec 13, 2026",
+      "publishedTime": "2026-12-13T13:15:00.000Z",
       "readTime": "3 min read",
       "imageUrl": "/images/news/milwaukee-dawah-center-attack-investigation-food-bank.webp",
       "imageCaption": "Volunteers at the Milwaukee Islamic Dawah Center after Friday’s attack.",
@@ -2519,6 +2520,7 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
         "role": "News Desk"
       },
       "publishedAt": "Dec 13, 2026",
+      "publishedTime": "2026-12-13T14:40:00.000Z",
       "readTime": "3 min read",
       "imageUrl": "/images/news/nyc-liang-rally-foley-square-transit-safety.webp",
       "imageCaption": "Demonstrators carried portraits of Jacky Liang at a rally in New York.",
@@ -3625,6 +3627,7 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
         "role": "News Desk"
       },
       "publishedAt": "Dec 13, 2026",
+      "publishedTime": "2026-12-13T16:05:00.000Z",
       "readTime": "3 min read",
       "imageUrl": "/images/news/judge-keeps-east-potomac-park-golf-course-open.webp",
       "imageCaption": "Golfers at East Potomac in Washington, D.C.",
@@ -3863,11 +3866,17 @@ Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SD
         "role": "News Desk"
       },
       "publishedAt": "Dec 13, 2026",
+      "publishedTime": "2026-12-13T17:30:00.000Z",
       "readTime": "3 min read",
       "imageUrl": "/images/news/louisiana-house-runoffs-firment-miguez-win.webp",
       "imageCaption": "Gabe Firment in Washington, D.C., on November 12, 2026. He won the runoff in Louisiana’s Fifth Congressional District.",
       "imageCredit": "Andrew Harnik / Getty Images via CBS News",
       "sources": [
+        {
+          "label": "Louisiana Secretary of State — Official Election Results Portal",
+          "url": "https://voterportal.sos.la.gov/graphical",
+          "publisher": "Louisiana Secretary of State"
+        },
         {
           "label": "Republicans stave off Democratic challenges in two Louisiana congressional runoffs",
           "url": "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections",
@@ -5123,6 +5132,7 @@ In Washington, national security officials convened in the White House Situation
         "role": "News Desk"
       },
       "publishedAt": "Dec 13, 2026",
+      "publishedTime": "2026-12-13T18:50:00.000Z",
       "readTime": "3 min read",
       "imageUrl": "/images/news/vance-ai-productivity-worker-pay-doral.webp",
       "imageCaption": "Vice President JD Vance at the G20 Business Roundtable in Doral, Florida, on Saturday.",
@@ -11245,25 +11255,23 @@ export const AUTHORS_DATA: Record<string, AuthorProfile> = {
     slug: 'editorial-board',
     name: 'Newyorkerherald Staff',
     role: 'Editorial Board & Newsroom Desks',
-    bureau: 'Global Editorial Bureau',
+    bureau: 'Digital Editorial Desk',
     avatar: '',
-    bio: 'The Newyorkerherald editorial staff and newsroom correspondents produce real-time reporting, in-depth investigations, policy intelligence, and verified news dispatches across the United States and the international stage.',
-    beat: 'National & Global Affairs',
-    articlesCount: 250,
+    bio: 'Newsroom synthesis and public-record reporting across U.S. & New York, Government & Public Institutions, Business, Labor & Technology, Courts & Accountability, and Opinion.',
+    beat: 'U.S., Policy, Courts & Business',
+    articlesCount: 0,
     twitter: '@nyherald_news',
-    email: 'newyorkerherald@gmail.com',
-    awards: ['National Press Club Citation for Excellence in Digital Journalism'],
-    education: 'Columbia School of Journalism / Global Newsroom Network'
+    email: 'newyorkerherald@gmail.com'
   },
   'staff': {
     slug: 'staff',
     name: 'Newyorkerherald Staff',
     role: 'Editorial Board & Newsroom Desks',
-    bureau: 'Global Editorial Bureau',
+    bureau: 'Digital Editorial Desk',
     avatar: '',
-    bio: 'The Newyorkerherald editorial staff and newsroom correspondents produce real-time reporting, in-depth investigations, policy intelligence, and verified news dispatches across the United States and the international stage.',
-    beat: 'National & Global Affairs',
-    articlesCount: 250,
+    bio: 'Newsroom synthesis and public-record reporting across U.S. & New York, Government & Public Institutions, Business, Labor & Technology, Courts & Accountability, and Opinion.',
+    beat: 'U.S., Policy, Courts & Business',
+    articlesCount: 0,
     twitter: '@nyherald_news',
     email: 'newyorkerherald@gmail.com'
   }

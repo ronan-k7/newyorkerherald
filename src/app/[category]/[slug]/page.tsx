@@ -405,7 +405,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const imageUrl = article.imageUrl.startsWith('http')
     ? article.imageUrl
     : `${baseUrl}${article.imageUrl.startsWith('/') ? '' : '/'}${article.imageUrl}`;
-  const publishedIso = parsePublishedTimeToIso(article.publishedAt);
+  const publishedIso = parsePublishedTimeToIso(article.publishedTime || article.publishedAt);
+  const modifiedIso = article.modifiedTime ? parsePublishedTimeToIso(article.modifiedTime) : publishedIso;
 
   return {
     title: article.title,
@@ -424,7 +425,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       locale: 'en_US',
       type: 'article',
       publishedTime: publishedIso,
-      modifiedTime: publishedIso,
+      modifiedTime: modifiedIso,
       authors: [article.author.name],
       section: article.category,
       tags: article.tags,
@@ -439,7 +440,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     },
     other: {
       'article:published_time': publishedIso,
-      'article:modified_time': publishedIso,
+      'article:modified_time': modifiedIso,
       'publish_date': publishedIso,
     },
     twitter: {
@@ -481,7 +482,8 @@ export default async function DynamicArticlePage({ params }: Props) {
   const imageUrl = article.imageUrl.startsWith('http')
     ? article.imageUrl
     : `${baseUrl}${article.imageUrl.startsWith('/') ? '' : '/'}${article.imageUrl}`;
-  const publishedIso = parsePublishedTimeToIso(article.publishedAt);
+  const publishedIso = parsePublishedTimeToIso(article.publishedTime || article.publishedAt);
+  const modifiedIso = article.modifiedTime ? parsePublishedTimeToIso(article.modifiedTime) : publishedIso;
   const bodyText = (article.body || article.summary || '').trim();
   const wordCount = bodyText ? bodyText.split(/\s+/).filter(Boolean).length : undefined;
   const authorName = article.author?.name || 'Newyorkerherald Staff';
@@ -501,7 +503,7 @@ export default async function DynamicArticlePage({ params }: Props) {
         isAccessibleForFree: true,
         ...(wordCount ? { wordCount } : {}),
         datePublished: publishedIso,
-        dateModified: publishedIso,
+        dateModified: modifiedIso,
         url: canonicalUrl,
         image: getMultiAspectImageObjects(baseUrl, slug, imageUrl),
         ...(article.tags?.length ? { keywords: article.tags } : {}),

@@ -17,29 +17,57 @@ function goneResponse() {
   });
 }
 
+const CANONICAL_SINGLE_SEGMENTS = new Set([
+  'us',
+  'politics',
+  'business',
+  'courts',
+  'opinion',
+  'about',
+  'contact',
+  'corrections',
+  'editorial-policy',
+  'privacy',
+  'privacy-policy',
+  'terms',
+  'terms-and-conditions',
+]);
+
 export function middleware(request: NextRequest) {
   const segments = request.nextUrl.pathname.split('/').filter(Boolean);
+  const seg0 = segments[0]?.toLowerCase() ?? '';
+  const seg1 = segments[1]?.toLowerCase() ?? '';
+
+  // /author/staff consolidated into canonical /author/editorial-board
+  if (segments.length === 2 && seg0 === 'author' && seg1 === 'staff') {
+    return NextResponse.redirect(new URL('/author/editorial-board', request.url), 308);
+  }
 
   // /tech or /tech-ai consolidated into Business, Labor & Technology (/business)
-  if (segments.length === 1 && (segments[0] === 'tech' || segments[0] === 'tech-ai')) {
+  if (segments.length === 1 && (seg0 === 'tech' || seg0 === 'tech-ai')) {
     return NextResponse.redirect(new URL('/business', request.url), 308);
   }
 
   // /category/<paused> -> 410 Gone cleanly
-  if (segments.length === 2 && segments[0] === 'category' && PAUSED_CATEGORY_SLUGS.has(segments[1])) {
+  if (segments.length === 2 && seg0 === 'category' && PAUSED_CATEGORY_SLUGS.has(seg1)) {
     return goneResponse();
   }
 
   // Single-segment paused category hubs (/sports, /entertainment, /science, /health-science, /investigation) -> 410 Gone
-  if (segments.length === 1 && PAUSED_CATEGORY_SLUGS.has(segments[0])) {
+  if (segments.length === 1 && PAUSED_CATEGORY_SLUGS.has(seg0)) {
     return goneResponse();
   }
 
+  // Canonicalize uppercase single-segment category/policy hubs (/Politics -> /politics, /POLITICS -> /politics)
+  if (segments.length === 1 && CANONICAL_SINGLE_SEGMENTS.has(seg0) && segments[0] !== seg0) {
+    return NextResponse.redirect(new URL(`/${seg0}`, request.url), 308);
+  }
+
   // Two-segment category/slug paths
-  if (segments.length === 2 && segments[0] !== 'category') {
+  if (segments.length === 2 && seg0 !== 'category') {
     const [category, slug] = segments;
 
-    // Protect client articles & active articles on wrong category prefix (e.g. /sports/mark-rossini-... -> 308 /politics/...)
+    // Protect client articles & active articles on wrong or uppercase category prefix (e.g. /sports/..., /Politics/... -> 308)
     const article = getArticleById(slug);
     if (article) {
       const canonicalPath = getArticleUrl(article);
@@ -55,7 +83,7 @@ export function middleware(request: NextRequest) {
     }
 
     // Removed unsubstantiated investigations or articles inside paused categories -> 410 Gone
-    if (REMOVED_UNVERIFIED_ARTICLE_IDS.has(slug) || PAUSED_CATEGORY_SLUGS.has(category)) {
+    if (REMOVED_UNVERIFIED_ARTICLE_IDS.has(slug) || PAUSED_CATEGORY_SLUGS.has(seg0)) {
       return goneResponse();
     }
   }
@@ -65,25 +93,6 @@ export function middleware(request: NextRequest) {
 
 export const config = {
   matcher: [
-    '/us/:slug',
-    '/politics/:slug',
-    '/business/:slug',
-    '/courts/:slug',
-    '/opinion/:slug',
-    '/tech',
-    '/tech/:slug',
-    '/tech-ai',
-    '/tech-ai/:slug',
-    '/entertainment',
-    '/entertainment/:slug',
-    '/sports',
-    '/sports/:slug',
-    '/science',
-    '/science/:slug',
-    '/health-science',
-    '/health-science/:slug',
-    '/investigation',
-    '/investigation/:slug',
-    '/category/:slug',
+    '/((?!_next/|images/|api/|favicon\\.ico|robots\\.txt|sitemap\\.xml|news-sitemap\\.xml|apple-icon\\.png|icon\\.png).*)',
   ],
 };

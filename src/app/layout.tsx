@@ -17,8 +17,8 @@ export const metadata: Metadata = {
     default: 'Newyorkerherald | Independent Global Journal & Intelligence',
     template: '%s | Newyorkerherald'
   },
-  description: 'Independent reporting, investigative inquiries, and real-time news dispatches covering U.S. politics, global markets, technology, and science.',
-  keywords: ['Politics', 'Business', 'Tech', 'AI', 'Culture', 'Sports', 'Science', 'Investigation', 'Journalism', 'News', 'Newyorkerherald'],
+  description: 'Digital news coverage, public-record reporting, and commentary covering U.S. & New York affairs, government institutions, business, labor, technology, and courts.',
+  keywords: ['U.S. News', 'New York', 'Politics', 'Business', 'Technology', 'Courts', 'Opinion', 'Newyorkerherald'],
   authors: [{ name: 'Newyorkerherald Editorial Board' }],
   creator: 'Newyorkerherald',
   publisher: 'Newyorkerherald Media Group',
@@ -87,9 +87,7 @@ export default function RootLayout({
           caption: 'Newyorkerherald',
         },
         publishingPrinciples: `${SITE_URL}/editorial-policy`,
-        correctionsPolicy: `${SITE_URL}/editorial-policy`,
-        ownershipFundingInfo: `${SITE_URL}/about`,
-        masthead: `${SITE_URL}/about`,
+        correctionsPolicy: `${SITE_URL}/corrections`,
         sameAs: [
           'https://www.instagram.com/newyorker_herald/',
           'https://www.facebook.com/profile.php?id=61595450824941',

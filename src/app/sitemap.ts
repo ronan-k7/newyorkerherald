@@ -52,12 +52,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.9,
   }));
 
-  // 3. Author / Editorial Profile Hubs
-  const authorRoutes: MetadataRoute.Sitemap = Object.keys(AUTHORS_DATA).map((slug) => ({
-    url: `${baseUrl}/author/${slug}`,
-    changeFrequency: 'weekly',
-    priority: 0.6,
-  }));
+  // 3. Author / Editorial Profile Hubs (canonical /author/editorial-board only; /author/staff 308 redirects)
+  const authorRoutes: MetadataRoute.Sitemap = Object.keys(AUTHORS_DATA)
+    .filter((slug) => slug !== 'staff')
+    .map((slug) => ({
+      url: `${baseUrl}/author/${slug}`,
+      changeFrequency: 'weekly',
+      priority: 0.6,
+    }));
 
   // 4. All Published News & Investigative Articles (Unique Canonical URLs)
   const articles = getAllArticles();
@@ -71,8 +73,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     if (seenUrls.has(fullUrl)) continue;
     seenUrls.add(fullUrl);
 
-    const articleDate = article.publishedAt
-      ? new Date(parsePublishedTimeToIso(article.publishedAt))
+    const rawDate = article.modifiedTime || article.publishedTime || article.publishedAt;
+    const articleDate = rawDate
+      ? new Date(parsePublishedTimeToIso(rawDate))
       : undefined;
 
     articleRoutes.push({

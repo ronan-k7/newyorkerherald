@@ -7,6 +7,32 @@ import CurvedHeader from '@/components/Header/CurvedHeader';
 import CurvedFooter from '@/components/Footer/CurvedFooter';
 import ArticleShareMenu from '@/components/Common/ArticleShareMenu';
 import { getArticleById, getAllArticles, AUTHORS_DATA, getAuthorSlugFromName, getArticleUrl, getCategorySlugFromCategoryName } from '@/data/newsData';
+import type { ArticleSource } from '@/types/news';
+
+function isPrimaryOfficialUrl(url: string): boolean {
+  try {
+    const parsed = new URL(url);
+    const host = parsed.hostname.toLowerCase();
+    const path = parsed.pathname.toLowerCase();
+    if (
+      host.endsWith('.gov') ||
+      host.endsWith('.mil') ||
+      host.endsWith('poderjudicial.pr') ||
+      host.includes('courtlistener.com')
+    ) {
+      return true;
+    }
+    if (
+      (host.includes('nacdl.org') && path.includes('getattachment')) ||
+      (host.includes('cdn.noticel.com') && path.endsWith('.pdf'))
+    ) {
+      return true;
+    }
+    return false;
+  } catch {
+    return false;
+  }
+}
 import { useNews } from '@/context/NewsContext';
 import { 
   Clock, 
@@ -188,10 +214,30 @@ export default function ArticleDetailPage() {
           <article style={{ gridColumn: 'span 8', borderRight: '1px solid var(--border-rule)', paddingRight: '32px' }}>
             
             {/* Kicker & Top Actions */}
-            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '10px' }}>
-              <span className="aura-pill">
-                {article.category}
-              </span>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '10px', flexWrap: 'wrap', gap: '8px' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
+                <span className="aura-pill">
+                  {article.category}
+                </span>
+                <span style={{
+                  fontSize: '0.66rem',
+                  fontWeight: 700,
+                  textTransform: 'uppercase',
+                  letterSpacing: '0.05em',
+                  padding: '2px 7px',
+                  border: '1px solid var(--border-hairline)',
+                  color: 'var(--text-secondary)',
+                  backgroundColor: 'var(--bg-surface-elevated)'
+                }}>
+                  {article.reportingType || (
+                    article.category === 'Opinion'
+                      ? 'Opinion'
+                      : article.sources?.some(s => isPrimaryOfficialUrl(s.url))
+                        ? 'Public-Record & News Synthesis'
+                        : 'Wire & News Synthesis'
+                  )}
+                </span>
+              </div>
 
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
                 <ArticleShareMenu 
@@ -303,39 +349,81 @@ export default function ArticleDetailPage() {
               )}
             </div>
 
-            {/* Verified Primary Sources & Documents */}
-            {article.sources && article.sources.length > 0 && (
-              <section
-                aria-label="Primary Records and Sources"
-                style={{
-                  marginBottom: '28px',
-                  padding: '16px 18px',
-                  backgroundColor: 'var(--bg-surface-elevated)',
-                  border: '1px solid var(--border-rule)',
-                  borderLeft: '3px solid var(--border-strong)'
-                }}
-              >
-                <h2 className="font-heading" style={{ fontSize: '0.8rem', fontWeight: 900, textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--text-primary)', margin: '0 0 10px 0' }}>
-                  Primary Records &amp; Official Sources
-                </h2>
-                <ul style={{ margin: 0, paddingLeft: '18px', display: 'grid', gap: '7px', fontSize: '0.84rem', lineHeight: 1.45 }}>
-                  {article.sources.map((src, sIdx) => (
-                    <li key={sIdx}>
-                      <a
-                        href={src.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        style={{ color: 'var(--brand-primary)', fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: '3px' }}
-                      >
-                        {src.label}
-                      </a>
-                      {src.publisher ? <span style={{ color: 'var(--text-secondary)' }}> — {src.publisher}</span> : null}
-                      {src.date ? <span style={{ color: 'var(--text-muted)' }}> ({src.date})</span> : null}
-                    </li>
-                  ))}
-                </ul>
-              </section>
-            )}
+            {/* Verified Sources Breakdown */}
+            {article.sources && article.sources.length > 0 && (() => {
+              const primarySources = article.sources.filter((s: ArticleSource) => isPrimaryOfficialUrl(s.url));
+              const secondarySources = article.sources.filter((s: ArticleSource) => !isPrimaryOfficialUrl(s.url));
+              return (
+                <div style={{ display: 'grid', gap: '14px', marginBottom: '28px' }}>
+                  {primarySources.length > 0 && (
+                    <section
+                      aria-label="Primary Records and Official Sources"
+                      style={{
+                        padding: '16px 18px',
+                        backgroundColor: 'var(--bg-surface-elevated)',
+                        border: '1px solid var(--border-rule)',
+                        borderLeft: '3px solid var(--border-strong)'
+                      }}
+                    >
+                      <h2 className="font-heading" style={{ fontSize: '0.8rem', fontWeight: 900, textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--text-primary)', margin: '0 0 10px 0' }}>
+                        Primary Records &amp; Official Sources
+                      </h2>
+                      <ul style={{ margin: 0, paddingLeft: '18px', display: 'grid', gap: '7px', fontSize: '0.84rem', lineHeight: 1.45 }}>
+                        {primarySources.map((src, sIdx) => (
+                          <li key={sIdx}>
+                            <a
+                              href={src.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              style={{ color: 'var(--brand-primary)', fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: '3px' }}
+                            >
+                              {src.label}
+                            </a>
+                            {src.publisher ? <span style={{ color: 'var(--text-secondary)' }}> — {src.publisher}</span> : null}
+                            {src.date ? <span style={{ color: 'var(--text-muted)' }}> ({src.date})</span> : null}
+                          </li>
+                        ))}
+                      </ul>
+                    </section>
+                  )}
+
+                  {secondarySources.length > 0 && (
+                    <section
+                      aria-label="Sources and Further Reading"
+                      style={{
+                        padding: '16px 18px',
+                        backgroundColor: 'var(--bg-surface-elevated)',
+                        border: '1px solid var(--border-rule)',
+                        borderLeft: '3px solid var(--border-hairline)'
+                      }}
+                    >
+                      <h2 className="font-heading" style={{ fontSize: '0.8rem', fontWeight: 900, textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--text-primary)', margin: '0 0 4px 0' }}>
+                        Sources &amp; Further Reading
+                      </h2>
+                      <p style={{ margin: '0 0 10px 0', fontSize: '0.72rem', color: 'var(--text-muted)' }}>
+                        Referenced news reporting and background coverage cited in this dispatch.
+                      </p>
+                      <ul style={{ margin: 0, paddingLeft: '18px', display: 'grid', gap: '7px', fontSize: '0.84rem', lineHeight: 1.45 }}>
+                        {secondarySources.map((src, sIdx) => (
+                          <li key={sIdx}>
+                            <a
+                              href={src.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              style={{ color: 'var(--brand-primary)', fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: '3px' }}
+                            >
+                              {src.label}
+                            </a>
+                            {src.publisher ? <span style={{ color: 'var(--text-secondary)' }}> — {src.publisher}</span> : null}
+                            {src.date ? <span style={{ color: 'var(--text-muted)' }}> ({src.date})</span> : null}
+                          </li>
+                        ))}
+                      </ul>
+                    </section>
+                  )}
+                </div>
+              );
+            })()}
 
             {/* End of Article Share Bar */}
             <div style={{
@@ -390,7 +478,7 @@ export default function ArticleDetailPage() {
               </div>
 
               <p style={{ fontSize: '0.74rem', color: 'var(--text-secondary)', lineHeight: 1.4, margin: '0 0 10px 0' }}>
-                {authorProfile?.bio?.slice(0, 140) || 'Staff correspondent covering breaking national dispatches, defense investigations, and policy developments.'}...
+                {authorProfile?.bio?.slice(0, 140) || 'Newsroom desk synthesis and public-record reporting across active coverage sections.'}...
               </p>
 
               <Link href={`/author/${getAuthorSlugFromName(article.author.name)}`} style={{ fontSize: '0.7rem', color: 'var(--brand-primary)', fontWeight: 700, textDecoration: 'none' }}>

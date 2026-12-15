@@ -10,7 +10,7 @@ export default function AboutPage() {
   const highlights = [
     {
       title: 'Verified Reporting',
-      desc: 'Rigorous fact-checking, primary documentation, and on-the-record attribution across every story.',
+      desc: 'Public-record reporting, linked court filings and government releases, and transparent citation of secondary news sources.',
       icon: Shield,
     },
     {
@@ -20,12 +20,12 @@ export default function AboutPage() {
     },
     {
       title: 'Uncompromised Analysis',
-      desc: 'Deep-dive coverage that questions underlying assumptions rather than recycling press releases.',
+      desc: 'Structured coverage distinguishing primary legal records, government data, and clearly labeled opinion commentary.',
       icon: FileText,
     },
     {
-      title: 'Holistic American & World Life',
-      desc: 'Comprehensive coverage of societal, scientific, and cultural developments, not just flashpoints.',
+      title: 'Five Focused Sections',
+      desc: 'Coverage organized across U.S. & New York, Government & Public Institutions, Business, Labor & Technology, Courts & Accountability, and Opinion.',
       icon: Eye,
     },
   ];
@@ -95,7 +95,7 @@ export default function AboutPage() {
                 What We Do
               </h2>
               <p>
-                We report news that matters across the United States and the international stage. We cover politics, the economy, technology and AI, culture and entertainment, sports, health, and frontier science. Every day, we publish breaking headlines and deep reporting you can use to understand the fast-evolving world around you.
+                We organize reporting across five focused desks: U.S. & New York, Government & Public Institutions, Business, Labor & Technology, Courts & Accountability, and Opinion. Retired wire sections including general entertainment, sports, and science have been discontinued so coverage remains concentrated on public policy, courts, business, and New York affairs.
               </p>
             </section>
 
@@ -127,7 +127,7 @@ export default function AboutPage() {
                 How We Work
               </h2>
               <p>
-                We write fast. We write clear. But we also verify facts, confirm primary sources, and weigh documentary evidence before we publish. We do not guess, we do not exaggerate, and we do not chase sensationalist headlines merely for clicks. Every report undergoes meticulous editorial review.
+                We aim to write clearly and verify claims against primary documents and cited source reporting before publication. Where claims rely on secondary news outlets rather than first-party records, those links are separated from primary official documents.
               </p>
             </section>
 
@@ -178,7 +178,7 @@ export default function AboutPage() {
               <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 20px 0', display: 'flex', flexDirection: 'column', gap: '10px' }}>
                 <li style={{ display: 'flex', alignItems: 'flex-start', gap: '10px' }}>
                   <CheckCircle2 size={16} color="var(--brand-primary)" style={{ marginTop: '4px', flexShrink: 0 }} />
-                  <span><strong>Verified reporting</strong> from trusted, on-the-record primary sources.</span>
+                  <span><strong>Transparent sourcing</strong> separating linked official records from secondary news citations.</span>
                 </li>
                 <li style={{ display: 'flex', alignItems: 'flex-start', gap: '10px' }}>
                   <CheckCircle2 size={16} color="var(--brand-primary)" style={{ marginTop: '4px', flexShrink: 0 }} />
@@ -190,12 +190,28 @@ export default function AboutPage() {
                 </li>
                 <li style={{ display: 'flex', alignItems: 'flex-start', gap: '10px' }}>
                   <CheckCircle2 size={16} color="var(--brand-primary)" style={{ marginTop: '4px', flexShrink: 0 }} />
-                  <span><strong>Broad coverage</strong> of cultural, economic, and scientific life, not just daily controversies.</span>
+                  <span><strong>Focused coverage</strong> across U.S. &amp; New York, government, courts, business, labor, technology, and opinion.</span>
                 </li>
               </ul>
 
               <p style={{ fontStyle: 'italic', color: 'var(--text-primary)', borderLeft: '3px solid var(--brand-primary)', paddingLeft: '14px', margin: '20px 0 0 0' }}>
-                Newyorkerherald aims to be the journal you turn to when you want serious, verifiable news — delivered without hype, without bias, and without guesswork.
+                Newyorkerherald aims to deliver clear public-interest reporting grounded in cited court records, government releases, and transparent sourcing.
+              </p>
+            </section>
+
+            {/* Section 7: Independence & Name Clarification */}
+            <section style={{ marginBottom: '36px' }}>
+              <h2 className="font-heading" style={{
+                fontSize: '1.45rem',
+                fontWeight: 900,
+                color: 'var(--text-primary)',
+                letterSpacing: '-0.02em',
+                marginBottom: '12px'
+              }}>
+                Independence &amp; Name Clarification
+              </h2>
+              <p>
+                Newyorkerherald (newyorkerherald.com) is an independent digital publication founded in November 2026. It has no affiliation with Cond&eacute; Nast&apos;s <em>The New Yorker</em> or the historic 19th-century <em>New York Herald</em>.
               </p>
             </section>
 
@@ -259,6 +275,11 @@ export default function AboutPage() {
                 <li>
                   <Link href="/editorial-policy" style={{ color: 'var(--brand-primary)', textDecoration: 'none', fontWeight: 700 }}>
                     → Editorial Policy
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/corrections" style={{ color: 'var(--brand-primary)', textDecoration: 'none', fontWeight: 700 }}>
+                    → Corrections Log
                   </Link>
                 </li>
                 <li>

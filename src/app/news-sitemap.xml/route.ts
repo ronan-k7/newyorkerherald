@@ -21,7 +21,7 @@ export async function GET() {
 
   const recentArticles = getAllArticles()
     .map((article) => {
-      const iso = parsePublishedTimeToIso(article.publishedAt);
+      const iso = parsePublishedTimeToIso(article.publishedTime || article.publishedAt);
       const publishedMs = Date.parse(iso);
       return { article, iso, publishedMs };
     })

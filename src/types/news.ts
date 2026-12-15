@@ -50,6 +50,9 @@ export interface Article {
   edition?: string[];
   author: Author;
   publishedAt: string;
+  publishedTime?: string;
+  modifiedTime?: string;
+  reportingType?: 'Original Reporting' | 'Document Analysis' | 'Wire & News Synthesis' | 'Opinion';
   readTime: string;
   imageUrl: string;
   imageCaption?: string;

@@ -45,7 +45,7 @@ export default function AuthorProfilePage() {
   const baseArticles = authorArticles.length > 0 ? authorArticles : allArticles.slice(0, 10);
   const displayArticles = baseArticles.filter(art => {
     if (activeTab === 'investigations') {
-      return art.isInvestigative || art.category?.toLowerCase().includes('politic') || art.category?.toLowerCase().includes('investigat');
+      return art.isInvestigative || art.category?.toLowerCase().includes('politic') || art.category?.toLowerCase().includes('court');
     }
     if (activeTab === 'analysis') {
       return !art.isInvestigative || art.category?.toLowerCase().includes('opinion') || art.category?.toLowerCase().includes('tech') || art.category?.toLowerCase().includes('business');
@@ -121,7 +121,7 @@ export default function AuthorProfilePage() {
                   {slug === 'editorial-board' || slug === 'staff' ? 'Editorial Board' : 'Staff Correspondent'}
                 </span>
                 <span style={{ fontSize: '0.68rem', color: 'var(--text-muted)', fontWeight: 600 }}>
-                  {author.articlesCount || baseArticles.length}+ Dispatches
+                  {baseArticles.length} Dispatches
                 </span>
               </div>
 
@@ -213,7 +213,7 @@ export default function AuthorProfilePage() {
                     borderRadius: '0px'
                   }}
                 >
-                  Investigations
+                  Courts &amp; Politics
                 </button>
                 <button
                   onClick={() => handleTabChange('analysis')}

@@ -13,7 +13,20 @@ export const metadata: Metadata = {
   },
 };
 
-const CORRECTIONS_LOG = [
+interface CorrectionEntry {
+  date: string;
+  scope: string;
+  summary: string;
+  details?: string[];
+}
+
+const CORRECTIONS_LOG: CorrectionEntry[] = [
+  {
+    date: 'Dec 15, 2026',
+    scope: 'Source Box Labeling, Timestamps, Author Consolidation & Crawl Hygiene',
+    summary:
+      'Separated primary official/court records ("Primary Records & Official Sources") from secondary media citations ("Sources & Further Reading"), added explicit reporting-type labels, added direct Louisiana Secretary of State election portal sourcing, consolidated duplicate /author/staff into /author/editorial-board (HTTP 308) with exact live dispatch counts, enforced noindex/nofollow on 404 responses, redirected uppercase category URLs to lowercase canonical paths, added staggered real UTC publication times on recent dispatches, aligned About & Schema disclosures, and clarified non-affiliation with The New Yorker and the historic New York Herald.',
+  },
   {
     date: 'Dec 10, 2026',
     scope: 'Publication Timestamps & Metadata',
@@ -30,7 +43,13 @@ const CORRECTIONS_LOG = [
     date: 'Dec 8, 2026',
     scope: 'Unverified Investigations Retired (HTTP 410)',
     summary:
-      'Unpublished four investigative dispatches lacking primary-document verification and retired paused non-core wire categories (Entertainment, Sports, Science) with HTTP 410 Gone.',
+      'Unpublished four investigative dispatches whose central claims lacked verifiable primary documentation, and retired paused wire categories (Entertainment, Sports, Science) with HTTP 410 Gone:',
+    details: [
+      '/investigation/audit-reveals-410m-misallocated-in-nyc-emergency-shelter-contracts-as-comptroller-demands-clawback — Retired because the cited 184-page audit, 45,000 invoices, criminal referrals, and unlinked $410.8M shelter billing allegations could not be substantiated against public NYC Comptroller records.',
+      '/investigation/doj-prosecutor-overseeing-trump-foes-probe-abruptly-resigns — Retired because claims referencing confidential DOJ memoranda and four anonymous officials lacked linked source records, on-the-record verification, or right-of-reply documentation.',
+      '/investigation/the-ai-power-crunch-how-surging-data-center-demand-and-grid-congestion-are-testing-america-s-energy-capacity — Retired because claims of six-month telemetry, confidential utility agreements, and unnamed interviews lacked published methodology or verifiable underlying datasets.',
+      '/investigation/investigation-trump-directs-doj-to-probe-incoming-democrats — Retired because extraordinary investigative allegations lacked verifiable primary filings, named reporting accountability, or corroborating public records.',
+    ],
   },
 ];
 
@@ -91,6 +110,13 @@ export default function CorrectionsPage() {
               <p style={{ margin: 0, fontSize: '0.88rem', lineHeight: 1.55, color: 'var(--text-secondary)' }}>
                 {entry.summary}
               </p>
+              {entry.details && entry.details.length > 0 && (
+                <ul style={{ margin: '10px 0 0 0', paddingLeft: '18px', fontSize: '0.82rem', lineHeight: 1.55, color: 'var(--text-secondary)', display: 'grid', gap: '6px' }}>
+                  {entry.details.map((item) => (
+                    <li key={item} style={{ overflowWrap: 'anywhere' }}>{item}</li>
+                  ))}
+                </ul>
+              )}
             </article>
           ))}
         </section>

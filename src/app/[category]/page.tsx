@@ -77,7 +77,7 @@ export default async function CategoryDirectPage({ params }: Props) {
   }
 
   const resolvedSlug = catLower === 'tech-ai' || catLower === 'tech' ? 'business' : catLower;
-  if (resolvedSlug !== catLower) {
+  if (resolvedSlug !== category) {
     permanentRedirect(`/${resolvedSlug}`);
   }
 

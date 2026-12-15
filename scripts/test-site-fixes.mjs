@@ -111,7 +111,7 @@ try {
   assert.match(scotusHtml, /https:\/\/www\.supremecourt\.gov\/docket\/docketfiles\/html\/public\/25-183\.html/);
   const contact = await request('/contact');
   assert.equal(contact.status, 200);
-  assert.match(await contact.text(), /mailto:newyorkerherld@gmail\.com/);
+  assert.match(await contact.text(), /mailto:newyorkerherald@gmail\.com/);
   for (const path of ['/api/contact', '/api/comments', '/api/subscriptions', '/api/auth/me', '/api/auth/login', '/api/auth/logout']) {
     assert.equal((await request(path)).status, 404, path);
   }
@@ -123,7 +123,40 @@ try {
   assert.doesNotMatch(newsSitemap, /\/(sports|entertainment|science|investigation)\//);
   assert.doesNotMatch(newsSitemap, /audit-reveals-410m-misallocated/);
   assert.equal((await request('/images/authors/newyorkerherald_staff.jpg')).status, 200);
-  console.log('Passed editorial QA, primary sources, 410 retirements, client routes, email contact, API 404, sitemap, and avatar checks.');
+  // Dec 15 transparency, consolidation, source separation, timestamp & crawlability fixes
+  for (const [upper, lower] of [['/Politics', '/politics'], ['/POLITICS', '/politics'], ['/author/staff', '/author/editorial-board']]) {
+    const res = await request(upper);
+    assert.equal(res.status, 308, upper);
+    assert.equal(new URL(res.headers.get('location'), base).pathname, lower);
+  }
+  const authorHtml = await (await request('/author/editorial-board')).text();
+  assert.doesNotMatch(authorHtml, /250\+ Dispatches/);
+  assert.doesNotMatch(authorHtml, /National Press Club/);
+  assert.doesNotMatch(authorHtml, /Columbia School of Journalism/);
+  assert.match(authorHtml, /Courts &amp; Politics/);
+  const potomacHtml = await (await request('/courts/judge-keeps-east-potomac-park-golf-course-open')).text();
+  assert.match(potomacHtml, /Sources &amp; Further Reading/);
+  assert.doesNotMatch(potomacHtml, /Primary Records &amp; Official Sources/);
+  const louisianaHtml = await (await request('/politics/louisiana-house-runoffs-firment-miguez-win')).text();
+  assert.match(louisianaHtml, /Primary Records &amp; Official Sources/);
+  assert.match(louisianaHtml, /https:\/\/voterportal\.sos\.la\.gov\/graphical/);
+  assert.match(louisianaHtml, /Sources &amp; Further Reading/);
+  assert.match(louisianaHtml, /2026-12-13T17:30:00\.000Z/);
+  assert.doesNotMatch(louisianaHtml, /2026-12-13T05:00:00\.000Z/);
+  const notFoundRes = await request('/nonexistent-page-404-check');
+  assert.equal(notFoundRes.status, 404);
+  const notFoundHtml = await notFoundRes.text();
+  const robotsMetas = [...notFoundHtml.matchAll(/<meta[^>]+name="robots"[^>]*>/gi)].map(m => m[0]);
+  assert.ok(robotsMetas.some(tag => /noindex/i.test(tag)), '404 missing noindex meta');
+  assert.ok(robotsMetas.every(tag => !/\bindex\b/i.test(tag)), `404 contains conflicting index directive: ${robotsMetas.join(' | ')}`);
+  const correctionsHtml = await (await request('/corrections')).text();
+  assert.match(correctionsHtml, /audit-reveals-410m-misallocated/);
+  const aboutHtml = await (await request('/about')).text();
+  assert.match(aboutHtml, /no affiliation/i);
+  assert.doesNotMatch(aboutHtml, /culture and entertainment, sports, health, and frontier science/i);
+  assert.doesNotMatch(sitemap, /\/author\/staff/);
+  assert.match(newsSitemap, /2026-12-13T17:30:00\.000Z/);
+  console.log('Passed editorial QA, primary sources, 410 retirements, client routes, email contact, API 404, sitemap, avatar, and Dec 15 audit fixes.');
 } finally {
 
   if (server && server.exitCode === null) {
