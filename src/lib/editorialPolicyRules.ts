@@ -19,6 +19,12 @@ export const REMOVED_UNVERIFIED_ARTICLE_IDS = new Set<string>([
   'governor-hochul-and-legislative-leaders-unveil-emergency-3-2b-transit-bailout-and-subway-safety-pact',
   'nyc-city-council-passes-landmark-commercial-rent-stabilization-bill-small-business-protections',
   'new-york-state-launches-empire-ai-supercomputing-cluster-at-suny-buffalo-open-to-public-researchers',
+  'anthropic-debuts-on-new-york-stock-exchange-in-historic-1-5-trillion-ipo',
+  'why-new-yorks-affordability-crisis-requires-bold-action-on-commercial-rent-and-housing-supply',
+  'deadly-brooklyn-building-collapse-sparks-massive-rescue-operation',
+  'nyc-orders-emergency-sweeps-160-construction-sites-fatal-flatbush-collapse',
+  'seven-states-pass-major-constitutional-ballot-amendments',
+  'university-engineering-co-op-students-earn-record-99-5m-as-tech-employers-compete-for-applied-talent',
 ]);
 
 /**

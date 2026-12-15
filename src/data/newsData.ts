@@ -22,32 +22,32 @@ export const BREAKING_NEWS_ITEMS = [
   {
     "id": "brk-1",
     "kicker": "NEW YORK",
-    "headline": "New Yorkers march for Jacky Liang as his family arrives in US",
-    "time": "Dec 13",
-    "url": "/us/nyc-liang-rally-foley-square-transit-safety"
+    "headline": "El Al Boeing 787 and Endeavor Air jet clip tails at JFK Airport",
+    "time": "Dec 15",
+    "url": "/us/jfk-airport-el-al-endeavor-air-tail-collision-dec-2026"
   },
   {
     "id": "brk-2",
-    "kicker": "MILWAUKEE",
-    "headline": "Milwaukee mosque reopens food bank as attack inquiry continues",
-    "time": "Dec 13",
-    "url": "/courts/milwaukee-dawah-center-attack-investigation-food-bank"
+    "kicker": "COURTS",
+    "headline": "Federal judge dismisses DOJ Espionage Act case against James Comey",
+    "time": "Dec 14",
+    "url": "/courts/judge-dismisses-doj-espionage-act-case-against-james-comey"
   },
   {
     "id": "brk-3",
-    "kicker": "ELECTIONS",
-    "headline": "Firment and Miguez win Louisiana’s final two House races",
-    "time": "Dec 13",
-    "url": "/politics/louisiana-house-runoffs-firment-miguez-win"
+    "kicker": "G20 MIAMI",
+    "headline": "Trump and Modi announce interim U.S.–India trade pact at G20 summit",
+    "time": "Dec 15",
+    "url": "/politics/trump-g20-miami-summit-us-india-trade-pact-dec-2026"
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#JackyLiang',
-  '#Milwaukee',
-  '#LouisianaRunoffs',
-  '#AIandWages',
-  '#EastPotomac'
+  '#JFKCollision',
+  '#G20Miami',
+  '#ComeyRuling',
+  '#FreeBuses',
+  '#OracleCloud'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -532,7 +532,16 @@ Yet behind the glamour of Washington, the prestige of presidential proximity and
       avatar: ''
     },
     publishedAt: "Nov 15, 2026",
+    "reportingType": "Document Analysis",
     readTime: "7 min read",
+    "sources": [
+          {
+                "label": "Full White House Memo Requiring Agencies to Get Approval Before Testifying Before Congress",
+                "url": "https://www.pbs.org/newshour/politics/read-the-full-white-house-memo-requiring-agencies-to-get-approval-before-testifying-in-front-of-congress",
+                "publisher": "PBS NewsHour",
+                "date": "Nov 2026"
+          }
+    ],
     imageUrl: "/images/news/white-house-orders-agencies-to-curb-congressional-testimony.webp?v=2",
     imageCaption: "White House Counsel offices inside the West Wing, where the new federal testimony directive was issued.",
     imageCredit: "Reuters / Kevin Lamarque",
@@ -565,7 +574,16 @@ Yet behind the glamour of Washington, the prestige of presidential proximity and
       avatar: ''
     },
     publishedAt: "Nov 14, 2026",
+    "reportingType": "Document Analysis",
     readTime: "8 min read",
+    "sources": [
+          {
+                "label": "FEMA and FCC Conduct Nationwide Test of the Emergency Alert System",
+                "url": "https://www.fema.gov/press-release/20261116/fema-and-fcc-conduct-nationwide-test-emergency-alert-system-november-17-2026",
+                "publisher": "Federal Emergency Management Agency (fema.gov)",
+                "date": "Nov 16, 2026"
+          }
+    ],
     imageUrl: "/images/news/fema-holds-nationwide-alert-test-amid-viral-blackout-falsehoods.webp?v=2",
     imageCaption: "A smartphone screen displaying the official FEMA and FCC Emergency Alert System test transmission.",
     imageCredit: "Associated Press / Michael Dwyer",
@@ -598,7 +616,16 @@ Yet behind the glamour of Washington, the prestige of presidential proximity and
       avatar: ''
     },
     publishedAt: "Nov 13, 2026",
+    "reportingType": "Wire & News Synthesis",
     readTime: "7 min read",
+    "sources": [
+          {
+                "label": "Thousands Report Difficulties Accessing Online Accounts at Major U.S. Banks",
+                "url": "https://www.aljazeera.com/news/2026/11/16/thousands-report-difficulties-accessing-accounts-online-at-major-us-banks",
+                "publisher": "Al Jazeera",
+                "date": "Nov 16, 2026"
+          }
+    ],
     imageUrl: "/images/news/major-us-banks-hit-by-widespread-online-outages-and-delays.webp?v=2",
     imageCaption: "Financial district street monitors displaying digital banking alert notices outside Manhattan bank headquarters.",
     imageCredit: "Bloomberg / Michael Nagle",
@@ -796,7 +823,16 @@ Yet behind the glamour of Washington, the prestige of presidential proximity and
       avatar: ''
     },
     publishedAt: "Nov 15, 2026",
+    "reportingType": "Opinion",
     readTime: "7 min read",
+    "sources": [
+          {
+                "label": "Full White House Memo Requiring Agencies to Get Approval Before Testifying Before Congress",
+                "url": "https://www.pbs.org/newshour/politics/read-the-full-white-house-memo-requiring-agencies-to-get-approval-before-testifying-in-front-of-congress",
+                "publisher": "PBS NewsHour",
+                "date": "Nov 2026"
+          }
+    ],
     imageUrl: "/images/news/why-muzzling-congressional-testimony-threatens-basic-governance.webp?v=2",
     imageCaption: "The United States Capitol dome silhouetted at dusk during high-stakes legislative sessions in Washington.",
     imageCredit: "Getty Images / Win McNamee",
@@ -863,7 +899,16 @@ Yet behind the glamour of Washington, the prestige of presidential proximity and
       avatar: ''
     },
     publishedAt: "Nov 11, 2026",
+    "reportingType": "Document Analysis",
     readTime: "8 min read",
+    "sources": [
+          {
+                "label": "Nationwide Ground Stop Questions and Answers",
+                "url": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+                "publisher": "Federal Aviation Administration (faa.gov)",
+                "date": "Nov 2026"
+          }
+    ],
     imageUrl: "/images/news/faa-system-outage-sparks-chaos-for-over-1-million-air-travelers.webp?v=2",
     imageCaption: "Crowds of stranded passengers navigate concourses and departure boards during nationwide flight ground stops.",
     imageCredit: "Associated Press / Gene J. Puskar",
@@ -896,7 +941,16 @@ Yet behind the glamour of Washington, the prestige of presidential proximity and
       avatar: ''
     },
     publishedAt: "Nov 10, 2026",
+    "reportingType": "Wire & News Synthesis",
     readTime: "7 min read",
+    "sources": [
+          {
+                "label": "2026 Microsoft Global Cloud Outage Record",
+                "url": "https://en.wikipedia.org/wiki/2026_Microsoft_outage",
+                "publisher": "Public Incident Archive",
+                "date": "Nov 2026"
+          }
+    ],
     imageUrl: "/images/news/microsoft-restores-cloud-systems-after-crippling-global-outage.webp?v=2",
     imageCaption: "Microsoft corporate campus in Redmond, Washington, where cloud engineering teams worked around the clock.",
     imageCredit: "Bloomberg / David Ryder",
@@ -1094,7 +1148,16 @@ Yet behind the glamour of Washington, the prestige of presidential proximity and
       avatar: ''
     },
     publishedAt: "Nov 11, 2026",
+    "reportingType": "Opinion",
     readTime: "7 min read",
+    "sources": [
+          {
+                "label": "Nationwide Ground Stop Questions and Answers",
+                "url": "https://www.faa.gov/newsroom/nationwide-ground-stop-questions-and-answers",
+                "publisher": "Federal Aviation Administration (faa.gov)",
+                "date": "Nov 2026"
+          }
+    ],
     imageUrl: "/images/news/why-the-faa-system-collapse-exposes-decades-of-federal-neglect.webp?v=2",
     imageCaption: "A crowded departures board showing nationwide delays reflecting chronic federal infrastructure underfunding.",
     imageCredit: "Getty Images / Spencer Platt",
@@ -1167,7 +1230,16 @@ Yet behind the glamour of Washington, the prestige of presidential proximity and
       "avatar": ""
     },
     "publishedAt": "Nov 13, 2026",
+    "reportingType": "Wire & News Synthesis",
     "readTime": "8 min read",
+    "sources": [
+          {
+                "label": "U.S. Treasury Chief Scott Bessent Moves to Military Base Amid Iran Threats",
+                "url": "https://www.theguardian.com/us-news/2026/nov/11/us-treasury-chief-scott-bessent-moves-military-base-iran-threats",
+                "publisher": "The Guardian",
+                "date": "Nov 11, 2026"
+          }
+    ],
     "imageUrl": "/images/news/treasury-chief-scott-bessent-moved-to-military-base-over-threats.webp",
     "imageCaption": "The United States Treasury Department building in Washington, D.C., where security protocols have been drastically elevated.",
     "imageCredit": "Associated Press / J. Scott Applewhite",
@@ -1524,7 +1596,16 @@ export const TRENDING_RANKED_ARTICLES: Article[] = [
       avatar: ''
     },
     publishedAt: 'Nov 7, 2026',
+    "reportingType": "Wire & News Synthesis",
     readTime: '5 min read',
+    "sources": [
+          {
+                "label": "Sen. Chris Murphy Recovery and Rehabilitation Update",
+                "url": "https://ctmirror.org/2026/12/07/murphy-to-be-released-from-rehab-im-going-to-be-a-better-senator/",
+                "publisher": "CT Mirror",
+                "date": "Dec 7, 2026"
+          }
+    ],
     imageUrl: '/images/news/senator-chris-murphy-hospitalized-following-mild-stroke-as-colleagues-send-bipartisan-support.jpg'
   },
   {
@@ -2060,8 +2141,7 @@ export const CATEGORY_ARTICLES: Record<string, Article[]> = {
       "readTime": "8 min read",
       "imageUrl": "/images/news/new-york-regulators-launch-inquiry-into-unannounced-ice-tent-detention-expansion-batavia.webp",
       "imageCaption": "The exterior perimeter of the Buffalo Federal Service Processing Center in Batavia, where state regulators are demanding immediate inspection access.",
-      "imageCredit": "Photo Illustration / Archive",
-      "tags": [
+            "tags": [
         "ICE",
         "Batavia",
         "Immigration Oversight",
@@ -2090,7 +2170,7 @@ export const CATEGORY_ARTICLES: Record<string, Article[]> = {
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Investigative Reporting Unit",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 19, 2026",
       "readTime": "8 min read",
@@ -2125,7 +2205,7 @@ export const CATEGORY_ARTICLES: Record<string, Article[]> = {
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Investigative Reporting Unit",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 19, 2026",
       "readTime": "9 min read",
@@ -2519,6 +2599,108 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
     }
   ],
   'US': [
+    {
+      id: 'jfk-airport-el-al-endeavor-air-tail-collision-dec-2026',
+      title: 'El Al Boeing 787 and Endeavor Air Jet Clip Tails on JFK Taxiway, Injuring Three',
+      kicker: 'NEW YORK • AVIATION',
+      summary: 'An El Al Boeing 787-9 Dreamliner bound for Tel Aviv and an Endeavor Air regional jet bound for Buffalo made tail-to-tail contact during ramp maneuvers at John F. Kennedy International Airport early Tuesday, injuring three people.',
+      body: `NEW YORK — An El Al Israel Airlines Boeing 787-9 Dreamliner and an Endeavor Air regional jet operating as Delta Connection Flight 5264 clipped tails on a taxiway ramp at John F. Kennedy International Airport shortly after midnight Tuesday, leaving three people with minor injuries and prompting a federal safety inquiry.
+
+The ground collision occurred at roughly 12:11 a.m. local time as the aircraft maneuvered near a terminal ramp during pushback operations, according to CBS News and airport officials. Air traffic control audio captured the Endeavor crew reporting a jolt from behind before shutting down their engines as emergency crews converged on the apron.
+
+### Three Minor Injuries Among 310 Aboard
+
+Port Authority police and Fire Department of New York (FDNY) units responded to the ramp after the impact between El Al Flight LY8—scheduled to depart for Tel Aviv—and the Bombardier CRJ-900 bound for Buffalo, New York. Out of approximately 310 passengers and crew across both aircraft, three people suffered non-life-threatening injuries and declined hospital transport, Forbes reported.
+
+- El Al Flight LY8 (Boeing 787-9) and Delta Connection Flight 5264 (Endeavor Air CRJ-900) made tail contact around 12:11 a.m. EST on December 15.
+- Passengers from both aircraft were safely deplaned and shuttled back to the terminal by bus.
+- Port Authority officials said broader flight schedules at JFK remained largely unaffected while investigators inspected the ramp.
+
+### FAA Review and Aircraft Cancellations
+
+El Al canceled the overnight Tel Aviv departure while maintenance teams assessed structural damage to the Dreamliner’s empennage, and Delta Connection worked to rebook Buffalo-bound travelers. Aviation safety investigators are reviewing ground-control communications, pushback tug clearances, and ramp lighting conditions to determine how the two aircraft entered overlapping clearance zones.`,
+      category: 'US',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'New York Metro Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 15, 2026',
+      publishedTime: '2026-12-15T06:30:00.000Z',
+      readTime: '4 min read',
+      imageUrl: '/images/news/jfk-airport-el-al-endeavor-air-tail-collision-dec-2026.webp',
+      imageCaption: 'An El Al Israel Airlines Boeing 787 Dreamliner operating at John F. Kennedy International Airport in New York.',
+      imageCredit: 'Wikimedia Commons / CC BY 2.0',
+      sources: [
+        {
+          label: 'Plane collision at JFK Airport between El Al and Endeavor jets injures 3',
+          url: 'https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/',
+          publisher: 'CBS News',
+          date: 'Dec 15, 2026'
+        },
+        {
+          label: 'Two Planes Collide On Tarmac At JFK Airport, Three People Injured',
+          url: 'https://www.forbes.com/sites/siladityaray/2026/12/15/two-planes-collide-on-tarmac-at-jfk-airport-three-people-injured/',
+          publisher: 'Forbes',
+          date: 'Dec 15, 2026'
+        }
+      ],
+      bullets: [
+        'El Al Boeing 787-9 (Flight LY8) and Endeavor Air CRJ-900 clipped tails around 12:11 a.m. at JFK Airport.',
+        'Three of roughly 310 passengers and crew sustained minor injuries and declined hospital transport.',
+        'Passengers were bused back to the terminal while federal aviation investigators examine ground-maneuver clearances.'
+      ],
+      tags: ['New York', 'JFK Airport', 'Aviation Safety', 'US', 'Transit']
+    },
+    {
+      id: 'nyc-mamdani-free-bus-plan-riders-alliance-funding-warning',
+      title: 'Transit Advocates Warn Mamdani’s ‘Free Bus’ Plan Risks Service Cuts Without $1.5B Funding',
+      kicker: 'NEW YORK • TRANSIT POLICY',
+      summary: 'A new Riders Alliance analysis warns that eliminating the $3 New York City bus fare without securing $1.5 billion in dedicated annual revenue—more than double Mayor Zohran Mamdani’s $700 million campaign estimate—could trigger severe MTA service reductions.',
+      body: `NEW YORK — One of Mayor Zohran Mamdani’s signature campaign promises—making New York City’s public buses fare-free—could backfire and degrade reliability for millions of working-class commuters unless City Hall and Albany pair it with $1.5 billion in dedicated annual funding, the transit advocacy group Riders Alliance warned Tuesday.
+
+In a policy report released December 15 titled *The High Road to Free Buses*, the organization estimated that fulfilling Mamdani’s twin goals of fare-free and faster bus service will cost more than twice the $700 million figure the mayor floated during his campaign.
+
+### Why Advocates Flag a Funding Gap
+
+Eliminating the $3 base bus fare without replacing lost farebox revenue and expanding fleet capacity risks overcrowding existing routes and forcing service cuts elsewhere in the Metropolitan Transportation Authority (MTA) network, the report argued.
+
+- Riders Alliance projects a full "free and fast" bus rollout requires **$1.5 billion** in recurring annual funding rather than $700 million.
+- Advocates warned that an underfunded fare elimination could set off a "death spiral" of slower headways and deferred bus-lane investments.
+- Executive director Betsy Plum urged city and state lawmakers to pair any fare-free mandate with dedicated revenue and street-level bus priority upgrades.
+
+### Budget Clash With Albany
+
+The warning lands amid an intensifying fiscal debate between City Hall and Governor Kathy Hochul’s administration over Mamdani’s broader $8 billion tax-the-rich agenda, which relies on state legislative approval to lift city income taxes on millionaires and raise corporate tax rates. Transit riders’ groups emphasized that while they back eliminating fares in principle, sustainable operating funding and dedicated bus lanes remain essential to keep buses dependable across all five boroughs.`,
+      category: 'US',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Urban Affairs & Transit Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 15, 2026',
+      publishedTime: '2026-12-15T09:15:00.000Z',
+      readTime: '4 min read',
+      imageUrl: '/images/news/nyc-mamdani-free-bus-plan-riders-alliance-funding-warning.webp',
+      imageCaption: 'An MTA New York City Transit bus operating in Manhattan as advocates press City Hall to secure dedicated funding for fare-free service.',
+      imageCredit: 'Metropolitan Transportation Authority / Wikimedia Commons (CC BY 2.0)',
+      sources: [
+        {
+          label: 'Free Bus, Not a Bus That Sucks: Riders Alliance Releases "High Road to Free Buses" Report',
+          url: 'https://nyc.streetsblog.org/2026/12/15/free-bus-not-a-bus-that-sucks',
+          publisher: 'Streetsblog NYC',
+          date: 'Dec 15, 2026'
+        }
+      ],
+      bullets: [
+        'Riders Alliance estimates a "free and fast" NYC bus network requires $1.5 billion annually, more than double Mayor Mamdani’s $700M campaign figure.',
+        'Advocates warn eliminating the $3 fare without full replacement revenue could trigger MTA service cuts and overcrowding.',
+        'The report calls for dedicated recurring revenue and expanded bus-lane priority ahead of Albany budget talks.'
+      ],
+      tags: ['New York City', 'MTA', 'Zohran Mamdani', 'Public Transit', 'US']
+    },
     {
       "id": "nyc-liang-rally-foley-square-transit-safety",
       "title": "New Yorkers march for Jacky Liang as his family arrives in US",
@@ -2995,7 +3177,16 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 30, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "7 min read",
+    "sources": [
+          {
+                "label": "TSA Continues to Screen Historic Numbers of Travelers",
+                "url": "https://www.tsa.gov/news/press/releases/2026/11/30/tsa-continues-screen-historic-numbers-travelers-under-president",
+                "publisher": "U.S. Transportation Security Administration (tsa.gov)",
+                "date": "Nov 30, 2026"
+          }
+    ],
       "imageUrl": "/images/news/tsa-screens-record-3-million-thanksgiving-return-travelers-amid-eastern-storms.webp",
       "imageCaption": "A Delta Connection Bombardier CRJ-900 aircraft taxis across the tarmac at John F. Kennedy International Airport in New York as holiday travelers wrap up the Thanksgiving return rush.",
       "imageCredit": "Airways Magazine / Aviation Archive",
@@ -3031,7 +3222,16 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 27, 2026",
+    "reportingType": "Wire & News Synthesis",
       "readTime": "7 min read",
+    "sources": [
+          {
+                "label": "New York State of Emergency Declared Ahead of Thanksgiving Coastal Storm",
+                "url": "https://www.cbsnews.com/newyork/news/new-york-state-of-emergency-thanksgiving-storm/",
+                "publisher": "CBS News New York",
+                "date": "Nov 26, 2026"
+          }
+    ],
       "imageUrl": "/images/news/thanksgiving-storm-cuts-power-across-new-york-and-northeast-forcing-flood-rescues.webp",
       "imageCaption": "Emergency responders and residents navigate deep tidal floodwaters along inundated coastal streets after the powerful Thanksgiving storm swept across New York and the Northeast.",
       "tags": [
@@ -3065,7 +3265,16 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 26, 2026",
+    "reportingType": "Wire & News Synthesis",
       "readTime": "7 min read",
+    "sources": [
+          {
+                "label": "New York State of Emergency Declared Ahead of Thanksgiving Coastal Storm",
+                "url": "https://www.cbsnews.com/newyork/news/new-york-state-of-emergency-thanksgiving-storm/",
+                "publisher": "CBS News New York",
+                "date": "Nov 26, 2026"
+          }
+    ],
       "imageUrl": "/images/news/hochul-declares-state-of-emergency-as-thanksgiving-coastal-storm-forces-bridge-bans-nyc.webp",
       "imageCaption": "Storm clouds and high winds sweep across New York Harbor and East River bridges as Governor Kathy Hochul and Mayor Zohran Mamdani enact Thanksgiving coastal emergency protocols.",
       "tags": [
@@ -3099,7 +3308,16 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 25, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "7 min read",
+    "sources": [
+          {
+                "label": "Appeals Court Allows NYC Second-Home Tax Rollout to Continue",
+                "url": "https://www.bkreader.com/policy-government/appeals-court-allows-nyc-second-home-tax-rollout-to-continue-12987267",
+                "publisher": "BK Reader",
+                "date": "Nov 2026"
+          }
+    ],
       "imageUrl": "/images/news/brooklyn-appeals-court-clears-500m-pied-a-terre-luxury-tax-backed-by-hochul-and-mamdani.webp",
       "imageCaption": "Luxury residential towers along Midtown Manhattan's Billionaires' Row and Downtown Brooklyn, where non-primary residences valued above statutory thresholds face the newly cleared pied-\u00e0-terre surcharge.",
       "tags": [
@@ -3178,14 +3396,22 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "City Hall & Municipal Affairs Bureau",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 23, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "8 min read",
+    "sources": [
+          {
+                "label": "Office of the Mayor of New York City — Official News Releases",
+                "url": "https://www.nyc.gov/office-of-the-mayor/news.page",
+                "publisher": "NYC.gov",
+                "date": "Nov 2026"
+          }
+    ],
       "imageUrl": "/images/news/mayor-mamdani-unveils-comprehensive-146m-blueprint-to-close-rikers-island-by-2032.webp",
       "imageCaption": "City Hall officials and criminal justice reform leaders unveil the 2032 Rikers Island closure timeline in the City Hall Blue Room.",
-      "imageCredit": "Photo Illustration / Archive",
-      "tags": [
+            "tags": [
         "New York City",
         "Rikers Island",
         "Zohran Mamdani",
@@ -3214,7 +3440,7 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "City Hall & Municipal Affairs Bureau",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 20, 2026",
       "readTime": "6 min read",
@@ -3249,7 +3475,7 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Metropolitan Reporting Bureau",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 19, 2026",
       "readTime": "8 min read",
@@ -3411,7 +3637,16 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
         "avatar": ""
       },
       "publishedAt": "Nov 8, 2026",
+    "reportingType": "Wire & News Synthesis",
       "readTime": "8 min read",
+    "sources": [
+          {
+                "label": "Washington D.C. Logan Circle Shooting Leaves Two Dead",
+                "url": "https://www.theguardian.com/us-news/2026/nov/12/dc-shooting-logan-circle",
+                "publisher": "The Guardian",
+                "date": "Nov 12, 2026"
+          }
+    ],
       "imageUrl": "/images/news/deadly-logan-circle-shooting-in-washington-leaves-two-dead.webp",
       "imageCaption": "Metropolitan Police Department vehicles and federal tactical units seal off Rhode Island Avenue in Logan Circle.",
       "imageCredit": "Reuters / Shannon Stapleton",
@@ -3481,7 +3716,16 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
         "avatar": ""
       },
       "publishedAt": "Nov 12, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "8 min read",
+    "sources": [
+          {
+                "label": "FBI Investigating BIA-OJS Officer-Involved Shooting on Spirit Lake Indian Reservation",
+                "url": "https://www.fbi.gov/contact-us/field-offices/minneapolis/news/fbi-investigating-bia-ojs-officer-involved-shooting-on-spirit-lake-indian-reservation",
+                "publisher": "Federal Bureau of Investigation (fbi.gov)",
+                "date": "Nov 2026"
+          }
+    ],
       "imageUrl": "/images/news/fbi-probes-fatal-police-shooting-on-north-dakota-reservation.webp",
       "imageCaption": "Federal law enforcement personnel and tribal emergency units assemble near the Spirit Lake reservation boundary during the ongoing investigation.",
       "imageCredit": "Reuters / Shannon Stapleton",
@@ -3516,7 +3760,16 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
         "avatar": ""
       },
       "publishedAt": "Nov 11, 2026",
+    "reportingType": "Wire & News Synthesis",
       "readTime": "8 min read",
+    "sources": [
+          {
+                "label": "Promise Me, America — Publication Background",
+                "url": "https://en.wikipedia.org/wiki/Promise_Me,_America",
+                "publisher": "Public Literary Record",
+                "date": "Nov 2026"
+          }
+    ],
       "imageUrl": "/images/news/biden-memoir-excerpts-deliver-blistering-indictment-of-trump.webp",
       "imageCaption": "Former President Joe Biden speaks during a public event as excerpts of his memoir are published.",
       "imageCredit": "Associated Press / Susan Walsh",
@@ -3592,7 +3845,16 @@ Constitutional legal scholars anticipate that regardless of Tuesday's electoral 
         avatar: ''
       },
       publishedAt: 'Nov 4, 2026',
+    "reportingType": "Document Analysis",
       readTime: '8 min read',
+    "sources": [
+          {
+                "label": "Proposition 40: Billionaire Wealth Tax Voter Guide",
+                "url": "https://calmatters.org/california-voter-guide-2026/proposition-40-billionaire-tax/",
+                "publisher": "CalMatters",
+                "date": "Nov 2026"
+          }
+    ],
       imageUrl: '/images/news/california-votes-on-prop-40-wealth-tax-for-emergency-care.webp',
       imageCaption: 'A voter deposits a general election ballot outside a public library polling station in downtown San Francisco.',
       imageCredit: 'Associated Press / Noah Berger',
@@ -3677,6 +3939,114 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
     }
   ],
   'Courts & Accountability': [
+    {
+      id: 'judge-dismisses-doj-espionage-act-case-against-james-comey',
+      title: 'Federal Judge Dismisses DOJ Espionage Act Case Against Former FBI Director James Comey',
+      kicker: 'FEDERAL COURTS • DOJ',
+      summary: 'U.S. District Judge Trevor McFadden threw out the Justice Department’s classified-leak prosecution against former FBI Director James Comey on Monday, ruling that prosecutors missed the statute of limitations by filing a criminal information instead of obtaining a grand jury indictment.',
+      body: `WASHINGTON — A federal judge on Monday dismissed the Justice Department’s latest criminal prosecution against former FBI Director James Comey, dealing a sharp procedural setback to the administration’s effort to pursue charges tied to a 2016 media leak.
+
+In an opinion issued December 14, U.S. District Judge Trevor McFadden—a Trump appointee sitting in Washington, D.C.—held that prosecutors failed to meet the statutory deadline to bring Espionage Act charges accusing Comey of directing the disclosure of classified defense information to a *New York Times* reporter a decade ago.
+
+### Why the Filing Was Ruled a ‘Legal Nullity’
+
+Federal prosecutors had attempted to pause the running of the 10-year statute of limitations in October 2026 by filing a "criminal information," a charging document brought by prosecutors without a grand jury vote, CBS News reported. Judge McFadden rejected that maneuver, concluding that the special statute-of-limitations rule applies strictly to grand jury indictments and calling the filing a "legal nullity."
+
+- Judge Trevor McFadden dismissed the October 2026 Espionage Act case against James Comey on statute-of-limitations grounds.
+- The court ruled that a prosecutor-filed criminal information cannot toll the special 10-year limit reserved for grand jury indictments.
+- While McFadden noted the dismissal does not technically bar a grand jury from seeking a timely indictment if any theory remains viable, defense lawyers hailed the ruling as a decisive rebuke.
+
+### Defense and White House Reactions
+
+Comey’s attorney, Patrick Fitzgerald, praised the dismissal and condemned the prosecution as vindictive, Al Jazeera reported. President Donald Trump criticized the ruling as unfair, leaving open whether Justice Department officials will attempt to revisit the matter before a grand jury or pursue an appeal.`,
+      category: 'Courts & Accountability',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Courts & Legal Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 14, 2026',
+      publishedTime: '2026-12-14T18:45:00.000Z',
+      readTime: '4 min read',
+      imageUrl: '/images/news/judge-dismisses-doj-espionage-act-case-against-james-comey.webp',
+      imageCaption: 'Former FBI Director James Comey, whose October 2026 Espionage Act prosecution was dismissed by a federal judge in Washington.',
+      imageCredit: 'Federal Bureau of Investigation / Public Domain',
+      sources: [
+        {
+          label: 'Judge dismisses latest DOJ attempt to charge former FBI Director James Comey',
+          url: 'https://www.cbsnews.com/news/judge-dismisses-doj-attempt-charge-james-comey/',
+          publisher: 'CBS News',
+          date: 'Dec 14, 2026'
+        },
+        {
+          label: 'Judge tosses Trump-era classified leak case against ex-FBI head James Comey',
+          url: 'https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey',
+          publisher: 'Al Jazeera',
+          date: 'Dec 14, 2026'
+        }
+      ],
+      bullets: [
+        'U.S. District Judge Trevor McFadden dismissed the DOJ Espionage Act case against James Comey on December 14.',
+        'The court ruled prosecutors could not pause the 10-year statute of limitations with a criminal information instead of an indictment.',
+        'Comey’s defense team called the case vindictive, while President Trump criticized the dismissal.'
+      ],
+      tags: ['James Comey', 'DOJ', 'Federal Courts', 'Espionage Act', 'Courts & Accountability']
+    },
+    {
+      id: 'dc-circuit-blocks-pentagon-from-punishing-senator-mark-kelly',
+      title: 'D.C. Circuit Blocks Pentagon From Punishing Sen. Mark Kelly Over ‘Illegal Orders’ Video',
+      kicker: 'APPELLATE RULING • FIRST AMENDMENT',
+      summary: 'A divided panel of the U.S. Court of Appeals for the D.C. Circuit upheld a preliminary injunction blocking Defense Secretary Pete Hegseth from censuring or demoting Sen. Mark Kelly—a retired Navy captain—for reminding troops of their duty to refuse illegal orders.',
+      body: `WASHINGTON — A divided federal appeals panel ruled that Defense Secretary Pete Hegseth lacks the constitutional authority to censure Sen. Mark Kelly or strip the retired U.S. Navy captain of his military retirement rank and pay over a 2025 video advising service members to refuse unlawful orders.
+
+In a 2–1 published opinion in *Kelly v. Hegseth* (No. 26-5070), U.S. Circuit Judge Florence Pan—joined by Circuit Judge Cornelia Pillard—affirmed a lower court injunction protecting the Arizona Democrat, concluding that Kelly’s civilian political speech is shielded by the First Amendment. Circuit Judge Karen Henderson dissented.
+
+### First Amendment Limits on Military Retirement Discipline
+
+The dispute arose after Kelly and other Democratic lawmakers with military backgrounds released a November 2025 video reminding active-duty personnel of their legal duty to disobey illegal orders. Hegseth subsequently initiated formal censure and retirement-grade reduction proceedings against Kelly, prompting the senator to file suit in January 2026.
+
+- The D.C. Circuit majority held that Kelly’s statements were factually accurate, delivered in a civilian capacity, and protected political expression.
+- Judges Pan and Pillard rejected the Pentagon’s reliance on active-duty discipline precedent (*Parker v. Levy*) to curtail the speech rights of millions of military retirees.
+- Judge Henderson dissented, arguing the political branches historically retain authority to discipline officers accused of encouraging disobedience.
+
+### Supreme Court Appeal Vowed
+
+Speaking outside the U.S. Capitol, Kelly called the ruling "a win for the Constitution and for the First Amendment rights of millions of retired servicemembers." Defense Secretary Hegseth vowed an immediate appeal to the U.S. Supreme Court, setting up a high-stakes constitutional clash over executive command authority and legislative free speech.`,
+      category: 'Courts & Accountability',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Appellate & Constitutional Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 14, 2026',
+      publishedTime: '2026-12-14T14:15:00.000Z',
+      readTime: '5 min read',
+      imageUrl: '/images/news/dc-circuit-blocks-pentagon-from-punishing-senator-mark-kelly.webp',
+      imageCaption: 'Sen. Mark Kelly (D-Ariz.), a retired U.S. Navy captain, prevailed before a divided D.C. Circuit panel in his First Amendment suit against the Pentagon.',
+      imageCredit: 'John Shinkle / U.S. Senate Photographic Services (Public Domain)',
+      sources: [
+        {
+          label: 'Kelly v. Hegseth, No. 26-5070 — Published Opinion (PDF)',
+          url: 'https://media.cadc.uscourts.gov/opinions/docs/2026/12/26-5070-2207937.pdf',
+          publisher: 'U.S. Court of Appeals for the D.C. Circuit (cadc.uscourts.gov)',
+          date: 'Dec 11, 2026'
+        },
+        {
+          label: 'Appeals court rules Pete Hegseth cannot punish Mark Kelly over video on unlawful orders',
+          url: 'https://www.theguardian.com/us-news/2026/dec/11/mark-kelly-pete-hegseth-punishment',
+          publisher: 'The Guardian',
+          date: 'Dec 11, 2026'
+        }
+      ],
+      bullets: [
+        'D.C. Circuit voted 2–1 in Kelly v. Hegseth to preserve an injunction blocking Pentagon censure and retirement demotion proceedings.',
+        'Majority held Sen. Mark Kelly’s civilian remarks on refusing unlawful orders are protected by the First Amendment.',
+        'Defense Secretary Pete Hegseth pledged to appeal the decision to the U.S. Supreme Court.'
+      ],
+      tags: ['Mark Kelly', 'D.C. Circuit', 'First Amendment', 'Pentagon', 'Courts & Accountability']
+    },
     {
       "id": "judge-keeps-east-potomac-park-golf-course-open",
       "title": "Judge orders East Potomac Park and golf course to stay open",
@@ -3921,6 +4291,120 @@ Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SD
     }
   ],
   'Politics': [
+    {
+      id: 'trump-g20-miami-summit-us-india-trade-pact-dec-2026',
+      title: 'Trump Hosts G20 Leaders’ Summit in Miami, Unveils Interim U.S.–India Trade Pact With Modi',
+      kicker: 'DIPLOMACY • G20 MIAMI',
+      summary: 'Hosting world leaders at Trump National Doral Miami on December 14–15, President Donald Trump and Indian Prime Minister Narendra Modi announced the substantial conclusion of an Interim Bilateral Trade Agreement as Washington also pressed trade-truce talks with China.',
+      body: `MIAMI — President Donald Trump convened the 21st G20 Leaders’ Summit at his Trump National Doral resort near Miami on December 14–15, using the first U.S.-hosted G20 gathering since 2009 to unveil an Interim Bilateral Trade Agreement with Indian Prime Minister Narendra Modi and press high-stakes trade talks with Chinese President Xi Jinping.
+
+In a joint announcement on the summit sidelines Monday, the United States and India confirmed the substantial conclusion of interim trade negotiations aimed at lowering tariff friction and accelerating bilateral commerce toward a $500 billion target by 2030, according to the U.S. Embassy in India.
+
+### Trade Diplomacy and Bilateral Meetings
+
+Alongside the India agreement, Trump held sideline sessions with Xi Jinping in an effort to extend an expiring tariff truce while navigating congressional scrutiny over advanced semiconductor exports, CBS News reported. The president also met with Turkish President Recep Tayyip Erdoğan and Vietnamese leaders on defense and commercial arrangements.
+
+- The Miami summit marks the first time South Florida has hosted the G20 and the first U.S. G20 presidency since 2009.
+- Washington and New Delhi finalized the core framework of an Interim Bilateral Trade Agreement toward a $500B 2030 trade goal.
+- Security closures along a 70-mile corridor of Florida’s Turnpike caused major traffic delays across Miami-Dade and Broward counties.
+
+### Domestic Backdrop After Averted Shutdown
+
+Trump arrived in South Florida days after signing H.R. 1520 into law on December 11 following an 82–14 Senate vote, averting a partial federal government shutdown and extending agency appropriations through March 19, 2027—setting up the next fiscal battle once the newly elected Democratic Congress convenes in January.`,
+      category: 'Politics',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'White House & Foreign Policy Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 15, 2026',
+      publishedTime: '2026-12-15T08:00:00.000Z',
+      readTime: '5 min read',
+      imageUrl: '/images/news/trump-g20-miami-summit-us-india-trade-pact-dec-2026.webp',
+      imageCaption: 'World leaders gather for the G20 Miami 2026 family photograph at Trump National Doral Miami on December 14, 2026.',
+      imageCredit: 'UK Prime Minister’s Office / Wikimedia Commons (OGL 3)',
+      sources: [
+        {
+          label: 'United States and India Reach Substantial Conclusion of Interim Bilateral Trade Agreement Negotiations',
+          url: 'https://in.usembassy.gov/united-states-and-india-reach-substantial-conclusion-of-interim-bilateral-trade-agreement-negotiations/',
+          publisher: 'U.S. Embassy & Consulates in India (usembassy.gov)',
+          date: 'Dec 14, 2026'
+        },
+        {
+          label: 'Congressional Bill H.R. 1520 Signed Into Law',
+          url: 'https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/',
+          publisher: 'The White House (whitehouse.gov)',
+          date: 'Dec 11, 2026'
+        },
+        {
+          label: 'Trump hosts world leaders at G20 summit in Doral, Florida',
+          url: 'https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/',
+          publisher: 'CBS News',
+          date: 'Dec 14, 2026'
+        }
+      ],
+      bullets: [
+        'President Trump hosted G20 leaders at Trump National Doral Miami on December 14–15, the first U.S. G20 summit since 2009.',
+        'U.S. and India announced substantial conclusion of an Interim Bilateral Trade Agreement targeting $500B in trade by 2030.',
+        'Summit followed Friday’s enactment of stopgap spending bill H.R. 1520, keeping federal agencies funded through March 19, 2027.'
+      ],
+      tags: ['G20 Miami', 'Donald Trump', 'U.S.-India Trade', 'Foreign Policy', 'Politics']
+    },
+    {
+      id: 'trump-open-to-waiving-executive-privilege-lutnick-nvidia-testimony',
+      title: 'Trump Open to Waiving Executive Privilege for Lutnick Testimony on Nvidia Chip Exports',
+      kicker: 'CAPITOL HILL • EXPORT CONTROLS',
+      summary: 'President Donald Trump signaled willingness to waive executive privilege so Commerce Secretary Howard Lutnick can testify freely before the Senate Banking Committee on Nvidia AI chip export oversight and alleged smuggling intermediaries.',
+      body: `WASHINGTON — President Donald Trump said he is open to waiving executive privilege to allow Commerce Secretary Howard Lutnick to testify without restriction before Congress, as bipartisan Senate investigators intensify scrutiny over how advanced Nvidia artificial intelligence chips reached entities tied to China.
+
+The development comes ahead of Lutnick’s sworn appearance before the Senate Banking Committee, where Chairman Tim Scott, Ranking Member Elizabeth Warren, and a bipartisan group of lawmakers have demanded answers over export-control enforcement and Commerce Department licensing delays, CBS News reported.
+
+### Bipartisan Pressure Over AI Chip Diversion
+
+Committee members have pressed the Commerce Department over alleged smuggling networks—including Singapore-linked cloud intermediary Megaspeed—accused of routing restricted high-end AI semiconductors to Chinese technology and military end-users in violation of U.S. export rules.
+
+- Bipartisan Senate Banking Committee members urged Lutnick to detail steps taken to halt unauthorized diversions of advanced Nvidia processors.
+- Lawmakers weighed subpoena enforcement after disputes over whether Lutnick’s testimony would be public or behind closed doors, before agreeing on a public hearing.
+- Trump’s signal on waiving privilege contrasts with broader White House planning led by Chief of Staff Stephen Miller to limit agency cooperation with incoming Democratic House probes in 2027.
+
+### High-Stakes Oversight Precedent
+
+By indicating Lutnick could speak openly about internal policy deliberations, the White House sought to defuse bipartisan anger on the Banking Committee while keeping export-control enforcement under administration control ahead of January’s congressional transition.`,
+      category: 'Politics',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Washington Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 14, 2026',
+      publishedTime: '2026-12-14T19:20:00.000Z',
+      readTime: '4 min read',
+      imageUrl: '/images/news/trump-open-to-waiving-executive-privilege-lutnick-nvidia-testimony.webp',
+      imageCaption: 'U.S. Secretary of Commerce Howard Lutnick, who faces bipartisan Senate Banking Committee questioning over Nvidia AI chip export enforcement.',
+      imageCredit: 'Daniel Torok / Official White House Photo (Public Domain)',
+      sources: [
+        {
+          label: 'Ahead of Public Testimony, Bipartisan Banking Committee Members Call on Lutnick to Prevent Diversion of Advanced AI Chips',
+          url: 'https://www.banking.senate.gov/newsroom/minority/ahead-of-public-testimony-bipartisan-banking-committee-members-call-on-lutnick-to-take-action-to-prevent-diversion-of-advanced-ai-chips/',
+          publisher: 'U.S. Senate Committee on Banking, Housing, and Urban Affairs (banking.senate.gov)',
+          date: 'Dec 2026'
+        },
+        {
+          label: 'Trump says he would waive executive privilege for Howard Lutnick congressional testimony',
+          url: 'https://www.cbsnews.com/news/trump-would-waive-executive-privilege-howard-lutnick-testimony/',
+          publisher: 'CBS News',
+          date: 'Dec 14, 2026'
+        }
+      ],
+      bullets: [
+        'President Trump indicated he is willing to waive executive privilege for Commerce Secretary Howard Lutnick’s testimony.',
+        'Bipartisan Senate Banking Committee members are probing Commerce oversight of advanced Nvidia AI chip exports.',
+        'The public hearing precedes a broader expected clash over congressional subpoenas when Democrats take the House in January.'
+      ],
+      tags: ['Howard Lutnick', 'Senate Banking Committee', 'Nvidia', 'Export Controls', 'Politics']
+    },
     {
       "id": "louisiana-house-runoffs-firment-miguez-win",
       "title": "Firment and Miguez win Louisiana’s final two House races",
@@ -4179,7 +4663,16 @@ Primary Source: [Office of the Clerk, U.S. House of Representatives — Roll Cal
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Dec 7, 2026",
+    "reportingType": "Wire & News Synthesis",
       "readTime": "7 min read",
+    "sources": [
+          {
+                "label": "Chuck Schumer to Step Aside in 2028",
+                "url": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
+                "publisher": "The Guardian",
+                "date": "Dec 6, 2026"
+          }
+    ],
       "imageUrl": "/images/news/chuck-schumer-announces-2028-retirement-at-world-trade-center.webp",
       "imageCaption": "Senate Democratic Leader Chuck Schumer speaks at a podium flanked by the U.S., New York State, and New York City flags after announcing he will not seek reelection in 2028.",
       "imageCredit": "AP Photo / Newyorkerherald Wire",
@@ -4265,7 +4758,22 @@ Primary Source: [Office of the Clerk, U.S. House of Representatives — Roll Cal
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Dec 3, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "6 min read",
+    "sources": [
+          {
+                "label": "Rep. Gabe Vasquez Votes for Legislation to Ban Stock Trading Across All Three Branches",
+                "url": "https://vasquez.house.gov/media/press-releases/rep-gabe-vasquez-votes-legislation-ban-stock-trading-all-three-branches",
+                "publisher": "U.S. House of Representatives (house.gov)",
+                "date": "Dec 2026"
+          },
+          {
+                "label": "House Passes Bill Banning Stock Trading Across Branches of Government",
+                "url": "https://www.washingtonpost.com/politics/2026/12/09/house-passes-bill-banning-stock-trading-all-branches-government/",
+                "publisher": "The Washington Post",
+                "date": "Dec 9, 2026"
+          }
+    ],
       "imageUrl": "/images/news/house-republicans-close-in-on-stricter-three-branch-stock-trading-ban.webp",
       "imageCaption": "Traders work on the floor of the New York Stock Exchange beneath American flags as House Republicans negotiate an expanded federal stock trading ban covering all three branches of government.",
       "imageCredit": "Angela Weiss / AFP / Getty Images",
@@ -4402,7 +4910,16 @@ Primary Source: [Office of the Clerk, U.S. House of Representatives — Roll Cal
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 30, 2026",
+    "reportingType": "Wire & News Synthesis",
       "readTime": "7 min read",
+    "sources": [
+          {
+                "label": "U.S. Says It Destroyed Iranian Sea Drone Attempting to Lay Mines in Strait of Hormuz",
+                "url": "https://www.arabnews.com/middle-east/us-says-it-destroyed-iranian-sea-drone-attempting-to-lay-mines-in-strait-of-hormuz-3014544",
+                "publisher": "Arab News",
+                "date": "Nov 30, 2026"
+          }
+    ],
       "imageUrl": "/images/news/us-forces-destroy-iranian-mine-laying-sea-drone-in-strait-of-hormuz.webp",
       "imageCaption": "Smoke and flames rise from a vessel at sea in the Strait of Hormuz corridor, where U.S. Central Command announced it destroyed an Iranian mine-laying sea drone.",
       "imageCredit": "The Jerusalem Post / Defense Wire",
@@ -4472,7 +4989,16 @@ Primary Source: [Office of the Clerk, U.S. House of Representatives — Roll Cal
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 26, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "7 min read",
+    "sources": [
+          {
+                "label": "Judge AliKhan Blocks FCC Retaliatory Renewal Orders Against ABC Stations",
+                "url": "https://www.theguardian.com/us-news/2026/nov/25/brendan-carr-fcc-abc-licenses",
+                "publisher": "The Guardian",
+                "date": "Nov 25, 2026"
+          }
+    ],
       "imageUrl": "/images/news/federal-judge-alikhan-blocks-trump-administration-fcc-retaliation-against-abc-licenses.webp",
       "imageCaption": "The E. Barrett Prettyman U.S. Courthouse in Washington, where Judge Loren AliKhan enjoined the FCC from pursuing retaliatory license reviews against ABC television affiliates.",
       "tags": [
@@ -4548,7 +5074,16 @@ Primary Source: [Office of the Clerk, U.S. House of Representatives — Roll Cal
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 24, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "7 min read",
+    "sources": [
+          {
+                "label": "Appeals Court Renews Trump Bid for Federal Jurisdiction in New York Case",
+                "url": "https://www.aljazeera.com/news/2026/11/24/appeals-court-renews-trump-bid-for-federal-jurisdiction-in-hush-money-case",
+                "publisher": "Al Jazeera",
+                "date": "Nov 24, 2026"
+          }
+    ],
       "imageUrl": "/images/news/federal-appeals-court-revives-trump-effort-to-transfer-manhattan-criminal-case-to-federal-court.webp",
       "imageCaption": "The Thurgood Marshall United States Courthouse in Lower Manhattan, home to the 2nd U.S. Circuit Court of Appeals, where judges revived Donald Trump's bid for federal jurisdiction.",
       "tags": [
@@ -4579,14 +5114,22 @@ Primary Source: [Office of the Clerk, U.S. House of Representatives — Roll Cal
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Albany Legislative Bureau",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 22, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "8 min read",
+    "sources": [
+          {
+                "label": "Governor Hochul Vetoes New York Food Safety and Chemical Disclosure Act",
+                "url": "https://www.sheppard.com/insights/blogs/governor-hochul-vetoes-new-york-food-safety-and-chemical-disclosure-act",
+                "publisher": "Sheppard Mullin Regulatory Analysis",
+                "date": "Nov 2026"
+          }
+    ],
       "imageUrl": "/images/news/governor-hochul-plans-veto-of-new-york-food-additives-ban-citing-grocery-inflation.webp",
       "imageCaption": "Governor Kathy Hochul addresses legislative priorities during a policy briefing in the State Capitol Red Room in Albany.",
-      "imageCredit": "Photo Illustration / Archive",
-      "tags": [
+            "tags": [
         "Kathy Hochul",
         "Albany",
         "New York State",
@@ -4688,10 +5231,19 @@ Primary Source: [Office of the Clerk, U.S. House of Representatives — Roll Cal
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Washington Bureau",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 19, 2026",
+    "reportingType": "Wire & News Synthesis",
       "readTime": "8 min read",
+    "sources": [
+          {
+                "label": "Democrats Formally Nominate Hakeem Jeffries for Speaker of the House",
+                "url": "https://www.kacu.org/2026-11-18/democrats-formally-nominate-hakeem-jeffries-for-speaker-of-the-house",
+                "publisher": "KACU Public Radio",
+                "date": "Nov 18, 2026"
+          }
+    ],
       "imageUrl": "/images/news/hakeem-jeffries-speaker-nomination.webp",
       "imageCaption": "House Democratic Leader Hakeem Jeffries addresses lawmakers in the Capitol following his nomination as Speaker of the House for the upcoming congressional session.",
       "imageCredit": "Congressional Archive / News Desk",
@@ -5221,9 +5773,94 @@ In Washington, national security officials convened in the White House Situation
       imageUrl: '/images/news/strait-of-hormuz-naval-mine-explosions-damage-oil-tankers-as-washington-weighs-diplomatic-deterrence.jpg',
       commentCount: 18
     }
+,
+    {
+      "id": "us-forces-conduct-retaliatory-strikes-near-qeshm-island-amid-tense-qatari-mediated-iran-negotiations",
+      "title": "U.S. Forces Conduct Retaliatory Strikes Near Qeshm Island Amid Tense Qatari-Mediated Iran Negotiations",
+      "kicker": "DEFENSE & DIPLOMACY • GULF SECURITY",
+      "summary": "American military assets carried out targeted strikes against military radar and missile installations near Qeshm Island after hostile fire was directed at a U.S. aircraft, while negotiators in Doha race against a 48-hour diplomatic clock.",
+      "body": "MANAMA, Bahrain & WASHINGTON — United States Central Command (CENTCOM) confirmed Monday that American naval and air forces conducted precision defensive strikes against targeted Iranian military positions near Qeshm Island in the southern Strait of Hormuz. The strikes, authorized by the White House following an emergency National Security Council briefing, were launched in direct retaliation after an Iranian Islamic Revolutionary Guard Corps (IRGC) surface-to-air missile battery opened fire on an American unmanned reconnaissance aircraft conducting routine international airspace patrol operations over the maritime chokepoint.\n\nAccording to military defense officials speaking on condition of anonymity, American precision-guided ordnance successfully destroyed an air defense radar array and a coastal missile launch station on the perimeter of Qeshm Island without causing civilian casualties or damaging commercial shipping vessels transiting the adjacent navigation channels. The strikes were deliberately calibrated to signal military deterrence while preserving diplomatic off-ramps as intense, indirect negotiations continue across the Persian Gulf in Doha, Qatar.\n\nThe military engagement unfolded against a fragile diplomatic backdrop, as Qatari mediators worked around the clock with American and Iranian envoys to finalize a comprehensive de-escalation framework. Diplomatic sources in the region indicated that Iranian officials had presented a preliminary two-day timeline for implementing mutual maritime guarantees and freezing provocative naval maneuvers in international waters. On social media, President Donald Trump signaled cautious openness to a negotiated resolution, stating that a breakthrough \"could happen\" if Tehran adhered to strict security verification commitments.\n\nEnergy markets experienced immediate tremors following reports of the strikes, with global Brent crude and West Texas Intermediate futures fluctuating sharply as commercial tanker operators reassessed transit risks through the Strait of Hormuz, through which roughly twenty percent of the world’s petroleum consumption flows. The United States Fifth Fleet, headquartered in Bahrain, has augmented destroyer patrols and airborne electronic warfare surveillance along the maritime corridor to safeguard commercial shipping convoys against maritime mine threats and drone swarms.\n\nNational security analysts warn that the coming 48 hours will test the limits of both military deterrence and high-stakes diplomacy. While Washington has demonstrated its readiness to respond swiftly to hostile acts against American forces, regional allies in the Gulf are pressing both nations to avoid a wider military conflagration that could destabilize global commodity markets and trigger broader regional conflict.",
+      "category": "Politics",
+      "edition": [
+        "US & Americas",
+        "Global"
+      ],
+      "author": {
+        "name": "Newyorkerherald Staff",
+        "role": "Editorial Board & Newsroom Desks",
+        "avatar": ""
+      },
+      "publishedAt": "Nov 12, 2026",
+      "readTime": "7 min read",
+      "imageUrl": "/images/news/us-forces-conduct-retaliatory-strikes-near-qeshm-island-amid-tense-qatari-mediated-iran-negotiations.webp",
+      "imageCaption": "A U.S. Navy guided-missile destroyer operates on high alert near the Strait of Hormuz following targeted defensive strikes on Qeshm Island.",
+      "imageCredit": "U.S. Navy / Mass Communication Specialist",
+      "commentCount": 45,
+      "bullets": [
+        "U.S. Central Command executes precision retaliatory strikes against IRGC radar and missile sites near Qeshm Island.",
+        "Action follows surface-to-air missile fire directed at American surveillance aircraft operating over international waters.",
+        "High-stakes indirect negotiations mediated by Qatar in Doha continue with a 48-hour de-escalation framework under evaluation."
+      ],
+      "tags": [
+        "Politics",
+        "Defense",
+        "National Security",
+        "Middle East",
+        "Strait of Hormuz",
+        "Diplomacy"
+      ]
+    }
   ],
 
   'Business & Economy': [
+    {
+      id: 'dow-drops-494-points-ai-jitters-hawkish-fed-dec-2026',
+      title: 'Dow Drops 494 Points as AI Infrastructure Jitters and Hawkish Fed Outlook Weigh on Wall Street',
+      kicker: 'MARKETS • WALL STREET',
+      summary: 'U.S. equities opened the week in the red on Monday, December 14, with the Dow falling 494.33 points to 48,499.55, the S&P 500 dropping 1.15%, and the Nasdaq sliding 1.18% amid AI data-center financing fears and lingering rate-hike anxiety.',
+      body: `NEW YORK — U.S. stocks retreated broadly on Monday, December 14, extending last week’s volatility as renewed skepticism over artificial intelligence data-center financing and a hawkish Federal Reserve policy outlook weighed on investor sentiment.
+
+At the closing bell on Wall Street, the Dow Jones Industrial Average fell **494.33 points** (-1.01%) to **48,499.55**, the S&P 500 declined **1.15%** to **6,984.58**, and the tech-heavy Nasdaq Composite dropped **1.18%** to **23,308.75**, according to market close data.
+
+### AI Capex Scrutiny and Neocloud Pressures
+
+Investor caution deepened around the pace of capital expenditure required to build out hyperscale AI compute clusters and the timeline for software monetization. Shares of neocloud infrastructure operators and semiconductor names came under heavy pressure after reports of project pauses—including financing delays at Nscale’s Anthropic-linked data center—sparked fresh questions about debt-fueled capacity expansion.
+
+- **Dow Jones Industrial Average:** -494.33 pts (-1.01%) to 48,499.55.
+- **S&P 500:** -1.15% to 6,984.58; **Nasdaq Composite:** -1.18% to 23,308.75.
+- Market attention shifted immediately to Oracle’s quarterly earnings after the closing bell and Micron Technology’s upcoming results on December 17.
+
+### Rates and Global Spillover
+
+Monetary policy continued to cap risk appetite following the Federal Reserve’s 25-basis-point rate increase earlier this month and warnings from central bank officials that stubborn inflation could keep additional hikes on the table in 2027. Asian and European benchmarks tracked Wall Street’s slide into Tuesday morning, even as Bank of America’s December Global Fund Manager Survey showed 59% of institutional investors still anticipating a macroeconomic soft landing.`,
+      category: 'Business',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Markets & Economy Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 14, 2026',
+      publishedTime: '2026-12-14T21:30:00.000Z',
+      readTime: '4 min read',
+      imageUrl: '/images/news/dow-drops-494-points-ai-jitters-hawkish-fed-dec-2026.webp',
+      imageCaption: 'The trading floor of the New York Stock Exchange on Wall Street in Lower Manhattan.',
+      imageCredit: 'Carol M. Highsmith / Library of Congress (Public Domain)',
+      sources: [
+        {
+          label: 'Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade',
+          url: 'https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/',
+          publisher: 'The Motley Fool',
+          date: 'Dec 14, 2026'
+        }
+      ],
+      bullets: [
+        'Dow fell 494.33 points (-1.01%) to 48,499.55 on December 14; S&P 500 lost 1.15% and Nasdaq shed 1.18%.',
+        'AI infrastructure financing delays and semiconductor losses dragged down technology and neocloud stocks.',
+        'Investors weighed the Fed’s hawkish rate outlook alongside Oracle’s post-close earnings and Micron’s Dec. 17 report.'
+      ],
+      tags: ['Wall Street', 'Dow Jones', 'Federal Reserve', 'AI Infrastructure', 'Business']
+    },
     {
       "id": "vance-ai-productivity-worker-pay-doral",
       "title": "Vance urges CEOs to share AI productivity gains with workers",
@@ -5590,7 +6227,16 @@ Primary Sources: [U.S. Bureau of Labor Statistics — Consumer Price Index, Nove
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Dec 2, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "6 min read",
+    "sources": [
+          {
+                "label": "November 2026 Manufacturing ISM Report on Business (PMI 55.4%)",
+                "url": "https://www.prnewswire.com/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html",
+                "publisher": "Institute for Supply Management / PR Newswire",
+                "date": "Dec 1, 2026"
+          }
+    ],
       "imageUrl": "/images/news/wall-street-opens-december-higher-as-ism-manufacturing-holds-55-4.webp",
       "imageCaption": "The main trading floor of the New York Stock Exchange on Wall Street, where the S&P 500 rose to 7,404.20 and the Dow closed at 50,935.33 as November ISM manufacturing held at 55.4%.",
       "imageCredit": "Wikimedia Commons / CC BY-SA 4.0",
@@ -5662,7 +6308,16 @@ Primary Sources: [U.S. Bureau of Labor Statistics — Consumer Price Index, Nove
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 30, 2026",
+    "reportingType": "Wire & News Synthesis",
       "readTime": "7 min read",
+    "sources": [
+          {
+                "label": "U.S. Cyber Monday 2026 Online Spending Forecast Exceeds $15 Billion",
+                "url": "https://m.economictimes.com/world/us/americans-are-expected-to-spend-15-billion-online-in-a-single-day-tomorrow-a-new-record-heres-where-the-money-is-going/articleshow/136268716.cms",
+                "publisher": "The Economic Times",
+                "date": "Nov 29, 2026"
+          }
+    ],
       "imageUrl": "/images/news/cyber-monday-2026-poised-to-top-15-billion-first-in-us-history.webp",
       "imageCaption": "An online shopper browses Cyber Week holiday deals on a laptop computer; Adobe Analytics projects U.S. Cyber Monday 2026 e-commerce sales will reach a record $15.1 billion.",
       "imageCredit": "Digital Commerce 360",
@@ -5732,7 +6387,16 @@ Primary Sources: [U.S. Bureau of Labor Statistics — Consumer Price Index, Nove
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 26, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "7 min read",
+    "sources": [
+          {
+                "label": "Personal Income and Outlays, October 2026 (PCE Price Index)",
+                "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-october-2026",
+                "publisher": "U.S. Bureau of Economic Analysis (bea.gov)",
+                "date": "Nov 2026"
+          }
+    ],
       "imageUrl": "/images/news/october-pce-inflation-climbs-to-3-8-percent-roiling-fed-december-rate-outlook.webp",
       "imageCaption": "Wall Street trading desks and Treasury yield screens ahead of the Thanksgiving break following Wednesday's hotter-than-expected 3.8% October PCE inflation report.",
       "tags": [
@@ -5833,14 +6497,13 @@ Primary Sources: [U.S. Bureau of Labor Statistics — Consumer Price Index, Nove
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Wall Street & Global Markets Bureau",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 23, 2026",
       "readTime": "8 min read",
       "imageUrl": "/images/news/wall-street-plunges-into-correction-as-nasdaq-sheds-1225-points-in-global-tech-selloff.webp",
       "imageCaption": "Traders monitor rapidly declining equity indices on the floor of the New York Stock Exchange in Lower Manhattan.",
-      "imageCredit": "Photo Illustration / Archive",
-      "tags": [
+            "tags": [
         "Wall Street",
         "Stock Market",
         "Nasdaq",
@@ -5905,10 +6568,19 @@ Primary Sources: [U.S. Bureau of Labor Statistics — Consumer Price Index, Nove
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Wall Street & Financial Intelligence Desk",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 19, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "8 min read",
+    "sources": [
+          {
+                "label": "Federal Reserve Financial Stability & AI Credit Risk Remarks",
+                "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
+                "publisher": "Board of Governors of the Federal Reserve System (federalreserve.gov)",
+                "date": "Nov 16, 2026"
+          }
+    ],
       "imageUrl": "/images/news/federal-reserve-ai-debt-warning-wall-street.webp",
       "imageCaption": "Federal Reserve Chairman Jerome Powell and the Federal Open Market Committee deliberate at the Marriner S. Eccles Building in Washington.",
       "imageCredit": "Federal Reserve Board Archive",
@@ -6089,7 +6761,16 @@ Primary Sources: [U.S. Bureau of Labor Statistics — Consumer Price Index, Nove
         "avatar": ""
       },
       "publishedAt": "Nov 12, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "7 min read",
+    "sources": [
+          {
+                "label": "Securitize Completes Acquisition of River One",
+                "url": "https://investors.securitize.io/news/news-details/2026/Securitize-Completes-Acquisition-of-River-One-Expanding-Into-6-Trillion-Asset-Backed-Finance-Market/default.aspx",
+                "publisher": "Securitize Investor Relations",
+                "date": "Nov 2026"
+          }
+    ],
       "imageUrl": "/images/news/securitize-acquires-river-one-to-expand-tokenized-lending.webp",
       "imageCaption": "Digital terminal displays real-time yields on tokenized U.S. Treasuries and institutional private credit pools.",
       "imageCredit": "Bloomberg / Michael Nagle",
@@ -6231,7 +6912,16 @@ The energy price shock arrives at an exceptionally delicate juncture for domesti
         "avatar": ""
       },
       "publishedAt": "Nov 12, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "6 min read",
+    "sources": [
+          {
+                "label": "Oracle Announces Pricing of $20 Billion of Common Stock and Senior Notes",
+                "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Pricing-of-20-Billion-of-Common-Stock-and-Senior-Notes/default.aspx",
+                "publisher": "Oracle Investor Relations",
+                "date": "Nov 2026"
+          }
+    ],
       "imageUrl": "/images/news/oracle-prices-historic-20-billion-debt-and-equity-offering-to-finance-massive-ai-cloud-data-center-expansion.webp",
       "imageCaption": "Oracle corporate operations hub in Austin, Texas, where the software giant finalized its landmark $20 billion public capital raise.",
       "imageCredit": "Bloomberg / Michael Short",
@@ -6352,13 +7042,76 @@ Sports finance experts note that the move mirrors a broader institutional trend 
         avatar: ''
       },
       publishedAt: 'Nov 6, 2026',
+    "reportingType": "Document Analysis",
       readTime: '5 min read',
+    "sources": [
+          {
+                "label": "MSG Rangers Becomes New Public Company Following Spin-Off Filing",
+                "url": "https://www.businesswire.com/news/home/20261027555757/en/MSG-Rangers-Becomes-New-Public-Company",
+                "publisher": "Business Wire",
+                "date": "Oct 2026"
+          }
+    ],
       imageUrl: '/images/news/msg-sports-advances-corporate-separation-of-new-york-rangers-to-unlock-pure-play-nhl-franchise-value.jpg',
       commentCount: 4
     }
   ],
 
   'Tech': [
+  {
+    id: 'oracle-cloud-surge-anthropic-post-ipo-lockup-test-dec-2026',
+    title: 'Oracle Cloud Revenue Surges 146% as Anthropic Faces 303-Million-Share Post-IPO Lockup Expiry',
+    kicker: 'TECH & AI • CAPITAL MARKETS',
+    summary: 'Oracle delivered a major boost to enterprise AI infrastructure sentiment after reporting 146% cloud IaaS growth in its Q2 FY27 results late Monday, just as newly public AI leader Anthropic entered Tuesday’s expiration of lockup restrictions covering up to 303 million shares.',
+    body: `SAN FRANCISCO & AUSTIN — Two pivotal stress tests for the artificial intelligence economy converged across public markets over the past 24 hours: Oracle posted blockbuster cloud infrastructure growth after Monday’s closing bell, while frontier AI developer Anthropic confronted its first post-IPO share lockup expiration on Tuesday, December 15.
+
+In its fiscal 2027 second-quarter earnings release after the close on December 14, Oracle beat Wall Street revenue expectations on the strength of surging enterprise AI compute demand, reporting that cloud infrastructure (IaaS) revenue jumped **146%** year-over-year alongside aggressive capital outlays for new data center capacity.
+
+### Oracle’s Cloud Momentum vs. AI Capex Debate
+
+Oracle’s sharp IaaS expansion offered welcome validation for technology investors shaken by earlier December pullbacks in AI infrastructure stocks. Shares climbed in extended trading as cloud bookings underscored durable enterprise demand, even as analysts closely scrutinized the company’s capital spending pace and remaining backlog metrics.
+
+- Oracle reported **146%** year-over-year IaaS cloud growth in Q2 FY27 on December 14, beating top-line forecasts.
+- On December 15, Anthropic reached its initial post-IPO lockup expiration following its mid-November debut, unlocking up to **303 million** restricted shares—worth roughly $37 billion—for potential trading.
+- Market strategists are watching whether institutional buyers absorb Anthropic’s expanded float ahead of its scheduled Nasdaq-100 index inclusion.
+
+### Anthropic’s $37 Billion Float Test
+
+For Anthropic (ANT), Tuesday’s lockup expiry marks one of the largest single-day supply tests for an AI listing this year. With roughly 303 million insider and early-investor shares becoming eligible for sale, traders are treating the stock’s performance alongside Oracle’s cloud results and Micron’s December 17 earnings as a key barometer for Wall Street’s appetite for frontier AI valuations heading into 2027.`,
+    category: 'Tech',
+    edition: ['US & Americas', 'Global'],
+    author: {
+      name: 'Newyorkerherald Staff',
+      role: 'Technology & Markets Desk',
+      avatar: '/images/authors/newyorkerherald_staff.jpg'
+    },
+    publishedAt: 'Dec 15, 2026',
+    publishedTime: '2026-12-15T07:45:00.000Z',
+    readTime: '4 min read',
+    imageUrl: '/images/news/oracle-cloud-surge-anthropic-post-ipo-lockup-test-dec-2026.webp',
+    imageCaption: 'Oracle Corporation headquarters in Redwood Shores, California, as cloud IaaS revenue surged 146% in Q2 FY27.',
+    imageCredit: 'Håkan Dahlström / Wikimedia Commons (CC BY 2.0)',
+    sources: [
+      {
+        label: 'Oracle Announces Fiscal 2027 Second Quarter Financial Results',
+        url: 'https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/',
+        publisher: 'Oracle Corporation (oracle.com)',
+        date: 'Dec 14, 2026'
+      },
+      {
+        label: 'Anthropic lockup period timeline: First expiry date and ANT stock impact',
+        url: 'https://www.fastcompany.com/91657690/anthropic-lockup-period-timeline-first-expiry-date-ant-stock-impact',
+        publisher: 'Fast Company',
+        date: 'Dec 15, 2026'
+      }
+    ],
+    bullets: [
+      'Oracle reported 146% cloud IaaS revenue growth in Q2 FY27 after the December 14 close, lifting AI cloud sentiment.',
+      'Anthropic’s first post-IPO lockup expired on December 15, making up to 303 million restricted shares (~$37B) eligible for sale.',
+      'Investors are treating Oracle’s results and Anthropic’s float absorption as twin gauges of 2027 AI market conviction.'
+    ],
+    tags: ['Oracle', 'Anthropic', 'Cloud Computing', 'Artificial Intelligence', 'Tech']
+  },
   {
     id: 'capgemini-report-frontier-ai-cybersecurity-patch-gap-dec-2026',
     title: 'Capgemini Report Warns Frontier AI Is Finding Security Flaws Faster Than Enterprises Can Patch',
@@ -6429,7 +7182,16 @@ Primary Source: [Capgemini Research Institute — Frontier AI and Cybersecurity 
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Dec 8, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "7 min read",
+    "sources": [
+          {
+                "label": "California Assembly Advances Urgent AI Safety Legislation",
+                "url": "https://speaker.asmdc.org/press-releases/20261211-icymi-how-california-assembly-taking-urgent-action-and-leading-nation-ai",
+                "publisher": "Office of the Speaker, California State Assembly",
+                "date": "Dec 11, 2026"
+          }
+    ],
       "imageUrl": "/images/news/california-lawmakers-unveil-ai-safety-bill-to-embed-auditors-in-labs.webp",
       "imageCaption": "An illuminated OpenAI display at a technology conference; California's new legislative package targets frontier developers including OpenAI, Anthropic, Google, Meta, and SpaceX.",
       "imageCredit": "Los Angeles Times / Silicon Valley Press Pool",
@@ -6466,7 +7228,16 @@ Primary Source: [Capgemini Research Institute — Frontier AI and Cybersecurity 
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Dec 7, 2026",
+    "reportingType": "Wire & News Synthesis",
       "readTime": "6 min read",
+    "sources": [
+          {
+                "label": "U.S. NSA Weighs Security Clearance Rules for AI Cryptography Researchers",
+                "url": "https://www.livemint.com/ai/could-ai-crack-encryption-us-nsa-weighs-security-clearance-rules-for-researchers-11796630883426.html",
+                "publisher": "Mint",
+                "date": "Dec 2026"
+          }
+    ],
       "imageUrl": "/images/news/nsa-weighs-security-clearances-for-ai-labs-over-cryptography-research.webp",
       "imageCaption": "The seal of the U.S. National Security Agency, which is weighing security clearance mandates and pre-disclosure rules for frontier AI cryptography research.",
       "imageCredit": "National Security Agency / Tech Wire",
@@ -6503,7 +7274,22 @@ Primary Source: [Capgemini Research Institute — Frontier AI and Cybersecurity 
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Dec 4, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "7 min read",
+    "sources": [
+          {
+                "label": "Joint Statement on Post-Quantum Cryptography",
+                "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+                "publisher": "OpenAI",
+                "date": "Dec 2, 2026"
+          },
+          {
+                "label": "Joint Industry Statement on Accelerating Post-Quantum Cryptography Migration",
+                "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+                "publisher": "Anthropic",
+                "date": "Dec 2, 2026"
+          }
+    ],
       "imageUrl": "/images/news/openai-google-apple-microsoft-urge-post-quantum-encryption-over-ai-risks.webp",
       "imageCaption": "Visitors examine an IBM quantum computing system. Major technology companies and U.S. intelligence agencies warned on December 3, 2026, that rapid AI breakthroughs require accelerating the shift to post-quantum cryptography.",
       "imageCredit": "Ross D. Franklin / Associated Press",
@@ -6539,7 +7325,16 @@ Primary Source: [Capgemini Research Institute — Frontier AI and Cybersecurity 
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Dec 3, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "6 min read",
+    "sources": [
+          {
+                "label": "ChatGPT Dots Documentation & Agent Capabilities",
+                "url": "https://learn.chatgpt.com/docs/dots",
+                "publisher": "OpenAI Documentation",
+                "date": "Nov 2026"
+          }
+    ],
       "imageUrl": "/images/news/openai-rolls-out-proactive-dots-ai-agent-to-chatgpt-plus-subscribers.webp",
       "imageCaption": "An interface preview of OpenAI's autonomous Dots agent managing calendar rescheduling and drafting participant messages inside its virtual workspace.",
       "imageCredit": "OpenAI / TechCrunch",
@@ -6575,7 +7370,16 @@ Primary Source: [Capgemini Research Institute — Frontier AI and Cybersecurity 
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Dec 2, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "7 min read",
+    "sources": [
+          {
+                "label": "AWS and NVIDIA Announce General Availability of Vera Rubin Instances",
+                "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+                "publisher": "NVIDIA Official Blog",
+                "date": "Dec 2026"
+          }
+    ],
       "imageUrl": "/images/news/amazon-and-nvidia-launch-vera-rubin-ultraservers-and-ergo-open-model.webp",
       "imageCaption": "High-density enterprise compute and Nvidia GPU server hardware; at AWS re:Invent, Amazon and Nvidia launched general availability for P7-VeraRubin UltraServers alongside the open-weight Amazon Ergo model.",
       "imageCredit": "Wikimedia Commons / CC BY 4.0",
@@ -6611,7 +7415,16 @@ Primary Source: [Capgemini Research Institute — Frontier AI and Cybersecurity 
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Dec 1, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "8 min read",
+    "sources": [
+          {
+                "label": "Pacing the Frontier: Safety & Pretraining Policy Framework (PDF)",
+                "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+                "publisher": "Anthropic",
+                "date": "Nov 2026"
+          }
+    ],
       "imageUrl": "/images/news/anthropic-delays-next-frontier-ai-pretraining-calls-for-federal-safety-rules.webp",
       "imageCaption": "Anthropic CEO Dario Amodei speaking on stage; Amodei announced a six-week delay to Anthropic's next frontier AI pretraining run alongside a five-part legislative framework.",
       "imageCredit": "New York Times DealBook Summit / TechCrunch",
@@ -6647,7 +7460,16 @@ Primary Source: [Capgemini Research Institute — Frontier AI and Cybersecurity 
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 30, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "7 min read",
+    "sources": [
+          {
+                "label": "The Year Ahead 2026: AI Security and Open Ecosystems",
+                "url": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/the-year-ahead-2026",
+                "publisher": "GatesNotes",
+                "date": "Nov 2026"
+          }
+    ],
       "imageUrl": "/images/news/bill-gates-warns-open-weight-ai-models-threaten-critical-infrastructure.webp",
       "imageCaption": "Microsoft co-founder Bill Gates with European Commission President Ursula von der Leyen in Brussels; Gates warned this weekend that open-weight AI models heighten cyber risks to legacy banks, hospitals, and electrical grids.",
       "imageCredit": "European Commission / Wikimedia Commons",
@@ -6732,7 +7554,7 @@ Primary Source: [Capgemini Research Institute — Frontier AI and Cybersecurity 
         "Shares of newly public frontier AI laboratory Anthropic slipped below their landmark IPO price amid tightening institutional appetite for unprofitable cash burn.",
         "Corporate credit analysts and policy observers flagged mounting scrutiny of hyperscaler bond issuances alongside White House backing for open-weight AI startups."
       ],
-      "body": "Only days after a dramatic boardroom intervention briefly ignited a 31 percent relief surge in **Nvidia** shares, harsh financial gravity reasserted itself across the artificial intelligence sector this week, sending bellwether semiconductor equities tumbling and pushing frontier model developer **Anthropic** below its closely watched public offering price.\n\nAcross midweek pre-holiday trading sessions, **Nvidia** surrendered between 4 and 8 percent, dragging the **VanEck Semiconductor ETF (SMH)** down 3 percent while triggering broad retreats across **Advanced Micro Devices (AMD), Micron Technology**, and **Intel**. Simultaneously, **Anthropic**\u2014which debuted on the New York Stock Exchange earlier this season at a historic $1.5 trillion valuation milestone\u2014slipped beneath its IPO reference mark as institutional asset managers questioned how swiftly frontier subscription revenue can justify astronomical compute outlays.\n\n### Credit Markets Question the Hyperscale CapEx Boom\n\nWhat began earlier this autumn as routine valuation rotation has hardened into a fundamental interrogation of the artificial intelligence sector's balance sheets. Fixed-income analysts in New York noted growing caution among corporate bond buyers toward massive hyperscale debt issuances raised to finance regional power substations, liquid-cooled server campuses, and multi-gigawatt GPU clusters.\n\n\"For two years, public and private markets rewarded tech executives purely for announcing larger data center capital budgets,\" noted Bernstein senior semiconductor analyst Stacy Rasgon. \"Heading into December, bondholders and equity desks are demanding hard evidence of enterprise software monetization\u2014especially with 3.8 percent PCE inflation keeping debt financing costs stubbornly expensive.\"\n\nConcerns extend beyond silicon manufacturers to electric utilities, fiber contractors, and cloud landlords that committed billions in debt capital expecting uninterrupted hyperscale leasing absorption through 2028.\n\n### Open-Weight Politics Intersect With Nvidia\u2019s Washington Moment\n\nAdding political volatility to market uncertainty, industry insiders pointed to sharpening White House and Capitol Hill policy clashes over **open-weight artificial intelligence models** versus proprietary closed-weight labs such as OpenAI and Anthropic.\n\nTechnology policy analysts noted that administration officials have increasingly championed open-weight model distribution\u2014allowing domestic startups and university labs to customize and deploy advanced model weights on local hardware\u2014framing open ecosystems as essential to preventing monopoly concentration while maintaining U.S. hardware demand. That strategic debate has become tightly intertwined with political scrutiny surrounding Nvidia\u2019s export compliance ahead of CEO Jensen Huang\u2019s scheduled congressional testimony on **December 3**.\n\nWith U.S. equity exchanges pausing for Thanksgiving before Friday's half-day session, technology fund managers warn that volatility across high-multiple AI stocks is likely to persist until December\u2019s earnings updates and Capitol Hill hearings offer clearer answers on both export regulation and enterprise AI return on investment."
+      "body": "Only days after a dramatic boardroom intervention briefly ignited a 31 percent relief surge in **Nvidia** shares, harsh financial gravity reasserted itself across the artificial intelligence sector this week, sending bellwether semiconductor equities tumbling and pushing frontier model developer **Anthropic** below its closely watched public offering price.\n\nAcross midweek pre-holiday trading sessions, **Nvidia** surrendered between 4 and 8 percent, dragging the **VanEck Semiconductor ETF (SMH)** down 3 percent while triggering broad retreats across **Advanced Micro Devices (AMD), Micron Technology**, and **Intel**. Simultaneously, **Anthropic**\u2014which debuted on the Nasdaq Global Select Market (ANT) earlier this season in an ~$81.34 billion IPO valuing the company near $1.4\u2013$1.5 trillion\u2014slipped beneath its IPO reference mark as institutional asset managers questioned how swiftly frontier subscription revenue can justify astronomical compute outlays.\n\n### Credit Markets Question the Hyperscale CapEx Boom\n\nWhat began earlier this autumn as routine valuation rotation has hardened into a fundamental interrogation of the artificial intelligence sector's balance sheets. Fixed-income analysts in New York noted growing caution among corporate bond buyers toward massive hyperscale debt issuances raised to finance regional power substations, liquid-cooled server campuses, and multi-gigawatt GPU clusters.\n\n\"For two years, public and private markets rewarded tech executives purely for announcing larger data center capital budgets,\" noted Bernstein senior semiconductor analyst Stacy Rasgon. \"Heading into December, bondholders and equity desks are demanding hard evidence of enterprise software monetization\u2014especially with 3.8 percent PCE inflation keeping debt financing costs stubbornly expensive.\"\n\nConcerns extend beyond silicon manufacturers to electric utilities, fiber contractors, and cloud landlords that committed billions in debt capital expecting uninterrupted hyperscale leasing absorption through 2028.\n\n### Open-Weight Politics Intersect With Nvidia\u2019s Washington Moment\n\nAdding political volatility to market uncertainty, industry insiders pointed to sharpening White House and Capitol Hill policy clashes over **open-weight artificial intelligence models** versus proprietary closed-weight labs such as OpenAI and Anthropic.\n\nTechnology policy analysts noted that administration officials have increasingly championed open-weight model distribution\u2014allowing domestic startups and university labs to customize and deploy advanced model weights on local hardware\u2014framing open ecosystems as essential to preventing monopoly concentration while maintaining U.S. hardware demand. That strategic debate has become tightly intertwined with political scrutiny surrounding Nvidia\u2019s export compliance ahead of CEO Jensen Huang\u2019s scheduled congressional testimony on **December 3**.\n\nWith U.S. equity exchanges pausing for Thanksgiving before Friday's half-day session, technology fund managers warn that volatility across high-multiple AI stocks is likely to persist until December\u2019s earnings updates and Capitol Hill hearings offer clearer answers on both export regulation and enterprise AI return on investment."
     },
     {
       "id": "governor-hochul-signs-five-year-ban-on-ai-chatbot-toys-citing-youth-safety-and-privacy",
@@ -6750,7 +7572,16 @@ Primary Source: [Capgemini Research Institute — Frontier AI and Cybersecurity 
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 25, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "6 min read",
+    "sources": [
+          {
+                "label": "New York Governor Signs AI Chatbot Toy Moratorium Bill Into Law",
+                "url": "https://www.toyassociation.org/PressRoom2/News/2026-News/new-york-governor-signs-ai-chatbot-toy-bill-into-law.aspx",
+                "publisher": "The Toy Association",
+                "date": "Nov 2026"
+          }
+    ],
       "imageUrl": "/images/news/governor-hochul-signs-five-year-ban-on-ai-chatbot-toys-citing-youth-safety-and-privacy.webp",
       "imageCaption": "Governor Kathy Hochul during a consumer safety and technology policy briefing in New York, where she signed a first-in-the-nation five-year moratorium on AI chatbot toys for children.",
       "tags": [
@@ -6784,7 +7615,16 @@ Primary Source: [Capgemini Research Institute — Frontier AI and Cybersecurity 
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 24, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "7 min read",
+    "sources": [
+          {
+                "label": "Amazon Announces Decart AI Optimization Acquisition",
+                "url": "https://www.aboutamazon.com/news/company-news/amazon-decart-ai-optimization",
+                "publisher": "About Amazon",
+                "date": "Nov 23, 2026"
+          }
+    ],
       "imageUrl": "/images/news/amazon-acquires-decart-ai-optimization-stack-in-7-5b-deal-for-hyperscale-chip-efficiency.webp",
       "imageCaption": "Server racks housing custom AWS Trainium and Inferentia neural processing units at an Amazon Web Services data center, where Decart's software stack will be integrated.",
       "tags": [
@@ -6815,14 +7655,22 @@ Primary Source: [Capgemini Research Institute — Frontier AI and Cybersecurity 
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Technology & Science Bureau",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 22, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "8 min read",
+    "sources": [
+          {
+                "label": "New York Breaks Ground on Permanent Empire AI Research Computing Center at SUNY Buffalo",
+                "url": "https://www.suny.edu/suny-news/press-releases/11-26/11-19-26-2/empire-ai.html",
+                "publisher": "State University of New York (suny.edu)",
+                "date": "Nov 19, 2026"
+          }
+    ],
       "imageUrl": "/images/news/new-york-breaks-ground-on-500m-permanent-empire-ai-supercomputing-center-suny-buffalo.webp",
       "imageCaption": "Architectural rendering of the permanent Empire AI supercomputing complex under construction at the University at Buffalo campus.",
-      "imageCredit": "Photo Illustration / Archive",
-      "tags": [
+            "tags": [
         "Empire AI",
         "Supercomputing",
         "Artificial Intelligence",
@@ -6836,7 +7684,7 @@ Primary Source: [Capgemini Research Institute — Frontier AI and Cybersecurity 
         "Consortium brings together Columbia, Cornell, NYU, CUNY, SUNY, and the Simons Foundation to guarantee non-commercial access for academic researchers.",
         "Facility integrates closed-loop geothermal cooling and dedicated renewable power contracts to minimize carbon footprint and grid congestion in Western New York."
       ],
-      "body": "BUFFALO, N.Y. \u2014 Amid growing national concern over the monopolization of high-performance artificial intelligence compute by a handful of multinational tech conglomerates, New York State officially launched the physical construction of the nation's most ambitious academic supercomputing initiative on Monday, breaking ground on the permanent headquarters of the Empire AI consortium at the State University of New York (SUNY) at Buffalo.\n\nThe $500-plus million capital endeavor, funded through a blend of state statutory appropriations and private philanthropic commitments led by the Simons Foundation and Bloomberg Philanthropies, is designed to house *Empire AI Gamma*\u2014a sovereign, next-generation computing cluster engineered to deliver unprecedented processing power exclusively for public-interest scientific discovery.\n\nWhen fully operational in early 2027, the facility will provide vetted researchers across New York's premier public and private universities\u2014including Columbia University, Cornell University, New York University (NYU), the City University of New York (CUNY), the University of Rochester, and the sprawling 64-campus SUNY system\u2014with direct, subsidized access to the bleeding-edge graphic processing units (GPUs) and specialized optical interconnects required to train multi-billion-parameter foundation models.\n\n\"For the past three years, the American scientific research enterprise has faced an existential crisis: our brilliant graduate students, public health epidemiologists, and climate modelers have been systematically locked out of cutting-edge artificial intelligence research simply because private venture-backed hyperscalers purchased all available compute capacity,\" stated SUNY Chancellor John B. King Jr. during the groundbreaking ceremony on the university's North Campus in Amherst. \"Empire AI fundamentally rewrites that dynamic. We are building a public utility for the human mind\u2014ensuring that the algorithms shaping our future are developed not in secret corporate boardrooms for immediate monetization, but in transparent academic laboratories dedicated to the common good.\"\n\nArchitectural blueprints for the 65,000-square-foot facility highlight advanced environmental engineering designed to address the severe energy and water consumption footprints that have made conventional commercial data centers controversial. The complex incorporates a closed-loop closed-circuit liquid cooling system utilizing regional geothermal heat-exchange wells, paired with direct high-voltage power contracts secured through the New York Power Authority's Niagara hydroelectric project, ensuring that the supercomputer operates on 100% carbon-free power from its first initialization cycle.\n\nInitial research grants earmarked for the facility focus on critical urban and regional challenges facing New Yorkers. Early compute allocations will empower computational biology teams at Roswell Park Comprehensive Cancer Center and Weill Cornell Medicine to model targeted cellular therapies for treatment-resistant leukemia, while civil engineering researchers at Columbia and SUNY Stony Brook will utilize neural simulation engines to model real-time coastal storm surges and flood mitigation corridors across Long Island Sound and the New York Harbor.\n\nThe groundbreaking also carries profound regional economic implications for Western New York. The Buffalo Niagara region, historically an industrial steel manufacturing capital, has increasingly leveraged its robust electrical grid capacity, cooler climate, and world-class academic institutions to transform itself into a northern tech and research corridor. Local officials project that Empire AI will generate more than 600 high-skilled software engineering, network operations, and data science positions, while incubating dozens of open-source artificial intelligence spin-off enterprises.\n\nFederal science administrators in Washington are closely watching New York's consortium model as potential federal blueprint. National Science Foundation officials attending the Buffalo ceremony noted that as Congress debates the structure of a proposed National Artificial Intelligence Research Resource (NAIRR), New York's cooperative institutional framework represents the most viable operational model for preserving American scientific preeminence while upholding rigorous ethical and algorithmic bias standards."
+      "body": "BUFFALO, N.Y. \u2014 Amid growing national concern over the monopolization of high-performance artificial intelligence compute by a handful of multinational tech conglomerates, New York State officially launched the physical construction of the nation's most ambitious academic supercomputing initiative on Monday, breaking ground on the permanent headquarters of the Empire AI consortium at the State University of New York (SUNY) at Buffalo.\n\nThe $500-plus million capital endeavor, funded through a blend of state statutory appropriations and private philanthropic commitments led by the Simons Foundation and Bloomberg Philanthropies, is designed to house *Empire AI Gamma*\u2014a sovereign, next-generation computing cluster engineered to deliver unprecedented processing power exclusively for public-interest scientific discovery.\n\nWhen fully operational in late summer 2028, the facility will provide vetted researchers across New York's premier public and private universities\u2014including Columbia University, Cornell University, New York University (NYU), the City University of New York (CUNY), the University of Rochester, and the sprawling 64-campus SUNY system\u2014with direct, subsidized access to the bleeding-edge graphic processing units (GPUs) and specialized optical interconnects required to train multi-billion-parameter foundation models.\n\n\"For the past three years, the American scientific research enterprise has faced an existential crisis: our brilliant graduate students, public health epidemiologists, and climate modelers have been systematically locked out of cutting-edge artificial intelligence research simply because private venture-backed hyperscalers purchased all available compute capacity,\" stated SUNY Chancellor John B. King Jr. during the groundbreaking ceremony on the university's North Campus in Amherst. \"Empire AI fundamentally rewrites that dynamic. We are building a public utility for the human mind\u2014ensuring that the algorithms shaping our future are developed not in secret corporate boardrooms for immediate monetization, but in transparent academic laboratories dedicated to the common good.\"\n\nArchitectural blueprints for the 46,000-square-foot facility highlight advanced environmental engineering designed to address the severe energy and water consumption footprints that have made conventional commercial data centers controversial. The complex incorporates a closed-loop closed-circuit liquid cooling system utilizing regional geothermal heat-exchange wells, paired with direct high-voltage power contracts secured through the New York Power Authority's Niagara hydroelectric project, ensuring that the supercomputer operates on 100% carbon-free power from its first initialization cycle.\n\nInitial research grants earmarked for the facility focus on critical urban and regional challenges facing New Yorkers. Early compute allocations will empower computational biology teams at Roswell Park Comprehensive Cancer Center and Weill Cornell Medicine to model targeted cellular therapies for treatment-resistant leukemia, while civil engineering researchers at Columbia and SUNY Stony Brook will utilize neural simulation engines to model real-time coastal storm surges and flood mitigation corridors across Long Island Sound and the New York Harbor.\n\nThe groundbreaking also carries profound regional economic implications for Western New York. The Buffalo Niagara region, historically an industrial steel manufacturing capital, has increasingly leveraged its robust electrical grid capacity, cooler climate, and world-class academic institutions to transform itself into a northern tech and research corridor. Local officials project that Empire AI will generate more than 600 high-skilled software engineering, network operations, and data science positions, while incubating dozens of open-source artificial intelligence spin-off enterprises.\n\nFederal science administrators in Washington are closely watching New York's consortium model as potential federal blueprint. National Science Foundation officials attending the Buffalo ceremony noted that as Congress debates the structure of a proposed National Artificial Intelligence Research Resource (NAIRR), New York's cooperative institutional framework represents the most viable operational model for preserving American scientific preeminence while upholding rigorous ethical and algorithmic bias standards."
     },
     {
       "id": "new-york-state-launches-empire-ai-supercomputing-cluster-at-suny-buffalo-open-to-public-researchers",
@@ -6851,7 +7699,7 @@ Primary Source: [Capgemini Research Institute — Frontier AI and Cybersecurity 
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Technology & AI Innovation Desk",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 19, 2026",
       "readTime": "6 min read",
@@ -6886,7 +7734,7 @@ Primary Source: [Capgemini Research Institute — Frontier AI and Cybersecurity 
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "San Francisco & Silicon Valley Bureau",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 19, 2026",
       "readTime": "8 min read",
@@ -7072,7 +7920,16 @@ Primary Source: [Capgemini Research Institute — Frontier AI and Cybersecurity 
         "avatar": ""
       },
       "publishedAt": "Nov 9, 2026",
+    "reportingType": "Document Analysis",
       "readTime": "8 min read",
+    "sources": [
+          {
+                "label": "Introducing AlphaProof Code: Formal Verification of Security-Critical Implementations",
+                "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+                "publisher": "Google DeepMind",
+                "date": "Nov 2026"
+          }
+    ],
       "imageUrl": "/images/news/deepmind-alphaproof-code-verifies-signal-encryption-protocol.webp",
       "imageCaption": "Automated formal mathematical verification logic trees displayed on terminal screens inside DeepMind laboratories.",
       "imageCredit": "Google DeepMind Research",
@@ -7233,43 +8090,7 @@ Despite these assurances, regulatory sentiment in Washington and Brussels has ha
       ],
       tags: ['Tech', 'Nvidia', 'AI', 'Antitrust', 'Hugging Face', 'Semiconductors', 'DOJ']
     },
-    {
-      "id": "us-forces-conduct-retaliatory-strikes-near-qeshm-island-amid-tense-qatari-mediated-iran-negotiations",
-      "title": "U.S. Forces Conduct Retaliatory Strikes Near Qeshm Island Amid Tense Qatari-Mediated Iran Negotiations",
-      "kicker": "DEFENSE & DIPLOMACY • GULF SECURITY",
-      "summary": "American military assets carried out targeted strikes against military radar and missile installations near Qeshm Island after hostile fire was directed at a U.S. aircraft, while negotiators in Doha race against a 48-hour diplomatic clock.",
-      "body": "MANAMA, Bahrain & WASHINGTON — United States Central Command (CENTCOM) confirmed Monday that American naval and air forces conducted precision defensive strikes against targeted Iranian military positions near Qeshm Island in the southern Strait of Hormuz. The strikes, authorized by the White House following an emergency National Security Council briefing, were launched in direct retaliation after an Iranian Islamic Revolutionary Guard Corps (IRGC) surface-to-air missile battery opened fire on an American unmanned reconnaissance aircraft conducting routine international airspace patrol operations over the maritime chokepoint.\n\nAccording to military defense officials speaking on condition of anonymity, American precision-guided ordnance successfully destroyed an air defense radar array and a coastal missile launch station on the perimeter of Qeshm Island without causing civilian casualties or damaging commercial shipping vessels transiting the adjacent navigation channels. The strikes were deliberately calibrated to signal military deterrence while preserving diplomatic off-ramps as intense, indirect negotiations continue across the Persian Gulf in Doha, Qatar.\n\nThe military engagement unfolded against a fragile diplomatic backdrop, as Qatari mediators worked around the clock with American and Iranian envoys to finalize a comprehensive de-escalation framework. Diplomatic sources in the region indicated that Iranian officials had presented a preliminary two-day timeline for implementing mutual maritime guarantees and freezing provocative naval maneuvers in international waters. On social media, President Donald Trump signaled cautious openness to a negotiated resolution, stating that a breakthrough \"could happen\" if Tehran adhered to strict security verification commitments.\n\nEnergy markets experienced immediate tremors following reports of the strikes, with global Brent crude and West Texas Intermediate futures fluctuating sharply as commercial tanker operators reassessed transit risks through the Strait of Hormuz, through which roughly twenty percent of the world’s petroleum consumption flows. The United States Fifth Fleet, headquartered in Bahrain, has augmented destroyer patrols and airborne electronic warfare surveillance along the maritime corridor to safeguard commercial shipping convoys against maritime mine threats and drone swarms.\n\nNational security analysts warn that the coming 48 hours will test the limits of both military deterrence and high-stakes diplomacy. While Washington has demonstrated its readiness to respond swiftly to hostile acts against American forces, regional allies in the Gulf are pressing both nations to avoid a wider military conflagration that could destabilize global commodity markets and trigger broader regional conflict.",
-      "category": "Tech",
-      "edition": [
-        "US & Americas",
-        "Global"
-      ],
-      "author": {
-        "name": "Newyorkerherald Staff",
-        "role": "Editorial Board & Newsroom Desks",
-        "avatar": ""
-      },
-      "publishedAt": "Nov 12, 2026",
-      "readTime": "7 min read",
-      "imageUrl": "/images/news/us-forces-conduct-retaliatory-strikes-near-qeshm-island-amid-tense-qatari-mediated-iran-negotiations.webp",
-      "imageCaption": "A U.S. Navy guided-missile destroyer operates on high alert near the Strait of Hormuz following targeted defensive strikes on Qeshm Island.",
-      "imageCredit": "U.S. Navy / Mass Communication Specialist",
-      "commentCount": 45,
-      "bullets": [
-        "U.S. Central Command executes precision retaliatory strikes against IRGC radar and missile sites near Qeshm Island.",
-        "Action follows surface-to-air missile fire directed at American surveillance aircraft operating over international waters.",
-        "High-stakes indirect negotiations mediated by Qatar in Doha continue with a 48-hour de-escalation framework under evaluation."
-      ],
-      "tags": [
-        "Tech",
-        "Defense",
-        "National Security",
-        "Middle East",
-        "Strait of Hormuz",
-        "Diplomacy"
-      ]
-    },
-    {
+        {
       id: 'lawmakers-scrutinize-autonomous-ai-cybersecurity-agents-following-unauthorized-model-exploits',
       title: 'Lawmakers Scrutinize Autonomous AI Cybersecurity Agents Following High-Profile Frontier Network Exploits',
       kicker: 'AI GOVERNANCE & CYBER DEFENSE',
@@ -7347,7 +8168,16 @@ Sociologists and tech policy researchers note that the Menomonie decision marks 
         avatar: ''
       },
       publishedAt: 'Nov 5, 2026',
+    "reportingType": "Wire & News Synthesis",
       readTime: '5 min read',
+    "sources": [
+          {
+                "label": "How a Wisconsin City Battled a Secretive $1.6B AI Data Center Proposal",
+                "url": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/01/wisconsin-city-menomie-meta-datacenter",
+                "publisher": "The Guardian",
+                "date": "Nov 1, 2026"
+          }
+    ],
       imageUrl: '/images/news/midwest-townspeople-halt-multibillion-dollar-ai-data-center-project-in-historic-pushback-against-tech-sprawl.avif',
       commentCount: 9
     },
@@ -7821,7 +8651,7 @@ Source: Broadway News; Essence; Broadhurst Theatre production announcement, Dece
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Arts, Culture & Urban Life Bureau",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 23, 2026",
       "readTime": "8 min read",
@@ -7858,7 +8688,7 @@ Source: Broadway News; Essence; Broadhurst Theatre production announcement, Dece
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Arts & Culture Desk",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 20, 2026",
       "readTime": "5 min read",
@@ -7893,7 +8723,7 @@ Source: Broadway News; Essence; Broadhurst Theatre production announcement, Dece
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Arts & Metropolitan Culture Desk",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 19, 2026",
       "readTime": "7 min read",
@@ -8765,7 +9595,7 @@ Source: NBA box score; CBS Sports; Madison Square Garden postgame reports, Decem
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Sports & Analytics Bureau",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 22, 2026",
       "readTime": "7 min read",
@@ -8836,7 +9666,7 @@ Source: NBA box score; CBS Sports; Madison Square Garden postgame reports, Decem
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Metropolitan Sports Bureau",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 19, 2026",
       "readTime": "7 min read",
@@ -9741,7 +10571,7 @@ Primary Source: [NASA Science — Europa Clipper Captures Earth in Infrared Duri
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Energy & Environmental Science Bureau",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 23, 2026",
       "readTime": "8 min read",
@@ -9778,7 +10608,7 @@ Primary Source: [NASA Science — Europa Clipper Captures Earth in Infrared Duri
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Science & Medicine Desk",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 20, 2026",
       "readTime": "6 min read",
@@ -9813,7 +10643,7 @@ Primary Source: [NASA Science — Europa Clipper Captures Earth in Infrared Duri
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "National Science & Energy Desk",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 19, 2026",
       "readTime": "8 min read",
@@ -10278,6 +11108,55 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
   'Opinion': [
     EDITORIAL4_ARTICLE,
     {
+      id: 'nyc-fare-free-bus-plan-needs-dedicated-funding-editorial',
+      title: 'New York’s Fare-Free Bus Push Needs Real Revenue, Not Wishful Accounting',
+      kicker: 'EDITORIAL • TRANSIT & BUDGETS',
+      summary: 'Riders Alliance’s warning that Mayor Zohran Mamdani’s fare-free bus agenda requires $1.5 billion a year—not $700 million—underscores a basic truth: cutting fares without paying for service will leave working New Yorkers stranded at crowded stops.',
+      body: `NEW YORK — Even the staunchest champions of fare-free public transit are sounding the alarm over City Hall’s math.
+
+On Tuesday, the Riders Alliance—one of New York’s most vocal transit advocacy groups—released a sobering analysis warning that delivering on Mayor Zohran Mamdani’s pledge of "free and fast" city buses will require **$1.5 billion in dedicated annual funding**, more than double the $700 million figure floated during the mayoral campaign. Without that recurring revenue stream, the group cautioned, scrapping the $3 fare could trigger service cuts, bus bunching, and a downward spiral across the Metropolitan Transportation Authority (MTA) network.
+
+### Reliability Matters More Than Slogans
+
+For outer-borough nurses, restaurant workers, and seniors who rely on local buses every day, a free bus that takes 45 minutes to arrive—or passes full stops because headways were trimmed to balance the ledger—is no bargain at all. Fare policy cannot be separated from fleet maintenance, operator hiring, and automated bus-lane enforcement.
+
+- **Close the $800 Million Gap First:** Any fare-free transition must identify durable, legally enacted revenue before fareboxes are turned off.
+- **Protect Capital Modernization:** The MTA already faces mounting pressure over federal formula funding shortfalls and rolling-stock costs; raiding capital reserves to plug operating gaps would repeat the transit mistakes of past decades.
+- **Pair Equity With Speed:** Dedicated busways and signal priority move riders faster—which cuts operating costs per trip and raises ridership simultaneously.
+
+### Governing Beyond the Campaign Trail
+
+Mayor Mamdani’s $8 billion tax-the-rich package faces stiff political resistance in Albany and legitimate economic scrutiny over capital flight. Whether or not lawmakers approve new levies next year, City Hall owes commuters an honest accounting: reliable service comes first, and free transit only works when the check clears.`,
+      category: 'Opinion',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Editorial Board',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 15, 2026',
+      publishedTime: '2026-12-15T08:30:00.000Z',
+      reportingType: 'Opinion',
+      readTime: '4 min read',
+      imageUrl: '/images/news/nyc-fare-free-bus-plan-needs-dedicated-funding-editorial.webp',
+      imageCaption: 'New York City Hall in Lower Manhattan, where Mayor Zohran Mamdani’s fare-free bus proposal faces mounting fiscal scrutiny.',
+      imageCredit: 'MusikAnimal / Wikimedia Commons (CC BY-SA 4.0)',
+      sources: [
+        {
+          label: 'Free Bus, Not a Bus That Sucks: Riders Alliance Releases "High Road to Free Buses" Report',
+          url: 'https://nyc.streetsblog.org/2026/12/15/free-bus-not-a-bus-that-sucks',
+          publisher: 'Streetsblog NYC',
+          date: 'Dec 15, 2026'
+        }
+      ],
+      bullets: [
+        'Riders Alliance estimates free and fast NYC buses need $1.5B annually, more than double Mayor Mamdani’s $700M campaign projection.',
+        'Cutting the $3 fare without guaranteed replacement revenue risks MTA service reductions and longer wait times.',
+        'City Hall and Albany should lock in dedicated operating funds and bus-lane speed upgrades before eliminating fares.'
+      ],
+      tags: ['Opinion', 'Editorial', 'New York City', 'MTA', 'Public Transit', 'Zohran Mamdani']
+    },
+    {
       "id": "new-york-seqra-housing-sprint-proves-permitting-reform-unlocks-4400-homes",
       "title": "New York’s SEQRA Sprint Proves Permitting Reform Unlocks Homes — Now Albany Must Tackle Zoning",
       "kicker": "EDITORIAL • HOUSING & LAND USE",
@@ -10432,7 +11311,16 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Dec 7, 2026",
+    "reportingType": "Opinion",
       "readTime": "6 min read",
+    "sources": [
+          {
+                "label": "U.S. Military Reports Additional Strike on Alleged Drug Boat in Caribbean Sea",
+                "url": "https://www.aljazeera.com/news/2026/12/1/us-military-says-six-killed-in-strike-on-alleged-drug-boat-in-caribbean-sea",
+                "publisher": "Al Jazeera",
+                "date": "Dec 1, 2026"
+          }
+    ],
       "imageUrl": "/images/news/us-caribbean-boat-strikes-legal-and-constitutional-reckoning-at-248-deaths.webp",
       "imageCaption": "An aerial view of the Pentagon, where U.S. defense officials oversee maritime interdiction and kinetic operations across the Caribbean Sea.",
       "imageCredit": "U.S. Defense Archive / Editorial Desk",
@@ -10693,7 +11581,16 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
         "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 26, 2026",
+    "reportingType": "Opinion",
       "readTime": "6 min read",
+    "sources": [
+          {
+                "label": "Judge AliKhan Blocks FCC Retaliatory Renewal Orders Against ABC Stations",
+                "url": "https://www.theguardian.com/us-news/2026/nov/25/brendan-carr-fcc-abc-licenses",
+                "publisher": "The Guardian",
+                "date": "Nov 25, 2026"
+          }
+    ],
       "imageUrl": "/images/news/first-amendment-shield-holds-why-judge-alikhan-injunction-protects-every-newsroom.webp",
       "imageCaption": "Broadcast television antennas rise above Midtown Manhattan; federal courts this week reaffirmed that public airwaves cannot be policed for partisan viewpoint conformity.",
       "tags": [
@@ -10758,14 +11655,13 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
       "author": {
         "name": "Newyorkerherald Editorial Board",
         "role": "Board of Contributors & Commentary",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 23, 2026",
       "readTime": "7 min read",
       "imageUrl": "/images/news/the-rikers-2032-compromise-why-city-halls-realistic-timetable-demands-uncompromising-oversight.webp",
       "imageCaption": "A solitary guard tower overlooking the East River on the perimeter of Rikers Island.",
-      "imageCredit": "Photo Illustration / Archive",
-      "tags": [
+            "tags": [
         "Editorial",
         "Rikers Island",
         "Zohran Mamdani",
@@ -10795,14 +11691,13 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "The Editorial Board",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 20, 2026",
       "readTime": "5 min read",
       "imageUrl": "/images/news/nyc-housing-commercial-compact-opinion.webp",
       "imageCaption": "A neighborhood street corner in Queens where residential apartments sit atop family-owned storefronts.",
-      "imageCredit": "Photo Illustration / Archive",
-      "tags": [
+            "tags": [
         "Editorial",
         "Opinion",
         "Affordable Housing",
@@ -11399,6 +12294,66 @@ export const AUTHORS_DATA: Record<string, AuthorProfile> = {
     articlesCount: 0,
     twitter: '@nyherald_news',
     email: 'newyorkerherald@gmail.com'
+  },
+  'new-york-metro-desk': {
+    slug: 'new-york-metro-desk',
+    name: 'New York Metro Desk',
+    role: 'Municipal Policy, Transit & State Reporting Desk',
+    bureau: 'New York Metro Desk',
+    avatar: '',
+    bio: 'Dedicated desk covering New York City government, MTA transit operations, state budgets, public safety, and regional infrastructure.',
+    beat: 'U.S. & New York Affairs',
+    articlesCount: 0,
+    twitter: '@nyherald_news',
+    email: 'newyorkerherald@gmail.com'
+  },
+  'washington-bureau': {
+    slug: 'washington-bureau',
+    name: 'Washington D.C. Bureau',
+    role: 'Capitol Hill, Federal Agencies & Foreign Policy Desk',
+    bureau: 'Washington D.C. Bureau',
+    avatar: '',
+    bio: 'Coverage of congressional legislation, executive oversight, regulatory agencies, national security, and U.S. diplomacy.',
+    beat: 'Government & Public Institutions',
+    articlesCount: 0,
+    twitter: '@nyherald_news',
+    email: 'newyorkerherald@gmail.com'
+  },
+  'markets-economy-desk': {
+    slug: 'markets-economy-desk',
+    name: 'Markets & Economy Desk',
+    role: 'Capital Markets, Central Bank & Labor Desk',
+    bureau: 'New York Financial Bureau',
+    avatar: '',
+    bio: 'Reporting on Wall Street equities, Federal Reserve monetary policy, inflation releases, corporate filings, and labor economics.',
+    beat: 'Business & Economy',
+    articlesCount: 0,
+    twitter: '@nyherald_news',
+    email: 'newyorkerherald@gmail.com'
+  },
+  'technology-security-desk': {
+    slug: 'technology-security-desk',
+    name: 'Technology & Security Desk',
+    role: 'AI Governance, Cloud & Cybersecurity Desk',
+    bureau: 'Technology & Security Desk',
+    avatar: '',
+    bio: 'Coverage of frontier AI regulation, semiconductor export controls, enterprise cloud infrastructure, and cybersecurity disclosures.',
+    beat: 'Technology & AI',
+    articlesCount: 0,
+    twitter: '@nyherald_news',
+    email: 'newyorkerherald@gmail.com'
+  },
+  'courts-legal-desk': {
+    slug: 'courts-legal-desk',
+    name: 'Courts & Legal Desk',
+    role: 'Federal Dockets, Appellate & DOJ Enforcement Desk',
+    bureau: 'Courts & Legal Desk',
+    avatar: '',
+    bio: 'Document-grounded reporting on U.S. Supreme Court arguments, federal appellate opinions, Justice Department filings, and constitutional litigation.',
+    beat: 'Courts & Accountability',
+    articlesCount: 0,
+    twitter: '@nyherald_news',
+    email: 'newyorkerherald@gmail.com'
   }
 };
 
@@ -11565,12 +12520,12 @@ export const FACT_CHECKS = [
 
 export function getHomepageExecutiveBriefing(): Article[] {
   const ids = [
-    'white-house-withdraws-heidi-overton-nomination-to-lead-fda',
-    'white-house-orders-agencies-to-curb-congressional-testimony',
-    'senator-chris-murphy-hospitalized-after-stroke-bipartisan-well-wishes',
-    'crude-oil-climbs-toward-90-as-global-supply-concerns-mount-over-stalled-middle-east-talks',
-    'hochul-and-mta-press-congress-for-billions-in-transit-funds',
-    'dow-plunges-848-points-as-ai-valuation-anxiety-grips-markets'
+    'dc-circuit-blocks-pentagon-from-punishing-senator-mark-kelly',
+    'nyc-fare-free-bus-plan-needs-dedicated-funding-editorial',
+    'nyc-liang-rally-foley-square-transit-safety',
+    'louisiana-house-runoffs-firment-miguez-win',
+    'vance-ai-productivity-worker-pay-doral',
+    'judge-keeps-east-potomac-park-golf-course-open'
   ];
   const all = getAllArticles();
   return ids.map(id => all.find(a => a.id === id)).filter(Boolean) as Article[];

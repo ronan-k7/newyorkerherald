@@ -17,6 +17,7 @@ function isPrimaryOfficialUrl(url: string): boolean {
     if (
       host.endsWith('.gov') ||
       host.endsWith('.mil') ||
+      host.endsWith('.edu') ||
       host.endsWith('poderjudicial.pr') ||
       host.includes('courtlistener.com') ||
       host.includes('mkepdpio.org')

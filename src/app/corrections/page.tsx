@@ -23,6 +23,21 @@ interface CorrectionEntry {
 const CORRECTIONS_LOG: CorrectionEntry[] = [
   {
     date: 'Dec 15, 2026',
+    scope: 'Second-Pass Legacy Archive Audit & Story Retirements (HTTP 410)',
+    summary:
+      'Completed a follow-up factual audit of November 2026 dispatches, retiring six additional articles with HTTP 410 Gone due to verified factual, numerical, or attribution errors, and correcting exchange/timeline errors in two retained items:',
+    details: [
+      '/business/anthropic-debuts-on-new-york-stock-exchange-in-historic-1-5-trillion-ipo — Retired because Anthropic debuted on the Nasdaq Global Select Market under ticker ANT in an ~$81.34B IPO on Nov 19, 2026, not on the New York Stock Exchange under ticker ANTH raising $14.2B.',
+      '/opinion/why-new-yorks-affordability-crisis-requires-bold-action-on-commercial-rent-and-housing-supply — Retired because the commentary relied on two previously retired unsubstantiated claims (the non-existent 38-11 NYC Council commercial rent vote and $3.2B state transit bailout) and misidentified Eric Adams as current NYC mayor.',
+      '/us/deadly-brooklyn-building-collapse-sparks-massive-rescue-operation — Retired because it misstated the Nov 11, 2026 collapse at 1321 Flatbush Avenue (8 fatalities, 18 injuries) as occurring on Nov 18 at Rogers Ave & Clarendon Rd with two fatalities, and misidentified Eric Adams as mayor.',
+      '/us/nyc-orders-emergency-sweeps-160-construction-sites-fatal-flatbush-collapse — Retired because it mischaracterized the 1321 Flatbush Avenue three-story mixed-use building collapse (8 fatalities) as a six-story Church Avenue development collapse killing two workers.',
+      '/us/seven-states-pass-major-constitutional-ballot-amendments — Retired because it falsely reported that California voters approved Proposition 40 (described as a 1% income surcharge) by 58–42%, whereas California voters defeated Proposition 40 (a proposed 5% billionaire wealth tax) on Nov 3, 2026.',
+      '/business/university-engineering-co-op-students-earn-record-99-5m-as-tech-employers-compete-for-applied-talent — Retired because it misattributed the University of Cincinnati’s $99.5M 2025–26 student co-op earnings figure as an aggregate national NACE survey across multiple universities.',
+      'In-place corrections & source expansion: Corrected Empire AI SUNY Buffalo Gamma projected completion from early 2027 to late summer 2028 (46,000-sq-ft facility), corrected Nasdaq listing reference in Nov 26 AI valuations dispatch, reclassified Nov 12 Qeshm Island military strikes from Tech to Politics, removed all remaining legacy sarah_mitchell avatar references, and attached verified primary/news sources across 30+ verified November–December dispatches.',
+    ],
+  },
+  {
+    date: 'Dec 15, 2026',
     scope: 'Archive Fact Verification & Additional Story Retirements (HTTP 410)',
     summary:
       'Retired four additional early-November archive stories after primary-record verification revealed unsubstantiated legislative, regulatory, or timeline claims:',

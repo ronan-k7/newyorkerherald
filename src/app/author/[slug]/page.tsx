@@ -33,14 +33,19 @@ export default function AuthorProfilePage() {
   const streamTopRef = useRef<HTMLDivElement>(null);
 
   const allArticles = getAllArticles();
-  const authorArticles = author 
-    ? allArticles.filter(a => 
-        a.author.name.toLowerCase().includes(author.name.toLowerCase()) || 
-        author.name.toLowerCase().includes(a.author.name.toLowerCase()) ||
-        slug === 'editorial-board' ||
-        slug === 'staff'
-      )
-    : [];
+  const deskFilter = (art: ReturnType<typeof getAllArticles>[number]) => {
+    if (slug === 'editorial-board' || slug === 'staff') return true;
+    if (slug === 'new-york-metro-desk') return art.category === 'US' || art.category === 'U.S. News';
+    if (slug === 'washington-bureau') return art.category === 'Politics' || art.category === 'U.S. Politics';
+    if (slug === 'markets-economy-desk') return art.category === 'Business';
+    if (slug === 'technology-security-desk') return art.category === 'Tech' || art.category === 'Tech & AI';
+    if (slug === 'courts-legal-desk') return art.category === 'Courts & Accountability';
+    return (
+      art.author.name.toLowerCase().includes(author?.name.toLowerCase() || '') ||
+      (author?.name.toLowerCase() || '').includes(art.author.name.toLowerCase())
+    );
+  };
+  const authorArticles = author ? allArticles.filter(deskFilter) : [];
 
   const baseArticles = authorArticles.length > 0 ? authorArticles : allArticles.slice(0, 10);
   const displayArticles = baseArticles.filter(art => {
@@ -118,7 +123,7 @@ export default function AuthorProfilePage() {
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '8px', flexWrap: 'wrap' }}>
                 <span className="aura-pill">
-                  {slug === 'editorial-board' || slug === 'staff' ? 'Editorial Board' : 'Staff Correspondent'}
+                  {slug === 'editorial-board' || slug === 'staff' ? 'Editorial Board' : 'Editorial Desk'}
                 </span>
                 <span style={{ fontSize: '0.68rem', color: 'var(--text-muted)', fontWeight: 600 }}>
                   {baseArticles.length} Dispatches
@@ -141,7 +146,7 @@ export default function AuthorProfilePage() {
 
               <div style={{ display: 'flex', alignItems: 'center', gap: '5px', fontSize: '0.74rem', color: 'var(--text-muted)' }}>
                 <MapPin size={13} color="var(--brand-primary)" />
-                <span>{author.bureau || 'Washington D.C. Bureau'}</span>
+                <span>{author.bureau || 'Digital Editorial Desk'}</span>
               </div>
             </div>
 

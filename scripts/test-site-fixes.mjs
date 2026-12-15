@@ -150,12 +150,18 @@ try {
   const khayaHtml = await (await request('/opinion/why-the-supreme-court-must-preserve-state-authority-in-khaya-v-cook-county')).text();
   assert.match(khayaHtml, /Primary Records &amp; Official Sources/);
   assert.match(khayaHtml, /supremecourt\.gov\/docket\/docketfiles\/html\/public\/25-238\.html/);
-  assert.match(stdHtml, /Source Archive Notice/);
+  assert.match(stdHtml, /Sources &amp; Further Reading/);
   for (const newlyRetired of [
     '/business/wall-street-braces-as-sec-finalizes-stringent-liquidity-rules-for-1-7t-private-credit-funds',
     '/politics/governor-hochul-and-legislative-leaders-unveil-emergency-3-2b-transit-bailout-and-subway-safety-pact',
     '/us/nyc-city-council-passes-landmark-commercial-rent-stabilization-bill-small-business-protections',
     '/tech/new-york-state-launches-empire-ai-supercomputing-cluster-at-suny-buffalo-open-to-public-researchers',
+    '/business/anthropic-debuts-on-new-york-stock-exchange-in-historic-1-5-trillion-ipo',
+    '/opinion/why-new-yorks-affordability-crisis-requires-bold-action-on-commercial-rent-and-housing-supply',
+    '/us/deadly-brooklyn-building-collapse-sparks-massive-rescue-operation',
+    '/us/nyc-orders-emergency-sweeps-160-construction-sites-fatal-flatbush-collapse',
+    '/us/seven-states-pass-major-constitutional-ballot-amendments',
+    '/business/university-engineering-co-op-students-earn-record-99-5m-as-tech-employers-compete-for-applied-talent',
   ]) assert.equal((await request(newlyRetired)).status, 410, newlyRetired);
   assert.doesNotMatch(sitemap, /wall-street-braces-as-sec-finalizes/);
   const louisianaHtml = await (await request('/politics/louisiana-house-runoffs-firment-miguez-win')).text();

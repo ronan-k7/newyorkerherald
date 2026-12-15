@@ -211,7 +211,11 @@ export default function AboutPage() {
                 Ownership, Funding &amp; Editorial Operations
               </h2>
               <p style={{ marginBottom: '12px' }}>
-                <strong>Operating Structure:</strong> Newyorkerherald (<code>newyorkerherald.com</code>, registered November 2026) operates under the imprint <strong>Newyorkerherald Media Group</strong> as an independent, digital-only publication managed remotely by its founding publisher and editorial desk without a separate physical print headquarters or outside corporate parent.
+                <strong>Operating Structure &amp; Jurisdiction:</strong> Newyorkerherald (<code>newyorkerherald.com</code>, registered November 2026) operates under the imprint <strong>Newyorkerherald Media Group</strong> as an independent, digital-only U.S. publication governed under United States law (see{' '}
+                <Link href="/terms-and-conditions" style={{ color: 'var(--brand-primary)', fontWeight: 700 }}>
+                  Terms &amp; Conditions
+                </Link>
+                ), managed remotely by its founding publisher and editorial desk without a separate physical print headquarters or outside corporate parent.
               </p>
               <p style={{ marginBottom: '12px' }}>
                 <strong>Funding &amp; Financial Independence:</strong> The publication is 100% self-funded by its founding publisher. It accepts no venture capital, private-equity ownership, political action committee (PAC) support, partisan subsidies, government grants, or dark-money underwriting. Any future commercial advertising or sponsorship is maintained strictly separate from editorial decision-making.
@@ -220,8 +224,8 @@ export default function AboutPage() {
                 <strong>Standards, Corrections &amp; Methodology:</strong> News dispatches combine primary public-record verification (dockets, statutory filings, and official agency releases) with attributed synthesis of cited reporting, clearly distinguished from labeled Opinion commentary. Factual error reports and standards inquiries are handled through our{' '}
                 <Link href="/contact" style={{ color: 'var(--brand-primary)', fontWeight: 700 }}>
                   Contact &amp; Corrections Desk
-                </Link>
-                , and material updates or removals are recorded publicly on the{' '}
+                </Link>{' '}
+                (<code>newyorkerherald@gmail.com</code>), and material updates or removals are recorded publicly on the{' '}
                 <Link href="/corrections" style={{ color: 'var(--brand-primary)', fontWeight: 700 }}>
                   Corrections &amp; Clarifications Log
                 </Link>
@@ -229,7 +233,65 @@ export default function AboutPage() {
               </p>
             </section>
 
-            {/* Section 8: Independence & Name Clarification */}
+            {/* Section 8: Editorial Masthead & Desk Accountability */}
+            <section id="masthead" style={{ marginBottom: '36px' }}>
+              <h2 className="font-heading" style={{
+                fontSize: '1.45rem',
+                fontWeight: 900,
+                color: 'var(--text-primary)',
+                letterSpacing: '-0.02em',
+                marginBottom: '12px'
+              }}>
+                Editorial Masthead &amp; Desk Accountability
+              </h2>
+              <p style={{ marginBottom: '14px' }}>
+                To reflect our newsroom workflow accurately without inventing outside contributor personas, reporting is published and reviewed under accountable institutional beat desks overseen by the{' '}
+                <Link href="/author/editorial-board" style={{ color: 'var(--brand-primary)', fontWeight: 700 }}>
+                  Newyorkerherald Editorial Board
+                </Link>
+                :
+              </p>
+              <ul style={{ margin: '0 0 14px 0', paddingLeft: '20px', display: 'grid', gap: '8px' }}>
+                <li>
+                  <Link href="/author/new-york-metro-desk" style={{ color: 'var(--brand-primary)', fontWeight: 700 }}>
+                    New York Metro Desk
+                  </Link>{' '}
+                  — Municipal governance, transit, housing, and New York State policy (<code>/us</code>).
+                </li>
+                <li>
+                  <Link href="/author/washington-bureau" style={{ color: 'var(--brand-primary)', fontWeight: 700 }}>
+                    Washington D.C. Bureau
+                  </Link>{' '}
+                  — Capitol Hill legislation, federal agencies, executive oversight, and foreign policy (<code>/politics</code>).
+                </li>
+                <li>
+                  <Link href="/author/markets-economy-desk" style={{ color: 'var(--brand-primary)', fontWeight: 700 }}>
+                    Markets &amp; Economy Desk
+                  </Link>{' '}
+                  — Capital markets, Federal Reserve monetary policy, inflation data, and labor (<code>/business</code>).
+                </li>
+                <li>
+                  <Link href="/author/technology-security-desk" style={{ color: 'var(--brand-primary)', fontWeight: 700 }}>
+                    Technology &amp; Security Desk
+                  </Link>{' '}
+                  — AI governance, cloud infrastructure, export controls, and cybersecurity (<code>/business</code>).
+                </li>
+                <li>
+                  <Link href="/author/courts-legal-desk" style={{ color: 'var(--brand-primary)', fontWeight: 700 }}>
+                    Courts &amp; Legal Desk
+                  </Link>{' '}
+                  — Federal and state dockets, Supreme Court arguments, and DOJ enforcement (<code>/courts</code>).
+                </li>
+                <li>
+                  <Link href="/author/editorial-board" style={{ color: 'var(--brand-primary)', fontWeight: 700 }}>
+                    Editorial Board &amp; Standards Desk
+                  </Link>{' '}
+                  — Labeled Opinion commentary (<code>/opinion</code>), pre-publication source verification, and corrections review (<code>newyorkerherald@gmail.com</code>).
+                </li>
+              </ul>
+            </section>
+
+            {/* Section 9: Independence & Name Clarification */}
             <section style={{ marginBottom: '36px' }}>
               <h2 className="font-heading" style={{
                 fontSize: '1.45rem',
