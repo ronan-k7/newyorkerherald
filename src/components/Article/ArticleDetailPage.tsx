@@ -18,13 +18,15 @@ function isPrimaryOfficialUrl(url: string): boolean {
       host.endsWith('.gov') ||
       host.endsWith('.mil') ||
       host.endsWith('poderjudicial.pr') ||
-      host.includes('courtlistener.com')
+      host.includes('courtlistener.com') ||
+      host.includes('mkepdpio.org')
     ) {
       return true;
     }
     if (
       (host.includes('nacdl.org') && path.includes('getattachment')) ||
-      (host.includes('cdn.noticel.com') && path.endsWith('.pdf'))
+      (host.includes('cdn.noticel.com') && path.endsWith('.pdf')) ||
+      (host.includes('clearinghouse-umich-production.s3.amazonaws.com') && path.startsWith('/media/doc/'))
     ) {
       return true;
     }
@@ -350,7 +352,7 @@ export default function ArticleDetailPage() {
             </div>
 
             {/* Verified Sources Breakdown */}
-            {article.sources && article.sources.length > 0 && (() => {
+            {article.sources && article.sources.length > 0 ? (() => {
               const primarySources = article.sources.filter((s: ArticleSource) => isPrimaryOfficialUrl(s.url));
               const secondarySources = article.sources.filter((s: ArticleSource) => !isPrimaryOfficialUrl(s.url));
               return (
@@ -423,7 +425,27 @@ export default function ArticleDetailPage() {
                   )}
                 </div>
               );
-            })()}
+            })() : (
+              <section
+                aria-label="Source Archive Notice"
+                style={{
+                  marginBottom: '28px',
+                  padding: '14px 16px',
+                  backgroundColor: 'var(--bg-surface-elevated)',
+                  border: '1px solid var(--border-rule)',
+                  borderLeft: '3px solid var(--border-hairline)',
+                  fontSize: '0.8rem',
+                  lineHeight: 1.5,
+                  color: 'var(--text-secondary)'
+                }}
+              >
+                <strong style={{ color: 'var(--text-primary)' }}>Source Archive Notice:</strong>{' '}
+                This archived dispatch does not currently include clickable external source links. Readers seeking primary records or wishing to request a factual review may submit documentation via our{' '}
+                <Link href="/corrections" style={{ color: 'var(--brand-primary)', fontWeight: 700, textDecoration: 'underline' }}>
+                  Corrections &amp; Clarifications Desk
+                </Link>.
+              </section>
+            )}
 
             {/* End of Article Share Bar */}
             <div style={{

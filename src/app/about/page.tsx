@@ -199,7 +199,37 @@ export default function AboutPage() {
               </p>
             </section>
 
-            {/* Section 7: Independence & Name Clarification */}
+            {/* Section 7: Ownership, Funding & Editorial Operations */}
+            <section id="ownership-funding" style={{ marginBottom: '36px' }}>
+              <h2 className="font-heading" style={{
+                fontSize: '1.45rem',
+                fontWeight: 900,
+                color: 'var(--text-primary)',
+                letterSpacing: '-0.02em',
+                marginBottom: '12px'
+              }}>
+                Ownership, Funding &amp; Editorial Operations
+              </h2>
+              <p style={{ marginBottom: '12px' }}>
+                <strong>Operating Structure:</strong> Newyorkerherald (<code>newyorkerherald.com</code>, registered November 2026) operates under the imprint <strong>Newyorkerherald Media Group</strong> as an independent, digital-only publication managed remotely by its founding publisher and editorial desk without a separate physical print headquarters or outside corporate parent.
+              </p>
+              <p style={{ marginBottom: '12px' }}>
+                <strong>Funding &amp; Financial Independence:</strong> The publication is 100% self-funded by its founding publisher. It accepts no venture capital, private-equity ownership, political action committee (PAC) support, partisan subsidies, government grants, or dark-money underwriting. Any future commercial advertising or sponsorship is maintained strictly separate from editorial decision-making.
+              </p>
+              <p>
+                <strong>Standards, Corrections &amp; Methodology:</strong> News dispatches combine primary public-record verification (dockets, statutory filings, and official agency releases) with attributed synthesis of cited reporting, clearly distinguished from labeled Opinion commentary. Factual error reports and standards inquiries are handled through our{' '}
+                <Link href="/contact" style={{ color: 'var(--brand-primary)', fontWeight: 700 }}>
+                  Contact &amp; Corrections Desk
+                </Link>
+                , and material updates or removals are recorded publicly on the{' '}
+                <Link href="/corrections" style={{ color: 'var(--brand-primary)', fontWeight: 700 }}>
+                  Corrections &amp; Clarifications Log
+                </Link>
+                .
+              </p>
+            </section>
+
+            {/* Section 8: Independence & Name Clarification */}
             <section style={{ marginBottom: '36px' }}>
               <h2 className="font-heading" style={{
                 fontSize: '1.45rem',

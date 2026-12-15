@@ -135,8 +135,29 @@ try {
   assert.doesNotMatch(authorHtml, /Columbia School of Journalism/);
   assert.match(authorHtml, /Courts &amp; Politics/);
   const potomacHtml = await (await request('/courts/judge-keeps-east-potomac-park-golf-course-open')).text();
+  assert.match(potomacHtml, /Primary Records &amp; Official Sources/);
+  assert.match(potomacHtml, /clearinghouse-umich-production\.s3\.amazonaws\.com\/media\/doc\/175239\.pdf/);
   assert.match(potomacHtml, /Sources &amp; Further Reading/);
-  assert.doesNotMatch(potomacHtml, /Primary Records &amp; Official Sources/);
+  const milwaukeeHtml = await (await request('/courts/milwaukee-dawah-center-attack-investigation-food-bank')).text();
+  assert.match(milwaukeeHtml, /Primary Records &amp; Official Sources/);
+  assert.match(milwaukeeHtml, /mkepdpio\.org/);
+  const overtonHtml = await (await request('/politics/white-house-withdraws-heidi-overton-nomination-to-lead-fda')).text();
+  assert.match(overtonHtml, /Sources &amp; Further Reading/);
+  assert.match(overtonHtml, /cbsnews\.com/);
+  const raskinHtml = await (await request('/politics/house-democrats-expand-probe-into-donald-trump-jr-1789-capital-venture-fund')).text();
+  assert.match(raskinHtml, /Primary Records &amp; Official Sources/);
+  assert.match(raskinHtml, /democrats-judiciary\.house\.gov/);
+  const khayaHtml = await (await request('/opinion/why-the-supreme-court-must-preserve-state-authority-in-khaya-v-cook-county')).text();
+  assert.match(khayaHtml, /Primary Records &amp; Official Sources/);
+  assert.match(khayaHtml, /supremecourt\.gov\/docket\/docketfiles\/html\/public\/25-238\.html/);
+  assert.match(stdHtml, /Source Archive Notice/);
+  for (const newlyRetired of [
+    '/business/wall-street-braces-as-sec-finalizes-stringent-liquidity-rules-for-1-7t-private-credit-funds',
+    '/politics/governor-hochul-and-legislative-leaders-unveil-emergency-3-2b-transit-bailout-and-subway-safety-pact',
+    '/us/nyc-city-council-passes-landmark-commercial-rent-stabilization-bill-small-business-protections',
+    '/tech/new-york-state-launches-empire-ai-supercomputing-cluster-at-suny-buffalo-open-to-public-researchers',
+  ]) assert.equal((await request(newlyRetired)).status, 410, newlyRetired);
+  assert.doesNotMatch(sitemap, /wall-street-braces-as-sec-finalizes/);
   const louisianaHtml = await (await request('/politics/louisiana-house-runoffs-firment-miguez-win')).text();
   assert.match(louisianaHtml, /Primary Records &amp; Official Sources/);
   assert.match(louisianaHtml, /https:\/\/voterportal\.sos\.la\.gov\/graphical/);
@@ -151,12 +172,18 @@ try {
   assert.ok(robotsMetas.every(tag => !/\bindex\b/i.test(tag)), `404 contains conflicting index directive: ${robotsMetas.join(' | ')}`);
   const correctionsHtml = await (await request('/corrections')).text();
   assert.match(correctionsHtml, /audit-reveals-410m-misallocated/);
+  assert.match(correctionsHtml, /wall-street-braces-as-sec-finalizes/);
   const aboutHtml = await (await request('/about')).text();
+  assert.match(aboutHtml, /id="ownership-funding"/);
+  assert.match(aboutHtml, /100% self-funded/i);
   assert.match(aboutHtml, /no affiliation/i);
   assert.doesNotMatch(aboutHtml, /culture and entertainment, sports, health, and frontier science/i);
+  const editorialPolicyHtml = await (await request('/editorial-policy')).text();
+  assert.match(editorialPolicyHtml, /NYH-ED-2026\.12/);
+  assert.match(homeHtml, /"ownershipFundingInfo":"https:\/\/www\.newyorkerherald\.com\/about#ownership-funding"/);
   assert.doesNotMatch(sitemap, /\/author\/staff/);
   assert.match(newsSitemap, /2026-12-13T17:30:00\.000Z/);
-  console.log('Passed editorial QA, primary sources, 410 retirements, client routes, email contact, API 404, sitemap, avatar, and Dec 15 audit fixes.');
+  console.log('Passed editorial QA, primary sources, 410 retirements, client routes, email contact, API 404, sitemap, avatar, and Dec 15 complete audit fixes.');
 } finally {
 
   if (server && server.exitCode === null) {

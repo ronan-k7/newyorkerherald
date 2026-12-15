@@ -88,6 +88,7 @@ export default function RootLayout({
         },
         publishingPrinciples: `${SITE_URL}/editorial-policy`,
         correctionsPolicy: `${SITE_URL}/corrections`,
+        ownershipFundingInfo: `${SITE_URL}/about#ownership-funding`,
         sameAs: [
           'https://www.instagram.com/newyorker_herald/',
           'https://www.facebook.com/profile.php?id=61595450824941',

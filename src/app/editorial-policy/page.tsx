@@ -20,13 +20,13 @@ export default function EditorialPolicyPage() {
     },
     {
       icon: Award,
-      title: 'Accuracy and Fairness',
-      body: 'We strive to ensure that all published information is accurate, properly sourced, and presented with appropriate context. Our editorial team makes exhaustive efforts to verify facts before publication and update stories promptly when new verified information becomes available.'
+      title: 'Accuracy and Source Separation',
+      body: 'We distinguish primary public records (court filings, dockets, government releases, and statutory data) from secondary news citations. Every sourced article separates "Primary Records & Official Sources" from "Sources & Further Reading" and carries an explicit reporting-type label.'
     },
     {
       icon: AlertCircle,
-      title: 'Corrections Policy',
-      body: 'If an error is identified, we review the matter promptly and transparently make corrections when necessary. Maintaining accuracy and accountability is a core part of our editorial process. Correction notices are documented clearly within the respective article text.'
+      title: 'Corrections & Unverified Story Removal Policy',
+      body: 'When a factual error or sourcing gap is identified, we review it promptly and log significant updates or retirements on our public Corrections & Clarifications Log (/corrections). Stories whose central claims lack traceable documentation are retired with HTTP 410 Gone.'
     },
     {
       icon: MessageSquare,
@@ -83,7 +83,7 @@ export default function EditorialPolicyPage() {
           </h1>
 
           <p style={{ fontSize: '0.95rem', color: 'var(--text-secondary)', margin: 0 }}>
-            Last Updated: November 2026 • Document Ref: <code className="font-mono">NYH-ED-2026.11</code>
+            Last Updated: December 2026 • Document Ref: <code className="font-mono">NYH-ED-2026.12</code>
           </p>
         </div>
 
@@ -175,6 +175,16 @@ export default function EditorialPolicyPage() {
                 <li>
                   <Link href="/about" style={{ color: 'var(--text-secondary)', textDecoration: 'none' }}>
                     → About Us
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/about#ownership-funding" style={{ color: 'var(--brand-primary)', textDecoration: 'none', fontWeight: 700 }}>
+                    → Ownership &amp; Funding Disclosure
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/corrections" style={{ color: 'var(--brand-primary)', textDecoration: 'none', fontWeight: 700 }}>
+                    → Corrections Log
                   </Link>
                 </li>
                 <li>

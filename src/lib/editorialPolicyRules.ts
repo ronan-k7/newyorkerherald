@@ -15,6 +15,10 @@ export const REMOVED_UNVERIFIED_ARTICLE_IDS = new Set<string>([
   'doj-prosecutor-overseeing-trump-foes-probe-abruptly-resigns',
   'the-ai-power-crunch-how-surging-data-center-demand-and-grid-congestion-are-testing-america-s-energy-capacity',
   'investigation-trump-directs-doj-to-probe-incoming-democrats',
+  'wall-street-braces-as-sec-finalizes-stringent-liquidity-rules-for-1-7t-private-credit-funds',
+  'governor-hochul-and-legislative-leaders-unveil-emergency-3-2b-transit-bailout-and-subway-safety-pact',
+  'nyc-city-council-passes-landmark-commercial-rent-stabilization-bill-small-business-protections',
+  'new-york-state-launches-empire-ai-supercomputing-cluster-at-suny-buffalo-open-to-public-researchers',
 ]);
 
 /**

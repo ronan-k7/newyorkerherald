@@ -23,6 +23,18 @@ interface CorrectionEntry {
 const CORRECTIONS_LOG: CorrectionEntry[] = [
   {
     date: 'Dec 15, 2026',
+    scope: 'Archive Fact Verification & Additional Story Retirements (HTTP 410)',
+    summary:
+      'Retired four additional early-November archive stories after primary-record verification revealed unsubstantiated legislative, regulatory, or timeline claims:',
+    details: [
+      '/business/wall-street-braces-as-sec-finalizes-stringent-liquidity-rules-for-1-7t-private-credit-funds — Retired because the SEC did not finalize a 3-2 standalone private-credit liquidity mandate in November 2026 (SEC Release 2026-96 covered proposed private-market retailization amendments).',
+      '/politics/governor-hochul-and-legislative-leaders-unveil-emergency-3-2b-transit-bailout-and-subway-safety-pact — Retired because the reported $3.2B emergency transit bailout accord and quoted legislative remarks could not be corroborated against New York State legislative or MTA public records.',
+      '/us/nyc-city-council-passes-landmark-commercial-rent-stabilization-bill-small-business-protections — Retired because the NYC City Council did not pass a 38-11 commercial rent stabilization statute sent to former Mayor Eric Adams in Nov 2026 (Council advocacy was via state Resolution 496).',
+      '/tech/new-york-state-launches-empire-ai-supercomputing-cluster-at-suny-buffalo-open-to-public-researchers — Retired because the Nov 19, 2026 ceremony was the groundbreaking for the permanent $500M+ Empire AI Research Computing Center at SUNY Buffalo (completion slated for 2028), not a completed operational launch.',
+    ],
+  },
+  {
+    date: 'Dec 15, 2026',
     scope: 'Source Box Labeling, Timestamps, Author Consolidation & Crawl Hygiene',
     summary:
       'Separated primary official/court records ("Primary Records & Official Sources") from secondary media citations ("Sources & Further Reading"), added explicit reporting-type labels, added direct Louisiana Secretary of State election portal sourcing, consolidated duplicate /author/staff into /author/editorial-board (HTTP 308) with exact live dispatch counts, enforced noindex/nofollow on 404 responses, redirected uppercase category URLs to lowercase canonical paths, added staggered real UTC publication times on recent dispatches, aligned About & Schema disclosures, and clarified non-affiliation with The New Yorker and the historic New York Herald.',

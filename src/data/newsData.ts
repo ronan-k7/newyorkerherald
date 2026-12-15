@@ -177,6 +177,14 @@ Yet behind the glamour of Washington, the prestige of presidential proximity and
     "imageCredit": "Reuters / Leah Millis",
     "isInvestigative": false,
     "commentCount": 142,
+    "sources": [
+      {
+        "label": "White House drops Heidi Overton nomination for FDA commissioner",
+        "url": "https://www.cbsnews.com/news/white-house-drops-heidi-overton-fda-commissioner/",
+        "publisher": "CBS News",
+        "date": "Nov 17, 2026"
+      }
+    ],
     "bullets": [
       "White House officially withdraws Dr. Heidi Overton's nomination to lead the Food and Drug Administration.",
       "Bipartisan resistance in the Senate HELP Committee centered on regulatory views and pharmaceutical review benchmarks.",
@@ -1626,6 +1634,12 @@ export const CATEGORY_ARTICLES: Record<string, Article[]> = {
       "imageCredit": "Associated Press via ABC News",
       "sources": [
         {
+          "label": "Milwaukee Police Department Official Press Release — Dec 11, 2026 Shooting Investigation (PDF)",
+          "url": "https://mkepdpio.org/wp-content/uploads/2026/12/Press-release-12.11.26-1.pdf",
+          "publisher": "Milwaukee Police Department PIO",
+          "date": "Dec 11, 2026"
+        },
+        {
           "label": "Milwaukee mosque urges members not to give in to fear as it opens doors a day after deadly attack",
           "url": "https://abcnews.com/US/wireStory/milwaukee-mosque-urges-members-give-fear-opens-doors-138875304",
           "publisher": "Associated Press via ABC News",
@@ -1635,7 +1649,7 @@ export const CATEGORY_ARTICLES: Record<string, Article[]> = {
       "tags": [
         "Milwaukee"
       ],
-      "isInvestigative": true
+      "isInvestigative": false
     },
     {
       "id": "doj-indicts-31-foreign-nationals-in-730m-aca-enrollment-fraud-scheme",
@@ -2039,14 +2053,14 @@ export const CATEGORY_ARTICLES: Record<string, Article[]> = {
       ],
       "author": {
         "name": "Newyorkerherald Staff",
-        "role": "Investigative Reporting Bureau",
-        "avatar": "/images/authors/sarah_mitchell.jpg"
+        "role": "Policy & Oversight Desk",
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 23, 2026",
       "readTime": "8 min read",
       "imageUrl": "/images/news/new-york-regulators-launch-inquiry-into-unannounced-ice-tent-detention-expansion-batavia.webp",
       "imageCaption": "The exterior perimeter of the Buffalo Federal Service Processing Center in Batavia, where state regulators are demanding immediate inspection access.",
-      "imageCredit": "Newyorkerherald / Investigative Unit",
+      "imageCredit": "Photo Illustration / Archive",
       "tags": [
         "ICE",
         "Batavia",
@@ -2707,6 +2721,14 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
       "imageUrl": "/images/news/hochul-proposes-3-billion-tax-hikes-to-fund-universal-child-care.webp",
       "imageCaption": "New York Governor Kathy Hochul visits with young students during an early childhood education event as Albany prepares an $8.5 billion universal child care push.",
       "imageCredit": "New York Governor's Office / Editorial Pool",
+      "sources": [
+        {
+          "label": "Hochul proposes New York tax hikes on wealthy and big corporations to fund universal child care",
+          "url": "https://www.theguardian.com/us-news/2026/dec/07/hochul-new-york-taxes-wealthy-childcare",
+          "publisher": "The Guardian",
+          "date": "Dec 7, 2026"
+        }
+      ],
       "tags": [
         "US",
         "New York",
@@ -2792,6 +2814,14 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
       "imageUrl": "/images/news/mamdani-completes-50m-brooklyn-porous-pavement-flood-project.webp",
       "imageCaption": "Newly installed porous pavement along a Brooklyn curbside lane. City officials say seven miles of permeable surfacing in Borough Park and Sunset Park will absorb up to 32 million gallons of stormwater annually.",
       "imageCredit": "NYC Department of Environmental Protection",
+      "sources": [
+        {
+          "label": "Mayor Mamdani Delivers Seven Miles of Porous Pavement to Protect Brooklyn Neighborhoods From Flooding",
+          "url": "https://www.nyc.gov/site/dep/news/707-26/mayor-mamdani-delivers-seven-miles-porous-pavement-protect-brooklyn-flooding",
+          "publisher": "NYC Department of Environmental Protection",
+          "date": "Dec 4, 2026"
+        }
+      ],
       "tags": [
         "US",
         "New York City",
@@ -2828,6 +2858,19 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
       "imageUrl": "/images/news/mamdani-completes-116th-street-bus-bike-safety-overhaul-in-harlem.webp",
       "imageCaption": "An MTA M116 crosstown bus travels along newly painted red bus lanes at East 116th Street and Second Avenue in East Harlem following completion of New York City's corridor redesign.",
       "imageCredit": "NYC Department of Transportation / Streetsblog Archive",
+      "sources": [
+        {
+          "label": "No More Buses at a Walking Pace: Mayor Mamdani Delivers Faster Service Along 116th Street",
+          "url": "https://www.nyc.gov/mayors-office/news/2026/12/no-more-buses-at-a-walking-pace--mayor-mamdani-delivers-faster-s",
+          "publisher": "NYC Mayor's Office",
+          "date": "Dec 2, 2026"
+        },
+        {
+          "label": "NYC DOT 116th Street Bus and Pedestrian Priority Design Briefing (PDF)",
+          "url": "https://www.nyc.gov/html/dot/downloads/pdf/116-st-morningside-ave-pleasant-ave-cb11-jun2026.pdf",
+          "publisher": "NYC Department of Transportation"
+        }
+      ],
       "tags": [
         "US",
         "New York City",
@@ -2912,6 +2955,14 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
       "imageUrl": "/images/news/mamdani-breaks-ground-on-90m-walter-gladwin-recreation-center-in-bronx.webp",
       "imageCaption": "Architectural rendering of the 40,000-square-foot Walter Gladwin Recreation Center in Tremont, the Bronx, where Mayor Zohran Kwame Mamdani broke ground alongside city and state officials.",
       "imageCredit": "NYC Mayor's Office / Marvel Architects",
+      "sources": [
+        {
+          "label": "Mayor Mamdani Breaks Ground on Major New Recreation Center in the Bronx",
+          "url": "https://www.nyc.gov/mayors-office/news/2026/11/mayor-mamdani-breaks-ground-on-major-new-recreation-center--brin",
+          "publisher": "NYC Mayor's Office",
+          "date": "Nov 30, 2026"
+        }
+      ],
       "tags": [
         "US",
         "New York City",
@@ -3085,6 +3136,20 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
       "readTime": "7 min read",
       "imageUrl": "/images/news/nyc-joins-national-lawsuit-challenging-federal-hud-mixed-status-immigrant-housing-rule.webp",
       "imageCaption": "Tenants and municipal housing advocates rally on the steps of New York City Hall as Mayor Zohran Mamdani announces legal action against federal housing restrictions on mixed-status families.",
+      "sources": [
+        {
+          "label": "New York City Sues Federal Government to Protect Mixed-Status Families in Public Housing",
+          "url": "https://www.nyc.gov/mayors-office/news/2026/11/new-york-city-sues-federal-government-to-protect--mixed-status--",
+          "publisher": "NYC Mayor's Office",
+          "date": "Nov 2026"
+        },
+        {
+          "label": "Attorney General James Sues to Stop Federal Rule Targeting Mixed-Status Housing Households",
+          "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-sues-stop-trump-administration-pushing-thousands-us",
+          "publisher": "New York State Attorney General",
+          "date": "Nov 2026"
+        }
+      ],
       "tags": [
         "New York City",
         "HUD",
@@ -3119,7 +3184,7 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
       "readTime": "8 min read",
       "imageUrl": "/images/news/mayor-mamdani-unveils-comprehensive-146m-blueprint-to-close-rikers-island-by-2032.webp",
       "imageCaption": "City Hall officials and criminal justice reform leaders unveil the 2032 Rikers Island closure timeline in the City Hall Blue Room.",
-      "imageCredit": "Newyorkerherald / City Hall Bureau",
+      "imageCredit": "Photo Illustration / Archive",
       "tags": [
         "New York City",
         "Rikers Island",
@@ -3633,6 +3698,11 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
       "imageCaption": "Golfers at East Potomac in Washington, D.C.",
       "imageCredit": "CBS News",
       "sources": [
+        {
+          "label": "DC Preservation League et al. v. U.S. Department of the Interior et al. (No. 1:26-cv-00477-ACR) — Federal Court Filing (PDF)",
+          "url": "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/175239.pdf",
+          "publisher": "U.S. District Court for the District of Columbia (via Civil Rights Litigation Clearinghouse)"
+        },
         {
           "label": "Judge orders D.C. golf course and park to remain open indefinitely",
           "url": "https://www.cbsnews.com/news/judge-orders-d-c-golf-course-and-park-to-remain-open-indefinitely/",
@@ -4149,6 +4219,20 @@ Primary Source: [Office of the Clerk, U.S. House of Representatives — Roll Cal
       "imageUrl": "/images/news/trump-signs-bipartisan-american-affordability-and-jobs-act-permitting-overhaul.webp",
       "imageCaption": "President Donald Trump signs the Bipartisan American Affordability and Jobs Act into law in Washington, D.C., on December 3, 2026, flanked by bipartisan lawmakers and administration officials.",
       "imageCredit": "Saul Loeb / AFP / Getty Images",
+      "sources": [
+        {
+          "label": "Bill Signing Statement: H.R. 2347 — Bipartisan American Affordability and Jobs Act",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
+          "publisher": "The White House",
+          "date": "Dec 3, 2026"
+        },
+        {
+          "label": "Fact Sheet: President Trump Signs Bipartisan American Affordability and Jobs Act Into Law",
+          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
+          "publisher": "The White House",
+          "date": "Dec 3, 2026"
+        }
+      ],
       "tags": [
         "Politics",
         "Donald Trump",
@@ -4425,6 +4509,14 @@ Primary Source: [Office of the Clerk, U.S. House of Representatives — Roll Cal
       "readTime": "7 min read",
       "imageUrl": "/images/news/house-democrats-expand-probe-into-donald-trump-jr-1789-capital-venture-fund.webp",
       "imageCaption": "Rep. Jamie Raskin, ranking Democrat on the House Judiciary Committee, arrives at Capitol Hill after expanding investigative document demands targeting portfolio companies backed by 1789 Capital.",
+      "sources": [
+        {
+          "label": "Ranking Member Raskin Demands Records From Four Companies Linked to 1789 Capital",
+          "url": "https://democrats-judiciary.house.gov/media-center/press-releases/ranking-member-raskin-demands-records-from-four-companies-linked-to-don-jr-s-1789-capital-that-received-suspiciously-well-timed-government-favors",
+          "publisher": "U.S. House Judiciary Committee Democrats",
+          "date": "Nov 2026"
+        }
+      ],
       "tags": [
         "Congress",
         "Jamie Raskin",
@@ -4493,7 +4585,7 @@ Primary Source: [Office of the Clerk, U.S. House of Representatives — Roll Cal
       "readTime": "8 min read",
       "imageUrl": "/images/news/governor-hochul-plans-veto-of-new-york-food-additives-ban-citing-grocery-inflation.webp",
       "imageCaption": "Governor Kathy Hochul addresses legislative priorities during a policy briefing in the State Capitol Red Room in Albany.",
-      "imageCredit": "Newyorkerherald / Albany Press Pool",
+      "imageCredit": "Photo Illustration / Archive",
       "tags": [
         "Kathy Hochul",
         "Albany",
@@ -4561,7 +4653,7 @@ Primary Source: [Office of the Clerk, U.S. House of Representatives — Roll Cal
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Albany Legislative Bureau",
-        "avatar": "/images/authors/marcus_vance.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 20, 2026",
       "readTime": "7 min read",
@@ -4646,6 +4738,14 @@ Primary Source: [Office of the Clerk, U.S. House of Representatives — Roll Cal
       "imageCredit": "Reuters / Leah Millis",
       "isInvestigative": false,
       "commentCount": 142,
+      "sources": [
+        {
+          "label": "White House drops Heidi Overton nomination for FDA commissioner",
+          "url": "https://www.cbsnews.com/news/white-house-drops-heidi-overton-fda-commissioner/",
+          "publisher": "CBS News",
+          "date": "Nov 17, 2026"
+        }
+      ],
       "bullets": [
         "White House officially withdraws Dr. Heidi Overton's nomination to lead the Food and Drug Administration.",
         "Bipartisan resistance in the Senate HELP Committee centered on regulatory views and pharmaceutical review benchmarks.",
@@ -5004,6 +5104,13 @@ With floor votes scheduled for the upcoming post-election lame-duck congressiona
       imageCaption: 'Extraction and chemical processing facilities operating near Mountain Pass, California.',
       imageCredit: 'Associated Press / Marcio Jose Sanchez',
       commentCount: 14,
+      sources: [
+        {
+          label: 'Bipartisan Critical Minerals & SECURE Minerals Act Legislative Briefing',
+          url: 'https://james.house.gov/news/documentsingle.aspx?DocumentID=1287',
+          publisher: 'U.S. House of Representatives'
+        }
+      ],
       bullets: [
         'Legislation establishes a $4.2B guaranteed procurement stockpile for critical battery and defense minerals.',
         'Long-term price floor contracts incentivize institutional investment in domestic processing facilities.',
@@ -5138,6 +5245,12 @@ In Washington, national security officials convened in the White House Situation
       "imageCaption": "Vice President JD Vance at the G20 Business Roundtable in Doral, Florida, on Saturday.",
       "imageCredit": "Chandan Khanna/AFP/Getty Images via The Guardian",
       "sources": [
+        {
+          "label": "Business Roundtable Announces G20 High-Level Meetings in Doral, Florida",
+          "url": "https://www.businessroundtable.org/business-roundtable-to-host-series-of-high-level-meetings-in-connection-with-the-g20",
+          "publisher": "Business Roundtable",
+          "date": "Dec 2026"
+        },
         {
           "label": "JD Vance warns CEOs that growing economic inequality will lead to US socialism",
           "url": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
@@ -5726,7 +5839,7 @@ Primary Sources: [U.S. Bureau of Labor Statistics — Consumer Price Index, Nove
       "readTime": "8 min read",
       "imageUrl": "/images/news/wall-street-plunges-into-correction-as-nasdaq-sheds-1225-points-in-global-tech-selloff.webp",
       "imageCaption": "Traders monitor rapidly declining equity indices on the floor of the New York Stock Exchange in Lower Manhattan.",
-      "imageCredit": "Newyorkerherald / Financial Markets Desk",
+      "imageCredit": "Photo Illustration / Archive",
       "tags": [
         "Wall Street",
         "Stock Market",
@@ -5757,7 +5870,7 @@ Primary Sources: [U.S. Bureau of Labor Statistics — Consumer Price Index, Nove
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Wall Street & Markets Desk",
-        "avatar": "/images/authors/marcus_vance.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 20, 2026",
       "readTime": "6 min read",
@@ -6708,7 +6821,7 @@ Primary Source: [Capgemini Research Institute — Frontier AI and Cybersecurity 
       "readTime": "8 min read",
       "imageUrl": "/images/news/new-york-breaks-ground-on-500m-permanent-empire-ai-supercomputing-center-suny-buffalo.webp",
       "imageCaption": "Architectural rendering of the permanent Empire AI supercomputing complex under construction at the University at Buffalo campus.",
-      "imageCredit": "Newyorkerherald / SUNY Architectural Consortium",
+      "imageCredit": "Photo Illustration / Archive",
       "tags": [
         "Empire AI",
         "Supercomputing",
@@ -8689,7 +8802,7 @@ Source: NBA box score; CBS Sports; Madison Square Garden postgame reports, Decem
       "author": {
         "name": "Newyorkerherald Staff",
         "role": "Sports Desk & NFL Bureau",
-        "avatar": "/images/authors/marcus_vance.jpg"
+        "avatar": "/images/authors/newyorkerherald_staff.jpg"
       },
       "publishedAt": "Nov 19, 2026",
       "readTime": "6 min read",
@@ -10359,6 +10472,18 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
       "imageUrl": "/images/news/why-the-supreme-court-must-preserve-state-authority-in-khaya-v-cook-county.webp",
       "imageCaption": "The facade of the U.S. Supreme Court in Washington, D.C. During oral arguments in Khaya v. Cook County and Grant v. Higgins, justices weighed whether state and local bans on AR-15-style rifles square with the Second Amendment.",
       "imageCredit": "Katie Barlow / SCOTUSblog",
+      "sources": [
+        {
+          "label": "Supreme Court Docket No. 25-238 — Khaya v. Cook County, Illinois",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-238.html",
+          "publisher": "Supreme Court of the United States"
+        },
+        {
+          "label": "Question Presented — Khaya v. Cook County (No. 25-238) (PDF)",
+          "url": "https://www.supremecourt.gov/qp/25-00238qp.pdf",
+          "publisher": "Supreme Court of the United States"
+        }
+      ],
       "tags": [
         "Opinion",
         "Supreme Court",
@@ -10639,7 +10764,7 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
       "readTime": "7 min read",
       "imageUrl": "/images/news/the-rikers-2032-compromise-why-city-halls-realistic-timetable-demands-uncompromising-oversight.webp",
       "imageCaption": "A solitary guard tower overlooking the East River on the perimeter of Rikers Island.",
-      "imageCredit": "Newyorkerherald / Editorial Archive",
+      "imageCredit": "Photo Illustration / Archive",
       "tags": [
         "Editorial",
         "Rikers Island",
@@ -10676,7 +10801,7 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
       "readTime": "5 min read",
       "imageUrl": "/images/news/nyc-housing-commercial-compact-opinion.webp",
       "imageCaption": "A neighborhood street corner in Queens where residential apartments sit atop family-owned storefronts.",
-      "imageCredit": "Newyorkerherald / Editorial Board",
+      "imageCredit": "Photo Illustration / Archive",
       "tags": [
         "Editorial",
         "Opinion",
