@@ -22,32 +22,32 @@ export const BREAKING_NEWS_ITEMS = [
   {
     "id": "brk-1",
     "kicker": "NEW YORK",
-    "headline": "El Al Boeing 787 and Endeavor Air jet clip tails at JFK Airport",
+    "headline": "Hochul pledges $350M for modern subway fare gates at 50 NYC stations",
     "time": "Dec 15",
-    "url": "/us/jfk-airport-el-al-endeavor-air-tail-collision-dec-2026"
+    "url": "/us/hochul-announces-350m-subway-fare-gates-50-stations-dec-2026"
   },
   {
     "id": "brk-2",
-    "kicker": "COURTS",
-    "headline": "Federal judge dismisses DOJ Espionage Act case against James Comey",
-    "time": "Dec 14",
-    "url": "/courts/judge-dismisses-doj-espionage-act-case-against-james-comey"
+    "kicker": "MARKETS",
+    "headline": "Dow drops 786 points to 47,714, erasing 2026 gains as Nvidia hits low",
+    "time": "Dec 15",
+    "url": "/business/dow-plunges-786-points-erasing-2026-gains-nvidia-low-dec-2026"
   },
   {
     "id": "brk-3",
-    "kicker": "G20 MIAMI",
-    "headline": "Trump and Modi announce interim U.S.–India trade pact at G20 summit",
+    "kicker": "COURTS",
+    "headline": "Judge dismisses DOJ’s $2.1B Medicare fraud suit against UnitedHealth",
     "time": "Dec 15",
-    "url": "/politics/trump-g20-miami-summit-us-india-trade-pact-dec-2026"
+    "url": "/courts/judge-dismisses-doj-2-1b-medicare-fraud-case-unitedhealth-dec-2026"
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#JFKCollision',
-  '#G20Miami',
-  '#ComeyRuling',
-  '#FreeBuses',
-  '#OracleCloud'
+  '#SubwaySafety',
+  '#Dow47714',
+  '#DoralDeclaration',
+  '#OpenAIRegulator',
+  '#UnitedHealth'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -2600,6 +2600,61 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
   ],
   'US': [
     {
+      id: 'hochul-announces-350m-subway-fare-gates-50-stations-dec-2026',
+      title: 'Hochul Pledges $350M for Tamper-Resistant Subway Fare Gates at 50 Additional NYC Stations',
+      kicker: 'NEW YORK • TRANSIT SAFETY',
+      summary: 'Standing at Broadway-Lafayette station alongside MTA CEO Janno Lieber on Tuesday, Governor Kathy Hochul committed $350 million in new state funding to expand modern fare-collection gates to 50 more subway stations following a 35% drop in fare evasion across pilot sites.',
+      body: `NEW YORK — Governor Kathy Hochul and Metropolitan Transportation Authority (MTA) Chair and CEO Janno Lieber unveiled a **$350 million** state investment Tuesday to install modern, tamper-resistant fare gates at 50 additional New York City subway stations, accelerating efforts to curb fare evasion and bolster station security following the fatal beating of Brooklyn chef Jacky Liang.
+
+Speaking at the Broadway-Lafayette station in Lower Manhattan, Hochul said the new funding builds on an existing $1.1 billion MTA modernization program, bringing the total number of upgraded stations to **200 by the end of 2029**—a footprint serving more than 80% of daily subway riders.
+
+### Pilot Results and Priority Stations
+
+MTA officials pointed to a yearlong pilot across 20 stations showing an average **35% reduction in fare evasion** where higher, paddle-style gates replaced traditional waist-high turnstiles.
+
+- Permanent installations will begin at Manhattan’s **72nd Street** station, with Brooklyn’s **Coney Island–Stillwell Avenue** terminal—where suspects in the Liang attack reportedly evaded fares—slated for early 2027.
+- The $350 million state commitment adds 50 stations beyond the 150 previously funded under the MTA’s $1.1 billion capital allocation.
+- By 2029, 200 stations handling over 80% of systemwide ridership are scheduled to receive modern fare barriers.
+
+### Balancing Enforcement and Capital Delivery
+
+"When something works in New York, we double down," Hochul said during the briefing, framing fare-gate modernization as both a revenue-protection measure and a deterrent against violent crime inside the transit system. Transit advocates welcomed the capital commitment while urging the state and City Hall to keep platform staffing, station lighting, and bus-network reliability funded alongside the gate rollout.`,
+      category: 'US',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'New York Metro Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 15, 2026',
+      publishedTime: '2026-12-15T20:15:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/hochul-announces-350m-subway-fare-gates-50-stations-dec-2026.webp',
+      imageCaption: 'A New York City Subway train departs 125th Street as Governor Kathy Hochul pledges $350 million for modern fare gates at 50 additional stations.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'Gov. Hochul announces $350M investment in subway fare gates amid renewed safety concerns',
+          url: 'https://brooklyn.news12.com/gov-hochul-announces-350m-investment-in-subway-fare-gates-amid-renewed-safety-concerns',
+          publisher: 'News 12 Brooklyn',
+          date: 'Dec 15, 2026'
+        },
+        {
+          label: 'Kathy Hochul pledges $350M to subway safety after Jacky Liang’s death',
+          url: 'https://www.clarin.com/us-news/when-something-works-in-new-york-we-double-down-kathy-hochul-pledges-350m-to-subway-safety-after-jacky-liangs-death_0_1TAUwcrTGs.html',
+          publisher: 'Clarín US',
+          date: 'Dec 15, 2026'
+        }
+      ],
+      bullets: [
+        'Governor Kathy Hochul pledged $350M in state funds to add modern fare gates at 50 more NYC subway stations.',
+        'Expansion brings total upgraded stations to 200 by 2029, covering over 80% of daily subway ridership.',
+        'MTA pilot data across 20 stations showed a 35% average drop in fare evasion.'
+      ],
+      tags: ['New York City', 'Subway', 'MTA', 'Kathy Hochul', 'Transit Safety', 'US']
+    },
+    {
       id: 'jfk-airport-el-al-endeavor-air-tail-collision-dec-2026',
       title: 'El Al Boeing 787 and Endeavor Air Jet Clip Tails on JFK Taxiway, Injuring Three',
       kicker: 'NEW YORK • AVIATION',
@@ -3940,6 +3995,104 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
   ],
   'Courts & Accountability': [
     {
+      id: 'judge-dismisses-doj-2-1b-medicare-fraud-case-unitedhealth-dec-2026',
+      title: 'Federal Judge Dismisses DOJ’s $2.1 Billion Medicare Advantage Fraud Suit Against UnitedHealth',
+      kicker: 'FEDERAL COURTS • HEALTHCARE ENFORCEMENT',
+      summary: 'U.S. District Judge Fernando M. Olguin dismissed the Justice Department’s decade-old $2.1 billion False Claims Act suit against UnitedHealth Group, adopting a special master’s finding that federal allegations of systemic Medicare Advantage overbilling were speculative.',
+      body: `LOS ANGELES — A federal judge has thrown out the Justice Department’s long-running **$2.1 billion** civil fraud lawsuit against UnitedHealth Group, dealing a major courtroom defeat to federal prosecutors’ efforts to police Medicare Advantage risk-adjustment billing.
+
+U.S. District Judge Fernando M. Olguin in California entered an order dismissing the whistleblower-initiated False Claims Act suit, adopting a special master’s recommendation that the government’s evidence of systemic diagnostic overbilling failed to establish actionable fraud, Healthcare Dive reported.
+
+### Speculative Overpayment Claims Rejected
+
+Federal prosecutors had accused UnitedHealth of submitting unsupported diagnosis codes for seniors enrolled in Medicare Advantage plans to inflate risk-adjusted federal reimbursements. In recommending dismissal, the court-appointed special master concluded that the government’s statistical extrapolation and sampling arguments did not substantiate widespread false claims.
+
+- The DOJ sought approximately **$2.1 billion** in damages and penalties in the long-running Medicare Advantage litigation.
+- Judge Olguin adopted the special master’s finding that the government’s overpayment evidence was speculative and insufficient to proceed to trial.
+- The ruling marks a significant precedent for health insurers contesting federal risk-adjustment audits and False Claims Act enforcement.
+
+### Broader Impact on Medicare Advantage Oversight
+
+While the dismissal relieves UnitedHealth of a multi-billion-dollar litigation overhang, federal health regulators and congressional oversight committees continue to scrutinize Medicare Advantage coding practices across the managed-care industry.`,
+      category: 'Courts & Accountability',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Courts & Legal Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 15, 2026',
+      publishedTime: '2026-12-15T21:10:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/judge-dismisses-doj-2-1b-medicare-fraud-case-unitedhealth-dec-2026.webp',
+      imageCaption: 'The Robert F. Kennedy Department of Justice Building in Washington as a federal judge dismisses the DOJ’s $2.1B Medicare Advantage suit against UnitedHealth.',
+      imageCredit: 'Wikimedia Commons / Public Domain',
+      sources: [
+        {
+          label: 'Federal judge dismisses DOJ’s $2.1B Medicare fraud case against UnitedHealth',
+          url: 'https://www.healthcaredive.com/news/unitedhealth-doj-medicare-fraud-case-dismissed-ma-overbilling/877337/',
+          publisher: 'Healthcare Dive',
+          date: 'Dec 15, 2026'
+        }
+      ],
+      bullets: [
+        'U.S. District Judge Fernando M. Olguin dismissed the DOJ’s $2.1B False Claims Act case against UnitedHealth Group.',
+        'The court adopted a special master’s finding that government claims of systemic Medicare Advantage overbilling were speculative.',
+        'The decision removes a major multi-billion-dollar legal overhang for the nation’s largest health insurer.'
+      ],
+      tags: ['UnitedHealth', 'DOJ', 'Medicare Advantage', 'Federal Courts', 'Courts & Accountability']
+    },
+    {
+      id: 'doj-presses-dc-circuit-to-lift-hold-on-trump-triumphal-arch-dec-2026',
+      title: 'DOJ Presses D.C. Circuit to Lift Lower-Court Hold on Trump’s Proposed 250-Foot Triumphal Arch',
+      kicker: 'APPELLATE LITIGATION • D.C. CIRCUIT',
+      summary: 'In a 36-page appellate filing, Justice Department attorneys urged the U.S. Court of Appeals for the D.C. Circuit to overturn an injunction blocking construction on President Donald Trump’s proposed 250-foot Washington triumphal arch.',
+      body: `WASHINGTON — Justice Department lawyers asked a federal appeals court to lift a lower-judge’s order halting construction on President Donald Trump’s proposed 250-foot-tall triumphal arch in Washington, D.C., arguing in a 36-page brief that national-security and executive-authority interests justify immediate reversal.
+
+The filing to the U.S. Court of Appeals for the D.C. Circuit contends that the district court improperly blocked administration plans for the monumental structure, going so far as to warn that the capital faces heightened vulnerability without moving forward, The Washington Post reported.
+
+### Separation-of-Powers Dispute Over Federal Landmarks
+
+Preservationists and local plaintiffs who secured the lower-court injunction argued that the administration bypassed mandatory statutory planning, environmental, and historic-preservation reviews before advancing site work.
+
+- DOJ lawyers submitted a 36-page emergency appellate brief urging the D.C. Circuit to stay the construction freeze.
+- Plaintiffs contend federal monument laws and preservation statutes bar unilateral White House construction without congressional and commission approvals.
+- The appeal adds to a growing docket of D.C. federal litigation testing executive control over capital landmarks and public parks.
+
+### Next Steps Before the Appeals Panel
+
+The D.C. Circuit is reviewing the administration’s stay request alongside responses from preservation plaintiffs before deciding whether construction remains frozen pending full merits briefing.`,
+      category: 'Courts & Accountability',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Courts & Legal Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 15, 2026',
+      publishedTime: '2026-12-15T19:30:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/doj-presses-dc-circuit-to-lift-hold-on-trump-triumphal-arch-dec-2026.webp',
+      imageCaption: 'The Lincoln Memorial in Washington, D.C., near proposed federal monument sites at the center of D.C. Circuit litigation.',
+      imageCredit: 'Wikimedia Commons / Public Domain',
+      sources: [
+        {
+          label: 'Justice Dept. asks appeals court to allow Trump’s arch, citing risks of harm, death',
+          url: 'https://www.washingtonpost.com/politics/2026/12/15/justice-dept-asks-appeals-court-allow-trumps-arch-citing-risks-harm-death/',
+          publisher: 'The Washington Post',
+          date: 'Dec 15, 2026'
+        }
+      ],
+      bullets: [
+        'DOJ filed a 36-page brief urging the D.C. Circuit to lift an injunction halting Trump’s proposed 250-foot triumphal arch.',
+        'Preservationists argue the administration bypassed statutory planning and historic-review requirements.',
+        'The appellate court is weighing whether to keep the construction freeze in place during merits review.'
+      ],
+      tags: ['D.C. Circuit', 'DOJ', 'Donald Trump', 'Federal Courts', 'Courts & Accountability']
+    },
+    {
       id: 'judge-dismisses-doj-espionage-act-case-against-james-comey',
       title: 'Federal Judge Dismisses DOJ Espionage Act Case Against Former FBI Director James Comey',
       kicker: 'FEDERAL COURTS • DOJ',
@@ -4291,6 +4444,106 @@ Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SD
     }
   ],
   'Politics': [
+    {
+      id: 'trump-rejects-global-ai-oversight-g20-doral-declaration-dec-2026',
+      title: 'Trump Rejects Global AI Oversight as G20 Leaders Sign Doral Declaration in Miami',
+      kicker: 'WHITE HOUSE • G20 MIAMI',
+      summary: 'Closing out the 2026 G20 Leaders’ Summit at Trump National Doral Miami on Tuesday, President Donald Trump declared that the United States "totally rejects" international AI regulatory regimes as leaders issued the Doral Declaration.',
+      body: `MIAMI — Closing the two-day G20 Leaders’ Summit at his Trump National Doral Miami resort on Tuesday, President Donald Trump declared that the United States "totally rejects" international oversight regimes for artificial intelligence, drawing a sharp line between Washington’s deregulatory stance and European proposals as summit participants adopted the **Doral Declaration**.
+
+During a post-summit news conference on December 15, Trump argued that binding global AI rules would constrain American technological competitiveness, even as he attributed recent stock market volatility and midterm election headwinds to investor anxiety over rapid tech-sector shifts, CBS News reported.
+
+### Doral Declaration and Bilateral Outcomes
+
+The official White House Doral Declaration capped two days of sessions featuring bilateral trade announcements with India and Vietnam, as well as a high-stakes dinner between Trump and Chinese President Xi Jinping aimed at managing tariff and export disputes.
+
+- The White House published the **Doral Declaration** on December 15 summarizing summit commitments on energy, deregulation, and growth.
+- Trump explicitly rejected multilateral AI regulatory bodies, contrasting sharply with domestic proposals pitched the same day in Washington by OpenAI executives.
+- European allies voiced frustration over Washington’s decision to allow Russian President Vladimir Putin to participate via video link while excluding Ukrainian President Volodymyr Zelenskyy.
+
+### Ethics Scrutiny Over Summit Venue
+
+Hosting the first U.S. G20 summit since 2009 at a Trump-owned resort—complete with prominent presidential branding and a gold-plated statue—also renewed ethics criticism from congressional Democrats and government watchdogs in Washington.`,
+      category: 'Politics',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Washington D.C. Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 15, 2026',
+      publishedTime: '2026-12-15T22:00:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/trump-rejects-global-ai-oversight-g20-doral-declaration-dec-2026.webp',
+      imageCaption: 'Trump National Doral Miami, venue for the December 14–15, 2026 G20 Leaders’ Summit and the Doral Declaration.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 3.0',
+      sources: [
+        {
+          label: 'Doral Declaration — Presidential Actions',
+          url: 'https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/',
+          publisher: 'The White House (whitehouse.gov)',
+          date: 'Dec 15, 2026'
+        },
+        {
+          label: 'G20 Summit Miami Doral 2026 Updates',
+          url: 'https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/',
+          publisher: 'CBS News Miami',
+          date: 'Dec 15, 2026'
+        }
+      ],
+      bullets: [
+        'G20 leaders issued the Doral Declaration on December 15 at Trump National Doral Miami.',
+        'President Trump said the U.S. "totally rejects" international AI regulatory regimes.',
+        'The summit’s venue branding and Russia’s video-link inclusion drew ethics and allied criticism.'
+      ],
+      tags: ['G20 Miami', 'Doral Declaration', 'Donald Trump', 'AI Policy', 'Politics']
+    },
+    {
+      id: 'sherrod-brown-sworn-into-senate-narrowing-gop-majority-dec-2026',
+      title: 'Sherrod Brown Sworn Into U.S. Senate, Narrowing GOP Majority in Closing Days of Term',
+      kicker: 'CAPITOL HILL • U.S. SENATE',
+      summary: 'Ohio Democrat Sherrod Brown took the oath of office in the U.S. Senate on Tuesday, trimming the outgoing Republican majority in the final legislative days before the new Congress convenes in January.',
+      body: `WASHINGTON — Ohio Democrat **Sherrod Brown** was sworn into the U.S. Senate on Tuesday, December 15, trimming the Republican Senate majority during the final legislative days of the 2026 lame-duck session ahead of January’s transition to Democratic control.
+
+Brown’s swearing-in slightly shifted the chamber’s floor math just as Senate lawmakers weighed late-session executive nominations, including mounting resistance that stalled Army nominee Gen. Christopher LaNeve over his ties to Defense Secretary Pete Hegseth, the Associated Press and Washington Post reported.
+
+### Lame-Duck Floor Dynamics
+
+With Congress having already enacted stopgap funding (H.R. 1520) through March 19, 2027, the narrowed margin leaves Senate leaders with virtually no room for defections on remaining confirmation votes before the incoming 120th Congress is seated next month.
+
+- Sherrod Brown’s swearing-in reduced the GOP’s remaining Senate margin during the final days of the 2026 session.
+- Separately, Senate opposition stalled the Pentagon’s nomination of Gen. Christopher LaNeve for a senior Army post.
+- House subcommittees continued late-term hearings on workforce training and Pell Grant policy before adjourning.`,
+      category: 'Politics',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Washington D.C. Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 15, 2026',
+      publishedTime: '2026-12-15T20:45:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/sherrod-brown-sworn-into-senate-narrowing-gop-majority-dec-2026.webp',
+      imageCaption: 'Sen. Sherrod Brown (D-Ohio), who was sworn into the U.S. Senate on December 15, 2026, narrowing the outgoing GOP majority.',
+      imageCredit: 'U.S. Senate Photographic Services / Public Domain',
+      sources: [
+        {
+          label: 'Trump G20 and Washington Politics Updates — Dec. 14–15, 2026',
+          url: 'https://apnews.com/live/trump-g20-politics-news-updates-12-14-2026',
+          publisher: 'Associated Press',
+          date: 'Dec 15, 2026'
+        }
+      ],
+      bullets: [
+        'Ohio Democrat Sherrod Brown was sworn into the U.S. Senate on December 15, narrowing the outgoing GOP majority.',
+        'The tighter floor margin complicates remaining lame-duck confirmations before the new Congress convenes in January.',
+        'Senate resistance also stalled the Pentagon’s nomination of Gen. Christopher LaNeve.'
+      ],
+      tags: ['Sherrod Brown', 'U.S. Senate', 'Capitol Hill', 'Congress', 'Politics']
+    },
     {
       id: 'trump-g20-miami-summit-us-india-trade-pact-dec-2026',
       title: 'Trump Hosts G20 Leaders’ Summit in Miami, Unveils Interim U.S.–India Trade Pact With Modi',
@@ -5814,6 +6067,61 @@ In Washington, national security officials convened in the White House Situation
 
   'Business & Economy': [
     {
+      id: 'dow-plunges-786-points-erasing-2026-gains-nvidia-low-dec-2026',
+      title: 'Dow Plunges 786 Points to 47,714, Erasing 2026 Gains as Nvidia Hits Annual Low',
+      kicker: 'MARKETS • WALL STREET',
+      summary: 'U.S. equities tumbled Tuesday, December 15, with the Dow falling 1.62% (~786 points) to 47,714—erasing its remaining 2026 gains—as sticky wholesale inflation data, 4.84% Treasury yields, and a 3.56% drop in Nvidia outweighed Oracle’s 9.86% post-earnings surge.',
+      body: `NEW YORK — Wall Street suffered another sharp sell-off on Tuesday, December 15, sending the **Dow Jones Industrial Average** down **1.62%** (roughly **786 points**) to close at **47,714** and wiping out the blue-chip index’s remaining gains for 2026.
+
+The **S&P 500** fell **1.30%** to **6,893**, while the **Nasdaq Composite** shed **0.87%** to **23,106** as investors digested stubborn Producer Price Index (PPI) inflation figures and a **4.84%** 10-year Treasury yield, according to Nasdaq and Associated Press market data.
+
+### Nvidia Slides to Annual Low While Oracle Surges
+
+Technology hardware stocks bore the brunt of the downturn. **Nvidia** fell **3.56%** to **$119.22**—a fresh annual low—amid persistent anxiety over advanced chip export restrictions and extended payment timelines at major cloud buyers. By contrast, **Oracle** surged **9.86%** after posting **$22.09 billion** in fiscal Q2 revenue fueled by rapid cloud infrastructure growth.
+
+- **Dow Jones Industrial Average:** -1.62% (~786 pts) to 47,714 (erasing 2026 YTD gains).
+- **S&P 500:** -1.30% to 6,893; **Nasdaq Composite:** -0.87% to 23,106.
+- **Nvidia (NVDA):** -3.56% to $119.22; **Oracle (ORCL):** +9.86% on $22.09B Q2 revenue.
+
+### Safe-Haven Rotation Into Gold and Utilities
+
+With wholesale inflation reinforcing the Federal Reserve’s higher-for-longer interest-rate stance, investors rotated into defensive utilities and safe-haven assets, lifting **gold 0.77%** to **$3,693** an ounce.`,
+      category: 'Business',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Markets & Economy Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 15, 2026',
+      publishedTime: '2026-12-15T22:15:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/dow-plunges-786-points-erasing-2026-gains-nvidia-low-dec-2026.webp',
+      imageCaption: 'Wall Street in Lower Manhattan as the Dow Jones Industrial Average fell 786 points to 47,714 on December 15, 2026.',
+      imageCredit: 'Wikimedia Commons / CC BY 2.0',
+      sources: [
+        {
+          label: 'Stock Market Today, Dec. 15: Oracle’s Gains Aren’t Enough to Overcome Sticky Inflation Data',
+          url: 'https://www.nasdaq.com/articles/stock-market-today-dec-15-oracles-gains-arent-enough-overcome-sticky-inflation-data',
+          publisher: 'Nasdaq',
+          date: 'Dec 15, 2026'
+        },
+        {
+          label: 'How major US stock indexes fared Tuesday, 12/15/2026',
+          url: 'https://www.kare11.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-tuesday-12152026/616-558a4f8e-6ccf-40b6-8cbb-cc9eca4ebaa3',
+          publisher: 'Associated Press / KARE 11',
+          date: 'Dec 15, 2026'
+        }
+      ],
+      bullets: [
+        'Dow dropped 1.62% (~786 points) to 47,714 on December 15, erasing its remaining 2026 gains.',
+        'Nvidia fell 3.56% to $119.22, while Oracle jumped 9.86% on $22.09B quarterly revenue.',
+        'Sticky PPI inflation kept the 10-year Treasury yield near 4.84% and lifted gold to $3,693.'
+      ],
+      tags: ['Wall Street', 'Dow Jones', 'Nvidia', 'Oracle', 'Inflation', 'Business']
+    },
+    {
       id: 'dow-drops-494-points-ai-jitters-hawkish-fed-dec-2026',
       title: 'Dow Drops 494 Points as AI Infrastructure Jitters and Hawkish Fed Outlook Weigh on Wall Street',
       kicker: 'MARKETS • WALL STREET',
@@ -7058,6 +7366,55 @@ Sports finance experts note that the move mirrors a broader institutional trend 
   ],
 
   'Tech': [
+  {
+    id: 'openai-proposes-federal-ai-regulatory-agency-washington-dec-2026',
+    title: 'OpenAI Pitches Federal AI Regulatory Agency in Washington With Mandatory Safety Checkpoints',
+    kicker: 'TECH POLICY • ARTIFICIAL INTELLIGENCE',
+    summary: 'OpenAI executives Sam Altman and Greg Brockman visited Washington on Tuesday to propose a dedicated federal AI regulatory agency empowered to enforce pre-deployment safety checkpoints, capability caps, and direct model inspections.',
+    body: `WASHINGTON — OpenAI Chief Executive Sam Altman and President Greg Brockman visited Capitol Hill and federal policy offices on Tuesday, December 15, pitching a formal blueprint for a **federal AI regulatory agency** vested with statutory inspection powers over frontier artificial intelligence laboratories.
+
+The proposal calls for mandatory pre-release safety checkpoints, enforceable capability thresholds, and direct government auditing of frontier training runs—landing on the same day President Donald Trump told G20 leaders in Miami that the United States rejects international AI oversight, CASRAI reported.
+
+### What OpenAI’s Framework Would Require
+
+Under the framework outlined by OpenAI leadership, frontier AI developers exceeding high compute thresholds would be subject to federal licensing and technical verification before deploying next-generation autonomous systems.
+
+- **Mandatory Safety Checkpoints:** Frontier models would undergo standardized evaluations for biosecurity, cyber offense, and autonomous replication risks.
+- **Direct Inspection Powers:** Federal regulators would hold authority to audit training clusters, safety logs, and red-team test results.
+- **Federal Preemption:** Industry advocates are simultaneously pushing for uniform national standards to avoid a patchwork of state-level laws like California’s newly introduced AB 1.
+
+### Clash With Anti-Regulation Lawmakers
+
+While safety advocates and several Democratic lawmakers welcomed OpenAI’s call for binding oversight, free-market Republicans and open-weight AI startups warned that an independent licensing agency could entrench incumbent labs and slow domestic innovation.`,
+    category: 'Tech',
+    edition: ['US & Americas', 'Global'],
+    author: {
+      name: 'Newyorkerherald Staff',
+      role: 'Technology & Security Desk',
+      avatar: '/images/authors/newyorkerherald_staff.jpg'
+    },
+    publishedAt: 'Dec 15, 2026',
+    publishedTime: '2026-12-15T21:30:00.000Z',
+    reportingType: 'Wire & News Synthesis',
+    readTime: '4 min read',
+    imageUrl: '/images/news/openai-proposes-federal-ai-regulatory-agency-washington-dec-2026.webp',
+    imageCaption: 'OpenAI headquarters in San Francisco as company leaders pitch a federal AI regulatory agency in Washington.',
+    imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+    sources: [
+      {
+        label: 'OpenAI Proposes Federal AI Agency With Inspection Powers (December 2026)',
+        url: 'https://casrai.org/news/openai-proposes-federal-ai-agency-inspection-powers-december-2026',
+        publisher: 'CASRAI News',
+        date: 'Dec 15, 2026'
+      }
+    ],
+    bullets: [
+      'OpenAI executives Sam Altman and Greg Brockman pitched a federal AI regulatory agency in Washington on December 15.',
+      'The framework proposes mandatory safety checkpoints, capability caps, and direct federal inspection powers.',
+      'The pitch highlights growing tension between federal safety-agency proposals and White House opposition to global AI regulation.'
+    ],
+    tags: ['OpenAI', 'AI Regulation', 'Sam Altman', 'Washington', 'Tech']
+  },
   {
     id: 'oracle-cloud-surge-anthropic-post-ipo-lockup-test-dec-2026',
     title: 'Oracle Cloud Revenue Surges 146% as Anthropic Faces 303-Million-Share Post-IPO Lockup Expiry',
@@ -11108,6 +11465,55 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
   'Opinion': [
     EDITORIAL4_ARTICLE,
     {
+      id: 'subway-fare-gates-alone-wont-solve-nyc-transit-safety-editorial',
+      title: 'Subway Fare Gates Alone Won’t Fix New York’s Transit Safety Crisis',
+      kicker: 'EDITORIAL • NEW YORK TRANSIT',
+      summary: 'Governor Kathy Hochul’s $350 million pledge for tamper-resistant fare gates at 50 more stations is a welcome step backed by a 35% drop in pilot fare evasion—but hardware cannot substitute for visible platform policing and faster capital delivery.',
+      body: `NEW YORK — Governor Kathy Hochul’s announcement Tuesday of **$350 million** in new state funding to install modern, tamper-resistant fare gates at 50 additional subway stations is a pragmatic response to a transit system still shaken by the fatal attack on Brooklyn chef Jacky Liang.
+
+Building on the Metropolitan Transportation Authority’s $1.1 billion modernization plan, the expansion will bring upgraded barriers to **200 stations by the end of 2029**, covering more than 80% of daily subway riders. A 20-station pilot showing a **35% average drop in fare evasion** demonstrates that replacing waist-high turnstiles with taller, harder-to-jump gates makes a measurable difference.
+
+### Hardware Is Only Half the Equation
+
+Yet New Yorkers who ride the subway late at night know that turnstile design alone does not keep platforms safe. Even at stations equipped with modern gates, riders still confront unstaffed mezzanines, delayed emergency-intercom responses, and individuals in acute psychiatric crisis riding end-to-end without intervention.
+
+- **Accelerate Delivery:** Waiting until late 2029 to finish 200 stations is too slow for high-incident hubs; priority installations at Coney Island–Stillwell Avenue and major transfer complexes must move faster.
+- **Pair Gates With Platform Presence:** Visible transit-police patrols and dedicated mental-health outreach teams remain indispensable on platforms and trains, not just at fare arrays.
+- **Protect Operating Budgets:** As Riders Alliance warned Tuesday regarding Mayor Zohran Mamdani’s fare-free bus proposal, transit safety and reliability depend on honest, recurring operating revenue—not unfunded promises.
+
+### Accountability Underground
+
+Modernizing fare gates protects transit revenue and closes an obvious security gap. Now Albany and City Hall must match physical hardware with consistent enforcement, rapid installation timelines, and disciplined transit budgeting.`,
+      category: 'Opinion',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Editorial Board',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 16, 2026',
+      publishedTime: '2026-12-16T03:00:00.000Z',
+      reportingType: 'Opinion',
+      readTime: '4 min read',
+      imageUrl: '/images/news/subway-fare-gates-alone-wont-solve-nyc-transit-safety-editorial.webp',
+      imageCaption: 'A New York City Subway entrance in Midtown Manhattan as state leaders expand modern fare-gate installations.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 3.0',
+      sources: [
+        {
+          label: 'Gov. Hochul announces $350M investment in subway fare gates amid renewed safety concerns',
+          url: 'https://brooklyn.news12.com/gov-hochul-announces-350m-investment-in-subway-fare-gates-amid-renewed-safety-concerns',
+          publisher: 'News 12 Brooklyn',
+          date: 'Dec 15, 2026'
+        }
+      ],
+      bullets: [
+        'Gov. Hochul’s $350M commitment expands modern subway fare gates to 200 stations by 2029 after a 35% pilot drop in fare evasion.',
+        'Physical barriers must be paired with visible platform policing and mental-health outreach to protect late-night riders.',
+        'Albany and City Hall should accelerate high-priority station timelines beyond the 2029 target.'
+      ],
+      tags: ['Opinion', 'Editorial', 'New York City', 'Subway', 'MTA', 'Transit Safety']
+    },
+    {
       id: 'nyc-fare-free-bus-plan-needs-dedicated-funding-editorial',
       title: 'New York’s Fare-Free Bus Push Needs Real Revenue, Not Wishful Accounting',
       kicker: 'EDITORIAL • TRANSIT & BUDGETS',
@@ -12520,12 +12926,12 @@ export const FACT_CHECKS = [
 
 export function getHomepageExecutiveBriefing(): Article[] {
   const ids = [
-    'dc-circuit-blocks-pentagon-from-punishing-senator-mark-kelly',
-    'nyc-fare-free-bus-plan-needs-dedicated-funding-editorial',
-    'nyc-liang-rally-foley-square-transit-safety',
-    'louisiana-house-runoffs-firment-miguez-win',
-    'vance-ai-productivity-worker-pay-doral',
-    'judge-keeps-east-potomac-park-golf-course-open'
+    'doj-presses-dc-circuit-to-lift-hold-on-trump-triumphal-arch-dec-2026',
+    'trump-g20-miami-summit-us-india-trade-pact-dec-2026',
+    'subway-fare-gates-alone-wont-solve-nyc-transit-safety-editorial',
+    'jfk-airport-el-al-endeavor-air-tail-collision-dec-2026',
+    'dow-drops-494-points-ai-jitters-hawkish-fed-dec-2026',
+    'judge-dismisses-doj-espionage-act-case-against-james-comey'
   ];
   const all = getAllArticles();
   return ids.map(id => all.find(a => a.id === id)).filter(Boolean) as Article[];
