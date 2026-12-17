@@ -21,33 +21,33 @@ import { EDITORIAL4_ARTICLE } from '@/data/editorial4CourtRecordArticle';
 export const BREAKING_NEWS_ITEMS = [
   {
     "id": "brk-1",
-    "kicker": "NEW YORK",
-    "headline": "Hochul pledges $350M for modern subway fare gates at 50 NYC stations",
-    "time": "Dec 15",
-    "url": "/us/hochul-announces-350m-subway-fare-gates-50-stations-dec-2026"
+    "kicker": "CONGRESS",
+    "headline": "House rejects $1.14T defense policy bill 205–216 in bipartisan roadblock",
+    "time": "Dec 16",
+    "url": "/politics/house-rejects-1-14t-ndaa-defense-bill-205-216-dec-2026"
   },
   {
     "id": "brk-2",
-    "kicker": "MARKETS",
-    "headline": "Dow drops 786 points to 47,714, erasing 2026 gains as Nvidia hits low",
-    "time": "Dec 15",
-    "url": "/business/dow-plunges-786-points-erasing-2026-gains-nvidia-low-dec-2026"
+    "kicker": "SUPREME COURT",
+    "headline": "Justices agree to hear DOJ appeal over $83.3M Carroll verdict against Trump",
+    "time": "Dec 16",
+    "url": "/courts/supreme-court-grants-doj-appeal-carroll-defamation-verdict-dec-2026"
   },
   {
     "id": "brk-3",
-    "kicker": "COURTS",
-    "headline": "Judge dismisses DOJ’s $2.1B Medicare fraud suit against UnitedHealth",
-    "time": "Dec 15",
-    "url": "/courts/judge-dismisses-doj-2-1b-medicare-fraud-case-unitedhealth-dec-2026"
+    "kicker": "MARKETS & AI",
+    "headline": "Nasdaq rallies 1.48% as Micron surges nearly 8% on $8.5B Apple deal",
+    "time": "Dec 16",
+    "url": "/business/micron-surges-8-5b-apple-5g-modem-memory-deal-dec-2026"
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#SubwaySafety',
-  '#Dow47714',
-  '#DoralDeclaration',
-  '#OpenAIRegulator',
-  '#UnitedHealth'
+  '#NDAAVote',
+  '#SCOTUS',
+  '#AppleMicron',
+  '#NYCComptroller',
+  '#EpsteinVeto'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -2600,6 +2600,67 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
   ],
   'US': [
     {
+      id: 'nyc-comptroller-levine-warns-budget-gaps-ai-economy-dec-2026',
+      title: 'NYC Comptroller Levine Warns of Multi-Billion Budget Gaps Through 2030 as AI Reshapes Economy',
+      kicker: 'NEW YORK • CITY FINANCES',
+      summary: 'In his annual State of the City’s Economy and Finances report mandated under the City Charter, New York City Comptroller Mark Levine projected baseline budget gaps of $5.4B in FY28, $7.1B in FY29, and $6.1B in FY30 while warning that rapid AI disruption could deepen revenue risks.',
+      body: `NEW YORK — New York City Comptroller **Mark Levine** warned City Hall and municipal lawmakers on Wednesday to brace for multi-billion-dollar structural deficits and rapid artificial intelligence disruption, unveiling his annual *State of the City’s Economy and Finances* report at New York Law School.
+
+While financial-sector profits reached **$64 billion** through the first three quarters of 2026 and major Wall Street tax windfalls bolstered near-term receipts, Levine stressed that the broader municipal labor market remains sluggish, with flat real wages and widening inequality leaving the city vulnerable if AI-linked valuations cool.
+
+### Baseline Budget Gaps and Stress-Test Scenarios
+
+In the Charter-mandated December fiscal outlook, the Comptroller’s Office projected baseline budget shortfalls of **$5.4 billion in FY 2028**, **$7.1 billion in FY 2029**, and **$6.1 billion in FY 2030**, alongside three macroeconomic stress scenarios through 2030:
+
+- **Prolonged Downturn (Worst Case):** An AI market correction or prolonged slowdown could drive tax revenues **$7.3 billion** below baseline next fiscal year and eliminate up to **190,000 jobs** by 2028.
+- **Brief Downturn:** A milder contraction could cut collections by **$3.8 billion** below baseline alongside roughly **100,000** temporary job losses.
+- **Rapid Growth:** Sustained capital-markets momentum could deliver **$3.4 billion** in upside tax revenue above baseline.
+
+### Call to Build Reserves Ahead of Tech Shifts
+
+Levine urged Mayor Zohran Mamdani’s administration to channel one-time Wall Street and tech-IPO tax windfalls into New York City’s Rainy Day Fund and workforce-transition programs rather than locking in recurring spending commitments that could prove unsustainable in a downturn.`,
+      category: 'US',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'New York Metro Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 16, 2026',
+      publishedTime: '2026-12-16T21:30:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/nyc-comptroller-levine-warns-budget-gaps-ai-economy-dec-2026.webp',
+      imageCaption: 'Aerial view of Lower Manhattan’s financial district as NYC Comptroller Mark Levine releases the annual State of the City’s Economy and Finances report.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'Comptroller Levine Calls for New York City to Prepare for the Age of AI',
+          url: 'https://comptroller.nyc.gov/newsroom/comptroller-levine-calls-for-new-york-city-to-prepare-for-the-age-of-ai/',
+          publisher: 'Office of the NYC Comptroller (comptroller.nyc.gov)',
+          date: 'Dec 2026'
+        },
+        {
+          label: 'State of the City’s Economy and Finances — December 2026 Report',
+          url: 'https://comptroller.nyc.gov/reports/state-of-the-citys-economy-finances/',
+          publisher: 'Office of the NYC Comptroller (comptroller.nyc.gov)',
+          date: 'Dec 2026'
+        },
+        {
+          label: 'Levine: NYC isn’t ready for worst-case economic scenario',
+          url: 'https://www.cityandstateny.com/policy/2026/12/levine-nyc-isnt-ready-worst-case-economic-scenario/417790/',
+          publisher: 'City & State New York',
+          date: 'Dec 2026'
+        }
+      ],
+      bullets: [
+        'NYC Comptroller Mark Levine projected baseline city budget gaps of $5.4B (FY28), $7.1B (FY29), and $6.1B (FY30).',
+        'A severe market or AI downturn could reduce city tax revenue by $7.3B below baseline and cost 190,000 jobs by 2028.',
+        'The report urges Mayor Mamdani to strengthen Rainy Day reserves using current Wall Street and IPO windfalls.'
+      ],
+      tags: ['New York City', 'Mark Levine', 'City Budget', 'Artificial Intelligence', 'US']
+    },
+    {
       id: 'hochul-announces-350m-subway-fare-gates-50-stations-dec-2026',
       title: 'Hochul Pledges $350M for Tamper-Resistant Subway Fare Gates at 50 Additional NYC Stations',
       kicker: 'NEW YORK • TRANSIT SAFETY',
@@ -3995,6 +4056,61 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
   ],
   'Courts & Accountability': [
     {
+      id: 'supreme-court-grants-doj-appeal-carroll-defamation-verdict-dec-2026',
+      title: 'Supreme Court Agrees to Hear DOJ Appeal Over $83.3M E. Jean Carroll Defamation Verdict',
+      kicker: 'SUPREME COURT • WESTFALL ACT',
+      summary: 'The U.S. Supreme Court granted review Wednesday in United States v. Carroll to decide whether the Justice Department may substitute the federal government for Donald Trump under the 1988 Westfall Act—a move that could wipe out E. Jean Carroll’s $83.3 million defamation judgment.',
+      body: `WASHINGTON — The U.S. Supreme Court agreed Wednesday, December 16, to hear a Justice Department appeal seeking to shield President Donald Trump from the **$83.3 million** defamation verdict won by writer E. Jean Carroll, setting up a major separation-of-powers clash over official-duty protections.
+
+In granting certiorari in *United States v. Carroll*, the justices agreed to review whether a federal appeals court erred when it blocked the Justice Department from substituting the United States as defendant in place of Trump under the **Westfall Act** of 1988, CNN and Al Jazeera reported.
+
+### What the Westfall Act Dispute Turns On
+
+Passed in 1988, the Westfall Act insulates federal officials from personal civil lawsuits for conduct taken within the scope of their official employment. Because federal law bars defamation suits against the United States itself, substituting the federal government for Trump over his 2019 first-term statements could extinguish Carroll’s $83.3 million award.
+
+- The Supreme Court granted the DOJ’s petition to examine Westfall Act substitution for Trump’s 2019 presidential-term remarks.
+- The justices did not concurrently take up a separate petition filed by Trump’s private counsel raising broader presidential immunity arguments.
+- Oral arguments are slated for the current term, with a ruling expected by late June 2027.
+
+### High Stakes for Executive Liability
+
+Legal scholars noted that the case will test how broadly presidents and executive officials may rely on Justice Department Westfall Act certifications when defending statements made outside formal policy addresses.`,
+      category: 'Courts & Accountability',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Courts & Legal Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 16, 2026',
+      publishedTime: '2026-12-16T22:15:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/supreme-court-grants-doj-appeal-carroll-defamation-verdict-dec-2026.webp',
+      imageCaption: 'The U.S. Supreme Court Building in Washington at dusk after the justices agreed to hear United States v. Carroll.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'Supreme Court agrees to hear DOJ push to overturn E. Jean Carroll’s $83.3M verdict against Trump',
+          url: 'https://www.cnn.com/2026/12/16/politics/e-jean-carroll-trump-supreme-court',
+          publisher: 'CNN',
+          date: 'Dec 16, 2026'
+        },
+        {
+          label: 'US Supreme Court to review DOJ push to shield Trump from defamation verdict',
+          url: 'https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict',
+          publisher: 'Al Jazeera',
+          date: 'Dec 16, 2026'
+        }
+      ],
+      bullets: [
+        'Supreme Court granted certiorari in United States v. Carroll on December 16 to review Westfall Act substitution.',
+        'If the DOJ succeeds in replacing Trump with the United States as defendant, the $83.3M defamation verdict could be dismissed.',
+        'The court declined to take up a separate private petition focused on broader presidential immunity.'
+      ],
+      tags: ['Supreme Court', 'E. Jean Carroll', 'Donald Trump', 'Westfall Act', 'Courts & Accountability']
+    },
+    {
       id: 'judge-dismisses-doj-2-1b-medicare-fraud-case-unitedhealth-dec-2026',
       title: 'Federal Judge Dismisses DOJ’s $2.1 Billion Medicare Advantage Fraud Suit Against UnitedHealth',
       kicker: 'FEDERAL COURTS • HEALTHCARE ENFORCEMENT',
@@ -4444,6 +4560,116 @@ Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SD
     }
   ],
   'Politics': [
+    {
+      id: 'house-rejects-1-14t-ndaa-defense-bill-205-216-dec-2026',
+      title: 'House Rejects $1.14 Trillion Defense Policy Bill 205–216 in Rare Bipartisan Roadblock',
+      kicker: 'CAPITOL HILL • DEFENSE BILL',
+      summary: 'The Republican-led House voted 205–216 on Wednesday to defeat the $1.14 trillion FY27 National Defense Authorization Act under expedited rules requiring a two-thirds majority, imperiling an annual legislative streak dating back to 1961.',
+      body: `WASHINGTON — The U.S. House of Representatives dealt a stunning floor defeat to congressional leaders Wednesday, December 16, voting **205–216** to reject the **$1.14 trillion** Fiscal Year 2027 National Defense Authorization Act (NDAA) and leaving the annual defense blueprint—passed every year since 1961—in jeopardy during the final days of the session.
+
+Brought forward under suspension of the rules, which required a two-thirds supermajority, the package collapsed amid an unusual coalition of opposition: most House Democrats voted against the bill over Iran war funding and authorities, while conservative Republicans broke ranks over federal deficit levels and spending provisions, House Armed Services statements and Washington Examiner reporting showed.
+
+### Why the Defense Package Stalled
+
+With troop pay provisions and military construction authorities hanging in limbo, House Armed Services Ranking Member Rick Larsen warned that the House vote marked a breakdown in bipartisan consensus over executive war powers and legislative priorities.
+
+- **Vote Tally:** **205–216** under expedited suspension rules (well short of a two-thirds threshold).
+- **Bipartisan Opposition:** Democrats objected to Iran-related military spending, while fiscal conservatives opposed total defense outlays.
+- **Senate Options:** Senate leaders must now decide whether to advance their chamber’s version or attempt late-session revisions before the 119th Congress adjourns.
+
+### Separate Taiwan Bill Advances
+
+Earlier in the day, the House passed the PORCUPINE Act by voice vote to streamline arms transfers to Taiwan as a "NATO Plus" partner, underscoring lawmakers’ sharper divide over Middle East war authorizations versus Indo-Pacific deterrence.`,
+      category: 'Politics',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Washington D.C. Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 16, 2026',
+      publishedTime: '2026-12-16T23:10:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/house-rejects-1-14t-ndaa-defense-bill-205-216-dec-2026.webp',
+      imageCaption: 'Aerial view of the Pentagon in Arlington, Virginia, after the House voted 205–216 to reject the $1.14T FY27 NDAA.',
+      imageCredit: 'U.S. Department of Defense / Wikimedia Commons (Public Domain)',
+      sources: [
+        {
+          label: 'House Armed Services Committee — Statement on FY27 NDAA Floor Vote',
+          url: 'https://larsen.house.gov/news/documentsingle.aspx?DocumentID=4316',
+          publisher: 'U.S. House of Representatives (house.gov)',
+          date: 'Dec 16, 2026'
+        },
+        {
+          label: 'GOP revolt sinks NDAA annual defense bill in House vote',
+          url: 'https://www.washingtonexaminer.com/news/house/4837167/gop-revolt-sinks-ndaa-annual-defense-bill/',
+          publisher: 'Washington Examiner',
+          date: 'Dec 16, 2026'
+        }
+      ],
+      bullets: [
+        'House voted 205–216 on December 16 to reject the $1.14T FY27 National Defense Authorization Act.',
+        'Democrats opposed Iran war provisions while conservative Republicans broke ranks over deficit spending.',
+        'The defeat jeopardizes a 65-year streak of annual defense authorization bills since 1961.'
+      ],
+      tags: ['NDAA', 'Defense Policy', 'Congress', 'Capitol Hill', 'Politics']
+    },
+    {
+      id: 'trump-vetoes-epstein-files-transparency-act-ii-dec-2026',
+      title: 'Trump Vetoes Epstein Files Transparency Act II as House Lawmakers Prepare Override Push',
+      kicker: 'WHITE HOUSE • VETO',
+      summary: 'President Donald Trump vetoed H.R. 185, the Epstein Files Transparency Act II, late Wednesday just minutes before it would have become law without his signature, prompting immediate vows from bipartisan sponsors to force a veto override vote.',
+      body: `WASHINGTON — President Donald Trump vetoed the **Epstein Files Transparency Act II (H.R. 185)** late Wednesday evening, December 16, issuing his rejection minutes before the bill would have automatically taken effect without his signature and setting up an immediate override showdown in Congress.
+
+The legislation—which had cleared the House **419–4** and passed the Senate by unanimous consent—would have authorized state attorneys general, victims, and members of Congress to file suit in federal court to compel the Justice Department to release unredacted Jeffrey Epstein investigative records, according to the White House veto statement and KHOU reporting.
+
+### White House Constitutional Objections
+
+In its formal veto notice, the White House contended that empowering private litigants, state officials, and lawmakers to sue the executive branch over confidential investigative files raises serious constitutional separation-of-powers defects, while arguing that millions of pages of records have already been disclosed under prior directives.
+
+- **Bill Number:** H.R. 185 (*Epstein Files Transparency Act II*), vetoed December 16, 2026.
+- **Prior Congressional Margin:** Passed the House 419–4 and cleared the Senate by unanimous consent—well above the two-thirds threshold needed for a veto override.
+- **Next Floor Step:** Bipartisan House sponsors immediately signaled plans to bring H.R. 185 back to the floor for an override vote before adjournment.
+
+### Rare Lame-Duck Override Test
+
+Because the measure originally cleared both chambers with near-unanimous backing, any House override schedule will test whether Republican lawmakers break with the White House in the closing days of the 119th Congress.`,
+      category: 'Politics',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Washington D.C. Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 17, 2026',
+      publishedTime: '2026-12-17T03:45:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/trump-vetoes-epstein-files-transparency-act-ii-dec-2026.webp',
+      imageCaption: 'The Oval Office at the White House, where President Donald Trump vetoed H.R. 185 on December 16, 2026.',
+      imageCredit: 'Official White House Photo / Public Domain',
+      sources: [
+        {
+          label: 'Congressional Bill H.R. 185 Vetoed — Official White House Statement',
+          url: 'https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/',
+          publisher: 'The White House (whitehouse.gov)',
+          date: 'Dec 16, 2026'
+        },
+        {
+          label: 'Trump vetoes Epstein Files Transparency Act II as lawmakers weigh override',
+          url: 'https://www.khou.com/article/news/nation-world/new-epstein-files-bill/507-15ec8444-e188-474c-9d1c-a89f5ff6bd18',
+          publisher: 'KHOU / Associated Press',
+          date: 'Dec 16, 2026'
+        }
+      ],
+      bullets: [
+        'President Trump vetoed H.R. 185, the Epstein Files Transparency Act II, late on December 16.',
+        'The bill had passed the House 419–4 and the Senate by unanimous consent to allow lawsuits compelling unredacted DOJ disclosures.',
+        'Congressional sponsors signaled an immediate push for a two-thirds veto override vote.'
+      ],
+      tags: ['Donald Trump', 'Veto', 'H.R. 185', 'Congress', 'DOJ', 'Politics']
+    },
     {
       id: 'trump-rejects-global-ai-oversight-g20-doral-declaration-dec-2026',
       title: 'Trump Rejects Global AI Oversight as G20 Leaders Sign Doral Declaration in Miami',
@@ -6067,6 +6293,55 @@ In Washington, national security officials convened in the White House Situation
 
   'Business & Economy': [
     {
+      id: 'nasdaq-rallies-dow-snaps-skid-chipmakers-surge-dec-2026',
+      title: 'Nasdaq Rallies 1.48% and Dow Snaps Five-Day Skid as Chipmakers Surge on Trade Hopes',
+      kicker: 'MARKETS • WALL STREET',
+      summary: 'U.S. equities staged a sharp rebound Wednesday, December 16, with the Nasdaq rising 1.48% to 23,448.50, the S&P 500 gaining 1.17% to 6,974.08, and the Dow adding 202.91 points to 47,916.42 as AMD, Micron, and Nvidia led a semiconductor rally.',
+      body: `NEW YORK — Wall Street snapped out of a brutal multi-day slump on Wednesday, December 16, as surging semiconductor shares and renewed U.S.–China trade hopes propelled the **Nasdaq Composite** up **1.48%** to **23,448.50**.
+
+The **S&P 500** climbed **1.17%** to **6,974.08**, while the **Dow Jones Industrial Average** gained **202.91 points** (+0.43%) to **47,916.42**, breaking a five-session losing streak as the CBOE Volatility Index (VIX) dropped 6.4% to roughly 23.77, Nasdaq market data showed.
+
+### Semiconductor Rebound Drives Broad Relief
+
+Chipmakers powered the advance after Micron Technology unveiled an $8.5 billion supply agreement with Apple and diplomatic reports pointed toward potential U.S.–China semiconductor export cooperation.
+
+- **AMD:** +9.30%; **Micron Technology (MU):** +7.9% intraday to near $800; **Nvidia (NVDA):** +3.41% to $123.28.
+- **Big Tech:** Meta Platforms gained over 3% and Alphabet rose 1.3%, while Apple edged down less than 0.3%.
+- **Macro Backdrop:** Flat November retail sales and sticky wholesale inflation kept investors cautious on 2027 Federal Reserve rate policy despite Wednesday’s bounce.
+
+### Volatility Eases Heading Into Year-End
+
+Strategists noted that while Wednesday’s rally eased immediate technical oversold pressure across AI hardware names, upcoming inflation readings and Treasury yields remain decisive catalysts for year-end positioning.`,
+      category: 'Business',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Markets & Economy Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 16, 2026',
+      publishedTime: '2026-12-16T22:00:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/nasdaq-rallies-dow-snaps-skid-chipmakers-surge-dec-2026.webp',
+      imageCaption: 'Times Square in Midtown Manhattan, home to the Nasdaq MarketSite, as tech and chip shares rallied on December 16, 2026.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 3.0',
+      sources: [
+        {
+          label: 'Stock Market Today, Dec. 16: Stocks Rebound, Chipmakers Rally on U.S.-China Trade Hopes',
+          url: 'https://www.nasdaq.com/articles/stock-market-today-dec-16-stocks-rebound-chipmakers-rally-us-china-trade-hopes',
+          publisher: 'Nasdaq',
+          date: 'Dec 16, 2026'
+        }
+      ],
+      bullets: [
+        'Nasdaq gained 1.48% (23,448.50), S&P 500 added 1.17% (6,974.08), and Dow rose 202.91 points (47,916.42) on Dec 16.',
+        'AMD jumped 9.30%, Micron rallied ~7.9%, and Nvidia rose 3.41% on U.S.–China chip export hopes.',
+        'The VIX volatility index fell ~6.4% as Wall Street snapped a five-day losing streak.'
+      ],
+      tags: ['Wall Street', 'Nasdaq', 'Dow Jones', 'Semiconductors', 'Business']
+    },
+    {
       id: 'dow-plunges-786-points-erasing-2026-gains-nvidia-low-dec-2026',
       title: 'Dow Plunges 786 Points to 47,714, Erasing 2026 Gains as Nvidia Hits Annual Low',
       kicker: 'MARKETS • WALL STREET',
@@ -7366,6 +7641,61 @@ Sports finance experts note that the move mirrors a broader institutional trend 
   ],
 
   'Tech': [
+  {
+    id: 'micron-surges-8-5b-apple-5g-modem-memory-deal-dec-2026',
+    title: 'Micron Surges Nearly 8% After Signing $8.5B Memory-Chip Deal With Apple for 5G Modems',
+    kicker: 'SEMICONDUCTORS • SUPPLY CHAIN',
+    summary: 'Micron Technology shares jumped roughly 7.9% Wednesday after announcing an $8.5 billion commitment to supply low-power LPDDR5X memory chips for Apple’s upcoming in-house 5G cellular modems, anchored by a $1B+ expansion in Manassas, Virginia.',
+    body: `CUPERTINO & BOISE — **Micron Technology (MU)** rallied nearly **7.9%** on Wednesday, December 16, trading near $800 per share after unveiling a landmark **$8.5 billion** supply agreement with **Apple** to manufacture specialized low-power memory chips for the iPhone maker’s next-generation in-house 5G cellular modems.
+
+Under the multi-year agreement, Micron will supply advanced **LPDDR5X** mobile memory tailored for Apple’s custom modem architecture, while committing more than **$1 billion** to expand domestic fabrication capacity at its Manassas, Virginia facility with production targeted for **2028**, The Motley Fool and Gadgets Now reported.
+
+### Boosting Domestic Memory Manufacturing
+
+The partnership highlights Apple’s broader push to verticalize wireless silicon while giving Micron long-term revenue visibility across mobile and edge-AI hardware beyond data-center high-bandwidth memory (HBM).
+
+- **Deal Value:** Roughly **$8.5 billion** in Apple purchase commitments for LPDDR5X low-power memory.
+- **U.S. Expansion:** Micron will invest over **$1 billion** in its Manassas, Virginia plant ahead of a **2028** volume ramp.
+- **Market Reaction:** Micron jumped ~7.9% to lift semiconductor peers including AMD (+9.3%) and Nvidia (+3.4%), while Apple shares dipped less than 0.3%.
+
+### Strategic Shift Beyond Qualcomm
+
+For Apple, securing dedicated low-power memory capacity locks in key components as it scales internal 5G modem deployments across future mobile product cycles.`,
+    category: 'Tech',
+    edition: ['US & Americas', 'Global'],
+    author: {
+      name: 'Newyorkerherald Staff',
+      role: 'Technology & Security Desk',
+      avatar: '/images/authors/newyorkerherald_staff.jpg'
+    },
+    publishedAt: 'Dec 16, 2026',
+    publishedTime: '2026-12-16T21:45:00.000Z',
+    reportingType: 'Wire & News Synthesis',
+    readTime: '4 min read',
+    imageUrl: '/images/news/micron-surges-8-5b-apple-5g-modem-memory-deal-dec-2026.webp',
+    imageCaption: 'Aerial view of Apple Park in Cupertino, California, as Apple commits $8.5 billion to Micron Technology for 5G modem memory.',
+    imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+    sources: [
+      {
+        label: 'Apple Just Picked Micron to Make Memory Chips in Virginia — What the $8.5B Deal Means',
+        url: 'https://www.fool.com/investing/2026/12/16/apple-just-picked-micron-to-make-memory-chips-in-virginia-here-s-what-the-deal-is-actually-worth-to-micron-stock/',
+        publisher: 'The Motley Fool',
+        date: 'Dec 16, 2026'
+      },
+      {
+        label: 'Micron stock jumps after $8.5 billion Apple deal',
+        url: 'https://gadgetsnow.indiatimes.com/tech-news/micron-stock-jumps-7-6-after-8-5-billion-apple-deal-why-the-chipmaker-is-winning-big-in-2026/articleshow/136801317.cms',
+        publisher: 'Gadgets Now',
+        date: 'Dec 16, 2026'
+      }
+    ],
+    bullets: [
+      'Micron signed an $8.5B commitment to supply low-power LPDDR5X memory chips for Apple’s in-house 5G modems.',
+      'Micron will invest over $1B to expand its Manassas, Virginia plant with production slated for 2028.',
+      'Micron stock climbed nearly 7.9%, sparking a broader semiconductor rally.'
+    ],
+    tags: ['Micron', 'Apple', 'Semiconductors', '5G', 'Virginia', 'Tech']
+  },
   {
     id: 'openai-proposes-federal-ai-regulatory-agency-washington-dec-2026',
     title: 'OpenAI Pitches Federal AI Regulatory Agency in Washington With Mandatory Safety Checkpoints',
@@ -11465,6 +11795,61 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
   'Opinion': [
     EDITORIAL4_ARTICLE,
     {
+      id: 'house-ndaa-rejection-war-powers-fiscal-discipline-editorial',
+      title: 'The House’s 205–216 Defense Bill Rejection Is a Wake-Up Call on War Powers and Budgets',
+      kicker: 'EDITORIAL • CONGRESS & DEFENSE',
+      summary: 'For the first time in decades, an unlikely coalition of Democrats opposing Iran war funding and conservatives balking at deficits sank the $1.14 trillion NDAA. Leaders should take the hint and restore regular-order debate.',
+      body: `WASHINGTON — The U.S. House of Representatives’ **205–216** vote Wednesday rejecting the **$1.14 trillion** Fiscal Year 2027 National Defense Authorization Act is more than a procedural embarrassment in the closing days of a lame-duck Congress. It is a warning that bundling sweeping war authorizations and trillion-dollar spending bills under fast-track suspension rules no longer commands automatic consent.
+
+Since 1961, Congress has enacted an annual defense authorization bill without fail. Yet Wednesday’s coalition—Democrats objecting to ongoing Iran conflict outlays alongside fiscal conservatives demanding real deficit restraint—proved large enough to deny the two-thirds supermajority leaders sought.
+
+### Why Regular Order Matters
+
+When major military commitments and $1.14 trillion in defense priorities are negotiated behind closed doors and brought to the floor under take-it-or-leave-it suspension procedures, lawmakers are stripped of the amendment process that builds durable accountability.
+
+- **Separate War Oversight From Troop Pay:** Servicemembers deserve timely pay and housing authorizations without being used as leverage to shield contested military operations from explicit congressional debate.
+- **Address Fiscal Credibility:** With 10-year Treasury yields hovering near 4.8% and stubborn inflation keeping borrowing costs elevated, trillion-dollar authorization packages require transparent offsets and audit discipline.
+- **Clarify Strategic Priorities:** Wednesday’s bipartisan passage of the Taiwan PORCUPINE Act shows Congress can still move swiftly when strategic goals are clearly defined.
+
+### A Lesson for the Incoming Congress
+
+As the 120th Congress prepares to convene in January, congressional leaders should treat Wednesday’s defeat as a clear mandate to restore open amendment floor debate on both war powers and national defense spending.`,
+      category: 'Opinion',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Editorial Board',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 17, 2026',
+      publishedTime: '2026-12-17T04:30:00.000Z',
+      reportingType: 'Opinion',
+      readTime: '4 min read',
+      imageUrl: '/images/news/house-ndaa-rejection-war-powers-fiscal-discipline-editorial.webp',
+      imageCaption: 'East facade of the U.S. Capitol in Washington following the House’s 205–216 rejection of the $1.14 trillion FY27 NDAA.',
+      imageCredit: 'Wikimedia Commons / Public Domain',
+      sources: [
+        {
+          label: 'House Armed Services Committee — Statement on FY27 NDAA Floor Vote',
+          url: 'https://larsen.house.gov/news/documentsingle.aspx?DocumentID=4316',
+          publisher: 'U.S. House of Representatives (house.gov)',
+          date: 'Dec 16, 2026'
+        },
+        {
+          label: 'GOP revolt sinks NDAA annual defense bill in House vote',
+          url: 'https://www.washingtonexaminer.com/news/house/4837167/gop-revolt-sinks-ndaa-annual-defense-bill/',
+          publisher: 'Washington Examiner',
+          date: 'Dec 16, 2026'
+        }
+      ],
+      bullets: [
+        'House lawmakers voted 205–216 under suspension rules to sink the $1.14T FY27 NDAA on December 16.',
+        'Opposition combined Democrats objecting to Iran war funding with fiscal conservatives concerned over deficits.',
+        'Congress should separate troop pay from contested war authorizations and restore open floor amendments.'
+      ],
+      tags: ['Opinion', 'Editorial', 'NDAA', 'War Powers', 'Congress', 'Federal Budget']
+    },
+    {
       id: 'subway-fare-gates-alone-wont-solve-nyc-transit-safety-editorial',
       title: 'Subway Fare Gates Alone Won’t Fix New York’s Transit Safety Crisis',
       kicker: 'EDITORIAL • NEW YORK TRANSIT',
@@ -12926,12 +13311,12 @@ export const FACT_CHECKS = [
 
 export function getHomepageExecutiveBriefing(): Article[] {
   const ids = [
-    'doj-presses-dc-circuit-to-lift-hold-on-trump-triumphal-arch-dec-2026',
-    'trump-g20-miami-summit-us-india-trade-pact-dec-2026',
-    'subway-fare-gates-alone-wont-solve-nyc-transit-safety-editorial',
-    'jfk-airport-el-al-endeavor-air-tail-collision-dec-2026',
-    'dow-drops-494-points-ai-jitters-hawkish-fed-dec-2026',
-    'judge-dismisses-doj-espionage-act-case-against-james-comey'
+    'house-ndaa-rejection-war-powers-fiscal-discipline-editorial',
+    'trump-rejects-global-ai-oversight-g20-doral-declaration-dec-2026',
+    'dow-plunges-786-points-erasing-2026-gains-nvidia-low-dec-2026',
+    'judge-dismisses-doj-2-1b-medicare-fraud-case-unitedhealth-dec-2026',
+    'openai-proposes-federal-ai-regulatory-agency-washington-dec-2026',
+    'jfk-airport-el-al-endeavor-air-tail-collision-dec-2026'
   ];
   const all = getAllArticles();
   return ids.map(id => all.find(a => a.id === id)).filter(Boolean) as Article[];
