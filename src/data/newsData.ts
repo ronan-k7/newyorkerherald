@@ -22,32 +22,32 @@ export const BREAKING_NEWS_ITEMS = [
   {
     "id": "brk-1",
     "kicker": "CONGRESS",
-    "headline": "House rejects $1.14T defense policy bill 205–216 in bipartisan roadblock",
-    "time": "Dec 16",
-    "url": "/politics/house-rejects-1-14t-ndaa-defense-bill-205-216-dec-2026"
+    "headline": "Congress overrides Trump’s Epstein bill veto in 415–5 and 98–1 votes",
+    "time": "Dec 17",
+    "url": "/politics/congress-overrides-trump-veto-epstein-files-act-dec-2026"
   },
   {
     "id": "brk-2",
-    "kicker": "SUPREME COURT",
-    "headline": "Justices agree to hear DOJ appeal over $83.3M Carroll verdict against Trump",
-    "time": "Dec 16",
-    "url": "/courts/supreme-court-grants-doj-appeal-carroll-defamation-verdict-dec-2026"
+    "kicker": "MARKETS",
+    "headline": "Dow surges 1,057 points and Nasdaq jumps 4.14% as Nvidia rallies 12%",
+    "time": "Dec 17",
+    "url": "/business/dow-surges-1057-points-nasdaq-jumps-nvidia-rallies-dec-2026"
   },
   {
     "id": "brk-3",
-    "kicker": "MARKETS & AI",
-    "headline": "Nasdaq rallies 1.48% as Micron surges nearly 8% on $8.5B Apple deal",
-    "time": "Dec 16",
-    "url": "/business/micron-surges-8-5b-apple-5g-modem-memory-deal-dec-2026"
+    "kicker": "NEW YORK",
+    "headline": "NYC DOT and MTA complete Fordham Road bus lane redesign for 130,000 riders",
+    "time": "Dec 17",
+    "url": "/us/nyc-dot-mta-fordham-road-bus-lane-redesign-bronx-dec-2026"
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#NDAAVote',
-  '#SCOTUS',
-  '#AppleMicron',
-  '#NYCComptroller',
-  '#EpsteinVeto'
+  '#EpsteinOverride',
+  '#Dow1057',
+  '#NvidiaRally',
+  '#FordhamRoad',
+  '#LutnickHearing'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -2600,6 +2600,51 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
   ],
   'US': [
     {
+      id: 'nyc-dot-mta-fordham-road-bus-lane-redesign-bronx-dec-2026',
+      title: 'NYC DOT and MTA Complete Fordham Road Bus Lane Redesign Serving 130,000 Daily Bronx Riders',
+      kicker: 'NEW YORK • TRANSIT',
+      summary: 'Mayor Zohran Mamdani, NYC DOT, and the MTA completed a long-delayed offset bus lane redesign along Fordham Road in the Bronx, targeting faster, more reliable commutes for 130,000 daily riders under the city’s "Next Stop: Fast Buses" initiative.',
+      body: `NEW YORK — City transportation officials and the Metropolitan Transportation Authority (MTA) have completed a major offset bus lane redesign along **Fordham Road** in the Bronx, delivering upgraded transit priority for roughly **130,000 daily bus riders** along one of the borough’s busiest commercial corridors.
+
+Announced by Mayor Zohran Mamdani’s office under the joint **"Next Stop: Fast Buses"** partnership between the New York City Department of Transportation (NYC DOT) and the MTA, the project reconfigures curb space and traffic flow to keep Bx12 Select Bus Service and local buses moving past double-parked delivery vehicles.
+
+### Speeding Up a Key Bronx Corridor
+
+Fordham Road has long ranked among the city’s slowest high-volume bus routes, with commuters frequently delayed by congestion between Jerome Avenue and Webster Avenue.
+
+- **Daily Ridership Impact:** Serves approximately **130,000** daily bus passengers across the Bronx corridor.
+- **Design Upgrade:** Offset bus lanes separate moving buses from curbside loading zones while preserving pedestrian boarding access.
+- **Broader Transit Push:** The completion arrives days after Governor Kathy Hochul pledged $350 million for modern subway fare gates and as transit advocates press City Hall to pair bus-speed upgrades with dedicated operating revenue.`,
+      category: 'US',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'New York Metro Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 17, 2026',
+      publishedTime: '2026-12-17T21:15:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/nyc-dot-mta-fordham-road-bus-lane-redesign-bronx-dec-2026.webp',
+      imageCaption: 'Aerial view of the Bronx, where NYC DOT and the MTA completed the Fordham Road offset bus lane redesign for 130,000 daily riders.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 3.0',
+      sources: [
+        {
+          label: 'Office of the Mayor of New York City — Fast Buses: Fordham Road Offset Bus Lane Release',
+          url: 'https://www.nyc.gov/office-of-the-mayor/news.page',
+          publisher: 'NYC.gov',
+          date: 'Dec 2026'
+        }
+      ],
+      bullets: [
+        'NYC DOT and MTA completed the Fordham Road offset bus lane redesign in the Bronx.',
+        'The corridor upgrade serves roughly 130,000 daily bus riders under the "Next Stop: Fast Buses" partnership.',
+        'Offset lanes separate buses from curbside commercial loading to reduce congestion.'
+      ],
+      tags: ['New York City', 'Bronx', 'Fordham Road', 'MTA', 'Public Transit', 'US']
+    },
+    {
       id: 'nyc-comptroller-levine-warns-budget-gaps-ai-economy-dec-2026',
       title: 'NYC Comptroller Levine Warns of Multi-Billion Budget Gaps Through 2030 as AI Reshapes Economy',
       kicker: 'NEW YORK • CITY FINANCES',
@@ -4056,6 +4101,57 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
   ],
   'Courts & Accountability': [
     {
+      id: 'doj-signals-court-challenge-epstein-veto-override-dec-2026',
+      title: 'DOJ Signals Court Challenge After Congress Overrides Trump’s Epstein Transparency Veto',
+      kicker: 'DOJ & COURTS • SEPARATION OF POWERS',
+      summary: 'Following Congress’s 415–5 and 98–1 override of President Trump’s veto of H.R. 185, Attorney General Todd Blanche indicated the administration may challenge provisions of the Epstein Files Transparency Act II in federal court.',
+      body: `WASHINGTON — Hours after Congress overwhelmingly overrode President Donald Trump’s veto of the **Epstein Files Transparency Act II (H.R. 185)** on Thursday, Attorney General **Todd Blanche** signaled that the Justice Department may mount a constitutional court challenge against key enforcement provisions of the newly enacted statute.
+
+In its December 16 veto message, the White House argued that allowing state attorneys general, victims, and members of Congress to sue the Justice Department to compel unredacted investigative disclosures violates the separation of powers and the Supremacy Clause while threatening witness privacy, CBS News and White House briefings reported.
+
+### Constitutional Litigation Ahead
+
+With H.R. 185 now enacted over the president’s objection, legal observers expect immediate litigation over whether Congress can create private and state-level causes of action to force disclosure of federal criminal investigative files.
+
+- **Enacted Over Veto:** Passed 415–5 in the House and 98–1 in the Senate on December 17, 2026.
+- **DOJ Objections:** Attorney General Todd Blanche and White House counsel cited executive privilege, Supremacy Clause limits, and victim-privacy protections.
+- **Next Legal Step:** Any federal lawsuit filed under H.R. 185’s disclosure provisions is expected to trigger immediate DOJ motions to dismiss on Article II grounds.`,
+      category: 'Courts & Accountability',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Courts & Legal Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 18, 2026',
+      publishedTime: '2026-12-18T05:30:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/doj-signals-court-challenge-epstein-veto-override-dec-2026.webp',
+      imageCaption: 'The E. Barrett Prettyman United States Courthouse in Washington, D.C., as the DOJ signals a potential constitutional challenge to H.R. 185.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'Congressional Bill H.R. 185 Vetoed — White House Constitutional Statement',
+          url: 'https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/',
+          publisher: 'The White House (whitehouse.gov)',
+          date: 'Dec 16, 2026'
+        },
+        {
+          label: 'Congress overrides Trump’s Epstein veto as DOJ weighs legal response',
+          url: 'https://www.tpr.org/government-politics/2026-12-17/congress-overwhelmingly-overrides-trump-veto-and-passes-second-epstein-bill-into-law',
+          publisher: 'Texas Public Radio / NPR',
+          date: 'Dec 17, 2026'
+        }
+      ],
+      bullets: [
+        'Attorney General Todd Blanche signaled the DOJ may challenge H.R. 185 in federal court after Congress overrode Trump’s veto.',
+        'The White House cited separation of powers, Supremacy Clause limits, and victim-privacy concerns.',
+        'H.R. 185 authorizes lawsuits by state attorneys general, victims, and lawmakers to compel unredacted DOJ disclosures.'
+      ],
+      tags: ['DOJ', 'Todd Blanche', 'H.R. 185', 'Separation of Powers', 'Courts & Accountability']
+    },
+    {
       id: 'supreme-court-grants-doj-appeal-carroll-defamation-verdict-dec-2026',
       title: 'Supreme Court Agrees to Hear DOJ Appeal Over $83.3M E. Jean Carroll Defamation Verdict',
       kicker: 'SUPREME COURT • WESTFALL ACT',
@@ -4560,6 +4656,102 @@ Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SD
     }
   ],
   'Politics': [
+    {
+      id: 'congress-overrides-trump-veto-epstein-files-act-dec-2026',
+      title: 'Congress Overrides Trump’s Veto of Epstein Files Transparency Act II in 415–5 and 98–1 Votes',
+      kicker: 'CAPITOL HILL • VETO OVERRIDE',
+      summary: 'In a sweeping bipartisan rebuke, the House voted 415–5 and the Senate voted 98–1 on Thursday to override President Donald Trump’s veto of H.R. 185, enacting the Epstein Files Transparency Act II into law.',
+      body: `WASHINGTON — Congress delivered a rare and overwhelming bipartisan rebuke to President Donald Trump on Thursday, December 17, voting **415–5** in the House and **98–1** in the Senate to override his veto of the **Epstein Files Transparency Act II (H.R. 185)** and enact the measure into law.
+
+The swift override—cleared less than 24 hours after Trump vetoed the bill late Wednesday—demonstrated unified congressional resolve across both parties to compel broader Justice Department transparency, PBS NewsHour and Al Jazeera reported.
+
+### Landslide Margins in Both Chambers
+
+Trump had argued in his veto message that the bill’s litigation provisions were unconstitutional and risked exposing sensitive victim and witness information. Lawmakers rejected those objections by margins far exceeding the two-thirds threshold required under Article I.
+
+- **House Override Vote:** **415–5** on December 17, 2026.
+- **Senate Override Vote:** **98–1** later Thursday, formally enacting H.R. 185.
+- **Political Signal:** Analysts noted the landslide override underscores growing willingness among Republican lawmakers to check White House authority heading into the final two years of Trump’s term.`,
+      category: 'Politics',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Washington D.C. Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 17, 2026',
+      publishedTime: '2026-12-17T22:30:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/congress-overrides-trump-veto-epstein-files-act-dec-2026.webp',
+      imageCaption: 'The Russell Senate Office Building on Capitol Hill after the Senate voted 98–1 to override President Trump’s veto of H.R. 185.',
+      imageCredit: 'Wikimedia Commons / CC BY 2.0',
+      sources: [
+        {
+          label: 'Congress overrides Trump’s Epstein files veto: What happens next',
+          url: 'https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next',
+          publisher: 'Al Jazeera',
+          date: 'Dec 17, 2026'
+        },
+        {
+          label: 'Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law',
+          url: 'https://www.tpr.org/government-politics/2026-12-17/congress-overwhelmingly-overrides-trump-veto-and-passes-second-epstein-bill-into-law',
+          publisher: 'Texas Public Radio / NPR',
+          date: 'Dec 17, 2026'
+        }
+      ],
+      bullets: [
+        'House voted 415–5 and Senate voted 98–1 on December 17 to override President Trump’s veto of H.R. 185.',
+        'The Epstein Files Transparency Act II becomes law despite White House constitutional and privacy objections.',
+        'The landslide override marks a major bipartisan check on presidential veto power.'
+      ],
+      tags: ['Veto Override', 'H.R. 185', 'Donald Trump', 'Congress', 'Politics']
+    },
+    {
+      id: 'senate-banking-grills-lutnick-nvidia-china-exports-dec-2026',
+      title: 'Senate Banking Panel Grills Commerce Secretary Lutnick Over Nvidia Chip Exports to China',
+      kicker: 'CAPITOL HILL • EXPORT CONTROLS',
+      summary: 'Senators on the Senate Banking Committee pressed Commerce Secretary Howard Lutnick on Thursday over how advanced Nvidia AI chips reached Chinese entities and why the department delayed blacklisting intermediary Megaspeed.',
+      body: `WASHINGTON — Commerce Secretary **Howard Lutnick** faced sharp, bipartisan questioning before the **Senate Banking Committee** on Thursday, December 17, as lawmakers demanded answers over how advanced **Nvidia** artificial intelligence chips reached Chinese entities despite U.S. export restrictions.
+
+Senators pressed Lutnick on why the Commerce Department delayed blacklisting Singapore-linked cloud intermediary **Megaspeed** until recently, accusing the agency of moving too slowly to close diversion loopholes, CBS News reported.
+
+### Export-Control Scrutiny Intensifies
+
+Lutnick defended the department’s enforcement record and pushed back against criticism from committee members, arguing that federal officials acted appropriately while navigating complex global semiconductor supply chains.
+
+- Senators questioned Lutnick on Commerce licensing timelines and enforcement against Megaspeed.
+- The hearing followed President Trump’s earlier signal that he was open to waiving executive privilege for Lutnick’s testimony.
+- Lawmakers warned that further legislative guardrails on frontier AI chip exports remain on the table in 2027.`,
+      category: 'Politics',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Washington D.C. Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 17, 2026',
+      publishedTime: '2026-12-17T21:45:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/senate-banking-grills-lutnick-nvidia-china-exports-dec-2026.webp',
+      imageCaption: 'The Hart Senate Office Building in Washington, where Senate Banking Committee members questioned Commerce Secretary Howard Lutnick.',
+      imageCredit: 'Wikimedia Commons / CC BY 2.0',
+      sources: [
+        {
+          label: 'CBS News U.S. Politics & Senate Banking Coverage',
+          url: 'https://www.cbsnews.com/us/',
+          publisher: 'CBS News',
+          date: 'Dec 17, 2026'
+        }
+      ],
+      bullets: [
+        'Senate Banking Committee senators grilled Commerce Secretary Howard Lutnick on December 17 over Nvidia chip exports.',
+        'Lawmakers questioned delays in blacklisting intermediary Megaspeed.',
+        'Lutnick defended Commerce Department export-control enforcement.'
+      ],
+      tags: ['Howard Lutnick', 'Senate Banking Committee', 'Nvidia', 'Export Controls', 'Politics']
+    },
     {
       id: 'house-rejects-1-14t-ndaa-defense-bill-205-216-dec-2026',
       title: 'House Rejects $1.14 Trillion Defense Policy Bill 205–216 in Rare Bipartisan Roadblock',
@@ -6293,6 +6485,61 @@ In Washington, national security officials convened in the White House Situation
 
   'Business & Economy': [
     {
+      id: 'dow-surges-1057-points-nasdaq-jumps-nvidia-rallies-dec-2026',
+      title: 'Dow Surges 1,057 Points and Nasdaq Jumps 4.14% as Nvidia Rockets 12% and Jobless Claims Hit 57-Year Low',
+      kicker: 'MARKETS • WALL STREET RALLY',
+      summary: 'U.S. equities staged a massive rally Thursday, December 17, with the Dow climbing 1,057.37 points to 48,973.79, the S&P 500 rising 3.19% to 7,196.60, and the Nasdaq jumping 4.14% to 24,420.18 as Nvidia surged nearly 12% and weekly jobless claims fell to 181,000.',
+      body: `NEW YORK — Wall Street erupted higher on Thursday, December 17, erasing weeks of tech-sector anxiety in a broad-based rally that sent the **Dow Jones Industrial Average** up **1,057.37 points (+2.21%)** to **48,973.79**.
+
+The **S&P 500** surged **3.19%** (+222.52 points) to **7,196.60**, while the **Nasdaq Composite** rocketed **4.14%** (+971.68 points) to **24,420.18**, according to Nasdaq and Associated Press market close data.
+
+### AI Chip Optimism and 57-Year-Low Jobless Claims
+
+Investor sentiment turned sharply bullish after reports that **Anthropic** is exploring roughly **$17 billion** in financing heavily geared toward **Nvidia** chips—sending Nvidia shares up nearly **12%**—while weekly U.S. jobless claims unexpectedly fell to **181,000**, matching a 57-year low and easing recession fears.
+
+- **Dow Jones Industrial Average:** +1,057.37 pts (+2.21%) to 48,973.79.
+- **S&P 500:** +3.19% to 7,196.60; **Nasdaq Composite:** +4.14% to 24,420.18.
+- **Big Tech Leaders:** Alphabet (+5.23%), Microsoft (+4.0%), and Apple (+0.66%) all advanced alongside chipmakers.
+
+### Shaking Off Macro Mixed Signals
+
+Traders largely looked past softer housing-starts data as strong labor-market resilience and renewed AI infrastructure demand drove one of the year’s strongest single-session advances.`,
+      category: 'Business',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Markets & Economy Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 17, 2026',
+      publishedTime: '2026-12-17T22:15:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/dow-surges-1057-points-nasdaq-jumps-nvidia-rallies-dec-2026.webp',
+      imageCaption: 'Wall Street in Lower Manhattan as the Dow jumped 1,057 points and the Nasdaq surged 4.14% on December 17, 2026.',
+      imageCredit: 'Wikimedia Commons / CC BY 2.0',
+      sources: [
+        {
+          label: 'Stock Market Today, Dec. 17: Stocks Surge, Nvidia Jumps Nearly 12%',
+          url: 'https://www.nasdaq.com/articles/stock-market-today-dec-17-stocks-surge-nvidia-jumps-nearly-12-wall-streets-ai-sell-over',
+          publisher: 'Nasdaq',
+          date: 'Dec 17, 2026'
+        },
+        {
+          label: 'How major US stock indexes fared Thursday, 12/17/2026',
+          url: 'https://www.kare11.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-thursday-12172026/616-6d313a50-9fd3-44b6-a984-fae005abe3c9',
+          publisher: 'Associated Press / KARE 11',
+          date: 'Dec 17, 2026'
+        }
+      ],
+      bullets: [
+        'Dow jumped 1,057.37 points (+2.21%) to 48,973.79; S&P 500 rose 3.19% and Nasdaq surged 4.14% on Dec 17.',
+        'Nvidia rallied nearly 12% on reports Anthropic is exploring ~$17B in chip-focused financing.',
+        'Weekly U.S. jobless claims fell to 181,000, matching a 57-year low.'
+      ],
+      tags: ['Wall Street', 'Dow Jones', 'Nasdaq', 'Nvidia', 'Jobless Claims', 'Business']
+    },
+    {
       id: 'nasdaq-rallies-dow-snaps-skid-chipmakers-surge-dec-2026',
       title: 'Nasdaq Rallies 1.48% and Dow Snaps Five-Day Skid as Chipmakers Surge on Trade Hopes',
       kicker: 'MARKETS • WALL STREET',
@@ -7641,6 +7888,57 @@ Sports finance experts note that the move mirrors a broader institutional trend 
   ],
 
   'Tech': [
+  {
+    id: 'arm-jumps-12-8-percent-anthropic-physical-ai-nvidia-dec-2026',
+    title: 'Arm Jumps 12.8% on Anthropic Physical-AI Collaboration as Anthropic Weighs $17B Nvidia Financing',
+    kicker: 'AI & SEMICONDUCTORS • COMPUTE',
+    summary: 'Arm Holdings surged 12.77% Thursday after unveiling a partnership with Anthropic to connect AI agents with physical devices, while separate reports indicated Anthropic is exploring $17 billion in financing heavily targeted toward Nvidia chips.',
+    body: `SANTA CLARA & SAN FRANCISCO — Semiconductor and artificial intelligence stocks roared back on Thursday, December 17, led by **Arm Holdings (ARM)** surging **12.77%** after announcing a collaboration with **Anthropic** to connect frontier AI agents with physical devices.
+
+On the same day, **Nvidia (NVDA)** climbed nearly **12%** following reports that Anthropic is exploring roughly **$17 billion** in financing heavily earmarked for purchasing Nvidia compute hardware, Nasdaq market reports showed.
+
+### Physical AI and Compute Demand Converge
+
+The twin developments eased weeks of Wall Street skepticism over whether frontier AI labs could sustain massive hardware capital spending heading into 2027.
+
+- **Arm Holdings (ARM):** +12.77% on its Anthropic physical-device AI agent partnership.
+- **Nvidia (NVDA):** +~12% on Anthropic’s reported $17B chip-financing talks and easing export-bottleneck fears.
+- **Ecosystem Lift:** Alphabet (+5.23%), Microsoft (+4.0%), and SpaceX (~+3.5% after Elon Musk dismissed Broadcom in-house chip rumors) all posted gains.`,
+    category: 'Tech',
+    edition: ['US & Americas', 'Global'],
+    author: {
+      name: 'Newyorkerherald Staff',
+      role: 'Technology & Security Desk',
+      avatar: '/images/authors/newyorkerherald_staff.jpg'
+    },
+    publishedAt: 'Dec 17, 2026',
+    publishedTime: '2026-12-17T22:00:00.000Z',
+    reportingType: 'Wire & News Synthesis',
+    readTime: '3 min read',
+    imageUrl: '/images/news/arm-jumps-12-8-percent-anthropic-physical-ai-nvidia-dec-2026.webp',
+    imageCaption: 'Nvidia headquarters in Santa Clara, California, as chipmakers rallied sharply on December 17, 2026.',
+    imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+    sources: [
+      {
+        label: 'Stocks Settle Sharply Higher as Chipmakers Soar on AI Optimism',
+        url: 'https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-soar-ai-optimism',
+        publisher: 'Nasdaq',
+        date: 'Dec 17, 2026'
+      },
+      {
+        label: 'Stock Market Today, Dec. 17: Stocks Surge, Nvidia Jumps Nearly 12%',
+        url: 'https://www.nasdaq.com/articles/stock-market-today-dec-17-stocks-surge-nvidia-jumps-nearly-12-wall-streets-ai-sell-over',
+        publisher: 'Nasdaq',
+        date: 'Dec 17, 2026'
+      }
+    ],
+    bullets: [
+      'Arm Holdings jumped 12.77% after announcing an Anthropic collaboration linking AI agents to physical devices.',
+      'Nvidia surged nearly 12% on reports Anthropic is exploring ~$17B in chip-focused financing.',
+      'The rally reversed weeks of Wall Street anxiety over AI hardware demand.'
+    ],
+    tags: ['Arm', 'Anthropic', 'Nvidia', 'Physical AI', 'Semiconductors', 'Tech']
+  },
   {
     id: 'micron-surges-8-5b-apple-5g-modem-memory-deal-dec-2026',
     title: 'Micron Surges Nearly 8% After Signing $8.5B Memory-Chip Deal With Apple for 5G Modems',
@@ -11795,6 +12093,55 @@ Domestic automotive manufacturers have committed multi-billion-dollar off-take a
   'Opinion': [
     EDITORIAL4_ARTICLE,
     {
+      id: 'congress-98-1-veto-override-constitutional-oversight-editorial',
+      title: 'The 98–1 Veto Override Proves Congress Can Still Reclaim Its Constitutional Spine',
+      kicker: 'EDITORIAL • CONSTITUTIONAL OVERSIGHT',
+      summary: 'By overriding President Trump’s veto of the Epstein Files Transparency Act II by margins of 415–5 and 98–1, lawmakers demonstrated that bipartisan accountability is still possible when transparency is on the line.',
+      body: `WASHINGTON — For months, critics of Capitol Hill have argued that partisan polarization has reduced Congress to a rubber stamp—or a paralyzed bystander—whenever the executive branch asserts sweeping privilege. Thursday’s **415–5** House vote and **98–1** Senate vote overriding President Donald Trump’s veto of the **Epstein Files Transparency Act II (H.R. 185)** proved that Article I still has teeth when lawmakers choose to use it.
+
+Less than 24 hours after the White House rejected H.R. 185 on separation-of-powers and privacy grounds, both chambers delivered a decisive constitutional answer: executive agencies do not get to unilaterally grade their own transparency obligations.
+
+### What the Override Means Beyond One Bill
+
+Whether or not the Justice Department’s expected court challenge narrows specific enforcement clauses, the political message from Thursday’s landslide is unmistakable:
+
+- **Bipartisan Oversight Is Viable:** A 98–1 Senate vote shows that transparency and institutional accountability can still unite lawmakers across party lines.
+- **Checks on Executive Withholding:** Congress is signaling that blanket claims of executive prerogative will face stiff resistance heading into 2027.
+- **Privacy Must Still Be Protected:** As H.R. 185 is implemented, courts and lawmakers alike should ensure legitimate victim-privacy redactions are rigorously respected without becoming a pretext for concealing official misconduct.
+
+### A Benchmark for 2027
+
+The outgoing 119th Congress has had no shortage of legislative dysfunction. Thursday’s veto override stands as a welcome reminder that when Congress acts together, the Constitution’s balance of powers still works.`,
+      category: 'Opinion',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Editorial Board',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 18, 2026',
+      publishedTime: '2026-12-18T06:00:00.000Z',
+      reportingType: 'Opinion',
+      readTime: '4 min read',
+      imageUrl: '/images/news/congress-98-1-veto-override-constitutional-oversight-editorial.webp',
+      imageCaption: 'The U.S. Senate chamber in Washington, where lawmakers voted 98–1 on December 17, 2026, to override President Trump’s veto of H.R. 185.',
+      imageCredit: 'U.S. Senate Photographic Services / Public Domain',
+      sources: [
+        {
+          label: 'Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law',
+          url: 'https://www.tpr.org/government-politics/2026-12-17/congress-overwhelmingly-overrides-trump-veto-and-passes-second-epstein-bill-into-law',
+          publisher: 'Texas Public Radio / NPR',
+          date: 'Dec 17, 2026'
+        }
+      ],
+      bullets: [
+        'Congress overrode President Trump’s veto of H.R. 185 by 415–5 in the House and 98–1 in the Senate.',
+        'The bipartisan landslide demonstrates Article I oversight remains viable when transparency is at stake.',
+        'Implementation should balance full public-record accountability with strict victim-privacy safeguards.'
+      ],
+      tags: ['Opinion', 'Editorial', 'Veto Override', 'Congress', 'Constitutional Law']
+    },
+    {
       id: 'house-ndaa-rejection-war-powers-fiscal-discipline-editorial',
       title: 'The House’s 205–216 Defense Bill Rejection Is a Wake-Up Call on War Powers and Budgets',
       kicker: 'EDITORIAL • CONGRESS & DEFENSE',
@@ -13311,12 +13658,12 @@ export const FACT_CHECKS = [
 
 export function getHomepageExecutiveBriefing(): Article[] {
   const ids = [
-    'house-ndaa-rejection-war-powers-fiscal-discipline-editorial',
-    'trump-rejects-global-ai-oversight-g20-doral-declaration-dec-2026',
-    'dow-plunges-786-points-erasing-2026-gains-nvidia-low-dec-2026',
-    'judge-dismisses-doj-2-1b-medicare-fraud-case-unitedhealth-dec-2026',
-    'openai-proposes-federal-ai-regulatory-agency-washington-dec-2026',
-    'jfk-airport-el-al-endeavor-air-tail-collision-dec-2026'
+    'congress-98-1-veto-override-constitutional-oversight-editorial',
+    'senate-banking-grills-lutnick-nvidia-china-exports-dec-2026',
+    'nasdaq-rallies-dow-snaps-skid-chipmakers-surge-dec-2026',
+    'supreme-court-grants-doj-appeal-carroll-defamation-verdict-dec-2026',
+    'micron-surges-8-5b-apple-5g-modem-memory-deal-dec-2026',
+    'nyc-comptroller-levine-warns-budget-gaps-ai-economy-dec-2026'
   ];
   const all = getAllArticles();
   return ids.map(id => all.find(a => a.id === id)).filter(Boolean) as Article[];
