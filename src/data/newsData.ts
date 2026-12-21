@@ -21,33 +21,33 @@ import { EDITORIAL4_ARTICLE } from '@/data/editorial4CourtRecordArticle';
 export const BREAKING_NEWS_ITEMS = [
   {
     "id": "brk-1",
-    "kicker": "CONGRESS",
-    "headline": "Congress overrides Trump’s Epstein bill veto in 415–5 and 98–1 votes",
-    "time": "Dec 17",
-    "url": "/politics/congress-overrides-trump-veto-epstein-files-act-dec-2026"
+    "kicker": "POLITICS",
+    "headline": "Senate passes 71–27 college sports overhaul and confirms 100+ nominees in lame-duck sprint",
+    "time": "Dec 20",
+    "url": "/politics/senate-lame-duck-college-sports-nominees-fisa-dec-2026"
   },
   {
     "id": "brk-2",
     "kicker": "MARKETS",
-    "headline": "Dow surges 1,057 points and Nasdaq jumps 4.14% as Nvidia rallies 12%",
-    "time": "Dec 17",
-    "url": "/business/dow-surges-1057-points-nasdaq-jumps-nvidia-rallies-dec-2026"
+    "headline": "Wall Street rallies on record $7.6T triple-witching expiration as Dow nears 49,575",
+    "time": "Dec 20",
+    "url": "/business/wall-street-triple-witching-rally-dow-49574-nasdaq-dec-2026"
   },
   {
     "id": "brk-3",
-    "kicker": "NEW YORK",
-    "headline": "NYC DOT and MTA complete Fordham Road bus lane redesign for 130,000 riders",
-    "time": "Dec 17",
-    "url": "/us/nyc-dot-mta-fordham-road-bus-lane-redesign-bronx-dec-2026"
+    "kicker": "COURTS",
+    "headline": "Federal court strikes down Guantánamo Bay immigrant detention policy under INA",
+    "time": "Dec 18",
+    "url": "/courts/federal-court-strikes-down-guantanamo-immigrant-detention-dec-2026"
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#EpsteinOverride',
-  '#Dow1057',
-  '#NvidiaRally',
-  '#FordhamRoad',
-  '#LutnickHearing'
+  '#SenateLameDuck',
+  '#TripleWitching',
+  '#GuantanamoRuling',
+  '#NYC2K',
+  '#CollegeSportsBill'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -2600,6 +2600,51 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
   ],
   'US': [
     {
+      id: 'nyc-mamdani-first-year-milestones-2k-fast-buses-dec-2026',
+      title: 'Mayor Mamdani’s First Year: 2-K Child Care, Fast-Bus Plans Across 175+ Routes, and Small-Business Red Tape Cuts',
+      kicker: 'NEW YORK • CITY HALL',
+      summary: 'As Mayor Zohran Mamdani wraps up his first year in office, City Hall highlights the launch of free "2-K" child care for two-year-olds enacted with Governor Kathy Hochul, bus-speed action plans spanning more than 175 routes, and the "OPEN for Small Business" permitting overhaul.',
+      body: `NEW YORK — As Mayor **Zohran Mamdani** concludes his first year at City Hall, municipal officials and civic groups are taking stock of an ambitious agenda centered on family affordability, transit reliability, and regulatory streamlining.
+
+According to year-end releases from the Office of the Mayor, the administration’s signature policy achievement—free **"2-K" child care** for two-year-olds—was enacted in partnership with **Governor Kathy Hochul**, expanding publicly funded early education across the five boroughs ahead of the next school year.
+
+### Key First-Year Policy Pillars
+
+- **Universal "2-K" Child Care:** Enacted alongside Albany, the program extends New York City’s early-childhood pipeline below 3-K and Pre-K to ease costs for working families.
+- **Fast Buses Across 175+ Routes:** Building on the joint NYC DOT and MTA initiative, the city rolled out corridor-level bus-speed action plans covering more than **175 bus routes**, targeting enforcement, signal priority, and offset bus lanes.
+- **OPEN for Small Business:** The red-tape reduction initiative aims to consolidate overlapping inspection and permitting hurdles for independent storefronts and neighborhood restaurants.
+
+City Hall acknowledged that long-term funding and multi-year fiscal gaps projected by the Comptroller’s Office will test how quickly the administration can scale each program in 2027.`,
+      category: 'US',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'New York Metro Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 21, 2026',
+      publishedTime: '2026-12-21T08:15:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/nyc-mamdani-first-year-milestones-2k-fast-buses-dec-2026.webp',
+      imageCaption: 'New York City Hall in Lower Manhattan, where Mayor Zohran Mamdani’s administration closes out its first year of child-care, transit, and permitting initiatives.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'Office of the Mayor of New York City — Year-End Policy & News Archive',
+          url: 'https://www.nyc.gov/office-of-the-mayor/news.page',
+          publisher: 'NYC.gov',
+          date: 'Dec 2026'
+        }
+      ],
+      bullets: [
+        'Mayor Zohran Mamdani and Gov. Kathy Hochul enacted free "2-K" child care for two-year-olds in New York City.',
+        'City Hall rolled out fast-bus action plans covering more than 175 routes in coordination with NYC DOT and the MTA.',
+        'The "OPEN for Small Business" initiative targets permitting and inspection bottlenecks for independent merchants.'
+      ],
+      tags: ['New York City', 'Zohran Mamdani', 'Child Care', 'Public Transit', 'City Hall', 'US']
+    },
+    {
       id: 'nyc-dot-mta-fordham-road-bus-lane-redesign-bronx-dec-2026',
       title: 'NYC DOT and MTA Complete Fordham Road Bus Lane Redesign Serving 130,000 Daily Bronx Riders',
       kicker: 'NEW YORK • TRANSIT',
@@ -4101,6 +4146,51 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
   ],
   'Courts & Accountability': [
     {
+      id: 'federal-court-strikes-down-guantanamo-immigrant-detention-dec-2026',
+      title: 'Federal Court Strikes Down Trump Administration’s Guantánamo Bay Immigrant Detention Policy',
+      kicker: 'FEDERAL COURTS • IMMIGRATION LAW',
+      summary: 'A federal court ruled Friday that the Trump administration exceeded its authority under the Immigration and Nationality Act by detaining immigrants at Naval Station Guantánamo Bay, holding that federal law does not authorize an offshore immigration detention facility.',
+      body: `WASHINGTON — A federal court struck down the Trump administration’s policy of detaining immigrants at **Naval Station Guantánamo Bay** on Friday, December 18, delivering a significant legal setback to the White House’s offshore enforcement strategy.
+
+In the ruling, the court concluded that the **Immigration and Nationality Act (INA)** does not authorize the executive branch to establish or operate an offshore immigration detention facility at Guantánamo Bay, according to litigation updates from the **American Civil Liberties Union (ACLU)**.
+
+### Statutory Limits on Executive Detention
+
+The decision centers on the scope of federal immigration statutes governing where noncitizens awaiting removal proceedings may be held. Plaintiffs argued that transferring detainees outside U.S. territory stripped them of practical access to legal counsel and judicial oversight without congressional authorization.
+
+- **INA Authority Rejected:** The court held that existing statutory provisions do not extend to offshore detention operations at the Cuba naval base.
+- **Due Process Concerns:** Civil-liberties counsel maintained that holding civil detainees at a remote military installation severely impedes attorney-client communication.
+- **Likely Appellate Fight:** Administration lawyers are expected to review the ruling for potential appellate proceedings, keeping broader questions over executive detention powers squarely before federal appeals courts in early 2027.`,
+      category: 'Courts & Accountability',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Courts & Legal Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 18, 2026',
+      publishedTime: '2026-12-18T22:30:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/federal-court-strikes-down-guantanamo-immigrant-detention-dec-2026.webp',
+      imageCaption: 'Aerial view of Bulkeley Hall at Naval Station Guantánamo Bay, Cuba, whose use as an offshore immigration detention site was struck down by a federal court.',
+      imageCredit: 'U.S. Navy / Public Domain via Wikimedia Commons',
+      sources: [
+        {
+          label: 'ACLU — Federal Court Ruling on Guantánamo Bay Immigrant Detention',
+          url: 'https://www.aclu.org/press-releases',
+          publisher: 'American Civil Liberties Union',
+          date: 'Dec 18, 2026'
+        }
+      ],
+      bullets: [
+        'A federal court struck down the Trump administration policy of detaining immigrants at Guantánamo Bay on December 18, 2026.',
+        'The court ruled the Immigration and Nationality Act does not authorize an offshore immigration detention facility.',
+        'The decision follows legal challenges brought by civil-rights advocates over statutory limits and access to counsel.'
+      ],
+      tags: ['Guantanamo Bay', 'Immigration Law', 'Federal Courts', 'INA', 'Courts & Accountability']
+    },
+    {
       id: 'doj-signals-court-challenge-epstein-veto-override-dec-2026',
       title: 'DOJ Signals Court Challenge After Congress Overrides Trump’s Epstein Transparency Veto',
       kicker: 'DOJ & COURTS • SEPARATION OF POWERS',
@@ -4656,6 +4746,56 @@ Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SD
     }
   ],
   'Politics': [
+    {
+      id: 'senate-lame-duck-college-sports-nominees-fisa-dec-2026',
+      title: 'Senate Passes 71–27 College Sports Overhaul, Confirms 100+ Nominees, and Reauthorizes FISA 702 in Lame-Duck Sprint',
+      kicker: 'CAPITOL HILL • LAME DUCK',
+      summary: 'Wrapping up an overnight lame-duck session early Sunday, the U.S. Senate passed a bipartisan college sports overhaul 71–27, confirmed more than 100 executive nominees, reauthorized FISA Section 702, and deferred the $1.15 trillion defense bill to January.',
+      body: `WASHINGTON — The **U.S. Senate** closed out an overnight lame-duck marathon early Sunday, December 20, clearing a bipartisan overhaul of college athletics, confirming more than **100 executive nominees**, and extending **FISA Section 702** surveillance authorities before adjourning for the holidays.
+
+In the centerpiece vote, senators approved the **college sports governance bill 71–27**, sending the legislation to President Donald Trump’s desk. The measure establishes national rules on athlete revenue sharing—capped at up to roughly **22%** of athletic revenue—alongside guardrails for the transfer portal and booster-funded collectives, according to reporting from *The Washington Post*, OPB, and KSL.
+
+### What Cleared the Senate—and What Waits for January
+
+- **College Sports Overhaul (71–27):** Creates federal standards replacing a patchwork of state name-image-and-likeness (NIL) laws.
+- **100+ Nominees Confirmed:** Lawmakers worked through the weekend to clear a backlog of executive-branch appointments.
+- **FISA Section 702 Reauthorized:** Extends warrantless foreign-intelligence collection authority ahead of expiration.
+- **Defense Bill Punted:** Action on the **$1.15 trillion** defense authorization and spending package was deferred to the incoming Congress in January 2027.`,
+      category: 'Politics',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Washington D.C. Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 20, 2026',
+      publishedTime: '2026-12-20T14:40:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/senate-lame-duck-college-sports-nominees-fisa-dec-2026.webp',
+      imageCaption: 'East facade of the U.S. Capitol in Washington, D.C., where the Senate adjourned early Sunday after clearing college sports legislation, nominees, and FISA Section 702.',
+      imageCredit: 'Wikimedia Commons / Public Domain',
+      sources: [
+        {
+          label: 'The Washington Post — Senate Lame-Duck Session Coverage',
+          url: 'https://www.washingtonpost.com/politics/',
+          publisher: 'The Washington Post',
+          date: 'Dec 20, 2026'
+        },
+        {
+          label: 'OPB — Senate Passes Bipartisan College Sports Overhaul',
+          url: 'https://www.opb.org/news/',
+          publisher: 'Oregon Public Broadcasting',
+          date: 'Dec 20, 2026'
+        }
+      ],
+      bullets: [
+        'The Senate passed a bipartisan college sports overhaul 71–27, setting revenue-sharing caps near 22% and transfer rules.',
+        'Lawmakers confirmed more than 100 executive nominees and reauthorized FISA Section 702 during the overnight session.',
+        'Action on the $1.15 trillion defense bill was pushed into January 2027.'
+      ],
+      tags: ['U.S. Senate', 'Lame Duck', 'College Sports', 'FISA 702', 'Congress', 'Politics']
+    },
     {
       id: 'congress-overrides-trump-veto-epstein-files-act-dec-2026',
       title: 'Congress Overrides Trump’s Veto of Epstein Files Transparency Act II in 415–5 and 98–1 Votes',
@@ -6484,6 +6624,55 @@ In Washington, national security officials convened in the White House Situation
   ],
 
   'Business & Economy': [
+    {
+      id: 'wall-street-triple-witching-rally-dow-49574-nasdaq-dec-2026',
+      title: 'Wall Street Rallies on Record $7.6T Triple-Witching Expiration as Nasdaq Jumps 1.92% and Dow Nears 49,575',
+      kicker: 'MARKETS • YEAR-END RALLY',
+      summary: 'U.S. stocks extended gains into the weekend amid a record $7.6 trillion triple-witching options expiration and 10-month-high consumer sentiment, lifting the Nasdaq 1.92% to 24,888.18, the S&P 500 1.46% to 7,301.33, and the Dow to 49,574.63.',
+      body: `NEW YORK — U.S. equities powered higher to close out the trading week as a record **$7.6 trillion triple-witching options expiration** coincided with consumer sentiment reaching a **10-month high**, fueling broad institutional demand across large-cap technology and industrial stocks.
+
+At the closing bell, the **Nasdaq Composite** climbed **1.92%** to **24,888.18**, the **S&P 500** advanced **1.46%** to **7,301.33**, and the **Dow Jones Industrial Average** rose **1.23%** (nearly 600 points) to **49,574.63**, according to Nasdaq and Zacks market close summaries.
+
+### Key Movers in a Record-Volume Session
+
+- **AI & Semiconductors Lead:** **Anthropic** surged **12.8%** to **$155.07**, while **Nvidia** added **2.5%** to **$141.22** as investors leaned back into artificial-intelligence leaders ahead of year-end.
+- **Laggards Diverge:** **Micron** slid more than **6%** and **Nike** fell more than **6%**, underscoring sharp stock-level dispersion beneath the headline index gains.
+- **Macro Backdrop:** Upbeat household sentiment readings tempered concerns about persistent borrowing costs heading into the final full trading stretch of 2026.`,
+      category: 'Business',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Markets & Economy Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 20, 2026',
+      publishedTime: '2026-12-20T01:20:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/wall-street-triple-witching-rally-dow-49574-nasdaq-dec-2026.webp',
+      imageCaption: 'Lower Manhattan’s Financial District skyline, where U.S. equities closed sharply higher during a record $7.6 trillion triple-witching expiration.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'Nasdaq — Market Close Summary & Triple-Witching Activity',
+          url: 'https://www.nasdaq.com/market-activity',
+          publisher: 'Nasdaq',
+          date: 'Dec 2026'
+        },
+        {
+          label: 'Zacks — Stock Market News & Movers',
+          url: 'https://www.zacks.com/stock/news/',
+          publisher: 'Zacks Investment Research',
+          date: 'Dec 2026'
+        }
+      ],
+      bullets: [
+        'A record $7.6 trillion triple-witching options expiration amplified Friday’s Wall Street rally.',
+        'Nasdaq rose 1.92% to 24,888.18, S&P 500 gained 1.46% to 7,301.33, and the Dow added 1.23% to 49,574.63.',
+        'Anthropic jumped 12.8% and Nvidia climbed 2.5%, while Micron and Nike each fell more than 6%.'
+      ],
+      tags: ['Wall Street', 'Triple Witching', 'Nasdaq', 'Dow Jones', 'S&P 500', 'Business & Economy']
+    },
     {
       id: 'dow-surges-1057-points-nasdaq-jumps-nvidia-rallies-dec-2026',
       title: 'Dow Surges 1,057 Points and Nasdaq Jumps 4.14% as Nvidia Rockets 12% and Jobless Claims Hit 57-Year Low',
@@ -13658,12 +13847,12 @@ export const FACT_CHECKS = [
 
 export function getHomepageExecutiveBriefing(): Article[] {
   const ids = [
+    'congress-overrides-trump-veto-epstein-files-act-dec-2026',
+    'dow-surges-1057-points-nasdaq-jumps-nvidia-rallies-dec-2026',
+    'doj-signals-court-challenge-epstein-veto-override-dec-2026',
     'congress-98-1-veto-override-constitutional-oversight-editorial',
     'senate-banking-grills-lutnick-nvidia-china-exports-dec-2026',
-    'nasdaq-rallies-dow-snaps-skid-chipmakers-surge-dec-2026',
-    'supreme-court-grants-doj-appeal-carroll-defamation-verdict-dec-2026',
-    'micron-surges-8-5b-apple-5g-modem-memory-deal-dec-2026',
-    'nyc-comptroller-levine-warns-budget-gaps-ai-economy-dec-2026'
+    'micron-surges-8-5b-apple-5g-modem-memory-deal-dec-2026'
   ];
   const all = getAllArticles();
   return ids.map(id => all.find(a => a.id === id)).filter(Boolean) as Article[];
