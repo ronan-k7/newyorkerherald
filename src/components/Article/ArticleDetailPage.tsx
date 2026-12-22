@@ -178,9 +178,12 @@ export default function ArticleDetailPage() {
   const relatedArticles = allArts.filter(a => a.id !== article.id && (a.category === article.category || a.kicker === article.kicker)).slice(0, 5);
   const trendingSidebar = allArts.filter(a => a.id !== article.id).slice(0, 4);
 
-  const authorProfile = Object.values(AUTHORS_DATA).find(
-    a => a.name.toLowerCase().includes(article.author.name.toLowerCase()) || article.author.name.toLowerCase().includes(a.name.toLowerCase())
-  );
+  const authorDeskSlug = getAuthorSlugFromName(article.author.role || article.author.name);
+  const authorProfile =
+    AUTHORS_DATA[authorDeskSlug] ||
+    Object.values(AUTHORS_DATA).find(
+      a => a.name.toLowerCase().includes(article.author.name.toLowerCase()) || article.author.name.toLowerCase().includes(a.name.toLowerCase())
+    );
 
   const isAlinaHabba = article.id === 'the-vanity-of-alina-habba-mildon';
 
@@ -290,7 +293,7 @@ export default function ArticleDetailPage() {
               color: 'var(--text-muted)'
             }}>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <Link href={`/author/${getAuthorSlugFromName(article.author.name)}`} style={{ fontWeight: 800, color: 'var(--text-primary)', textDecoration: 'none' }}>
+                <Link href={`/author/${authorDeskSlug}`} style={{ fontWeight: 800, color: 'var(--text-primary)', textDecoration: 'none' }}>
                   By {article.author.name}
                 </Link>
                 <span>•</span>
@@ -490,7 +493,7 @@ export default function ArticleDetailPage() {
               </div>
 
               <div style={{ marginBottom: '8px' }}>
-                <Link href={`/author/${getAuthorSlugFromName(article.author.name)}`} style={{ textDecoration: 'none' }}>
+                <Link href={`/author/${authorDeskSlug}`} style={{ textDecoration: 'none' }}>
                   <strong style={{ display: 'block', fontSize: '0.92rem', color: 'var(--text-primary)', marginBottom: '2px' }}>
                     {article.author.name}
                   </strong>
@@ -504,7 +507,7 @@ export default function ArticleDetailPage() {
                 {authorProfile?.bio?.slice(0, 140) || 'Newsroom desk synthesis and public-record reporting across active coverage sections.'}...
               </p>
 
-              <Link href={`/author/${getAuthorSlugFromName(article.author.name)}`} style={{ fontSize: '0.7rem', color: 'var(--brand-primary)', fontWeight: 700, textDecoration: 'none' }}>
+              <Link href={`/author/${authorDeskSlug}`} style={{ fontSize: '0.7rem', color: 'var(--brand-primary)', fontWeight: 700, textDecoration: 'none' }}>
                 View Full Byline Archive →
               </Link>
             </div>
