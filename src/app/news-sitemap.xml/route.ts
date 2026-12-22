@@ -1,10 +1,9 @@
 import { getAllArticles, getArticleUrl } from '@/data/newsData';
-import { SITE_URL, parsePublishedTimeToIso } from '@/lib/siteConfig';
+import { SITE_URL } from '@/lib/siteConfig';
 import { isNoindexArticle } from '@/lib/editorialPolicyRules';
+import { filterRecentNewsEntries } from '@/lib/newsSitemapFilter';
 
-export const revalidate = 300;
-
-const TWO_DAYS_MS = 48 * 60 * 60 * 1000;
+export const dynamic = 'force-dynamic';
 
 function escapeXml(value: string): string {
   return value
@@ -16,17 +15,13 @@ function escapeXml(value: string): string {
 }
 
 export async function GET() {
-  const cutoffMs = Date.now() - TWO_DAYS_MS;
+  const nowMs = Date.now();
   const seen = new Set<string>();
 
-  const recentArticles = getAllArticles()
-    .map((article) => {
-      const iso = parsePublishedTimeToIso(article.publishedTime || article.publishedAt);
-      const publishedMs = Date.parse(iso);
-      return { article, iso, publishedMs };
-    })
-    .filter(({ article, publishedMs }) => Boolean(article?.id) && !isNoindexArticle(article.id) && Number.isFinite(publishedMs) && publishedMs >= cutoffMs)
-    .sort((a, b) => b.publishedMs - a.publishedMs)
+  const recentArticles = filterRecentNewsEntries(getAllArticles(), {
+    nowMs,
+    isExcluded: isNoindexArticle,
+  })
     .filter(({ article }) => {
       const url = `${SITE_URL}${getArticleUrl(article)}`;
       if (seen.has(url)) return false;
@@ -58,17 +53,15 @@ export async function GET() {
   const xml = [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">',
-    itemsXml,
+    ...(itemsXml ? [itemsXml] : []),
     '</urlset>',
-  ]
-    .filter(Boolean)
-    .join('\n');
+  ].join('\n');
 
   return new Response(xml, {
     status: 200,
     headers: {
       'Content-Type': 'application/xml; charset=utf-8',
-      'Cache-Control': 'public, s-maxage=300, stale-while-revalidate=600',
+      'Cache-Control': 'public, max-age=0, s-maxage=60, must-revalidate',
     },
   });
 }

@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound, permanentRedirect } from 'next/navigation';
-import { getAllArticles, getArticleById, getArticleUrl, getCategorySlugFromCategoryName } from '@/data/newsData';
+import { getAllArticles, getArticleById, getArticleUrl, getAuthorSlugFromName, getCategorySlugFromCategoryName } from '@/data/newsData';
 import ArticleClientWrapper from './ArticleClientWrapper';
 import { SITE_URL, parsePublishedTimeToIso } from '@/lib/siteConfig';
 import { isNoindexArticle } from '@/lib/editorialPolicyRules';
@@ -487,7 +487,9 @@ export default async function DynamicArticlePage({ params }: Props) {
   const bodyText = (article.body || article.summary || '').trim();
   const wordCount = bodyText ? bodyText.split(/\s+/).filter(Boolean).length : undefined;
   const authorName = article.author?.name || 'Newyorkerherald Staff';
-  const isDeskAuthor = /staff|editorial board/i.test(authorName);
+  const authorRole = article.author?.role || '';
+  const authorDeskSlug = getAuthorSlugFromName(authorRole || authorName);
+  const isDeskAuthor = /staff|editorial board|desk|bureau/i.test(authorName);
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -510,7 +512,7 @@ export default async function DynamicArticlePage({ params }: Props) {
         author: {
           '@type': isDeskAuthor ? 'Organization' : 'Person',
           name: authorName,
-          url: `${baseUrl}/author/editorial-board`
+          url: `${baseUrl}/author/${authorDeskSlug}`
         },
         publisher: { '@id': `${baseUrl}/#organization` }
       },

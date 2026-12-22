@@ -188,8 +188,48 @@ try {
   assert.match(editorialPolicyHtml, /NYH-ED-2026\.12/);
   assert.match(homeHtml, /"ownershipFundingInfo":"https:\/\/www\.newyorkerherald\.com\/about#ownership-funding"/);
   assert.doesNotMatch(sitemap, /\/author\/staff/);
-  assert.match(newsSitemap, /2026-12-13T17:30:00\.000Z/);
-  console.log('Passed editorial QA, primary sources, 410 retirements, client routes, email contact, API 404, sitemap, avatar, and Dec 15 complete audit fixes.');
+  assert.doesNotMatch(sitemap, /\/tag\//);
+  // News sitemap must automatically expire articles older than 48 hours (e.g. Dec 13)
+  assert.doesNotMatch(newsSitemap, /2026-12-13T17:30:00\.000Z/);
+  // Step 5: thin / single-story tag archives must emit noindex, follow while useful multi-story tags stay indexable
+  for (const thinTag of ['/tag/legal-affairs', '/tag/concord-partners', '/tag/financial-contracts', '/tag/political-controversy']) {
+    const tagRes = await request(thinTag);
+    assert.equal(tagRes.status, 200, thinTag);
+    const tagHtml = await tagRes.text();
+    const tagRobots = [...tagHtml.matchAll(/<meta[^>]+name="robots"[^>]*>/gi)].map(m => m[0]);
+    assert.ok(tagRobots.some(t => /noindex/i.test(t) && /follow/i.test(t)), `${thinTag} missing noindex, follow: ${tagRobots.join(' | ')}`);
+  }
+  const usefulTagRes = await request('/tag/donald-trump');
+  assert.equal(usefulTagRes.status, 200, '/tag/donald-trump');
+  const usefulTagHtml = await usefulTagRes.text();
+  const usefulTagRobots = [...usefulTagHtml.matchAll(/<meta[^>]+name="robots"[^>]*>/gi)].map(m => m[0]);
+  assert.ok(usefulTagRobots.every(t => !/noindex/i.test(t)), `/tag/donald-trump unexpectedly noindex: ${usefulTagRobots.join(' | ')}`);
+  // Nonexistent/0-match tag must emit noindex and must NOT inject unrelated fallback articles
+  const emptyTagHtml = await (await request('/tag/nonexistent-empty-topic-check')).text();
+  assert.match(emptyTagHtml, /noindex/i);
+  assert.match(emptyTagHtml, /No published dispatches currently match/i);
+  // Step 6: verify Fordham Road & Lutnick direct source URLs (no generic index pages)
+  const fordhamHtml = await (await request('/us/nyc-dot-mta-fordham-road-bus-lane-redesign-bronx-dec-2026')).text();
+  assert.match(fordhamHtml, /fast-buses--mayor-mamdani-completes-long-delayed-fordham-road-of/);
+  assert.doesNotMatch(fordhamHtml, /office-of-the-mayor\/news\.page/);
+  const lutnickHtml = await (await request('/politics/senate-banking-grills-lutnick-nvidia-china-exports-dec-2026')).text();
+  assert.match(lutnickHtml, /banking\.senate\.gov\/hearings\/oversight-of-u-s-export-controls/);
+  assert.doesNotMatch(lutnickHtml, /"https:\/\/www\.cbsnews\.com\/us\/"/);
+  // Verify latest Dec 18-21 articles return HTTP 200 with self-canonical and no noindex
+  for (const latestPath of [
+    '/us/nyc-mamdani-first-year-milestones-2k-fast-buses-dec-2026',
+    '/politics/senate-lame-duck-college-sports-nominees-fisa-dec-2026',
+    '/business/wall-street-triple-witching-rally-dow-49574-nasdaq-dec-2026',
+    '/courts/federal-court-strikes-down-guantanamo-immigrant-detention-dec-2026',
+  ]) {
+    const r = await request(latestPath);
+    assert.equal(r.status, 200, latestPath);
+    const html = await r.text();
+    assert.match(html, new RegExp(`rel="canonical"[^>]*href="https://www\\.newyorkerherald\\.com${latestPath}"`, 'i'), `${latestPath} canonical mismatch`);
+    const metaRobots = [...html.matchAll(/<meta[^>]+name="robots"[^>]*>/gi)].map(m => m[0]);
+    assert.ok(metaRobots.every(t => !/noindex/i.test(t)), `${latestPath} unexpectedly noindex: ${metaRobots.join(' | ')}`);
+  }
+  console.log('Passed editorial QA, primary sources, 410 retirements, client routes, email contact, API 404, sitemap, avatar, news-sitemap 48h expiry, tag noindex rules, direct source URLs, and latest Dec 18-21 articles.');
 } finally {
 
   if (server && server.exitCode === null) {

@@ -240,14 +240,14 @@ Yet behind the glamour of Washington, the prestige of presidential proximity and
     ],
     "sources": [
       {
-        "label": "Office of the Mayor of New York City — Official News",
-        "publisher": "NYC.gov",
-        "url": "https://www.nyc.gov/office-of-the-mayor/news.page"
+        "label": "Office of the Governor of New York — FY 2026 Budget MTA Transit Funding",
+        "publisher": "Governor.ny.gov",
+        "url": "https://www.governor.ny.gov/news/governor-hochul-signs-legislation-fully-fund-improvements-transit-riders-part-fy-2026-budget"
       },
       {
-        "label": "NYC Department of Transportation (NYC DOT)",
-        "publisher": "NYC.gov",
-        "url": "https://www.nyc.gov/html/dot/html/home/home.shtml"
+        "label": "MTA — Second Avenue Subway Phase 2 Major Construction Groundbreaking",
+        "publisher": "MTA.info",
+        "url": "https://www.mta.info/press-release/icymi-governor-hochul-celebrates-groundbreaking-major-construction-stage-of-second"
       }
     ]
   },
@@ -2631,10 +2631,16 @@ City Hall acknowledged that long-term funding and multi-year fiscal gaps project
       imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
       sources: [
         {
-          label: 'Office of the Mayor of New York City — Year-End Policy & News Archive',
-          url: 'https://www.nyc.gov/office-of-the-mayor/news.page',
+          label: 'Office of the Mayor of New York City — Mayor Mamdani Delivers Free 2-K Child Care',
+          url: 'https://www.nyc.gov/mayors-office/news/2026/12/promises-made--promises-kept--mayor-mamdani-delivers-free-2-k--f',
           publisher: 'NYC.gov',
           date: 'Dec 2026'
+        },
+        {
+          label: 'City of New York — OPEN for Small Business Reform Report (PDF)',
+          url: 'https://www.nyc.gov/content/dam/nycgov/nyc-main/pdf/2026/Open-for-Small-Business.pdf',
+          publisher: 'NYC.gov',
+          date: '2026'
         }
       ],
       bullets: [
@@ -2676,8 +2682,8 @@ Fordham Road has long ranked among the city’s slowest high-volume bus routes, 
       imageCredit: 'Wikimedia Commons / CC BY-SA 3.0',
       sources: [
         {
-          label: 'Office of the Mayor of New York City — Fast Buses: Fordham Road Offset Bus Lane Release',
-          url: 'https://www.nyc.gov/office-of-the-mayor/news.page',
+          label: 'Office of the Mayor of New York City — Mayor Mamdani Completes Fordham Road Offset Bus Lane Redesign',
+          url: 'https://www.nyc.gov/mayors-office/news/2026/12/fast-buses--mayor-mamdani-completes-long-delayed-fordham-road-of',
           publisher: 'NYC.gov',
           date: 'Dec 2026'
         }
@@ -3165,14 +3171,9 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
       ],
       "sources": [
         {
-          "label": "Office of the Mayor of New York City — Official News",
-          "publisher": "NYC.gov",
-          "url": "https://www.nyc.gov/office-of-the-mayor/news.page"
-        },
-        {
-          "label": "The White House — Official Briefing Room",
-          "publisher": "WhiteHouse.gov",
-          "url": "https://www.whitehouse.gov/briefing-room/"
+          "label": "The Tribune — NYC Mayor Mamdani Speaks to Trump, Secures Emergency Visas for Flatbush & Jacky Liang Families",
+          "publisher": "The Tribune",
+          "url": "https://www.tribuneindia.com/news/usa-news/nyc-mayor-mamdani-speaks-to-trump-secures-visas-for-families-of-flatbush-building-collapse-victims-jacky-liang/"
         }
       ],
       "bullets": [
@@ -3306,14 +3307,9 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
       ],
       "sources": [
         {
-          "label": "NYC Department of Transportation — Official Portal",
+          "label": "Office of the Mayor of New York City — Around the World in 6,300 Miles Five-Year Streets Master Plan",
           "publisher": "NYC.gov",
-          "url": "https://www.nyc.gov/html/dot/html/home/home.shtml"
-        },
-        {
-          "label": "Office of the Mayor of New York City — Official News",
-          "publisher": "NYC.gov",
-          "url": "https://www.nyc.gov/office-of-the-mayor/news.page"
+          "url": "https://www.nyc.gov/mayors-office/news/2026/12/around-the-world-in-6-300-miles--mayor-mamdani-unveils-five-year"
         }
       ],
       "bullets": [
@@ -3609,8 +3605,8 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
       "readTime": "8 min read",
     "sources": [
           {
-                "label": "Office of the Mayor of New York City — Official News Releases",
-                "url": "https://www.nyc.gov/office-of-the-mayor/news.page",
+                "label": "Office of the Mayor of New York City — Comprehensive Plan to Close Rikers Island",
+                "url": "https://www.nyc.gov/mayors-office/news/2026/11/mayor-mamdani-releases-city-s-first-comprehensive-plan-to-close-",
                 "publisher": "NYC.gov",
                 "date": "Nov 2026"
           }
@@ -3748,14 +3744,14 @@ Primary Source: [U.S. House Committee on Appropriations — Continuing Appropria
       ],
       "sources": [
         {
-          "label": "Office of the Mayor of New York City — Official News",
-          "publisher": "NYC.gov",
-          "url": "https://www.nyc.gov/office-of-the-mayor/news.page"
+          "label": "Office of the Governor of New York — FY 2026 Budget MTA Transit Funding",
+          "publisher": "Governor.ny.gov",
+          "url": "https://www.governor.ny.gov/news/governor-hochul-signs-legislation-fully-fund-improvements-transit-riders-part-fy-2026-budget"
         },
         {
-          "label": "NYC Department of Transportation (NYC DOT)",
-          "publisher": "NYC.gov",
-          "url": "https://www.nyc.gov/html/dot/html/home/home.shtml"
+          "label": "MTA — Second Avenue Subway Phase 2 Major Construction Groundbreaking",
+          "publisher": "MTA.info",
+          "url": "https://www.mta.info/press-release/icymi-governor-hochul-celebrates-groundbreaking-major-construction-stage-of-second"
         }
       ]
     },
@@ -4177,8 +4173,8 @@ The decision centers on the scope of federal immigration statutes governing wher
       imageCredit: 'U.S. Navy / Public Domain via Wikimedia Commons',
       sources: [
         {
-          label: 'ACLU — Federal Court Ruling on Guantánamo Bay Immigrant Detention',
-          url: 'https://www.aclu.org/press-releases',
+          label: 'ACLU — Federal Judge Rules Trump Administration Must Stop Detaining Immigrants at Guantánamo Bay',
+          url: 'https://www.aclu.org/press-releases/federal-judge-rules-trump-administration-must-stop-detaining-immigrants-at-guantanamo-bay',
           publisher: 'American Civil Liberties Union',
           date: 'Dec 18, 2026'
         }
@@ -4777,15 +4773,15 @@ In the centerpiece vote, senators approved the **college sports governance bill 
       imageCredit: 'Wikimedia Commons / Public Domain',
       sources: [
         {
-          label: 'The Washington Post — Senate Lame-Duck Session Coverage',
-          url: 'https://www.washingtonpost.com/politics/',
-          publisher: 'The Washington Post',
+          label: 'U.S. Senate Commerce Committee — Protect College Sports Act Heads to President Trump’s Desk',
+          url: 'https://www.commerce.senate.gov/press/rep/release/protect-college-sports-act-heads-to-president-trumps-desk/',
+          publisher: 'U.S. Senate Committee on Commerce, Science, and Transportation',
           date: 'Dec 20, 2026'
         },
         {
-          label: 'OPB — Senate Passes Bipartisan College Sports Overhaul',
-          url: 'https://www.opb.org/news/',
-          publisher: 'Oregon Public Broadcasting',
+          label: 'PBS NewsHour — Senate Considers the Protect College Sports Act',
+          url: 'https://www.pbs.org/newshour/politics/watch-live-senate-expected-to-consider-the-protect-college-sports-act',
+          publisher: 'PBS NewsHour',
           date: 'Dec 20, 2026'
         }
       ],
@@ -4879,9 +4875,21 @@ Lutnick defended the department’s enforcement record and pushed back against c
       imageCredit: 'Wikimedia Commons / CC BY 2.0',
       sources: [
         {
-          label: 'CBS News U.S. Politics & Senate Banking Coverage',
-          url: 'https://www.cbsnews.com/us/',
+          label: 'U.S. Senate Banking Committee — Oversight of U.S. Export Controls Hearing',
+          url: 'https://www.banking.senate.gov/hearings/oversight-of-u-s-export-controls/',
+          publisher: 'U.S. Senate Committee on Banking, Housing, and Urban Affairs',
+          date: 'Dec 17, 2026'
+        },
+        {
+          label: 'CBS News — Howard Lutnick Senate Hearing on Nvidia Chips and Export Controls',
+          url: 'https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/',
           publisher: 'CBS News',
+          date: 'Dec 17, 2026'
+        },
+        {
+          label: 'PBS NewsHour — 4 Key Takeaways From Howard Lutnick’s Testimony on Nvidia, AI, and China',
+          url: 'https://www.pbs.org/newshour/politics/4-key-takeaways-from-howard-lutnicks-testimony-about-nvidia-ai-and-china',
+          publisher: 'PBS NewsHour',
           date: 'Dec 17, 2026'
         }
       ],
@@ -5441,14 +5449,14 @@ Primary Source: [Office of the Clerk, U.S. House of Representatives — Roll Cal
       ],
       "sources": [
         {
-          "label": "U.S. Department of Justice — Office of Public Affairs",
+          "label": "U.S. Department of Justice — $400M Settlement With TikTok and ByteDance Over Children's Privacy",
           "publisher": "Justice.gov",
-          "url": "https://www.justice.gov/opa"
+          "url": "https://www.justice.gov/opa/pr/justice-department-secures-400m-settlement-tiktok-and-bytedance-resolve-childrens-privacy"
         },
         {
-          "label": "The White House — Official Briefing Room",
-          "publisher": "WhiteHouse.gov",
-          "url": "https://www.whitehouse.gov/briefing-room/"
+          "label": "PBS NewsHour — Advocates Hoped TikTok Settlement Would Help Kids; Trump Is Using the Money to Remake D.C.",
+          "publisher": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/nation/advocates-hoped-tiktok-settlement-would-help-kids-trump-is-using-the-money-to-remake-dc"
         }
       ],
       "bullets": [
@@ -6654,16 +6662,16 @@ At the closing bell, the **Nasdaq Composite** climbed **1.92%** to **24,888.18**
       imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
       sources: [
         {
-          label: 'Nasdaq — Market Close Summary & Triple-Witching Activity',
-          url: 'https://www.nasdaq.com/market-activity',
-          publisher: 'Nasdaq',
-          date: 'Dec 2026'
+          label: 'The Economic Times — Record $7.6 Trillion Triple-Witching Options Expiry on Wall Street',
+          url: 'https://m.economictimes.com/markets/us-stocks/wall-street-guide/triple-witching-record-7-6-trillion-options-expiry-puts-wall-street-on-alert-as-year-end-volatility-looms/articleshow/136832012.cms',
+          publisher: 'The Economic Times',
+          date: 'Dec 18, 2026'
         },
         {
-          label: 'Zacks — Stock Market News & Movers',
-          url: 'https://www.zacks.com/stock/news/',
-          publisher: 'Zacks Investment Research',
-          date: 'Dec 2026'
+          label: 'Admiral Markets — December 18, 2026 Triple Witching, Nasdaq-100 & Anthropic Analysis',
+          url: 'https://admiralmarkets.com/education/articles/fundamental-analysys/triple-witching-18-december-2026-nasdaq-100-anthropic',
+          publisher: 'Admiral Markets',
+          date: 'Dec 18, 2026'
         }
       ],
       bullets: [
@@ -12560,10 +12568,10 @@ Mayor Mamdani’s $8 billion tax-the-rich package faces stiff political resistan
       ],
       "sources": [
         {
-          "label": "House Armed Services Committee — FY27 NDAA Legislation",
-          "url": "https://armedservices.house.gov/",
-          "publisher": "U.S. House Committee on Armed Services",
-          "date": "Dec 8, 2026"
+          "label": "The White House — Executive Order 14347: Restoring the United States Department of War",
+          "url": "https://www.whitehouse.gov/presidential-actions/2025/09/restoring-the-united-states-department-of-war/",
+          "publisher": "The White House",
+          "date": "Sep 5, 2025"
         }
       ],
       "bullets": [
@@ -12610,9 +12618,9 @@ Mayor Mamdani’s $8 billion tax-the-rich package faces stiff political resistan
           "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
         },
         {
-          "label": "The White House — Official Briefing Room",
-          "publisher": "WhiteHouse.gov",
-          "url": "https://www.whitehouse.gov/briefing-room/"
+          "label": "Federal Reserve — December 9, 2026 FOMC Monetary Policy Statement",
+          "publisher": "FederalReserve.gov",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
         }
       ],
       "bullets": [
@@ -13752,6 +13760,12 @@ export function getArticleUrl(articleOrId: Article | { id: string; category?: st
 }
 
 export function getAuthorSlugFromName(name: string): string {
+  const lower = (name || '').toLowerCase();
+  if (lower.includes('new york metro')) return 'new-york-metro-desk';
+  if (lower.includes('washington')) return 'washington-bureau';
+  if (lower.includes('markets') || lower.includes('economy')) return 'markets-economy-desk';
+  if (lower.includes('technology') || lower.includes('security')) return 'technology-security-desk';
+  if (lower.includes('courts') || lower.includes('legal')) return 'courts-legal-desk';
   return 'editorial-board';
 }
 
