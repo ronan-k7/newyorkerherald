@@ -22,32 +22,32 @@ export const BREAKING_NEWS_ITEMS = [
   {
     "id": "brk-1",
     "kicker": "POLITICS",
-    "headline": "Senate passes 71–27 college sports overhaul and confirms 100+ nominees in lame-duck sprint",
-    "time": "Dec 20",
-    "url": "/politics/senate-lame-duck-college-sports-nominees-fisa-dec-2026"
+    "headline": "Senate Democrats launch inquiry into $25M sale of Red Cross HQ to Trump Library Foundation",
+    "time": "Dec 22",
+    "url": "/politics/senate-democrats-probe-25m-red-cross-hq-sale-trump-library-dec-2026"
   },
   {
     "id": "brk-2",
     "kicker": "MARKETS",
-    "headline": "Wall Street rallies on record $7.6T triple-witching expiration as Dow nears 49,575",
-    "time": "Dec 20",
-    "url": "/business/wall-street-triple-witching-rally-dow-49574-nasdaq-dec-2026"
+    "headline": "Nasdaq drops 1.08% as chip stocks fall on export bill and S&P cuts Nvidia rating to AA-",
+    "time": "Dec 22",
+    "url": "/business/nasdaq-slides-chip-stocks-nvidia-downgrade-china-bill-dec-2026"
   },
   {
     "id": "brk-3",
     "kicker": "COURTS",
-    "headline": "Federal court strikes down Guantánamo Bay immigrant detention policy under INA",
-    "time": "Dec 18",
-    "url": "/courts/federal-court-strikes-down-guantanamo-immigrant-detention-dec-2026"
+    "headline": "DOJ sues Connecticut over SB 397 restrictions on federal immigration enforcement",
+    "time": "Dec 22",
+    "url": "/courts/doj-sues-connecticut-sb-397-immigration-enforcement-dec-2026"
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#SenateLameDuck',
-  '#TripleWitching',
-  '#GuantanamoRuling',
-  '#NYC2K',
-  '#CollegeSportsBill'
+  '#RedCrossHQ',
+  '#NvidiaDowngrade',
+  '#DOJConnecticut',
+  '#NYC311Record',
+  '#ChinaChipBill'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -2600,6 +2600,92 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
   ],
   'US': [
     {
+      id: 'nyc311-surpasses-4-million-annual-requests-record-dec-2026',
+      title: 'NYC311 Surpasses 4 Million Annual Service Requests for the First Time in Its 23-Year History',
+      kicker: 'NEW YORK • CITY SERVICES',
+      summary: 'Mayor Zohran Mamdani and NYC311 Chief Technology Officer Lisa Gelobter announced Tuesday that the city’s non-emergency service portal topped 4 million requests in a single calendar year for the first time since launching in 2003.',
+      body: `NEW YORK — **NYC311**, the city’s flagship non-emergency service platform, has surpassed **4 million service requests in a single calendar year** for the first time in its **23-year history**, Mayor **Zohran Mamdani** and Chief Technology Officer **Lisa Gelobter** announced on December 22.
+
+According to an official press release from the New York City Office of Technology and Innovation (OTI), the record volume reflects surging digital and phone engagement across all five boroughs, propelled by winter weather response, street-condition reports, and local infrastructure maintenance.
+
+### Record Civic Engagement Across Five Boroughs
+
+- **Historic 4-Million Milestone:** Marks the highest annual volume of resident service requests logged since NYC311 began operating in 2003.
+- **Key Drivers:** Winter weather incidents, street and sanitation reporting, and housing-related inquiries accounted for the largest spikes during 2026.
+- **Digital Shift:** City technology officials noted expanded mobile and online submission tools helped route requests to municipal agencies more quickly during peak storm periods.`,
+      category: 'US',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'New York Metro Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 23, 2026',
+      publishedTime: '2026-12-23T02:45:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/nyc311-surpasses-4-million-annual-requests-record-dec-2026.webp',
+      imageCaption: 'Lower Manhattan, where city officials announced that NYC311 surpassed 4 million annual service requests for the first time in its 23-year history.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'NYC Office of Technology and Innovation — Record-Breaking Year of NYC311 Engagement',
+          url: 'https://www.nyc.gov/content/oti/pages/press-releases/record-breaking_year_of_nyc311_engagement',
+          publisher: 'NYC.gov',
+          date: 'Dec 22, 2026'
+        }
+      ],
+      bullets: [
+        'NYC311 crossed 4 million annual service requests for the first time in its 23-year history.',
+        'Mayor Zohran Mamdani and CTO Lisa Gelobter announced the milestone on December 22, 2026.',
+        'Winter weather response and neighborhood infrastructure reporting drove record resident volume.'
+      ],
+      tags: ['New York City', 'NYC311', 'Zohran Mamdani', 'City Services', 'US']
+    },
+    {
+      id: 'nyc-council-announces-joint-subway-safety-hearing-dec-2026',
+      title: 'NYC Council Schedules Joint Subway Safety Oversight Hearing Following Fatal Attack on Chef Jacky Liang',
+      kicker: 'NEW YORK • PUBLIC SAFETY',
+      summary: 'New York City Council Speaker Julie Menin, Majority Leader Shaun Abreu, and Public Safety Chair Oswald Feliz announced a joint oversight hearing set for January 12, 2027, to examine rising transit felony assaults and NYPD subway security protocols.',
+      body: `NEW YORK — New York City Council leaders announced Monday that lawmakers will convene a **joint oversight hearing on January 12, 2027**, to scrutinize **subway safety and NYPD transit security protocols** following a string of violent incidents capped by the fatal attack on commuter **Liang Jie Cai ("Jacky Liang")**.
+
+In an official release issued December 21, Council Speaker **Julie Menin**, Majority Leader **Shaun Abreu**, and Public Safety Committee Chair **Oswald Feliz** said the session will evaluate recent felony assault trends across the subway network and review coordination between city law enforcement and the Metropolitan Transportation Authority (MTA).
+
+### Focus of the January 12 Hearing
+
+- **Felony Assault Review:** Council committees will examine station-by-station violent crime trends and emergency response times across the five boroughs.
+- **Security Protocol Accountability:** Lawmakers plan to question city officials on deployment levels, camera coverage, and platform safety measures following public outrage over Liang’s death.
+- **City–State Transit Coordination:** The hearing comes as Governor Kathy Hochul’s administration invests $350 million in modern fare-gate infrastructure alongside ongoing City Hall transit initiatives.`,
+      category: 'US',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'New York Metro Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 22, 2026',
+      publishedTime: '2026-12-22T05:30:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/nyc-council-announces-joint-subway-safety-hearing-dec-2026.webp',
+      imageCaption: 'A New York City Subway platform; the City Council scheduled a joint January 12 oversight hearing on felony assaults and transit security protocols.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'New York City Council — Joint Oversight Hearing on Subway Safety Release',
+          url: 'https://council.nyc.gov/press/2026/12/21/3460/',
+          publisher: 'New York City Council',
+          date: 'Dec 21, 2026'
+        }
+      ],
+      bullets: [
+        'NYC Council Speaker Julie Menin, Majority Leader Shaun Abreu, and Chair Oswald Feliz announced a joint subway safety hearing for Jan. 12, 2027.',
+        'Lawmakers will examine recent felony assault trends and NYPD transit security protocols across the system.',
+        'The announcement follows the fatal subway attack on Brooklyn chef Liang Jie Cai ("Jacky Liang").'
+      ],
+      tags: ['New York City', 'Subway Safety', 'NYC Council', 'NYPD', 'MTA', 'US']
+    },
+    {
       id: 'nyc-mamdani-first-year-milestones-2k-fast-buses-dec-2026',
       title: 'Mayor Mamdani’s First Year: 2-K Child Care, Fast-Bus Plans Across 175+ Routes, and Small-Business Red Tape Cuts',
       kicker: 'NEW YORK • CITY HALL',
@@ -4142,6 +4228,104 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
   ],
   'Courts & Accountability': [
     {
+      id: 'doj-sues-connecticut-sb-397-immigration-enforcement-dec-2026',
+      title: 'DOJ Sues Connecticut Over SB 397 Laws Restricting Federal Immigration Enforcement',
+      kicker: 'DOJ & COURTS • FEDERALISM',
+      summary: 'The U.S. Department of Justice filed a federal lawsuit Tuesday against Connecticut, Gov. Ned Lamont, and Attorney General William Tong challenging provisions of Senate Bill 397 that limit where federal officers can arrest immigrants and restrict access to license plate reader data.',
+      body: `WASHINGTON — The **U.S. Department of Justice (DOJ)** filed a federal lawsuit on Tuesday, December 22, against the **State of Connecticut**, Governor **Ned Lamont**, Attorney General **William Tong**, and other state officials, challenging provisions of **Senate Bill 397 (SB 397)** that restrict federal immigration enforcement.
+
+According to an official DOJ Office of Public Affairs release, the complaint contends that Connecticut’s statutes unlawfully regulate federal officers and obstruct immigration enforcement in violation of the **Supremacy Clause** of the U.S. Constitution.
+
+### What the DOJ Is Challenging
+
+- **Arrest & Data Limits:** The newly challenged sections restrict where federal agents may execute civil immigration arrests and limit federal access to automated license plate reader data.
+- **State Liability Provisions:** Prosecutors objected to clauses exposing federal agents to state investigations, prosecutions, and private lawsuits for carrying out official duties.
+- **Prior Injunction:** The suit builds on an earlier federal challenge in which a court preliminarily enjoined SB 397’s mask ban, identification requirements, and use-of-force rules against federal officers on November 20, 2026.`,
+      category: 'Courts & Accountability',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Courts & Legal Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 22, 2026',
+      publishedTime: '2026-12-22T21:30:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/doj-sues-connecticut-sb-397-immigration-enforcement-dec-2026.webp',
+      imageCaption: 'The Connecticut State Capitol in Hartford; the DOJ sued the state and Gov. Ned Lamont over SB 397 restrictions on federal immigration enforcement.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'U.S. Department of Justice — DOJ Challenges Connecticut Laws Restricting Federal Immigration Enforcement',
+          url: 'https://www.justice.gov/opa/pr/department-justice-challenges-connecticut-laws-restricting-federal-immigration-enforcement',
+          publisher: 'Justice.gov',
+          date: 'Dec 22, 2026'
+        }
+      ],
+      bullets: [
+        'The DOJ sued Connecticut, Gov. Ned Lamont, and AG William Tong on December 22, 2026, over SB 397.',
+        'The lawsuit challenges arrest-location limits, license plate reader restrictions, and state liability rules for federal agents.',
+        'A federal court previously enjoined SB 397’s mask ban and identification provisions on November 20, 2026.'
+      ],
+      tags: ['DOJ', 'Connecticut', 'SB 397', 'Immigration Law', 'Federalism', 'Courts & Accountability']
+    },
+    {
+      id: 'federal-judge-blocks-title-x-family-planning-grant-rules-dec-2026',
+      title: 'Federal Judge Blocks Trump Administration’s Title X Family Planning Grant Rules in 22-State Lawsuit',
+      kicker: 'FEDERAL COURTS • HEALTH LAW',
+      summary: 'A federal judge in Maryland blocked the Trump administration from enforcing new Title X family planning grant conditions challenged by 22 state attorneys general, including New York and Maryland, halting the rules for the upcoming 2027 funding cycle.',
+      body: `BALTIMORE — A federal judge in Maryland ruled Monday to block the Trump administration’s proposed changes to the federal **Title X family planning grant program**, handing a major legal victory to a coalition of **22 states** led by attorneys general including New York’s **Letitia James** and Maryland’s **Anthony Brown**.
+
+According to releases issued December 21 by the New York and Maryland attorneys general and reporting from CT Mirror, the court’s injunction prevents federal officials from imposing contested grant conditions targeting providers ahead of the **2027 funding cycle**.
+
+### Key Elements of the Ruling
+
+- **22-State Coalition Prevails:** State prosecutors argued the administration’s new eligibility requirements were unlawful and threatened clinics providing reproductive health care, screenings, and contraception to low-income residents.
+- **2027 Grants Preserved:** The order bars the disputed rules from taking effect while underlying litigation moves forward through federal court.
+- **Nationwide Impact:** Title X serves as the primary federal grant program supporting subsidized family planning and preventive care services across all 50 states.`,
+      category: 'Courts & Accountability',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Courts & Legal Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 21, 2026',
+      publishedTime: '2026-12-21T22:45:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/federal-judge-blocks-title-x-family-planning-grant-rules-dec-2026.webp',
+      imageCaption: 'U.S. federal judiciary symbol in Washington; a federal judge in Maryland halted the Trump administration’s new Title X family planning grant conditions.',
+      imageCredit: 'Wikimedia Commons / Public Domain',
+      sources: [
+        {
+          label: 'New York Attorney General — Protecting Title X Family Planning Services',
+          url: 'https://ag.ny.gov/press-release/2026/attorney-general-james-protects-title-x-family-planning-services',
+          publisher: 'NY.gov',
+          date: 'Dec 21, 2026'
+        },
+        {
+          label: 'Maryland Attorney General — Victory Protecting Title X Family Planning Services',
+          url: 'https://oag.maryland.gov/News/pages/Attorney-General-Brown-Secures-Victory-Protecting-Title-X-Family-Planning-Services-for-Marylanders.aspx',
+          publisher: 'Maryland.gov',
+          date: 'Dec 21, 2026'
+        },
+        {
+          label: 'CT Mirror — Family Planning Grants Under Title X Can’t Hinge on Trump Priorities, Judge Rules',
+          url: 'https://ctmirror.org/2026/12/21/family-planning-grants-under-title-x-cant-hinge-on-trump-priorities-judge-rules/',
+          publisher: 'CT Mirror',
+          date: 'Dec 21, 2026'
+        }
+      ],
+      bullets: [
+        'A Maryland federal judge blocked new Title X family planning grant conditions on December 21, 2026.',
+        'The injunction stems from a lawsuit filed by 22 state attorneys general including New York and Maryland.',
+        'The ruling stops the challenged rules from taking effect for the upcoming 2027 funding cycle.'
+      ],
+      tags: ['Title X', 'Federal Courts', 'Health Law', 'New York', 'Courts & Accountability']
+    },
+    {
       id: 'federal-court-strikes-down-guantanamo-immigrant-detention-dec-2026',
       title: 'Federal Court Strikes Down Trump Administration’s Guantánamo Bay Immigrant Detention Policy',
       kicker: 'FEDERAL COURTS • IMMIGRATION LAW',
@@ -4742,6 +4926,98 @@ Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SD
     }
   ],
   'Politics': [
+    {
+      id: 'senate-democrats-probe-25m-red-cross-hq-sale-trump-library-dec-2026',
+      title: 'Senate Democrats Launch Inquiry Into $25M Sale of Red Cross Headquarters to Trump Library Foundation',
+      kicker: 'WASHINGTON • OVERSIGHT',
+      summary: 'Congressional Democrats demanded GSA records Tuesday after the Trump administration agreed to sell the historic American Red Cross headquarters block near the White House—assessed near $111 million—to the Trump Presidential Library Foundation for $25 million.',
+      body: `WASHINGTON — Senate Democrats launched an oversight inquiry Tuesday into the Trump administration’s agreement to sell the century-old **American Red Cross national headquarters**—a three-building block directly adjacent to the White House—to the **Trump Presidential Library Foundation** for **$25 million**.
+
+In a statement released December 22 by the **Senate Environment and Public Works (EPW) Committee** minority, Ranking Member **Sheldon Whitehouse** criticized the General Services Administration (GSA) transaction, noting commercial assessments valuing the prime federal-corridor block near **$111 million**.
+
+### Oversight Questions Over the Deal
+
+- **Valuation Disparity:** Lawmakers questioned how the historic three-building complex was priced at $25 million—less than a quarter of its roughly $111 million assessed value—without competitive bidding.
+- **White House Expansion:** President Trump defended the acquisition on Truth Social, arguing the property would expand the cramped West Wing and White House complex, *Time* reported.
+- **Document Demands:** Senators, including incoming Homeland Security and Governmental Affairs Chair **Maggie Hassan**, demanded GSA records detailing the appraisal, authority, and legal review behind the transfer.`,
+      category: 'Politics',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Washington D.C. Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 23, 2026',
+      publishedTime: '2026-12-23T01:15:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/senate-democrats-probe-25m-red-cross-hq-sale-trump-library-dec-2026.webp',
+      imageCaption: 'The American Red Cross National Headquarters near the White House, whose $25 million sale to the Trump Presidential Library Foundation is facing Senate scrutiny.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'U.S. Senate EPW Committee — Whitehouse Blasts GSA Sale of Red Cross Headquarters to Trump Presidential Library Foundation',
+          url: 'https://www.epw.senate.gov/press/dem/whitehouse-blasts-gsa-sale-of-the-red-cross-headquarters-to-the-trump-presidential-library-foundation/',
+          publisher: 'U.S. Senate EPW Committee',
+          date: 'Dec 22, 2026'
+        },
+        {
+          label: 'TIME — Why Trump Wants to Acquire the Red Cross Headquarters—and What Stands in His Way',
+          url: 'https://time.com/article/2026/12/22/why-trump-wants-to-acquire-the-red-cross-headquarters-and-what-stands-in-his-way/',
+          publisher: 'TIME',
+          date: 'Dec 22, 2026'
+        }
+      ],
+      bullets: [
+        'The administration agreed to sell the American Red Cross headquarters block for $25 million despite assessments near $111 million.',
+        'Senate Democrats led by Sens. Sheldon Whitehouse and Maggie Hassan demanded GSA records on the transfer.',
+        'President Trump defended the move as expanding the White House and West Wing complex.'
+      ],
+      tags: ['Donald Trump', 'GSA', 'Red Cross', 'U.S. Senate', 'Oversight', 'Politics']
+    },
+    {
+      id: 'house-passes-export-controls-modernization-act-331-0-dec-2026',
+      title: 'House Passes Export Controls Modernization Act 331–0, Sending China AI Chip Curbs to Trump’s Desk',
+      kicker: 'CAPITOL HILL • EXPORT CONTROLS',
+      summary: 'In a unanimous 331–0 vote Monday following Senate passage, the House approved the Export Controls Modernization Act to restrict the administration from unilaterally loosening AI semiconductor export rules to China and expand congressional oversight.',
+      body: `WASHINGTON — The **U.S. House of Representatives** voted **331–0** on Monday, December 21, to approve the **Export Controls Modernization Act**, delivering a rare unanimous bipartisan rebuke over semiconductor enforcement and sending the legislation directly to **President Donald Trump’s desk**.
+
+Following unanimous Senate approval, the measure moves forward in the wake of congressional scrutiny surrounding **Nvidia** AI chip diversions and last week’s contentious Senate Banking Committee testimony from Commerce Secretary **Howard Lutnick**, *The Washington Post* reported.
+
+### What the Legislation Changes
+
+- **Limits Unilateral Easing:** Restricts the executive branch’s authority to unilaterally relax export controls on advanced artificial-intelligence semiconductors destined for China.
+- **Stronger Congressional Oversight:** Expands mandatory reporting and oversight mechanisms giving lawmakers direct visibility into export licensing decisions and Entity List actions.
+- **Unanimous Bipartisan Backing:** Clearing the House without a single dissenting vote underscored broad Capitol Hill urgency over national-security risks tied to advanced compute transfers.`,
+      category: 'Politics',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Washington D.C. Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 22, 2026',
+      publishedTime: '2026-12-22T02:15:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/house-passes-export-controls-modernization-act-331-0-dec-2026.webp',
+      imageCaption: 'The Cannon House Office Building on Capitol Hill, where the House voted 331–0 to send China AI chip export curbs to President Trump’s desk.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'The Washington Post — Congress Moves to Curb Trump’s Power Over China Chip Exports',
+          url: 'https://www.washingtonpost.com/politics/2026/12/21/congress-moves-curb-trumps-power-china-chip-exports/',
+          publisher: 'The Washington Post',
+          date: 'Dec 21, 2026'
+        }
+      ],
+      bullets: [
+        'The House voted 331–0 on December 21 to pass the Export Controls Modernization Act following Senate approval.',
+        'The bill restricts unilateral executive loosening of advanced AI chip export controls to China.',
+        'Passage follows bipartisan scrutiny of Nvidia chip diversions and Commerce Secretary Howard Lutnick’s Senate testimony.'
+      ],
+      tags: ['Congress', 'Export Controls', 'China', 'Nvidia', 'AI Chips', 'Politics']
+    },
     {
       id: 'senate-lame-duck-college-sports-nominees-fisa-dec-2026',
       title: 'Senate Passes 71–27 College Sports Overhaul, Confirms 100+ Nominees, and Reauthorizes FISA 702 in Lame-Duck Sprint',
@@ -6632,6 +6908,104 @@ In Washington, national security officials convened in the White House Situation
   ],
 
   'Business & Economy': [
+    {
+      id: 'nasdaq-slides-chip-stocks-nvidia-downgrade-china-bill-dec-2026',
+      title: 'Nasdaq Slides 1.08% as Chip Stocks Fall on Export Bill and S&P Cuts Nvidia Rating to AA-',
+      kicker: 'MARKETS • SEMICONDUCTOR SELLOFF',
+      summary: 'Wall Street snapped a four-session winning streak Tuesday as sweeping China chip export-control legislation and an S&P Global Ratings downgrade of Nvidia to AA- dragged the Nasdaq down 1.08% to 24,745.98 and the S&P 500 down 0.44% to 7,317.07.',
+      body: `NEW YORK — U.S. equities retreated on Tuesday, December 22, ending a four-day winning streak as technology and semiconductor stocks fell sharply following unanimous congressional passage of tightened **China AI chip export controls** and a credit downgrade of **Nvidia**.
+
+At the closing bell, the **Nasdaq Composite** fell **271.30 points (-1.08%)** to **24,745.98**, the **S&P 500** slipped **31.09 points (-0.44%)** to **7,317.07**, and the **Dow Jones Industrial Average** edged down **18.60 points (-0.04%)** to **49,781.23**, according to Nasdaq and Reuters market close reports.
+
+### Key Movers Behind the Pullback
+
+- **Nvidia Downgrade:** **S&P Global Ratings** lowered Nvidia’s credit rating to **AA-**, citing corporate governance and regulatory headwinds; shares closed roughly **4.6% lower**.
+- **Broad Chip Weakness:** **AMD** dropped **5.8%**, **Broadcom** fell **2.7%**, and chip-design software maker **Cadence Design Systems** plunged nearly **14%**.
+- **Defensive Offset:** Energy and select blue-chip stocks helped cushion the Dow against deeper losses as crude oil rose alongside Middle East tensions.`,
+      category: 'Business',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Markets & Economy Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 22, 2026',
+      publishedTime: '2026-12-22T22:10:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/nasdaq-slides-chip-stocks-nvidia-downgrade-china-bill-dec-2026.webp',
+      imageCaption: 'Nvidia’s headquarters in Santa Clara, California; shares fell roughly 4.6% after S&P Global Ratings cut the chipmaker’s rating to AA-.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'Nasdaq — Stock Market Today Dec 22: AI Stocks Tumble After Congress Passes China Chip Bill',
+          url: 'https://www.nasdaq.com/articles/stock-market-today-dec-22-ai-stocks-tumble-congress-passes-sweeping-china-chip',
+          publisher: 'Nasdaq',
+          date: 'Dec 22, 2026'
+        },
+        {
+          label: 'Reuters / Fidelity — U.S. Markets Close Summary (Dec. 22, 2026)',
+          url: 'https://www.fidelity.com/news/article/us-markets/202612221600RTRSNEWSCOMBINED_L1N47X0N1_1',
+          publisher: 'Reuters via Fidelity',
+          date: 'Dec 22, 2026'
+        }
+      ],
+      bullets: [
+        'Nasdaq dropped 271.30 points (-1.08%) to 24,745.98, S&P 500 fell 0.44% to 7,317.07, and Dow slipped 0.04% to 49,781.23.',
+        'S&P Global Ratings cut Nvidia to AA-, sending NVDA down roughly 4.6% alongside steep drops in AMD and Cadence.',
+        'Passage of the Export Controls Modernization Act intensified investor concerns over China semiconductor revenues.'
+      ],
+      tags: ['Wall Street', 'Nvidia', 'Semiconductors', 'Nasdaq', 'S&P 500', 'Business & Economy']
+    },
+    {
+      id: 'sp-500-four-day-streak-nasdaq-tops-25017-dow-49799-dec-2026',
+      title: 'S&P 500 Hits Four-Day Winning Streak as Nasdaq Tops 25,017 and Dow Approaches 49,800',
+      kicker: 'MARKETS • WALL STREET CLOSE',
+      summary: 'U.S. equities opened Christmas week higher Monday as megacap technology and AI optimism lifted the S&P 500 by 0.66% to 7,349.16, the Dow by 0.45% to 49,799.83, and the Nasdaq by 0.52% to 25,017.28 despite chip-sector export headwinds.',
+      body: `NEW YORK — Wall Street opened the holiday-shortened trading week on firmer footing Monday, December 21, lifting the **S&P 500** to its **fourth consecutive winning session** as renewed enthusiasm around megacap artificial-intelligence platforms offset headwinds across semiconductor makers.
+
+At the closing bell, the **S&P 500** rose **47.83 points (+0.66%)** to **7,349.16**, the **Dow Jones Industrial Average** gained **225.20 points (+0.45%)** to **49,799.83**, and the **Nasdaq Composite** advanced **129.10 points (+0.52%)** to **25,017.28**, according to Nasdaq market summaries.
+
+### Key Session Drivers
+
+- **AI & Cloud Leadership:** Communication-services and megacap cloud stocks paced the rally, helping push the Nasdaq decisively back above the **25,000** mark.
+- **Chip Export Headwinds:** Semiconductor names lagged broader tech indices as investors weighed unanimous congressional action tightening AI chip export rules to China.
+- **Rates Watch:** The **10-year U.S. Treasury yield** hovered near **5.03%** as traders looked ahead to consumer confidence and year-end macroeconomic releases.`,
+      category: 'Business',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Markets & Economy Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 21, 2026',
+      publishedTime: '2026-12-21T23:10:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/sp-500-four-day-streak-nasdaq-tops-25017-dow-49799-dec-2026.webp',
+      imageCaption: 'Wall Street in Lower Manhattan, where U.S. stocks extended their rally Monday as the Nasdaq closed above 25,017 and the Dow neared 49,800.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'Nasdaq — Stocks Settle Higher as AI Optimism Boosts Market Sentiment',
+          url: 'https://www.nasdaq.com/articles/stocks-settle-higher-ai-optimism-boosts-market-sentiment',
+          publisher: 'Nasdaq',
+          date: 'Dec 21, 2026'
+        },
+        {
+          label: 'Nasdaq — Stock Market Midday Dec 21: Markets Edge Higher on AI Momentum',
+          url: 'https://www.nasdaq.com/articles/stock-market-midday-dec-21-markets-edge-higher-googles-gemini-helium-lifts-alphabet',
+          publisher: 'Nasdaq',
+          date: 'Dec 21, 2026'
+        }
+      ],
+      bullets: [
+        'S&P 500 rose 47.83 points (+0.66%) to 7,349.16 for a fourth straight winning session.',
+        'Dow added 225.20 points (+0.45%) to 49,799.83 and the Nasdaq climbed 129.10 points (+0.52%) to 25,017.28.',
+        'AI and megacap gains offset semiconductor softness tied to tightened China export-control legislation.'
+      ],
+      tags: ['Wall Street', 'S&P 500', 'Nasdaq', 'Dow Jones', 'AI Stocks', 'Business & Economy']
+    },
     {
       id: 'wall-street-triple-witching-rally-dow-49574-nasdaq-dec-2026',
       title: 'Wall Street Rallies on Record $7.6T Triple-Witching Expiration as Nasdaq Jumps 1.92% and Dow Nears 49,575',
@@ -13861,12 +14235,12 @@ export const FACT_CHECKS = [
 
 export function getHomepageExecutiveBriefing(): Article[] {
   const ids = [
-    'congress-overrides-trump-veto-epstein-files-act-dec-2026',
-    'dow-surges-1057-points-nasdaq-jumps-nvidia-rallies-dec-2026',
-    'doj-signals-court-challenge-epstein-veto-override-dec-2026',
-    'congress-98-1-veto-override-constitutional-oversight-editorial',
-    'senate-banking-grills-lutnick-nvidia-china-exports-dec-2026',
-    'micron-surges-8-5b-apple-5g-modem-memory-deal-dec-2026'
+    'house-passes-export-controls-modernization-act-331-0-dec-2026',
+    'sp-500-four-day-streak-nasdaq-tops-25017-dow-49799-dec-2026',
+    'federal-judge-blocks-title-x-family-planning-grant-rules-dec-2026',
+    'senate-lame-duck-college-sports-nominees-fisa-dec-2026',
+    'wall-street-triple-witching-rally-dow-49574-nasdaq-dec-2026',
+    'federal-court-strikes-down-guantanamo-immigrant-detention-dec-2026'
   ];
   const all = getAllArticles();
   return ids.map(id => all.find(a => a.id === id)).filter(Boolean) as Article[];
