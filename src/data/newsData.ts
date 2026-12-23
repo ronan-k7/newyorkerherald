@@ -14235,12 +14235,12 @@ export const FACT_CHECKS = [
 
 export function getHomepageExecutiveBriefing(): Article[] {
   const ids = [
-    'house-passes-export-controls-modernization-act-331-0-dec-2026',
-    'sp-500-four-day-streak-nasdaq-tops-25017-dow-49799-dec-2026',
-    'federal-judge-blocks-title-x-family-planning-grant-rules-dec-2026',
     'senate-lame-duck-college-sports-nominees-fisa-dec-2026',
     'wall-street-triple-witching-rally-dow-49574-nasdaq-dec-2026',
-    'federal-court-strikes-down-guantanamo-immigrant-detention-dec-2026'
+    'federal-court-strikes-down-guantanamo-immigrant-detention-dec-2026',
+    'congress-overrides-trump-veto-epstein-files-act-dec-2026',
+    'dow-surges-1057-points-nasdaq-jumps-nvidia-rallies-dec-2026',
+    'doj-signals-court-challenge-epstein-veto-override-dec-2026'
   ];
   const all = getAllArticles();
   return ids.map(id => all.find(a => a.id === id)).filter(Boolean) as Article[];
@@ -14251,27 +14251,27 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
   const mapping: Record<string, string[]> = {
     us: [
       CATEGORY_ARTICLES['US'][1]?.id,
-      'mamdani-unveils-8-billion-tax-the-rich-plan-for-child-care-and-transit',
-      'hochul-proposes-3-billion-tax-hikes-to-fund-universal-child-care',
-      'mamdani-secures-emergency-visas-from-trump-for-flatbush-and-chef-liang-families'
+      'nyc-mamdani-first-year-milestones-2k-fast-buses-dec-2026',
+      'nyc-dot-mta-fordham-road-bus-lane-redesign-bronx-dec-2026',
+      'nyc-comptroller-levine-warns-budget-gaps-ai-economy-dec-2026'
     ],
     politics: [
       CATEGORY_ARTICLES['Politics'][0]?.id,
+      'senate-banking-grills-lutnick-nvidia-china-exports-dec-2026',
       VAZQUEZ_NOV2019_ID,
-      'senate-narrowly-rejects-resolution-blocking-saudi-civilian-nuclear-pact',
-      'trump-administration-diverts-300m-tiktok-settlement-to-dc-arch'
+      'white-house-withdraws-heidi-overton-nomination-to-lead-fda'
     ],
     business: [
       CATEGORY_ARTICLES['Business & Economy'][0]?.id,
-      'fed-raises-rates-25-bps-to-4-25-percent-under-chair-kevin-warsh',
-      'dow-rebounds-318-points-as-microsoft-surges-ahead-of-fed-decision',
-      'tesla-and-spacex-call-off-merger-talks-over-valuation-deadlock'
+      'micron-surges-8-5b-apple-5g-modem-memory-deal-dec-2026',
+      'nasdaq-rallies-dow-snaps-skid-chipmakers-surge-dec-2026',
+      'fed-raises-rates-25-bps-to-4-25-percent-under-chair-kevin-warsh'
     ],
     courts: [
       CATEGORY_ARTICLES['Courts & Accountability'][0]?.id,
+      'supreme-court-grants-doj-appeal-carroll-defamation-verdict-dec-2026',
       'doj-sdny-launch-health-care-fraud-task-force-dec-2026',
-      'divided-supreme-court-weighs-third-country-deportations-in-dhs-v-dvd',
-      'ninth-circuit-reaffirms-ruling-blocking-end-of-venezuelan-tps-protections'
+      'divided-supreme-court-weighs-third-country-deportations-in-dhs-v-dvd'
     ]
   };
 
