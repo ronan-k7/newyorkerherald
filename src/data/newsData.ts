@@ -21,33 +21,33 @@ import { EDITORIAL4_ARTICLE } from '@/data/editorial4CourtRecordArticle';
 export const BREAKING_NEWS_ITEMS = [
   {
     "id": "brk-1",
-    "kicker": "POLITICS",
-    "headline": "Senate Democrats launch inquiry into $25M sale of Red Cross HQ to Trump Library Foundation",
-    "time": "Dec 22",
-    "url": "/politics/senate-democrats-probe-25m-red-cross-hq-sale-trump-library-dec-2026"
+    "kicker": "MARKETS",
+    "headline": "Dow jumps 432 points past 50,538 on Christmas Eve as U.S. and China extend trade truce",
+    "time": "Dec 24",
+    "url": "/business/dow-surges-432-past-50538-christmas-eve-us-china-trade-truce-dec-2026"
   },
   {
     "id": "brk-2",
-    "kicker": "MARKETS",
-    "headline": "Nasdaq drops 1.08% as chip stocks fall on export bill and S&P cuts Nvidia rating to AA-",
-    "time": "Dec 22",
-    "url": "/business/nasdaq-slides-chip-stocks-nvidia-downgrade-china-bill-dec-2026"
+    "kicker": "POLITICS",
+    "headline": "Trump says he will sign China AI chip export bill, cites executive exemption authority",
+    "time": "Dec 25",
+    "url": "/politics/trump-plans-to-sign-china-chip-export-bill-exemptions-dec-2026"
   },
   {
     "id": "brk-3",
     "kicker": "COURTS",
-    "headline": "DOJ sues Connecticut over SB 397 restrictions on federal immigration enforcement",
-    "time": "Dec 22",
-    "url": "/courts/doj-sues-connecticut-sb-397-immigration-enforcement-dec-2026"
+    "headline": "DOJ and incoming House Oversight Democrats clash on Christmas Eve over Epstein files",
+    "time": "Dec 25",
+    "url": "/courts/doj-house-democrats-christmas-eve-clash-epstein-files-dec-2026"
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#RedCrossHQ',
-  '#NvidiaDowngrade',
-  '#DOJConnecticut',
-  '#NYC311Record',
-  '#ChinaChipBill'
+  '#Dow50538',
+  '#TradeTruce',
+  '#EpsteinFiles',
+  '#ChinaChipBill',
+  '#NYCStorm'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -2600,6 +2600,55 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
   ],
   'US': [
     {
+      id: 'christmas-eve-storm-nyc-flood-watches-airport-delays-dec-2026',
+      title: 'Christmas Eve Storm Slams New York City With Flood Watches, High Winds, and Airport Delays',
+      kicker: 'NEW YORK • WEATHER & TRAVEL',
+      summary: 'A powerful holiday storm brought heavy rainfall, flood watches, and strong winds to New York City on Christmas Eve, prompting basement-flooding warnings and temporary ground stops across JFK, LaGuardia, and Newark while heavy snow blanketed upstate New York.',
+      body: `NEW YORK — A fast-moving, cross-country holiday storm swept across the Northeast on **Christmas Eve**, bringing heavy downpours, gusty winds, and **flood watches** across New York City while disrupting peak holiday air travel across the region’s three major airports.
+
+According to CBS News and Oregon Public Broadcasting weather coverage, intense rainbands prompted city officials to warn residents—particularly those in **basement apartments**—to prepare for localized flash flooding, while strong winds contributed to temporary ground stops and cascading delays at **John F. Kennedy International Airport**, **LaGuardia Airport**, and **Newark Liberty International Airport**.
+
+### Storm Impacts Across New York
+
+- **Airport Bottlenecks:** High winds and low visibility caused widespread departures delays and cancellations on one of the busiest travel days of the year.
+- **Flooding Advisories:** Heavy coastal rain fell rapidly across saturated ground, elevating risks for low-lying streets, drainage basins, and subterranean residences across the five boroughs.
+- **White Christmas Upstate:** Further north and west, including the **Buffalo** region, winter storm warnings brought heavy snow accumulation, adding hazardous highway conditions heading into Christmas Day.`,
+      category: 'US',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'New York Metro Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 25, 2026',
+      publishedTime: '2026-12-25T16:30:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/christmas-eve-storm-nyc-flood-watches-airport-delays-dec-2026.webp',
+      imageCaption: 'John F. Kennedy International Airport in Queens, where high winds and Christmas Eve downpours triggered temporary ground stops and holiday travel delays.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'CBS News — Winter Storm Damage, Flooding, and Holiday Travel Disruptions',
+          url: 'https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/',
+          publisher: 'CBS News',
+          date: 'Dec 24, 2026'
+        },
+        {
+          label: 'OPB — Snow, Rains, Blizzard, and Tornadoes Complicating Christmas Travel',
+          url: 'https://www.opb.org/article/2026/12/23/snow-rains-blizzard-tornado-complicating-christmas-travel/',
+          publisher: 'Oregon Public Broadcasting',
+          date: 'Dec 23, 2026'
+        }
+      ],
+      bullets: [
+        'A Christmas Eve storm brought heavy rainfall, high winds, and flood watches across New York City.',
+        'JFK, LaGuardia, and Newark experienced temporary ground stops and widespread holiday travel delays.',
+        'Upstate regions including Buffalo saw heavy snow under winter storm warnings entering Christmas Day.'
+      ],
+      tags: ['New York City', 'Weather', 'JFK Airport', 'Holiday Travel', 'Flooding', 'US']
+    },
+    {
       id: 'nyc311-surpasses-4-million-annual-requests-record-dec-2026',
       title: 'NYC311 Surpasses 4 Million Annual Service Requests for the First Time in Its 23-Year History',
       kicker: 'NEW YORK • CITY SERVICES',
@@ -4228,6 +4277,55 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
   ],
   'Courts & Accountability': [
     {
+      id: 'doj-house-democrats-christmas-eve-clash-epstein-files-dec-2026',
+      title: 'DOJ and Incoming House Oversight Democrats Clash on Christmas Eve Over Epstein Files Release',
+      kicker: 'DOJ & OVERSIGHT • TRANSPARENCY',
+      summary: 'After missing Rep. Robert Garcia’s December 24 deadline to turn over Epstein-related records, Associate Attorney General Stanley Woodward sent a four-page letter calling the demand "performative political theatre" while pointing to the DOJ’s secure reading room.',
+      body: `WASHINGTON — The **U.S. Department of Justice (DOJ)** and incoming House Oversight Committee Democratic leader **Rep. Robert Garcia** clashed publicly on **Christmas Eve** over access to records tied to **Jeffrey Epstein** and **Ghislaine Maxwell**, days after Congress overrode President Trump’s veto of the Epstein Files Transparency Act II.
+
+In a four-page **December 24 letter** released by House Oversight Democrats, Associate Attorney General **Stanley Woodward** rejected Garcia’s December 17 demand to produce searchable copies of charging memoranda, FBI witness interview reports (FD-302s), and records referencing Donald Trump for committee staff review.
+
+### Inside the Christmas Eve Letter
+
+- **DOJ Position:** Woodward characterized Garcia’s deadline demand as *"performative political theatre,"* arguing that statutory transparency mandates grant members of Congress unredacted inspection inside a specialized DOJ reading room rather than staff-level document transfers.
+- **Reading Room Dispute:** Woodward asserted that Garcia had visited the DOJ reading room only twice over the preceding 11 months.
+- **Democratic Response:** Garcia accused the Justice Department of stonewalling lawful congressional oversight and failing to comply with Congress’s bipartisan transparency directive, setting up fresh legal and subpoena fights when the new Congress convenes in January.`,
+      category: 'Courts & Accountability',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Courts & Legal Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 25, 2026',
+      publishedTime: '2026-12-25T14:20:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/doj-house-democrats-christmas-eve-clash-epstein-files-dec-2026.webp',
+      imageCaption: 'The Robert F. Kennedy Department of Justice Building in Washington, D.C., center of a Christmas Eve standoff over congressional access to Epstein-related records.',
+      imageCredit: 'Wikimedia Commons / Public Domain',
+      sources: [
+        {
+          label: 'House Oversight Democrats — Associate AG Stanley Woodward Dec. 24 Response Letter (PDF)',
+          url: 'https://oversightdemocrats.house.gov/imo/media/doc/20261224asgwoodwardresponse.pdf',
+          publisher: 'House.gov',
+          date: 'Dec 24, 2026'
+        },
+        {
+          label: 'CNN — Epstein Files Clash Between Democrats and Justice Department on Christmas Eve',
+          url: 'https://www.cnn.com/2026/12/25/politics/epstein-files-democrats-justice-trump-christmas-eve',
+          publisher: 'CNN',
+          date: 'Dec 25, 2026'
+        }
+      ],
+      bullets: [
+        'Associate AG Stanley Woodward rejected Rep. Robert Garcia’s Dec. 24 deadline to transmit Epstein records to committee staff.',
+        'Woodward said lawmakers have unredacted access inside a DOJ reading room, calling the letter "performative political theatre."',
+        'Garcia accused the DOJ of obstructing congressional oversight following the bipartisan Epstein veto override.'
+      ],
+      tags: ['DOJ', 'Epstein Files', 'House Oversight', 'Congress', 'Courts & Accountability']
+    },
+    {
       id: 'doj-sues-connecticut-sb-397-immigration-enforcement-dec-2026',
       title: 'DOJ Sues Connecticut Over SB 397 Laws Restricting Federal Immigration Enforcement',
       kicker: 'DOJ & COURTS • FEDERALISM',
@@ -4926,6 +5024,49 @@ Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SD
     }
   ],
   'Politics': [
+    {
+      id: 'trump-plans-to-sign-china-chip-export-bill-exemptions-dec-2026',
+      title: 'Trump Says He Will Sign China AI Chip Export Controls Bill, Citing Executive Exemption Authority',
+      kicker: 'WHITE HOUSE • TECH POLICY',
+      summary: 'Speaking to reporters at Mar-a-Lago, President Donald Trump said he intends to sign the unanimous Export Controls Modernization Act restricting China’s access to advanced AI chips while signaling he will use discretionary exemptions.',
+      body: `PALM BEACH, Fla. — **President Donald Trump** told reporters at **Mar-a-Lago** on December 24 that he intends to sign sweeping bipartisan legislation tightening restrictions on **China’s access to advanced U.S. computing chips**, while emphasizing that he plans to exercise **presidential discretion** over specific exemptions permitted in the bill.
+
+The **Export Controls Modernization Act** cleared the House **331–0** earlier this week following unanimous Senate approval, capping a rapid Capitol Hill push triggered by concerns over advanced **Nvidia** semiconductor diversions and Commerce Department oversight.
+
+### Executive Discretion vs. Congressional Guardrails
+
+- **Signature Committed:** Trump’s remarks eased fears of a second high-profile veto clash with Congress days after lawmakers overrode his veto of the Epstein Files Transparency Act II.
+- **Exemption Authority:** The president stressed he would review licensing exceptions on a case-by-case basis to avoid unnecessary harm to U.S. technology competitiveness.
+- **Market Context:** The announcement arrived alongside news that Washington and Beijing agreed to extend their broader trade truce by six months through July 10, 2027.`,
+      category: 'Politics',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Washington D.C. Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 25, 2026',
+      publishedTime: '2026-12-25T15:10:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/trump-plans-to-sign-china-chip-export-bill-exemptions-dec-2026.webp',
+      imageCaption: 'Mar-a-Lago in Palm Beach, Florida, where President Trump announced plans to sign the China AI chip export controls bill while retaining exemption discretion.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'Boise State Public Radio / NPR — Trump Says He Will Sign Bill Curbing China’s Access to Advanced U.S. Chips',
+          url: 'https://www.boisestatepublicradio.org/2026-12-25/trump-says-he-will-sign-a-bill-curbing-chinas-access-to-advanced-u-s-computing-chips',
+          publisher: 'Boise State Public Radio / NPR',
+          date: 'Dec 25, 2026'
+        }
+      ],
+      bullets: [
+        'President Trump said at Mar-a-Lago that he will sign the bipartisan Export Controls Modernization Act.',
+        'He emphasized he intends to use statutory presidential discretion to grant targeted exemptions.',
+        'The bill passed the House 331–0 after unanimous Senate approval amid scrutiny of Nvidia chip exports.'
+      ],
+      tags: ['Donald Trump', 'China', 'AI Chips', 'Export Controls', 'Congress', 'Politics']
+    },
     {
       id: 'senate-democrats-probe-25m-red-cross-hq-sale-trump-library-dec-2026',
       title: 'Senate Democrats Launch Inquiry Into $25M Sale of Red Cross Headquarters to Trump Library Foundation',
@@ -6908,6 +7049,55 @@ In Washington, national security officials convened in the White House Situation
   ],
 
   'Business & Economy': [
+    {
+      id: 'dow-surges-432-past-50538-christmas-eve-us-china-trade-truce-dec-2026',
+      title: 'Dow Surges 432 Points Past 50,538 in Christmas Eve Rally as U.S. and China Extend Trade Truce',
+      kicker: 'MARKETS • HOLIDAY RALLY',
+      summary: 'Wall Street finished a shortened Christmas Eve session sharply higher after the U.S. and China agreed to extend their trade truce through July 10, 2027, lifting the Dow 432.16 points to 50,538.62, the S&P 500 to 7,431.10, and the Nasdaq to 25,187.15.',
+      body: `NEW YORK — U.S. equities powered higher during Thursday’s shortened **Christmas Eve** trading session, extending the year-end "Santa Claus" rally after **Washington and Beijing** agreed to a **six-month extension of their trade truce** through **July 10, 2027**.
+
+Ahead of the early 1:00 p.m. ET closing bell, the **Dow Jones Industrial Average** surged **432.16 points (+0.86%)** to **50,538.62**, the **S&P 500** climbed **52.66 points (+0.71%)** to **7,431.10**, and the **Nasdaq Composite** rose **158.19 points (+0.63%)** to **25,187.15**, according to Nasdaq and Economic Times market close reports.
+
+### Key Session Highlights
+
+- **Tariff Anxiety Eases:** Extending the bilateral trade truce into mid-2027 lifted multinational manufacturers, retailers, and exporters heading into the final trading week of 2026.
+- **Sector Strength:** Energy stocks led broad-based gains alongside resilient demand for large-cap artificial-intelligence and technology leaders.
+- **Rates & Commodities:** The **10-year U.S. Treasury yield** held near **5.03%**, while gold ticked higher near **$3,646 per ounce**. U.S. markets were closed Friday for Christmas Day.`,
+      category: 'Business',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Markets & Economy Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 24, 2026',
+      publishedTime: '2026-12-24T20:00:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/dow-surges-432-past-50538-christmas-eve-us-china-trade-truce-dec-2026.webp',
+      imageCaption: 'Times Square in Midtown Manhattan; U.S. equities surged in Christmas Eve trading after the U.S. and China extended their trade truce through July 2027.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'Nasdaq — Stock Market Today Dec 24: Easing Trade Tensions Fuel Santa Claus Rally',
+          url: 'https://www.nasdaq.com/articles/stock-market-today-dec-24-stocks-keep-climbing-easing-trade-tensions-fuel-santa-claus',
+          publisher: 'Nasdaq',
+          date: 'Dec 24, 2026'
+        },
+        {
+          label: 'The Economic Times — Dec. 24 U.S. Stock Market Close Liveblog',
+          url: 'https://m.economictimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-us-stock-market-futures-us-china-trade-truce-santa-claus-rally-nvidia-micron-intel-ai-stocks-treasury-yields-inflation-news-24th-december-2026/liveblog/137018010.cms',
+          publisher: 'The Economic Times',
+          date: 'Dec 24, 2026'
+        }
+      ],
+      bullets: [
+        'Dow jumped 432.16 points (+0.86%) to 50,538.62, S&P 500 rose 0.71% to 7,431.10, and Nasdaq gained 0.63% to 25,187.15.',
+        'The U.S. and China agreed to extend their trade truce six months through July 10, 2027.',
+        'The 10-year Treasury yield held near 5.03% while gold hovered near $3,646 per ounce.'
+      ],
+      tags: ['Wall Street', 'Dow Jones', 'S&P 500', 'Nasdaq', 'US-China Trade', 'Business & Economy']
+    },
     {
       id: 'nasdaq-slides-chip-stocks-nvidia-downgrade-china-bill-dec-2026',
       title: 'Nasdaq Slides 1.08% as Chip Stocks Fall on Export Bill and S&P Cuts Nvidia Rating to AA-',
@@ -14235,12 +14425,12 @@ export const FACT_CHECKS = [
 
 export function getHomepageExecutiveBriefing(): Article[] {
   const ids = [
+    'house-passes-export-controls-modernization-act-331-0-dec-2026',
+    'sp-500-four-day-streak-nasdaq-tops-25017-dow-49799-dec-2026',
+    'federal-judge-blocks-title-x-family-planning-grant-rules-dec-2026',
     'senate-lame-duck-college-sports-nominees-fisa-dec-2026',
     'wall-street-triple-witching-rally-dow-49574-nasdaq-dec-2026',
-    'federal-court-strikes-down-guantanamo-immigrant-detention-dec-2026',
-    'congress-overrides-trump-veto-epstein-files-act-dec-2026',
-    'dow-surges-1057-points-nasdaq-jumps-nvidia-rallies-dec-2026',
-    'doj-signals-court-challenge-epstein-veto-override-dec-2026'
+    'federal-court-strikes-down-guantanamo-immigrant-detention-dec-2026'
   ];
   const all = getAllArticles();
   return ids.map(id => all.find(a => a.id === id)).filter(Boolean) as Article[];
@@ -14251,27 +14441,27 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
   const mapping: Record<string, string[]> = {
     us: [
       CATEGORY_ARTICLES['US'][1]?.id,
+      'nyc-council-announces-joint-subway-safety-hearing-dec-2026',
       'nyc-mamdani-first-year-milestones-2k-fast-buses-dec-2026',
-      'nyc-dot-mta-fordham-road-bus-lane-redesign-bronx-dec-2026',
-      'nyc-comptroller-levine-warns-budget-gaps-ai-economy-dec-2026'
+      'nyc-dot-mta-fordham-road-bus-lane-redesign-bronx-dec-2026'
     ],
     politics: [
       CATEGORY_ARTICLES['Politics'][0]?.id,
       'senate-banking-grills-lutnick-nvidia-china-exports-dec-2026',
       VAZQUEZ_NOV2019_ID,
-      'white-house-withdraws-heidi-overton-nomination-to-lead-fda'
+      'congress-overrides-trump-veto-epstein-files-act-dec-2026'
     ],
     business: [
       CATEGORY_ARTICLES['Business & Economy'][0]?.id,
+      'dow-surges-1057-points-nasdaq-jumps-nvidia-rallies-dec-2026',
       'micron-surges-8-5b-apple-5g-modem-memory-deal-dec-2026',
-      'nasdaq-rallies-dow-snaps-skid-chipmakers-surge-dec-2026',
-      'fed-raises-rates-25-bps-to-4-25-percent-under-chair-kevin-warsh'
+      'nasdaq-rallies-dow-snaps-skid-chipmakers-surge-dec-2026'
     ],
     courts: [
       CATEGORY_ARTICLES['Courts & Accountability'][0]?.id,
+      'doj-signals-court-challenge-epstein-veto-override-dec-2026',
       'supreme-court-grants-doj-appeal-carroll-defamation-verdict-dec-2026',
-      'doj-sdny-launch-health-care-fraud-task-force-dec-2026',
-      'divided-supreme-court-weighs-third-country-deportations-in-dhs-v-dvd'
+      'doj-sdny-launch-health-care-fraud-task-force-dec-2026'
     ]
   };
 
