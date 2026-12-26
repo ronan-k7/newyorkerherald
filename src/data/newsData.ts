@@ -21,33 +21,33 @@ import { EDITORIAL4_ARTICLE } from '@/data/editorial4CourtRecordArticle';
 export const BREAKING_NEWS_ITEMS = [
   {
     "id": "brk-1",
-    "kicker": "MARKETS",
-    "headline": "Dow jumps 432 points past 50,538 on Christmas Eve as U.S. and China extend trade truce",
-    "time": "Dec 24",
-    "url": "/business/dow-surges-432-past-50538-christmas-eve-us-china-trade-truce-dec-2026"
+    "kicker": "FOREIGN POLICY",
+    "headline": "Trump-brokered 48-hour Russia-Ukraine Christmas ceasefire reaches final day as follow-on pauses loom",
+    "time": "Dec 26",
+    "url": "/politics/russia-ukraine-48-hour-christmas-ceasefire-final-day-dec-2026"
   },
   {
     "id": "brk-2",
-    "kicker": "POLITICS",
-    "headline": "Trump says he will sign China AI chip export bill, cites executive exemption authority",
-    "time": "Dec 25",
-    "url": "/politics/trump-plans-to-sign-china-chip-export-bill-exemptions-dec-2026"
+    "kicker": "MARKETS",
+    "headline": "Wall Street enters 2027 with widest S&P 500 forecast divide since 2008 over rates and AI spending",
+    "time": "Dec 26",
+    "url": "/business/wall-street-2027-sp-500-forecast-divide-rates-ai-dec-2026"
   },
   {
     "id": "brk-3",
     "kicker": "COURTS",
-    "headline": "DOJ and incoming House Oversight Democrats clash on Christmas Eve over Epstein files",
-    "time": "Dec 25",
-    "url": "/courts/doj-house-democrats-christmas-eve-clash-epstein-files-dec-2026"
+    "headline": "Immigration legal groups sue DOJ and EOIR over 10-day deportation filing deadline",
+    "time": "Dec 26",
+    "url": "/courts/immigration-groups-sue-doj-eoir-10-day-deportation-deadline-dec-2026"
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#Dow50538',
-  '#TradeTruce',
-  '#EpsteinFiles',
-  '#ChinaChipBill',
-  '#NYCStorm'
+  '#UkraineCeasefire',
+  '#NYE2027',
+  '#SP500Outlook',
+  '#EOIRLawsuit',
+  '#TimesSquare'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -2600,6 +2600,49 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
   ],
   'US': [
     {
+      id: 'nyc-dot-post-holiday-new-years-eve-times-square-closures-dec-2026',
+      title: 'NYC DOT Issues Post-Holiday Traffic and New Year’s Eve Times Square Street-Closure Advisories',
+      kicker: 'NEW YORK • TRANSIT & EVENTS',
+      summary: 'New York City transportation officials released weekly street-closure and traffic advisories covering the post-Christmas weekend and staging preparations ahead of New Year’s Eve celebrations in Times Square.',
+      body: `NEW YORK — The **New York City Department of Transportation (NYC DOT)** has issued its weekly motorist and street-closure advisory covering the post-holiday transition from Christmas weekend into **New Year’s Eve preparations in Times Square**.
+
+With millions of visitors, commuters, and staging crews moving through Midtown Manhattan during the final week of December, city officials urged drivers to expect rolling closures, restricted crosstown corridors, and heavy pedestrian volume around Broadway and Seventh Avenue.
+
+### Key Advisories for Residents and Visitors
+
+- **Times Square Staging:** Early barricades, sanitation support, and security staging zones begin scaling up ahead of December 31 crowds.
+- **Public Transit Encouraged:** Officials advised travelers entering Midtown Manhattan and Lower Manhattan event zones to rely on subways and commuter rail rather than private vehicles.
+- **Ongoing Infrastructure Work:** The weekly advisory also tracks active bridge, arterial highway, and borough-level construction closures carrying through the final days of 2026.`,
+      category: 'US',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'New York Metro Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 26, 2026',
+      publishedTime: '2026-12-26T06:45:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/nyc-dot-post-holiday-new-years-eve-times-square-closures-dec-2026.webp',
+      imageCaption: 'Midtown Manhattan, where NYC DOT issued weekly post-holiday traffic advisories ahead of New Year’s Eve staging in Times Square.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'NYC Department of Transportation — Weekly Traffic Advisory',
+          url: 'https://www.nyc.gov/html/dot/html/motorist/weektraf.shtml',
+          publisher: 'NYC DOT',
+          date: 'Dec 26, 2026'
+        }
+      ],
+      bullets: [
+        'NYC DOT released post-holiday street-closure advisories covering Midtown Manhattan ahead of New Year’s Eve.',
+        'Rolling closures and staging around Times Square will expand through December 31.',
+        'City officials urged commuters and holiday visitors to use subways and commuter rail.'
+      ],
+      tags: ['New York City', 'NYC DOT', 'Times Square', 'New Years Eve', 'Traffic', 'US']
+    },
+    {
       id: 'christmas-eve-storm-nyc-flood-watches-airport-delays-dec-2026',
       title: 'Christmas Eve Storm Slams New York City With Flood Watches, High Winds, and Airport Delays',
       kicker: 'NEW YORK • WEATHER & TRAVEL',
@@ -4277,6 +4320,49 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
   ],
   'Courts & Accountability': [
     {
+      id: 'immigration-groups-sue-doj-eoir-10-day-deportation-deadline-dec-2026',
+      title: 'Immigration Legal Groups Sue DOJ and EOIR Over New 10-Day Deportation Filing Deadline',
+      kicker: 'FEDERAL COURTS • DUE PROCESS',
+      summary: 'The American Immigration Lawyers Association and the National Immigrant Justice Center filed a federal lawsuit in Washington, D.C., challenging a DOJ and EOIR directive slashing defense filing deadlines in deportation cases from months down to 10 days.',
+      body: `WASHINGTON — Immigration legal groups—including the **American Immigration Lawyers Association (AILA)** and the **National Immigrant Justice Center**—filed a federal lawsuit in the **U.S. District Court for the District of Columbia** challenging a new **Department of Justice (DOJ)** and **Executive Office for Immigration Review (EOIR)** directive compressing defense filing timelines in deportation proceedings to just **10 days**.
+
+According to reporting from *The Texas Tribune*, the policy drastically reduces the window attorneys have to gather corroborating documents, translate foreign records, and submit legal briefs—often cutting preparation timelines down from several months.
+
+### What the Lawsuit Argues
+
+- **Due-Process Challenge:** Plaintiffs contend a 10-day deadline makes meaningful representation virtually impossible, particularly for detained immigrants and asylum seekers needing overseas records or expert declarations.
+- **Administrative Law Claims:** Legal advocates argue the expedited rule bypassed required rulemaking safeguards and disrupts case management across already backlogged immigration dockets.
+- **National Scope:** Because EOIR oversees immigration courts nationwide, a ruling in the D.C. federal court could reshape filing standards across Texas, New York, California, and other high-volume jurisdictions entering 2027.`,
+      category: 'Courts & Accountability',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Courts & Legal Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 26, 2026',
+      publishedTime: '2026-12-26T05:40:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/immigration-groups-sue-doj-eoir-10-day-deportation-deadline-dec-2026.webp',
+      imageCaption: 'The E. Barrett Prettyman U.S. Courthouse in Washington, D.C., where immigration legal groups challenged DOJ and EOIR’s 10-day deportation filing deadline.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'The Texas Tribune — Legal Groups Sue DOJ Over Shortened Immigration Court Deadlines',
+          url: 'https://www.texastribune.org/2026/12/24/immigration-court-timeline-doj-lawsuit-texas-deadlines/',
+          publisher: 'The Texas Tribune',
+          date: 'Dec 24, 2026'
+        }
+      ],
+      bullets: [
+        'AILA and the National Immigrant Justice Center sued DOJ and EOIR in D.C. federal court.',
+        'The lawsuit targets a directive shrinking deportation defense filing windows from months to 10 days.',
+        'Plaintiffs argue the shortened deadline undermines due process across immigration courts nationwide.'
+      ],
+      tags: ['DOJ', 'EOIR', 'Immigration Law', 'Federal Courts', 'Due Process', 'Courts & Accountability']
+    },
+    {
       id: 'doj-house-democrats-christmas-eve-clash-epstein-files-dec-2026',
       title: 'DOJ and Incoming House Oversight Democrats Clash on Christmas Eve Over Epstein Files Release',
       kicker: 'DOJ & OVERSIGHT • TRANSPARENCY',
@@ -5024,6 +5110,55 @@ Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SD
     }
   ],
   'Politics': [
+    {
+      id: 'russia-ukraine-48-hour-christmas-ceasefire-final-day-dec-2026',
+      title: 'Trump-Brokered 48-Hour Russia-Ukraine Christmas Ceasefire Reaches Final Day as New Year’s Pauses Loom',
+      kicker: 'FOREIGN POLICY • DIPLOMACY',
+      summary: 'A temporary 48-hour Christmas ceasefire between Russia and Ukraine brokered by President Donald Trump ran through December 26 as Washington signaled plans to route NATO-funded Patriot interceptors to Kyiv and pursue follow-on holiday pauses.',
+      body: `WASHINGTON — The temporary **48-hour Christmas ceasefire** between **Russia and Ukraine**, brokered by **President Donald Trump**, reached its final day on **Saturday, December 26**, marking the longest holiday pause in fighting since the war began.
+
+According to reports from *Business Standard* and Ukraine’s state news agency *Ukrinform*, Trump framed the December 24–26 truce as an opening toward additional temporary halts over **New Year’s (Dec. 31–Jan. 2)** and **Orthodox Christmas (Jan. 6–8)**.
+
+### Diplomacy Alongside Air-Defense Commitments
+
+- **First Christmas Truce:** The 48-hour pause gave front-line communities and negotiators a brief window amid winter hostilities, though both capitals remain far apart on durable settlement terms.
+- **Patriot Missile Package:** In parallel with the holiday truce, the White House announced arrangements to supply additional **Patriot air-defense interceptors** to Ukraine with **NATO allies** covering the financing.
+- **Next Diplomatic Test:** European and U.S. officials are watching closely to see whether follow-on pauses hold through early January or collapse back into full-scale strikes.`,
+      category: 'Politics',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Washington D.C. Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 26, 2026',
+      publishedTime: '2026-12-26T06:20:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/russia-ukraine-48-hour-christmas-ceasefire-final-day-dec-2026.webp',
+      imageCaption: 'Independence Square (Maidan Nezalezhnosti) in Kyiv; the 48-hour Christmas ceasefire between Russia and Ukraine reached its final day on December 26.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'Business Standard — Trump Hails Russia-Ukraine Christmas Truce Till Dec. 26 as Longest Pause',
+          url: 'https://www.business-standard.com/world-news/trump-hails-russia-ukraine-christmas-truce-till-dec-26-as-longest-pause-126122400072_1.html',
+          publisher: 'Business Standard',
+          date: 'Dec 24, 2026'
+        },
+        {
+          label: 'Ukrinform — Trump Hopes Temporary Ukraine-Russia Ceasefire Will Pave Way for Lasting Peace',
+          url: 'https://www.ukrinform.net/rubric-polytics/4198455-trump-hopes-temporary-ukrainerussia-ceasefire-will-pave-way-for-lasting-peace.html',
+          publisher: 'Ukrinform',
+          date: 'Dec 25, 2026'
+        }
+      ],
+      bullets: [
+        'The Trump-brokered 48-hour Christmas ceasefire between Russia and Ukraine ran through December 26.',
+        'Proposed follow-on pauses would span New Year’s (Dec. 31–Jan. 2) and Orthodox Christmas (Jan. 6–8).',
+        'Washington also announced plans to facilitate NATO-funded Patriot missile interceptors for Ukraine.'
+      ],
+      tags: ['Ukraine', 'Russia', 'Donald Trump', 'Foreign Policy', 'NATO', 'Politics']
+    },
     {
       id: 'trump-plans-to-sign-china-chip-export-bill-exemptions-dec-2026',
       title: 'Trump Says He Will Sign China AI Chip Export Controls Bill, Citing Executive Exemption Authority',
@@ -7049,6 +7184,55 @@ In Washington, national security officials convened in the White House Situation
   ],
 
   'Business & Economy': [
+    {
+      id: 'wall-street-2027-sp-500-forecast-divide-rates-ai-dec-2026',
+      title: 'Wall Street Enters 2027 With Widest S&P 500 Forecast Divide Since 2008 Over Rates and AI Spending',
+      kicker: 'MARKETS • 2027 OUTLOOK',
+      summary: 'After a year marked by Federal Reserve rate hikes, elevated Treasury yields, oil spikes, and sharp semiconductor volatility, equity strategists head into 2027 with the widest bullish-versus-bearish S&P 500 forecast gap since the global financial crisis.',
+      body: `NEW YORK — Heading into the final trading days of 2026, Wall Street strategists are sharply divided over what lies ahead in **2027**, with the gap between the most bullish and bearish **S&P 500** forecasts hovering near its **widest level since the 2008 global financial crisis**.
+
+According to year-end market reviews published by *The Economic Times* and *Anadolu Agency*, a turbulent 2026—defined by unexpected Federal Reserve tightening, sticky inflation, elevated crude oil, and swings across major AI chipmakers—has fractured institutional consensus.
+
+### Three Fault Lines Shaping 2027 Trades
+
+- **AI Capex Payoff:** Bulls bet massive corporate investments in artificial-intelligence infrastructure will accelerate earnings in 2027, while skeptics warn valuation multiples remain exposed if returns lag spending.
+- **Higher-for-Longer Rates:** Sticky services and energy inflation pushed the Federal Reserve back into rate hikes and lifted **10-year Treasury yields** above **5%**, resetting discount rates across equities and housing.
+- **Energy & Trade Risks:** Elevated **Brent crude** amid Middle East tensions and tighter U.S.–China semiconductor export rules continue to inject volatility across global supply chains despite the six-month trade truce extension.`,
+      category: 'Business',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Markets & Economy Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 26, 2026',
+      publishedTime: '2026-12-26T06:00:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/wall-street-2027-sp-500-forecast-divide-rates-ai-dec-2026.webp',
+      imageCaption: 'The New York Stock Exchange in Lower Manhattan; strategists enter 2027 deeply split on the S&P 500 amid high yields and AI investment debates.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'The Economic Times — A Year of Market Shocks Leaves Wall Street Split on 2027 Trades',
+          url: 'https://economictimes.indiatimes.com/markets/us-stocks/news/a-year-of-market-shocks-leaves-wall-street-split-on-2027-trades/articleshow/137052309.cms',
+          publisher: 'The Economic Times',
+          date: 'Dec 26, 2026'
+        },
+        {
+          label: 'Anadolu Agency — Global Markets Mixed After U.S. Tech Selloff and Oil Surge',
+          url: 'https://aa.com.tr/en/economy/global-markets-mixed-after-us-tech-selloff-oil-surge-ahead-of-data/4168228',
+          publisher: 'Anadolu Agency',
+          date: 'Dec 2026'
+        }
+      ],
+      bullets: [
+        'Strategist forecasts for the S&P 500 in 2027 show the widest bullish-vs-bearish spread since 2008.',
+        'Investors remain split on whether heavy corporate AI spending will generate proportional profit growth.',
+        'Elevated Treasury yields, Fed tightening, energy risks, and China chip restrictions dominate 2027 positioning.'
+      ],
+      tags: ['Wall Street', 'S&P 500', '2027 Outlook', 'Federal Reserve', 'AI Stocks', 'Business & Economy']
+    },
     {
       id: 'dow-surges-432-past-50538-christmas-eve-us-china-trade-truce-dec-2026',
       title: 'Dow Surges 432 Points Past 50,538 in Christmas Eve Rally as U.S. and China Extend Trade Truce',
@@ -14425,12 +14609,12 @@ export const FACT_CHECKS = [
 
 export function getHomepageExecutiveBriefing(): Article[] {
   const ids = [
-    'house-passes-export-controls-modernization-act-331-0-dec-2026',
-    'sp-500-four-day-streak-nasdaq-tops-25017-dow-49799-dec-2026',
-    'federal-judge-blocks-title-x-family-planning-grant-rules-dec-2026',
-    'senate-lame-duck-college-sports-nominees-fisa-dec-2026',
-    'wall-street-triple-witching-rally-dow-49574-nasdaq-dec-2026',
-    'federal-court-strikes-down-guantanamo-immigrant-detention-dec-2026'
+    'nyc311-surpasses-4-million-annual-requests-record-dec-2026',
+    'senate-democrats-probe-25m-red-cross-hq-sale-trump-library-dec-2026',
+    'nasdaq-slides-chip-stocks-nvidia-downgrade-china-bill-dec-2026',
+    'doj-sues-connecticut-sb-397-immigration-enforcement-dec-2026',
+    'senate-banking-grills-lutnick-nvidia-china-exports-dec-2026',
+    'supreme-court-grants-doj-appeal-carroll-defamation-verdict-dec-2026'
   ];
   const all = getAllArticles();
   return ids.map(id => all.find(a => a.id === id)).filter(Boolean) as Article[];
@@ -14447,21 +14631,21 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
     ],
     politics: [
       CATEGORY_ARTICLES['Politics'][0]?.id,
-      'senate-banking-grills-lutnick-nvidia-china-exports-dec-2026',
+      'house-passes-export-controls-modernization-act-331-0-dec-2026',
       VAZQUEZ_NOV2019_ID,
-      'congress-overrides-trump-veto-epstein-files-act-dec-2026'
+      'senate-lame-duck-college-sports-nominees-fisa-dec-2026'
     ],
     business: [
       CATEGORY_ARTICLES['Business & Economy'][0]?.id,
-      'dow-surges-1057-points-nasdaq-jumps-nvidia-rallies-dec-2026',
-      'micron-surges-8-5b-apple-5g-modem-memory-deal-dec-2026',
-      'nasdaq-rallies-dow-snaps-skid-chipmakers-surge-dec-2026'
+      'sp-500-four-day-streak-nasdaq-tops-25017-dow-49799-dec-2026',
+      'wall-street-triple-witching-rally-dow-49574-nasdaq-dec-2026',
+      'dow-surges-1057-points-nasdaq-jumps-nvidia-rallies-dec-2026'
     ],
     courts: [
       CATEGORY_ARTICLES['Courts & Accountability'][0]?.id,
-      'doj-signals-court-challenge-epstein-veto-override-dec-2026',
-      'supreme-court-grants-doj-appeal-carroll-defamation-verdict-dec-2026',
-      'doj-sdny-launch-health-care-fraud-task-force-dec-2026'
+      'federal-judge-blocks-title-x-family-planning-grant-rules-dec-2026',
+      'federal-court-strikes-down-guantanamo-immigrant-detention-dec-2026',
+      'doj-signals-court-challenge-epstein-veto-override-dec-2026'
     ]
   };
 
