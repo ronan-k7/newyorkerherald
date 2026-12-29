@@ -22,32 +22,32 @@ export const BREAKING_NEWS_ITEMS = [
   {
     "id": "brk-1",
     "kicker": "FOREIGN POLICY",
-    "headline": "Trump-brokered 48-hour Russia-Ukraine Christmas ceasefire reaches final day as follow-on pauses loom",
-    "time": "Dec 26",
-    "url": "/politics/russia-ukraine-48-hour-christmas-ceasefire-final-day-dec-2026"
+    "headline": "U.S. launches F-35 airstrikes on Havana naval shipyard as Cuba condemns attack",
+    "time": "Dec 28",
+    "url": "/politics/us-launches-f35-airstrikes-havana-naval-shipyard-cuba-dec-2026"
   },
   {
     "id": "brk-2",
-    "kicker": "MARKETS",
-    "headline": "Wall Street enters 2027 with widest S&P 500 forecast divide since 2008 over rates and AI spending",
-    "time": "Dec 26",
-    "url": "/business/wall-street-2027-sp-500-forecast-divide-rates-ai-dec-2026"
+    "kicker": "NEW YORK",
+    "headline": "Powerful nor’easter hits NYC with 60 mph gusts, flood watches, and holiday airport delays",
+    "time": "Dec 28",
+    "url": "/us/powerful-noreaster-nyc-60-mph-winds-flood-watches-dec-2026"
   },
   {
     "id": "brk-3",
-    "kicker": "COURTS",
-    "headline": "Immigration legal groups sue DOJ and EOIR over 10-day deportation filing deadline",
-    "time": "Dec 26",
-    "url": "/courts/immigration-groups-sue-doj-eoir-10-day-deportation-deadline-dec-2026"
+    "kicker": "SUPREME COURT",
+    "headline": "Trump administration asks Supreme Court to intervene in $1.3B homelessness grant dispute",
+    "time": "Dec 28",
+    "url": "/courts/trump-administration-asks-supreme-court-1-3b-homelessness-grants-dec-2026"
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#UkraineCeasefire',
-  '#NYE2027',
-  '#SP500Outlook',
-  '#EOIRLawsuit',
-  '#TimesSquare'
+  '#CubaStrikes',
+  '#NYCNoreaster',
+  '#SCOTUSGrants',
+  '#Dow50482',
+  '#ChinaChipCurbs'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -2600,6 +2600,55 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
   ],
   'US': [
     {
+      id: 'powerful-noreaster-nyc-60-mph-winds-flood-watches-dec-2026',
+      title: 'Powerful Nor’easter Slams New York City With 60 mph Gusts, Coastal Flood Watches, and Airport Delays',
+      kicker: 'NEW YORK • STORM ALERT',
+      summary: 'A fierce post-Christmas nor’easter struck the New York City area with torrential rain, wind gusts up to 60 mph, and coastal flood watches, prompting NYC Emergency Management travel advisories and widespread delays at JFK, LaGuardia, and Newark.',
+      body: `NEW YORK — A powerful **nor’easter** tore up the East Coast on Monday, December 28, battering the **New York City** metropolitan area with heavy rainfall, **wind gusts up to 60 mph**, and coastal flooding risks during the peak year-end holiday travel stretch.
+
+**NYC Emergency Management (NYCEM)** issued severe travel advisories placing the five boroughs under **flood, high-wind, and coastal flood watches**, urging residents to avoid unnecessary driving and monitor transit updates, according to official city releases and CNN storm coverage.
+
+### Storm Disruptions Across the Region
+
+- **Major Airport Delays:** Fierce crosswinds and low ceilings triggered widespread flight delays and cancellations across **JFK**, **LaGuardia**, and **Newark Liberty International Airport**, compounding post-Christmas bottlenecks.
+- **Coastal & Street Flooding:** Sustained heavy rainfall coincided with high-tide cycles along vulnerable shoreline neighborhoods and low-lying roadways.
+- **New Year’s Eve Prep:** City crews balanced emergency storm response with final staging and safety inspections in Midtown Manhattan ahead of December 31 Times Square celebrations.`,
+      category: 'US',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'New York Metro Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 28, 2026',
+      publishedTime: '2026-12-28T23:30:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/powerful-noreaster-nyc-60-mph-winds-flood-watches-dec-2026.webp',
+      imageCaption: 'New York Harbor, where a powerful nor’easter brought coastal flood watches, torrential rain, and wind gusts up to 60 mph across the five boroughs.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'NYC Emergency Management — Severe Travel Advisory & Heavy Rain Release',
+          url: 'https://www.nyc.gov/site/em/about/press-releases/20261227_pr_nycem_travel-advisory-heavy-rain.page',
+          publisher: 'NYC.gov',
+          date: 'Dec 27, 2026'
+        },
+        {
+          label: 'CNN — Northeast and Mid-Atlantic Nor’easter Live Coverage',
+          url: 'https://www.cnn.com/2026/12/27/weather/live-news/northeast-mid-atlantic-noreaster-after-christmas',
+          publisher: 'CNN',
+          date: 'Dec 27, 2026'
+        }
+      ],
+      bullets: [
+        'A post-Christmas nor’easter brought torrential rain and gusts up to 60 mph to New York City.',
+        'NYCEM issued flood, high-wind, and coastal flood watches alongside severe travel advisories.',
+        'JFK, LaGuardia, and Newark experienced widespread holiday travel delays and cancellations.'
+      ],
+      tags: ['New York City', 'Noreaster', 'Weather', 'NYCEM', 'Airports', 'US']
+    },
+    {
       id: 'nyc-dot-post-holiday-new-years-eve-times-square-closures-dec-2026',
       title: 'NYC DOT Issues Post-Holiday Traffic and New Year’s Eve Times Square Street-Closure Advisories',
       kicker: 'NEW YORK • TRANSIT & EVENTS',
@@ -4320,6 +4369,49 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
   ],
   'Courts & Accountability': [
     {
+      id: 'trump-administration-asks-supreme-court-1-3b-homelessness-grants-dec-2026',
+      title: 'Trump Administration Asks Supreme Court to Block Lower-Court Order in $1.3B Homelessness Grant Dispute',
+      kicker: 'SUPREME COURT • EMERGENCY DOCKET',
+      summary: 'After a federal judge blocked HUD from redirecting roughly $1.3 billion in FY2026 homelessness grants away from permanent housing and the First Circuit denied a stay, the Trump administration petitioned the Supreme Court to restore agency discretion.',
+      body: `WASHINGTON — The **Trump administration** petitioned the **U.S. Supreme Court** to block a lower federal court order governing roughly **$1.3 billion in fiscal year 2026 federal homelessness grants**, escalating a major dispute over executive spending discretion and administrative law.
+
+According to *SCOTUSblog* reporting, Housing and Urban Development (HUD) Secretary **Turner** had sought to shift the major funding tranche away from permanent housing models toward transitional housing and addiction recovery programs. A federal district court judge threw out the revised criteria and ordered funds disbursed under prior rules.
+
+### Stakes Before the Justices
+
+- **First Circuit Denies Stay:** After the **U.S. Court of Appeals for the First Circuit** refused to freeze the district court’s order pending appeal, administration lawyers turned to the Supreme Court’s emergency docket.
+- **Agency Discretion Claim:** The administration argued the lower court improperly *"seized control"* of federal grantmaking decisions Congress entrusted to HUD.
+- **Nationwide Provider Impact:** Municipalities and nonprofit shelters across the country depend on FY2026 Continuum of Care allocations to sustain winter housing and recovery services.`,
+      category: 'Courts & Accountability',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Courts & Legal Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 28, 2026',
+      publishedTime: '2026-12-28T20:15:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/trump-administration-asks-supreme-court-1-3b-homelessness-grants-dec-2026.webp',
+      imageCaption: 'The Robert C. Weaver Federal Building, HUD headquarters in Washington, D.C., at the center of a $1.3 billion homelessness grant dispute before the Supreme Court.',
+      imageCredit: 'Wikimedia Commons / Public Domain',
+      sources: [
+        {
+          label: 'SCOTUSblog — Trump Administration Asks Supreme Court to Intervene in Homelessness Funding Dispute',
+          url: 'https://www.scotusblog.com/2026/12/trump-administration-asks-supreme-court-to-intervene-in-homelessness-funding-dispute/',
+          publisher: 'SCOTUSblog',
+          date: 'Dec 28, 2026'
+        }
+      ],
+      bullets: [
+        'The Trump administration asked the Supreme Court to pause an order covering ~$1.3B in FY2026 HUD homelessness grants.',
+        'A federal judge blocked HUD’s shift away from permanent housing toward transitional housing and addiction recovery.',
+        'The First Circuit declined to stay the order before the administration turned to the justices.'
+      ],
+      tags: ['Supreme Court', 'HUD', 'Homelessness Grants', 'Administrative Law', 'Courts & Accountability']
+    },
+    {
       id: 'immigration-groups-sue-doj-eoir-10-day-deportation-deadline-dec-2026',
       title: 'Immigration Legal Groups Sue DOJ and EOIR Over New 10-Day Deportation Filing Deadline',
       kicker: 'FEDERAL COURTS • DUE PROCESS',
@@ -5110,6 +5202,49 @@ Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SD
     }
   ],
   'Politics': [
+    {
+      id: 'us-launches-f35-airstrikes-havana-naval-shipyard-cuba-dec-2026',
+      title: 'U.S. Launches Precision F-35 Airstrikes on Havana Naval Shipyard as Cuba Condemns Attack',
+      kicker: 'NATIONAL SECURITY • CUBA',
+      summary: 'The U.S. military carried out precision F-35 airstrikes against a naval shipyard and military-industrial facilities in Havana harbor on December 28, prompting sharp condemnation from Cuban President Miguel Díaz-Canel and questions in Congress over war-powers authorization.',
+      body: `WASHINGTON — The **U.S. military** launched **precision airstrikes using F-35 fighter jets** against a naval shipyard and military-industrial facilities in the port of **Havana, Cuba**, on Monday, December 28, sharply escalating tensions across the Western Hemisphere.
+
+According to live international coverage from *The Hindu*, President **Donald Trump** and White House officials defended the operation from Mar-a-Lago, asserting the targeted facility was secretly building and testing drones designed to threaten the U.S. homeland.
+
+### Flashpoints Following the Strikes
+
+- **Cuban Condemnation:** Cuban President **Miguel Díaz-Canel** condemned the airstrikes and vowed defiance as authorities assessed damage around Havana’s harbor facilities.
+- **War-Powers Scrutiny:** Lawmakers and legal analysts pressed the administration over the evidentiary basis for the strike and the absence of prior congressional authorization.
+- **White House Stance:** Administration officials maintained the United States will not permit hostile governments in the region to develop capabilities threatening American national security.`,
+      category: 'Politics',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Washington D.C. Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 29, 2026',
+      publishedTime: '2026-12-29T02:30:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/us-launches-f35-airstrikes-havana-naval-shipyard-cuba-dec-2026.webp',
+      imageCaption: 'A Lockheed Martin F-35 Lightning II fighter jet; U.S. forces used F-35 aircraft in precision strikes targeting facilities at Havana’s naval shipyard.',
+      imageCredit: 'U.S. Air Force / Public Domain via Wikimedia Commons',
+      sources: [
+        {
+          label: 'The Hindu — U.S. Attacks Cuba, Strikes, Protests & Donald Trump Live Updates (Dec. 29, 2026)',
+          url: 'https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece',
+          publisher: 'The Hindu',
+          date: 'Dec 29, 2026'
+        }
+      ],
+      bullets: [
+        'U.S. F-35 jets conducted precision airstrikes on military-industrial targets at Havana’s naval shipyard on Dec. 28.',
+        'The White House claimed the site was developing drones posing a threat to the U.S. homeland.',
+        'Cuba condemned the attack while critics questioned the lack of prior congressional authorization.'
+      ],
+      tags: ['Cuba', 'Donald Trump', 'National Security', 'F-35', 'Foreign Policy', 'Politics']
+    },
     {
       id: 'russia-ukraine-48-hour-christmas-ceasefire-final-day-dec-2026',
       title: 'Trump-Brokered 48-Hour Russia-Ukraine Christmas Ceasefire Reaches Final Day as New Year’s Pauses Loom',
@@ -7184,6 +7319,49 @@ In Washington, national security officials convened in the White House Situation
   ],
 
   'Business & Economy': [
+    {
+      id: 'wall-street-edges-lower-cuba-strike-china-chip-curbs-dec-2026',
+      title: 'Dow Dips 57 Points and Nasdaq Falls 0.38% as Cuba Strike and China Chip Export Curbs Weigh on Markets',
+      kicker: 'MARKETS • WALL STREET CLOSE',
+      summary: 'U.S. stocks slipped Monday as investors digested the U.S. military strike on Cuba and confirmation that stricter China AI chip export controls will take effect, pulling the Dow down to 50,482.13, the S&P 500 to 7,419.00, and the Nasdaq to 25,091.00.',
+      body: `NEW YORK — Wall Street finished modestly lower on Monday, December 28, as investors tempered year-end risk appetite amid fresh **geopolitical escalation in Cuba** and confirmation of tighter **U.S.–China semiconductor export restrictions**.
+
+At the closing bell, the **Dow Jones Industrial Average** slipped **57.02 points (-0.11%)** to **50,482.13**, the **S&P 500** fell **11.74 points (-0.16%)** to **7,419.00**, and the **Nasdaq Composite** declined **96.06 points (-0.38%)** to **25,091.00**, according to Nasdaq market close summaries.
+
+### Key Market Pressures
+
+- **Cuba Strike Fallout:** News of precision U.S. airstrikes targeting naval facilities in Havana injected fresh caution across equities and pushed traders toward defensive positioning.
+- **China Chip Curbs:** Tech and growth shares lagged as markets priced in implementation of the *Export Controls Modernization Act of 2026*, tightening controls on advanced AI semiconductors destined for China.
+- **Year-End Thin Liquidity:** Trading volumes remained subdued during the final holiday-shortened week of 2026, amplifying modest sector rotations.`,
+      category: 'Business',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Markets & Economy Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 28, 2026',
+      publishedTime: '2026-12-28T22:15:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/wall-street-edges-lower-cuba-strike-china-chip-curbs-dec-2026.webp',
+      imageCaption: 'View along the Hudson River toward Manhattan; U.S. equities slipped Monday as geopolitical tensions and chip export rules weighed on sentiment.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'Nasdaq — Stocks Settle Lower on U.S.-China Tensions and U.S. Strike on Cuba',
+          url: 'https://www.nasdaq.com/articles/stocks-settle-lower-us-china-tensions-and-us-strike-cuba',
+          publisher: 'Nasdaq',
+          date: 'Dec 28, 2026'
+        }
+      ],
+      bullets: [
+        'Dow fell 57.02 points (-0.11%) to 50,482.13, S&P 500 dropped 0.16% to 7,419.00, and Nasdaq slid 0.38% to 25,091.00.',
+        'Investors weighed precision U.S. airstrikes in Cuba alongside tighter China AI chip export rules.',
+        'Thin year-end trading liquidity kept losses contained across broader blue-chip sectors.'
+      ],
+      tags: ['Wall Street', 'Dow Jones', 'S&P 500', 'Nasdaq', 'China', 'Business & Economy']
+    },
     {
       id: 'wall-street-2027-sp-500-forecast-divide-rates-ai-dec-2026',
       title: 'Wall Street Enters 2027 With Widest S&P 500 Forecast Divide Since 2008 Over Rates and AI Spending',
@@ -14609,12 +14787,12 @@ export const FACT_CHECKS = [
 
 export function getHomepageExecutiveBriefing(): Article[] {
   const ids = [
-    'nyc311-surpasses-4-million-annual-requests-record-dec-2026',
-    'senate-democrats-probe-25m-red-cross-hq-sale-trump-library-dec-2026',
-    'nasdaq-slides-chip-stocks-nvidia-downgrade-china-bill-dec-2026',
-    'doj-sues-connecticut-sb-397-immigration-enforcement-dec-2026',
-    'senate-banking-grills-lutnick-nvidia-china-exports-dec-2026',
-    'supreme-court-grants-doj-appeal-carroll-defamation-verdict-dec-2026'
+    'nyc-mamdani-first-year-milestones-2k-fast-buses-dec-2026',
+    'house-passes-export-controls-modernization-act-331-0-dec-2026',
+    'senate-lame-duck-college-sports-nominees-fisa-dec-2026',
+    'wall-street-triple-witching-rally-dow-49574-nasdaq-dec-2026',
+    'federal-court-strikes-down-guantanamo-immigrant-detention-dec-2026',
+    'congress-overrides-trump-veto-epstein-files-act-dec-2026'
   ];
   const all = getAllArticles();
   return ids.map(id => all.find(a => a.id === id)).filter(Boolean) as Article[];
@@ -14625,27 +14803,27 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
   const mapping: Record<string, string[]> = {
     us: [
       CATEGORY_ARTICLES['US'][1]?.id,
-      'nyc-council-announces-joint-subway-safety-hearing-dec-2026',
-      'nyc-mamdani-first-year-milestones-2k-fast-buses-dec-2026',
-      'nyc-dot-mta-fordham-road-bus-lane-redesign-bronx-dec-2026'
+      'christmas-eve-storm-nyc-flood-watches-airport-delays-dec-2026',
+      'nyc311-surpasses-4-million-annual-requests-record-dec-2026',
+      'nyc-council-announces-joint-subway-safety-hearing-dec-2026'
     ],
     politics: [
       CATEGORY_ARTICLES['Politics'][0]?.id,
-      'house-passes-export-controls-modernization-act-331-0-dec-2026',
+      'trump-plans-to-sign-china-chip-export-bill-exemptions-dec-2026',
       VAZQUEZ_NOV2019_ID,
-      'senate-lame-duck-college-sports-nominees-fisa-dec-2026'
+      'senate-democrats-probe-25m-red-cross-hq-sale-trump-library-dec-2026'
     ],
     business: [
       CATEGORY_ARTICLES['Business & Economy'][0]?.id,
-      'sp-500-four-day-streak-nasdaq-tops-25017-dow-49799-dec-2026',
-      'wall-street-triple-witching-rally-dow-49574-nasdaq-dec-2026',
-      'dow-surges-1057-points-nasdaq-jumps-nvidia-rallies-dec-2026'
+      'dow-surges-432-past-50538-christmas-eve-us-china-trade-truce-dec-2026',
+      'nasdaq-slides-chip-stocks-nvidia-downgrade-china-bill-dec-2026',
+      'sp-500-four-day-streak-nasdaq-tops-25017-dow-49799-dec-2026'
     ],
     courts: [
       CATEGORY_ARTICLES['Courts & Accountability'][0]?.id,
-      'federal-judge-blocks-title-x-family-planning-grant-rules-dec-2026',
-      'federal-court-strikes-down-guantanamo-immigrant-detention-dec-2026',
-      'doj-signals-court-challenge-epstein-veto-override-dec-2026'
+      'doj-house-democrats-christmas-eve-clash-epstein-files-dec-2026',
+      'doj-sues-connecticut-sb-397-immigration-enforcement-dec-2026',
+      'federal-judge-blocks-title-x-family-planning-grant-rules-dec-2026'
     ]
   };
 
