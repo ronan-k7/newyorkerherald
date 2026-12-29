@@ -5,7 +5,7 @@ import CurvedFooter from '@/components/Footer/CurvedFooter';
 import { SITE_URL } from '@/lib/siteConfig';
 
 export const metadata: Metadata = {
-  title: 'Corrections & Clarifications Log | Newyorkerherald',
+  title: 'Corrections & Clarifications Log',
   description:
     'Public record of corrections, clarifications, retractions, and sourcing updates issued by Newyorkerherald.',
   alternates: {

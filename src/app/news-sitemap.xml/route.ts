@@ -1,7 +1,7 @@
 import { getAllArticles, getArticleUrl } from '@/data/newsData';
 import { SITE_URL } from '@/lib/siteConfig';
 import { isNoindexArticle } from '@/lib/editorialPolicyRules';
-import { filterRecentNewsEntries } from '@/lib/newsSitemapFilter';
+import { filterRecentNewsEntries, parseStrictPublishedIso } from '@/lib/newsSitemapFilter';
 
 export const dynamic = 'force-dynamic';
 
@@ -17,8 +17,9 @@ function escapeXml(value: string): string {
 export async function GET() {
   const nowMs = Date.now();
   const seen = new Set<string>();
+  const allArticles = getAllArticles();
 
-  const recentArticles = filterRecentNewsEntries(getAllArticles(), {
+  let entries = filterRecentNewsEntries(allArticles, {
     nowMs,
     isExcluded: isNoindexArticle,
   })
@@ -30,7 +31,24 @@ export async function GET() {
     })
     .slice(0, 1000);
 
-  const itemsXml = recentArticles
+  // Prevent Google Search Console "Missing XML tag: url (Parent tag: urlset)"
+  // errors if more than 48 hours pass between publication batches.
+  if (entries.length === 0) {
+    entries = allArticles
+      .map((article) => {
+        if (!article?.id || isNoindexArticle(article.id)) return null;
+        const iso = parseStrictPublishedIso(article.publishedTime || article.publishedAt);
+        if (!iso) return null;
+        const publishedMs = Date.parse(iso);
+        if (!Number.isFinite(publishedMs) || publishedMs > nowMs) return null;
+        return { article, iso, publishedMs };
+      })
+      .filter((entry): entry is NonNullable<typeof entry> => entry !== null)
+      .sort((a, b) => b.publishedMs - a.publishedMs)
+      .slice(0, 1);
+  }
+
+  const itemsXml = entries
     .map(({ article, iso }) => {
       const loc = escapeXml(`${SITE_URL}${getArticleUrl(article)}`);
       const title = escapeXml(article.title);

@@ -177,8 +177,11 @@ try {
   assert.ok(robotsMetas.some(tag => /noindex/i.test(tag)), '404 missing noindex meta');
   assert.ok(robotsMetas.every(tag => !/\bindex\b/i.test(tag)), `404 contains conflicting index directive: ${robotsMetas.join(' | ')}`);
   const correctionsHtml = await (await request('/corrections')).text();
+  assert.match(correctionsHtml, /<title>Corrections &amp; Clarifications Log \| Newyorkerherald<\/title>/);
+  assert.doesNotMatch(correctionsHtml, /Newyorkerherald \| Newyorkerherald/);
   assert.match(correctionsHtml, /audit-reveals-410m-misallocated/);
   assert.match(correctionsHtml, /wall-street-braces-as-sec-finalizes/);
+  assert.match(newsSitemap, /<url>/);
   const aboutHtml = await (await request('/about')).text();
   assert.match(aboutHtml, /id="ownership-funding"/);
   assert.match(aboutHtml, /100% self-funded/i);
