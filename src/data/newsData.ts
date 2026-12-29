@@ -2625,8 +2625,8 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
       reportingType: 'Wire & News Synthesis',
       readTime: '3 min read',
       imageUrl: '/images/news/powerful-noreaster-nyc-60-mph-winds-flood-watches-dec-2026.webp',
-      imageCaption: 'New York Harbor, where a powerful nor’easter brought coastal flood watches, torrential rain, and wind gusts up to 60 mph across the five boroughs.',
-      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      imageCaption: 'Heavy rain slows pedestrians and emergency traffic along Avenue A in Manhattan as a powerful nor’easter lashed New York City with flood watches and 60 mph wind gusts.',
+      imageCredit: 'Wikimedia Commons / CC BY 2.0',
       sources: [
         {
           label: 'NYC Emergency Management — Severe Travel Advisory & Heavy Rain Release',
@@ -4394,8 +4394,8 @@ According to *SCOTUSblog* reporting, Housing and Urban Development (HUD) Secreta
       reportingType: 'Document Analysis',
       readTime: '3 min read',
       imageUrl: '/images/news/trump-administration-asks-supreme-court-1-3b-homelessness-grants-dec-2026.webp',
-      imageCaption: 'The Robert C. Weaver Federal Building, HUD headquarters in Washington, D.C., at the center of a $1.3 billion homelessness grant dispute before the Supreme Court.',
-      imageCredit: 'Wikimedia Commons / Public Domain',
+      imageCaption: 'A homeless encampment pitched beneath an urban overpass; the Supreme Court has been asked to intervene in a $1.3 billion HUD homelessness grant dispute.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
       sources: [
         {
           label: 'SCOTUSblog — Trump Administration Asks Supreme Court to Intervene in Homelessness Funding Dispute',
@@ -5204,18 +5204,18 @@ Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SD
   'Politics': [
     {
       id: 'us-launches-f35-airstrikes-havana-naval-shipyard-cuba-dec-2026',
-      title: 'U.S. Launches Precision F-35 Airstrikes on Havana Naval Shipyard as Cuba Condemns Attack',
-      kicker: 'NATIONAL SECURITY • CUBA',
-      summary: 'The U.S. military carried out precision F-35 airstrikes against a naval shipyard and military-industrial facilities in Havana harbor on December 28, prompting sharp condemnation from Cuban President Miguel Díaz-Canel and questions in Congress over war-powers authorization.',
-      body: `WASHINGTON — The **U.S. military** launched **precision airstrikes using F-35 fighter jets** against a naval shipyard and military-industrial facilities in the port of **Havana, Cuba**, on Monday, December 28, sharply escalating tensions across the Western Hemisphere.
+      title: 'U.S. Launches Precision F-35 Airstrikes on Havana Naval Shipyard as Cuba Severs Diplomatic Ties',
+      kicker: 'BREAKING • U.S.–CUBA STRIKE',
+      summary: 'Before dawn on December 28, U.S. Air Force F-35 stealth jets struck a naval shipyard and warehouse complexes in Havana Harbor, prompting Cuba to sever diplomatic relations, trigger emergency UN consultations, and spark international debate over Washington’s most direct military intervention in Cuba since 1961.',
+      body: `WASHINGTON — The **U.S. military** launched pre-dawn **precision airstrikes** in **Havana, Cuba**, on Monday, December 28, with **U.S. Air Force F-35 stealth fighter jets** operating under **U.S. Southern Command** firing Small Diameter Bombs at a naval shipyard and warehouse complexes inside Havana Harbor—marking the most direct U.S. military action against Cuba since the 1961 Bay of Pigs Invasion.
 
-According to live international coverage from *The Hindu*, President **Donald Trump** and White House officials defended the operation from Mar-a-Lago, asserting the targeted facility was secretly building and testing drones designed to threaten the U.S. homeland.
+At a subsequent press appearance from Mar-a-Lago alongside administration officials, **President Donald Trump** and Defense Secretary **Pete Hegseth** defended the operation as a targeted security strike aimed at dismantling facilities they alleged were manufacturing offensive drones, missiles, and underwater weapons systems aimed at the U.S. homeland. Trump also warned the mission marked **"phase one,"** threatening heavier follow-on action if Havana retaliates.
 
-### Flashpoints Following the Strikes
+### Havana Cuts Ties and Global Reaction Intensifies
 
-- **Cuban Condemnation:** Cuban President **Miguel Díaz-Canel** condemned the airstrikes and vowed defiance as authorities assessed damage around Havana’s harbor facilities.
-- **War-Powers Scrutiny:** Lawmakers and legal analysts pressed the administration over the evidentiary basis for the strike and the absence of prior congressional authorization.
-- **White House Stance:** Administration officials maintained the United States will not permit hostile governments in the region to develop capabilities threatening American national security.`,
+- **Diplomatic Rupture:** Cuban President **Miguel Díaz-Canel** denounced the bombing as *"imperialist aggression"* and a violation of international law, vowing Cuba will not surrender as Havana formally **severed diplomatic ties with Washington** and thousands protested in the capital.
+- **Emergency UN & Legal Scrutiny:** World leaders urged immediate de-escalation ahead of an emergency **UN Security Council** session, while legal scholars and lawmakers questioned the absence of prior congressional authorization.
+- **Domestic Divide:** Early reaction exposed sharp divisions across the United States, with anti-war demonstrations in major U.S. cities contrasted against celebrations among some Cuban-American groups in South Florida’s Little Havana.`,
       category: 'Politics',
       edition: ['US & Americas', 'Global'],
       author: {
@@ -5224,26 +5224,44 @@ According to live international coverage from *The Hindu*, President **Donald Tr
         avatar: '/images/authors/newyorkerherald_staff.jpg'
       },
       publishedAt: 'Dec 29, 2026',
-      publishedTime: '2026-12-29T02:30:00.000Z',
+      publishedTime: '2026-12-29T04:45:00.000Z',
       reportingType: 'Wire & News Synthesis',
-      readTime: '3 min read',
+      readTime: '4 min read',
       imageUrl: '/images/news/us-launches-f35-airstrikes-havana-naval-shipyard-cuba-dec-2026.webp',
-      imageCaption: 'A Lockheed Martin F-35 Lightning II fighter jet; U.S. forces used F-35 aircraft in precision strikes targeting facilities at Havana’s naval shipyard.',
+      imageCaption: 'A U.S. Air Force F-35 Lightning II stealth fighter climbs at dusk with full afterburner engaged; F-35 jets conducted the December 28 pre-dawn strikes on Havana Harbor.',
       imageCredit: 'U.S. Air Force / Public Domain via Wikimedia Commons',
       sources: [
         {
-          label: 'The Hindu — U.S. Attacks Cuba, Strikes, Protests & Donald Trump Live Updates (Dec. 29, 2026)',
+          label: 'Al Jazeera — U.S. Launches Strike on Cuba: What We Know',
+          url: 'https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know',
+          publisher: 'Al Jazeera',
+          date: 'Dec 28, 2026'
+        },
+        {
+          label: 'CBS News Miami — Cuba Military Strike Updates & South Florida Reactions',
+          url: 'https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/',
+          publisher: 'CBS News',
+          date: 'Dec 28, 2026'
+        },
+        {
+          label: 'Council on Foreign Relations — What to Make of the U.S. Strike on Cuba',
+          url: 'https://www.cfr.org/articles/what-to-make-of-the-u-s-strike-on-cuba',
+          publisher: 'Council on Foreign Relations',
+          date: 'Dec 28, 2026'
+        },
+        {
+          label: 'The Hindu — U.S. Attacks Cuba, Strikes, Protests & Donald Trump Live Updates',
           url: 'https://www.thehindu.com/news/international/us-attacks-cuba-strikes-protest-donald-trump-news-december-29-2026-live-updates/article71867271.ece',
           publisher: 'The Hindu',
           date: 'Dec 29, 2026'
         }
       ],
       bullets: [
-        'U.S. F-35 jets conducted precision airstrikes on military-industrial targets at Havana’s naval shipyard on Dec. 28.',
-        'The White House claimed the site was developing drones posing a threat to the U.S. homeland.',
-        'Cuba condemned the attack while critics questioned the lack of prior congressional authorization.'
+        'U.S. Air Force F-35 jets operating under Southern Command struck a naval shipyard and warehouses in Havana Harbor around 2–3 a.m. on Dec. 28.',
+        'President Trump and Defense Secretary Pete Hegseth cited alleged drone and underwater weapons production, while Trump warned of further strikes.',
+        'Cuba severed diplomatic ties with Washington as thousands protested in Havana and the UN Security Council moved toward an emergency session.'
       ],
-      tags: ['Cuba', 'Donald Trump', 'National Security', 'F-35', 'Foreign Policy', 'Politics']
+      tags: ['Cuba', 'Havana', 'Donald Trump', 'National Security', 'F-35', 'Foreign Policy', 'Politics']
     },
     {
       id: 'russia-ukraine-48-hour-christmas-ceasefire-final-day-dec-2026',
@@ -7345,8 +7363,8 @@ At the closing bell, the **Dow Jones Industrial Average** slipped **57.02 points
       reportingType: 'Wire & News Synthesis',
       readTime: '3 min read',
       imageUrl: '/images/news/wall-street-edges-lower-cuba-strike-china-chip-curbs-dec-2026.webp',
-      imageCaption: 'View along the Hudson River toward Manhattan; U.S. equities slipped Monday as geopolitical tensions and chip export rules weighed on sentiment.',
-      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      imageCaption: 'Trader Peter Tuchman on the New York Stock Exchange floor; stocks slipped Monday as investors weighed the U.S. military strike on Cuba and stricter China chip export controls.',
+      imageCredit: 'Wikimedia Commons / CC BY 2.0',
       sources: [
         {
           label: 'Nasdaq — Stocks Settle Lower on U.S.-China Tensions and U.S. Strike on Cuba',
@@ -14808,19 +14826,19 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
       'nyc-council-announces-joint-subway-safety-hearing-dec-2026'
     ],
     politics: [
-      CATEGORY_ARTICLES['Politics'][0]?.id,
+      CATEGORY_ARTICLES['Politics'][1]?.id,
       'trump-plans-to-sign-china-chip-export-bill-exemptions-dec-2026',
       VAZQUEZ_NOV2019_ID,
       'senate-democrats-probe-25m-red-cross-hq-sale-trump-library-dec-2026'
     ],
     business: [
-      CATEGORY_ARTICLES['Business & Economy'][0]?.id,
+      CATEGORY_ARTICLES['Business & Economy'][1]?.id,
       'dow-surges-432-past-50538-christmas-eve-us-china-trade-truce-dec-2026',
       'nasdaq-slides-chip-stocks-nvidia-downgrade-china-bill-dec-2026',
       'sp-500-four-day-streak-nasdaq-tops-25017-dow-49799-dec-2026'
     ],
     courts: [
-      CATEGORY_ARTICLES['Courts & Accountability'][0]?.id,
+      CATEGORY_ARTICLES['Courts & Accountability'][1]?.id,
       'doj-house-democrats-christmas-eve-clash-epstein-files-dec-2026',
       'doj-sues-connecticut-sb-397-immigration-enforcement-dec-2026',
       'federal-judge-blocks-title-x-family-planning-grant-rules-dec-2026'

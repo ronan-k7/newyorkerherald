@@ -25,13 +25,13 @@ export default function CurvedBentoHero() {
 
   const allArts = getAllArticles();
 
-  // Main homepage banner highlights the latest US breaking news (not Mark Rossini pardon)
-  const heroLead = CATEGORY_ARTICLES['US']?.[0] || LEAD_ARTICLE;
+  // Main homepage banner highlights the top breaking headline (Cuba F-35 strikes / latest Politics or US lead)
+  const heroLead = CATEGORY_ARTICLES['Politics']?.[0] || CATEGORY_ARTICLES['US']?.[0] || LEAD_ARTICLE;
   
-  // Secondary stories (2 items with good height & spacing) — latest Dec 21–22 dispatches
+  // Secondary stories (2 items with good height & spacing) — latest Dec 28 dispatches
   const secondaryStories = [
-    CATEGORY_ARTICLES['Politics']?.[1],
-    CATEGORY_ARTICLES['Business & Economy']?.[1],
+    CATEGORY_ARTICLES['US']?.[0],
+    CATEGORY_ARTICLES['Business & Economy']?.[0],
     CATEGORY_ARTICLES['Tech']?.[1],
     ...SECONDARY_LEAD_STORIES
   ].filter(
@@ -49,7 +49,7 @@ export default function CurvedBentoHero() {
   // Fast Wire Stream (Only 2 cards) — fresh active dispatches not already featured in Lead or Secondary slots
   const wireFeed = [
     CATEGORY_ARTICLES['Opinion']?.[0],
-    CATEGORY_ARTICLES['Courts & Accountability']?.[1],
+    CATEGORY_ARTICLES['Courts & Accountability']?.[0],
     CATEGORY_ARTICLES['Tech']?.[0],
     ...WIRE_STORIES
   ]
