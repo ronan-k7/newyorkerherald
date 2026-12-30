@@ -22,32 +22,32 @@ export const BREAKING_NEWS_ITEMS = [
   {
     "id": "brk-1",
     "kicker": "FOREIGN POLICY",
-    "headline": "U.S. launches F-35 airstrikes on Havana naval shipyard as Cuba condemns attack",
-    "time": "Dec 28",
-    "url": "/politics/us-launches-f35-airstrikes-havana-naval-shipyard-cuba-dec-2026"
+    "headline": "U.S. and Cuba clash at emergency UN Security Council session as Congress weighs War Powers votes",
+    "time": "Dec 30",
+    "url": "/politics/us-cuba-clash-un-security-council-congress-war-powers-dec-2026"
   },
   {
     "id": "brk-2",
-    "kicker": "NEW YORK",
-    "headline": "Powerful nor’easter hits NYC with 60 mph gusts, flood watches, and holiday airport delays",
-    "time": "Dec 28",
-    "url": "/us/powerful-noreaster-nyc-60-mph-winds-flood-watches-dec-2026"
+    "kicker": "COURTS",
+    "headline": "SDNY Judge Oetken finds Trump likely violates Constitution with $100K/mo Truth Social early-access feeds",
+    "time": "Dec 29",
+    "url": "/courts/sdny-judge-oetken-trump-truth-social-wall-street-access-dec-2026"
   },
   {
     "id": "brk-3",
-    "kicker": "SUPREME COURT",
-    "headline": "Trump administration asks Supreme Court to intervene in $1.3B homelessness grant dispute",
-    "time": "Dec 28",
-    "url": "/courts/trump-administration-asks-supreme-court-1-3b-homelessness-grants-dec-2026"
+    "kicker": "MARKETS",
+    "headline": "Nasdaq falls 0.61% to 24,936 as 10-year Treasury yield nears 5.06% and chipmakers slide",
+    "time": "Dec 29",
+    "url": "/business/nasdaq-slips-24936-10-year-yield-5-06-chipmakers-retreat-dec-2026"
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#CubaStrikes',
-  '#NYCNoreaster',
-  '#SCOTUSGrants',
-  '#Dow50482',
-  '#ChinaChipCurbs'
+  '#UNSecurityCouncil',
+  '#TruthSocialRuling',
+  '#CubaWarPowers',
+  '#MamdaniYearOne',
+  '#Nasdaq24936'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -2600,6 +2600,51 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
   ],
   'US': [
     {
+      id: 'mayor-mamdani-first-year-pothole-politics-rent-freezes-nyc-dec-2026',
+      title: 'Mayor Mamdani Wraps First Year Around "Pothole Politics" and Rent Freezes Covering One Million Apartments',
+      kicker: 'NEW YORK • YEAR ONE REVIEW',
+      summary: 'Closing out his first year at City Hall, Mayor Zohran Mamdani points to rent freezes spanning roughly one million rent-stabilized apartments and everyday street-level execution he calls "pothole politics," even as storm cleanup and 2027 budget pressures mount.',
+      body: `NEW YORK — As **Mayor Zohran Mamdani** concludes his first twelve months in office, City Hall’s political identity is increasingly defined by two parallel tracks: broad cost-of-living interventions in housing and child care alongside what the mayor calls **"pothole politics"**—visible, day-to-day municipal responsiveness across all five boroughs.
+
+According to a December 30 year-end assessment published by *The National*, Mamdani’s administration points most prominently to winning **rent freezes covering roughly one million rent-stabilized New York City apartments**, pairing that tenant relief with state-backed universal child-care expansion ("2-K") and high-profile corridor bus-lane redesigns such as Fordham Road in the Bronx.
+
+### Everyday Infrastructure Meets Rising Fiscal Pressure
+
+City Hall’s emphasis on basic street, transit, and civic delivery was tested this week when a post-Christmas nor’easter lashed the metropolitan area with 60 mph gusts and coastal flood advisories, compounding a record year in which NYC311 logged more than 4 million resident service inquiries.
+
+- **Housing Affordability Bet:** Stabilized rent freezes provided immediate relief to roughly one million households, though landlord groups warned rising property operating and insurance costs could tighten maintenance budgets for older buildings.
+- **Street-Level Accountability:** Mamdani framed filling potholes, accelerating 175+ bus corridors, and cutting permitting red tape for small storefronts as foundational tests of whether progressive urban governance can deliver operational competence.
+- **Fiscal Headwinds Entering 2027:** With New York City Comptroller Mark Levine projecting multi-billion-dollar structural budget shortfalls starting in FY2028, Mamdani’s second year will hinge on securing durable Albany revenue commitments without triggering tax-base flight.`,
+      category: 'US',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'New York Metro Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 30, 2026',
+      publishedTime: '2026-12-30T03:30:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/mayor-mamdani-first-year-pothole-politics-rent-freezes-nyc-dec-2026.webp',
+      imageCaption: 'New York City Mayor Zohran Mamdani speaking at a diplomatic reception alongside Brazilian President Luiz Inácio Lula da Silva; City Hall closes out its first year spotlighting rent freezes and "pothole politics."',
+      imageCredit: 'Agência Brasil / CC BY 3.0 via Wikimedia Commons',
+      sources: [
+        {
+          label: 'The National — Zohran Mamdani’s First Year as New York Mayor: Has He Delivered on His Promises?',
+          url: 'https://www.thenationalnews.com/news/2026/12/30/zohran-mamdanis-first-year-as-new-york-mayor-has-he-delivered-on-his-promises/',
+          publisher: 'The National',
+          date: 'Dec 30, 2026'
+        }
+      ],
+      bullets: [
+        'Mayor Zohran Mamdani ends his first year highlighting rent freezes covering roughly one million rent-stabilized NYC apartments.',
+        'City Hall has leaned into "pothole politics," framing street repairs, bus speeds, and NYC311 service delivery as core competence tests.',
+        'Projected multi-billion-dollar municipal budget gaps starting in FY2028 set up a tougher second-year fiscal test with Albany.'
+      ],
+      tags: ['New York City', 'Zohran Mamdani', 'Rent Freeze', 'Housing', 'City Hall', 'US']
+    },
+    {
       id: 'powerful-noreaster-nyc-60-mph-winds-flood-watches-dec-2026',
       title: 'Powerful Nor’easter Slams New York City With 60 mph Gusts, Coastal Flood Watches, and Airport Delays',
       kicker: 'NEW YORK • STORM ALERT',
@@ -4369,6 +4414,51 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
   ],
   'Courts & Accountability': [
     {
+      id: 'sdny-judge-oetken-trump-truth-social-wall-street-access-dec-2026',
+      title: 'Federal Judge Rules Trump Likely Violates Constitution With $100K/Month Truth Social Early-Access Feeds',
+      kicker: 'SOUTHERN DISTRICT OF NEW YORK • CONSTITUTIONAL LAW',
+      summary: 'In a written opinion issued Tuesday in Manhattan federal court, U.S. District Judge J. Paul Oetken found President Donald Trump likely violates the First and Fifth Amendments by letting Wall Street firms pay $100,000 per month to see market-moving Truth Social posts before the public.',
+      body: `NEW YORK — A federal judge in Manhattan concluded Tuesday, December 29, that **President Donald Trump** is likely violating the **U.S. Constitution** by allowing Wall Street subscribers paying **$100,000 a month** to receive market-moving presidential posts on **Truth Social** before they become visible to the general public.
+
+In a written ruling issued in the **U.S. District Court for the Southern District of New York (SDNY)**, District Judge **J. Paul Oetken** wrote that channeling official, market-sensitive presidential communications exclusively through paid financial data arrangements likely crosses constitutional boundaries governing government-created information monopolies, *The Hindu* reported.
+
+### Second Circuit Precedent and Market-Moving Speech
+
+Judge Oetken grounded the analysis in long-standing federal appeals precedent barring public officials from rationing privileged early access to official announcements—principles developed to ensure both equal market fairness and open First Amendment access to government policy statements.
+
+- **Paid Financial Tier:** Plaintiffs challenged arrangements enabling institutional trading desks paying $100,000 monthly fees to ingest presidential social-media statements moments ahead of ordinary citizens and retail investors.
+- **Public Forum & Equal Access:** The written opinion builds on Manhattan federal and Second Circuit jurisprudence holding that when a president uses a social-media channel to announce official policy, regulatory shifts, or tariff actions, selective paywalled timing implicates constitutional safeguards.
+- **Next Steps in Manhattan Federal Court:** The ruling sharpens scrutiny over executive-branch market disclosures entering 2027, as Wall Street quantitative desks and White House counsel evaluate whether the administration will alter feed distribution or seek immediate Second Circuit review.`,
+      category: 'Courts & Accountability',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Courts & Legal Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 30, 2026',
+      publishedTime: '2026-12-30T02:10:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/sdny-judge-oetken-trump-truth-social-wall-street-access-dec-2026.webp',
+      imageCaption: 'President Donald Trump seated at the Resolute Desk in the White House Oval Office; a Manhattan federal judge ruled paid $100,000/month early-access feeds of his Truth Social posts likely violate the Constitution.',
+      imageCredit: 'The White House / Public Domain via Wikimedia Commons',
+      sources: [
+        {
+          label: 'The Hindu — Trump Likely Violates Constitution With Truth Social Posts Fed First to Wall Street, Judge Rules',
+          url: 'https://www.thehindu.com/news/international/trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street-says-judge/article71870410.ece',
+          publisher: 'The Hindu',
+          date: 'Dec 29, 2026'
+        }
+      ],
+      bullets: [
+        'SDNY Judge J. Paul Oetken issued a written ruling Dec. 29 finding Trump likely violates the Constitution via paid early-access Truth Social feeds.',
+        'Wall Street firms reportedly paid $100,000 per month to receive market-moving posts ahead of the general public.',
+        'Judge Oetken cited appellate precedents barring government-created information monopolies over official policy statements.'
+      ],
+      tags: ['SDNY', 'Donald Trump', 'Truth Social', 'Wall Street', 'First Amendment', 'Courts & Accountability']
+    },
+    {
       id: 'trump-administration-asks-supreme-court-1-3b-homelessness-grants-dec-2026',
       title: 'Trump Administration Asks Supreme Court to Block Lower-Court Order in $1.3B Homelessness Grant Dispute',
       kicker: 'SUPREME COURT • EMERGENCY DOCKET',
@@ -5202,6 +5292,61 @@ Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SD
     }
   ],
   'Politics': [
+    {
+      id: 'us-cuba-clash-un-security-council-congress-war-powers-dec-2026',
+      title: 'U.S. and Cuba Clash at Emergency UN Security Council Session as Congress Prepares War-Powers Votes',
+      kicker: 'UNITED NATIONS & CAPITOL HILL • CUBA CRISIS',
+      summary: 'At an emergency UN Security Council meeting Tuesday following the Dec. 28 Havana airstrikes, U.S. and Cuban diplomats traded sharp accusations while the White House said Cuba posed no imminent physical attack threat—prompting lawmakers in Washington to prepare War Powers votes next week.',
+      body: `UNITED NATIONS & WASHINGTON — U.S. and Cuban diplomats confronted each other at an emergency session of the **United Nations Security Council** on Tuesday, December 29, one day after American F-35 stealth jets bombed a naval shipyard and warehouses in **Havana Harbor**—even as lawmakers on Capitol Hill moved to challenge the strikes under the **War Powers Resolution**.
+
+Defending the December 28 operation in an official White House fact sheet and public remarks alongside Secretary of State **Marco Rubio**, **President Donald Trump** asserted the strikes eliminated a regional threat involving Cuban drone and missile capabilities under a modernized Monroe Doctrine. Yet briefings delivered to senior congressional leaders indicated Havana did **not** pose an *imminent* physical attack threat against U.S. territory when the order was given, *CBS News* and *Forbes* reported.
+
+### War-Powers Reckoning in Congress and Global Reaction
+
+- **Votes Planned Next Week:** Congressional Democrats denounced the unauthorized operation as *"reckless"* and unconstitutional, with members preparing War Powers votes when Congress convenes next week to curb further escalation without legislative approval.
+- **UN Security Council Clashes:** Inside New York’s UN headquarters, Havana’s envoy condemned the bombing as illegal armed aggression—having already severed bilateral diplomatic ties—while Russia, China, and several European allies pressed Washington for concrete intelligence evidence.
+- **Administration Holds Line:** Trump told reporters the U.S. remains engaged in high-level contacts over Cuba’s future while keeping all military options open, leaving shipping, diplomatic, and congressional friction unresolved entering January.`,
+      category: 'Politics',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Washington D.C. Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 30, 2026',
+      publishedTime: '2026-12-30T03:55:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/us-cuba-clash-un-security-council-congress-war-powers-dec-2026.webp',
+      imageCaption: 'U.S. Secretary of State Marco Rubio steps out alongside Diplomatic Security personnel; Rubio and President Trump defended the Havana airstrikes amid an emergency UN Security Council meeting and looming congressional War Powers votes.',
+      imageCredit: 'U.S. Department of State / Public Domain via Wikimedia Commons',
+      sources: [
+        {
+          label: 'The White House — Fact Sheet: President Trump Takes Action to Eliminate Cuba’s Drone and Missile Threat',
+          url: 'https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-takes-decisive-action-to-eliminate-cubas-drone-and-missile-threat-to-the-american-homeland/',
+          publisher: 'WhiteHouse.gov',
+          date: 'Dec 29, 2026'
+        },
+        {
+          label: 'CBS News — Cuba-U.S. Strikes: Trump, UN Security Council & World Response',
+          url: 'https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/',
+          publisher: 'CBS News',
+          date: 'Dec 29, 2026'
+        },
+        {
+          label: 'Forbes — Congress Plans to Vote Against Trump’s Cuba Strike Next Week',
+          url: 'https://www.forbes.com/sites/alisondurkee/2026/12/29/congress-plans-to-vote-against-trumps-cuba-strike-next-week/',
+          publisher: 'Forbes',
+          date: 'Dec 29, 2026'
+        }
+      ],
+      bullets: [
+        'U.S. and Cuban envoys clashed at an emergency UN Security Council session Dec. 29 over the Havana airstrikes.',
+        'The White House told congressional leaders Cuba posed no imminent physical attack threat, sparking plans for War Powers votes next week.',
+        'President Trump and Secretary Marco Rubio released a White House fact sheet citing drone and missile threats under a modernized Monroe Doctrine.'
+      ],
+      tags: ['Cuba', 'UN Security Council', 'War Powers', 'Marco Rubio', 'Donald Trump', 'Congress', 'Politics']
+    },
     {
       id: 'us-launches-f35-airstrikes-havana-naval-shipyard-cuba-dec-2026',
       title: 'U.S. Launches Precision F-35 Airstrikes on Havana Naval Shipyard as Cuba Severs Diplomatic Ties',
@@ -7337,6 +7482,61 @@ In Washington, national security officials convened in the White House Situation
   ],
 
   'Business & Economy': [
+    {
+      id: 'nasdaq-slips-24936-10-year-yield-5-06-chipmakers-retreat-dec-2026',
+      title: 'Nasdaq Slips 0.61% to 24,936 as 10-Year Yield Climbs Toward 5.06% and Chipmakers Retreat',
+      kicker: 'MARKETS • YEAR-END SELLOFF',
+      summary: 'Technology and semiconductor stocks dragged Wall Street lower Tuesday as the 10-year Treasury yield pushed toward 5.06% and imminent U.S. chip export restrictions pressured Micron, Nvidia, and Alphabet, leaving the Nasdaq at 24,936.33 and S&P 500 at 7,393.40.',
+      body: `NEW YORK — U.S. equities finished lower for a second straight session Tuesday, December 29, as rising sovereign bond yields and year-end profit-taking across megacap technology and semiconductor stocks pulled major benchmarks down ahead of New Year’s Eve.
+
+At the closing bell, the **Nasdaq Composite** declined **154.30 points (-0.61%)** to **24,936.33**, slipping back below the 25,000 threshold; the **S&P 500** fell **25.57 points (-0.34%)** to **7,393.40**; and the blue-chip **Dow Jones Industrial Average** edged down **25.98 points (-0.05%)** to **50,455.94**, according to *Nasdaq* and *BNN Bloomberg* market close data.
+
+### Yield Pressure and Semiconductor Headwinds
+
+- **Treasury Yields Climb:** The benchmark **10-year U.S. Treasury yield** pushed toward **5.06%**, renewing pressure on high-multiple growth equities as institutional desks re-priced 2027 interest-rate assumptions.
+- **Chipmakers Lag:** **Micron Technology**, **Nvidia**, and **Alphabet** paced broad tech weakness as investors factored in tighter statutory restrictions on advanced AI semiconductor exports to China alongside routine December portfolio rebalancing.
+- **Geopolitical Caution:** Lingering regional uncertainty following this week’s U.S. military strikes in Havana and emergency UN Security Council consultations kept risk appetite restrained during thin holiday-week trading.`,
+      category: 'Business',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Markets & Economy Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 29, 2026',
+      publishedTime: '2026-12-29T22:20:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '3 min read',
+      imageUrl: '/images/news/nasdaq-slips-24936-10-year-yield-5-06-chipmakers-retreat-dec-2026.webp',
+      imageCaption: 'Engineers working beside a 300mm wafer inspection system inside a semiconductor cleanroom; chipmakers led Tuesday’s pullback as Nasdaq fell 0.61% and 10-year yields climbed toward 5.06%.',
+      imageCredit: 'Wikimedia Commons / CC BY-SA 4.0',
+      sources: [
+        {
+          label: 'Nasdaq — Stock Market News (Dec. 29, 2026)',
+          url: 'https://www.nasdaq.com/articles/stock-market-news-dec-29-2026',
+          publisher: 'Nasdaq',
+          date: 'Dec 29, 2026'
+        },
+        {
+          label: 'BNN Bloomberg — Stocks Close Lower as Pullback in Big Tech Weighs on Wall Street',
+          url: 'https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/',
+          publisher: 'BNN Bloomberg',
+          date: 'Dec 29, 2026'
+        },
+        {
+          label: 'The Motley Fool — Stock Market Today Dec. 29: Nasdaq Slides as Micron Leads Tech Selloff and Yields Rise',
+          url: 'https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/',
+          publisher: 'The Motley Fool',
+          date: 'Dec 29, 2026'
+        }
+      ],
+      bullets: [
+        'Nasdaq dropped 0.61% (-154.30 pts) to 24,936.33, S&P 500 fell 0.34% to 7,393.40, and Dow dipped 0.05% to 50,455.94.',
+        'The 10-year U.S. Treasury yield climbed toward 5.06%, pressuring high-valuation tech and growth shares.',
+        'Micron, Nvidia, and Alphabet declined amid imminent U.S. China chip export restrictions and year-end rebalancing.'
+      ],
+      tags: ['Wall Street', 'Nasdaq', 'Semiconductors', 'Treasury Yields', 'Nvidia', 'Business & Economy']
+    },
     {
       id: 'wall-street-edges-lower-cuba-strike-china-chip-curbs-dec-2026',
       title: 'Dow Dips 57 Points and Nasdaq Falls 0.38% as Cuba Strike and China Chip Export Curbs Weigh on Markets',
@@ -14805,12 +15005,12 @@ export const FACT_CHECKS = [
 
 export function getHomepageExecutiveBriefing(): Article[] {
   const ids = [
+    'nyc-council-announces-joint-subway-safety-hearing-dec-2026',
+    'senate-democrats-probe-25m-red-cross-hq-sale-trump-library-dec-2026',
+    'sp-500-four-day-streak-nasdaq-tops-25017-dow-49799-dec-2026',
+    'federal-judge-blocks-title-x-family-planning-grant-rules-dec-2026',
     'nyc-mamdani-first-year-milestones-2k-fast-buses-dec-2026',
-    'house-passes-export-controls-modernization-act-331-0-dec-2026',
-    'senate-lame-duck-college-sports-nominees-fisa-dec-2026',
-    'wall-street-triple-witching-rally-dow-49574-nasdaq-dec-2026',
-    'federal-court-strikes-down-guantanamo-immigrant-detention-dec-2026',
-    'congress-overrides-trump-veto-epstein-files-act-dec-2026'
+    'house-passes-export-controls-modernization-act-331-0-dec-2026'
   ];
   const all = getAllArticles();
   return ids.map(id => all.find(a => a.id === id)).filter(Boolean) as Article[];
@@ -14821,27 +15021,27 @@ export function getHomepageDepartmentArticles(dept: string): Article[] {
   const mapping: Record<string, string[]> = {
     us: [
       CATEGORY_ARTICLES['US'][1]?.id,
+      'nyc-dot-post-holiday-new-years-eve-times-square-closures-dec-2026',
       'christmas-eve-storm-nyc-flood-watches-airport-delays-dec-2026',
-      'nyc311-surpasses-4-million-annual-requests-record-dec-2026',
-      'nyc-council-announces-joint-subway-safety-hearing-dec-2026'
+      'nyc311-surpasses-4-million-annual-requests-record-dec-2026'
     ],
     politics: [
       CATEGORY_ARTICLES['Politics'][1]?.id,
-      'trump-plans-to-sign-china-chip-export-bill-exemptions-dec-2026',
+      'russia-ukraine-48-hour-christmas-ceasefire-final-day-dec-2026',
       VAZQUEZ_NOV2019_ID,
-      'senate-democrats-probe-25m-red-cross-hq-sale-trump-library-dec-2026'
+      'trump-plans-to-sign-china-chip-export-bill-exemptions-dec-2026'
     ],
     business: [
       CATEGORY_ARTICLES['Business & Economy'][1]?.id,
+      'wall-street-2027-sp-500-forecast-divide-rates-ai-dec-2026',
       'dow-surges-432-past-50538-christmas-eve-us-china-trade-truce-dec-2026',
-      'nasdaq-slides-chip-stocks-nvidia-downgrade-china-bill-dec-2026',
-      'sp-500-four-day-streak-nasdaq-tops-25017-dow-49799-dec-2026'
+      'nasdaq-slides-chip-stocks-nvidia-downgrade-china-bill-dec-2026'
     ],
     courts: [
       CATEGORY_ARTICLES['Courts & Accountability'][1]?.id,
+      'immigration-groups-sue-doj-eoir-10-day-deportation-deadline-dec-2026',
       'doj-house-democrats-christmas-eve-clash-epstein-files-dec-2026',
-      'doj-sues-connecticut-sb-397-immigration-enforcement-dec-2026',
-      'federal-judge-blocks-title-x-family-planning-grant-rules-dec-2026'
+      'doj-sues-connecticut-sb-397-immigration-enforcement-dec-2026'
     ]
   };
 
