@@ -21,33 +21,33 @@ import { EDITORIAL4_ARTICLE } from '@/data/editorial4CourtRecordArticle';
 export const BREAKING_NEWS_ITEMS = [
   {
     "id": "brk-1",
-    "kicker": "FOREIGN POLICY",
-    "headline": "U.S. and Cuba clash at emergency UN Security Council session as Congress weighs War Powers votes",
-    "time": "Dec 30",
-    "url": "/politics/us-cuba-clash-un-security-council-congress-war-powers-dec-2026"
+    "kicker": "FED & POLITICS",
+    "headline": "Trump calls Federal Reserve “biggest and most dangerous enemy” as hawkish FOMC minutes signal potential 2027 hikes",
+    "time": "Dec 31",
+    "url": "/politics/trump-escalates-fed-attack-hawkish-minutes-2027-rates-dec-2026"
   },
   {
     "id": "brk-2",
-    "kicker": "COURTS",
-    "headline": "SDNY Judge Oetken finds Trump likely violates Constitution with $100K/mo Truth Social early-access feeds",
-    "time": "Dec 29",
-    "url": "/courts/sdny-judge-oetken-trump-truth-social-wall-street-access-dec-2026"
+    "kicker": "NEW YORK",
+    "headline": "Mayor Mamdani and NYPD Commissioner Tisch detail security perimeter for one million Times Square New Year’s Eve revelers",
+    "time": "Dec 31",
+    "url": "/us/nyc-nye-times-square-security-1-million-revelers-dec-2026"
   },
   {
     "id": "brk-3",
-    "kicker": "MARKETS",
-    "headline": "Nasdaq falls 0.61% to 24,936 as 10-year Treasury yield nears 5.06% and chipmakers slide",
-    "time": "Dec 29",
-    "url": "/business/nasdaq-slips-24936-10-year-yield-5-06-chipmakers-retreat-dec-2026"
+    "kicker": "COURTS",
+    "headline": "Federal judge permanently blocks Trump citizenship-proof mandate for overseas and military ballot applications",
+    "time": "Dec 31",
+    "url": "/courts/federal-judge-chun-blocks-overseas-voter-citizenship-proof-dec-2026"
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#UNSecurityCouncil',
-  '#TruthSocialRuling',
-  '#CubaWarPowers',
-  '#MamdaniYearOne',
-  '#Nasdaq24936'
+  '#TimesSquareNYE',
+  '#FedMinutes2027',
+  '#DowUnder50K',
+  '#OverseasVotersRuling',
+  '#WarPowersCuba'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -2600,6 +2600,61 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
   ],
   'US': [
     {
+      id: 'nyc-nye-times-square-security-1-million-revelers-dec-2026',
+      title: 'NYC Deploys Thousands of NYPD Officers and Drone Interceptors Ahead of One-Million-Person Times Square New Year’s Eve',
+      kicker: 'NEW YORK • PUBLIC SAFETY',
+      summary: 'Mayor Zohran Mamdani and NYPD Commissioner Jessica Tisch briefed New Yorkers from One Police Plaza on the security lockdown across Midtown Manhattan as roughly one million revelers prepare for the ball drop alongside fortified NYC DOT bridge barriers.',
+      body: `NEW YORK — City officials have activated one of the largest holiday security footprints of the decade across Midtown Manhattan ahead of tonight’s New Year’s Eve countdown, preparing for roughly **one million spectators** in Times Square despite an otherwise quiet threat picture.
+
+At a December 30 joint briefing from One Police Plaza, **Mayor Zohran Mamdani** and **NYPD Commissioner Jessica Tisch** outlined an overlapping perimeter combining uniformed counterterrorism squads, bomb-detection teams, aviation patrols, plainclothes pickpocket details, and **drone-mitigation units** tasked with blocking unauthorized aircraft above crowded avenues.
+
+### Layered Midtown Lockdown and Bridge Fortifications
+
+Although Tisch emphasized that federal and municipal intelligence agencies had identified **"no known, specific, or credible threats"** directed at the Times Square celebration, police leadership underscored that global geopolitical friction through 2026 kept the city on an elevated year-end security footing.
+
+- **Physical Vehicle Barriers:** Sanitation blocker trucks, concrete blocks, and reinforced NYPD pedestrian fencing sealed off cross-town blocks leading into the Seventh Avenue and Broadway viewing pens.
+- **Bridge and Corridor Protections:** Separately, *Streetsblog NYC* reported on December 31 that city transportation crews reinforced protective barriers along the Manhattan Bridge corridor ahead of heavy holiday foot and transit traffic.
+- **Morning Police Incident Acknowledged:** Mamdani and Tisch opened the briefing by sending recovery wishes to **five NYPD officers injured earlier that morning** while responding to a 911 distress call in Upper Manhattan.
+
+### Subway Transit Advisory for Revelers
+
+City Hall urged attendees traveling from outer boroughs to use the subway rather than private vehicles, noting street closures expand steadily from mid-afternoon through midnight while pedestrian screening checkpoints strictly ban backpacks, umbrellas, and large bags from secured Times Square pens.`,
+      category: 'US',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'New York Metro Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 31, 2026',
+      publishedTime: '2026-12-31T04:40:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/nyc-nye-times-square-security-1-million-revelers-dec-2026.webp',
+      imageCaption: 'NYPD officers stationed outside the Times Square substation with patrol cruisers and pedestrian metal barricades ahead of New Year’s Eve crowd-control operations.',
+      imageCredit: 'ajay_suresh / CC BY 2.0 via Wikimedia Commons',
+      sources: [
+        {
+          label: 'NW News Radio — NYC to Deploy Thousands of Officers in Preparation for New Year’s Eve Celebration',
+          url: 'https://www.nwnewsradio.com/2026/12/30/nyc-to-deploy-thousands-of-officers-in-preparation-for-new-years-eve-celebration/',
+          publisher: 'NW News Radio',
+          date: 'Dec 30, 2026'
+        },
+        {
+          label: 'Streetsblog NYC — Thursday’s Headlines: Bridge Fortification Edition',
+          url: 'https://nyc.streetsblog.org/2026/12/31/thursdays-headlines-bridge-fortification-edition',
+          publisher: 'Streetsblog NYC',
+          date: 'Dec 31, 2026'
+        }
+      ],
+      bullets: [
+        'Mayor Zohran Mamdani and NYPD Commissioner Jessica Tisch confirmed thousands of officers and drone-mitigation teams will patrol Times Square.',
+        'Authorities expect roughly one million spectators while reporting no known specific or credible threats to the celebration.',
+        'Sanitation blocker trucks, Midtown checkpoints, and reinforced Manhattan Bridge barriers accompany broad New Year’s Eve street closures.'
+      ],
+      tags: ['Times Square', 'New Year\'s Eve', 'NYPD', 'Zohran Mamdani', 'Jessica Tisch', 'US']
+    },
+    {
       id: 'mayor-mamdani-first-year-pothole-politics-rent-freezes-nyc-dec-2026',
       title: 'Mayor Mamdani Wraps First Year Around "Pothole Politics" and Rent Freezes Covering One Million Apartments',
       kicker: 'NEW YORK • YEAR ONE REVIEW',
@@ -4414,6 +4469,55 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
   ],
   'Courts & Accountability': [
     {
+      id: 'federal-judge-chun-blocks-overseas-voter-citizenship-proof-dec-2026',
+      title: 'Federal Judge Permanently Blocks Trump Citizenship-Proof Mandate for Overseas and Military Voters',
+      kicker: 'FEDERAL COURTS • VOTING RIGHTS',
+      summary: 'U.S. District Judge John H. Chun ruled that President Trump lacked constitutional or statutory authority to alter federal overseas ballot applications to require documentary proof of citizenship, issuing a permanent nationwide injunction.',
+      body: `SEATTLE — A federal judge has permanently struck down a White House directive that sought to compel U.S. service members, diplomatic personnel, and Americans living abroad to attach documentary proof of citizenship when registering for absentee ballots.
+
+In a decisive summary-judgment ruling in *Washington v. Trump*, **U.S. District Judge John H. Chun** of the Western District of Washington enjoined Section 3(d) of President Donald Trump’s **Executive Order 14248** (*Preserving and Protecting the Integrity of American Elections*), blocking Defense Secretary Pete Hegseth and the Department of Defense from rewriting the **Federal Post Card Application (FPCA)**.
+
+### Executive Order Collided With Federal Election Law
+
+Judge Chun concluded that the citizenship-documentation requirement was **"issued without any constitutional or statutory authority,"** emphasizing that Congress—not the president—holds primary authority over federal election administration under existing law.
+
+- **UOCAVA Conflict:** The court found the executive directive squarely contradicted the **Uniformed and Overseas Citizens Absentee Voting Act (UOCAVA)** of 1986, which allows military and overseas voters to register and request ballots by signing an affirmation under penalty of perjury rather than mailing passport copies or birth records.
+- **State Plaintiffs Prevail:** Brought by Washington and Oregon alongside election-access advocates tracked by *Democracy Docket*, the suit argued thousands of deployed troops and overseas civilians faced disenfranchisement if international mail delays or document verification rules stalled ballot requests.
+- **Nationwide Permanent Injunction:** Rather than narrowing relief to two states, Judge Chun entered permanent nationwide protection barring the administration from altering standard federal overseas voter forms ahead of future election cycles.
+
+### Broader Constitutional Boundaries on Election Directives
+
+Legal observers noted the decision marks another major judicial check on executive attempts to tighten ballot-registration mechanics by decree without congressional legislation, setting up a probable appellate review in the Ninth Circuit if the Justice Department moves to challenge the injunction.`,
+      category: 'Courts & Accountability',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Courts & Legal Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 31, 2026',
+      publishedTime: '2026-12-31T04:15:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/federal-judge-chun-blocks-overseas-voter-citizenship-proof-dec-2026.webp',
+      imageCaption: 'U.S. voters standing at polling booths; a federal judge blocked new citizenship-documentation rules aimed at military and overseas absentee voters.',
+      imageCredit: 'Phil Roeder / CC BY 2.0 via Wikimedia Commons',
+      sources: [
+        {
+          label: 'Democracy Docket — Trump’s Proof-of-Citizenship Order for Overseas Voters Unlawful, Federal Judge Says',
+          url: 'https://www.democracydocket.com/news-alerts/trumps-proof-of-citizenship-order-for-overseas-voters-unlawful-federal-judge-says/',
+          publisher: 'Democracy Docket',
+          date: 'Dec 2026'
+        }
+      ],
+      bullets: [
+        'U.S. District Judge John H. Chun permanently enjoined Section 3(d) of Executive Order 14248 covering overseas and military ballot forms.',
+        'The ruling held the president lacked constitutional or statutory authority to override UOCAVA’s attestation-based Federal Post Card Application.',
+        'Plaintiffs from Washington and Oregon warned mandatory passport or birth-certificate submissions would disenfranchise U.S. citizens and service members abroad.'
+      ],
+      tags: ['Voting Rights', 'John H. Chun', 'Executive Order 14248', 'UOCAVA', 'Courts']
+    },
+    {
       id: 'sdny-judge-oetken-trump-truth-social-wall-street-access-dec-2026',
       title: 'Federal Judge Rules Trump Likely Violates Constitution With $100K/Month Truth Social Early-Access Feeds',
       kicker: 'SOUTHERN DISTRICT OF NEW YORK • CONSTITUTIONAL LAW',
@@ -5292,6 +5396,73 @@ Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SD
     }
   ],
   'Politics': [
+    {
+      id: 'trump-escalates-fed-attack-hawkish-minutes-2027-rates-dec-2026',
+      title: 'Trump Brands Fed “Biggest and Most Dangerous Enemy” as FOMC Minutes Signal Possible 2027 Rate Hikes',
+      kicker: 'WHITE HOUSE & CONGRESS • MONETARY CLASH',
+      summary: 'President Trump escalated his public assault on Federal Reserve Chair Kevin Warsh after December FOMC minutes showed policymakers ready to raise rates further in 2027, even as incoming Democratic leaders vowed War Powers hearings over Cuba airstrikes.',
+      body: `WASHINGTON — A deepening rupture between the White House and the nation’s central bank spilled further into public view at year’s end after President **Donald Trump** attacked the Federal Reserve as **"not China, Russia, or anyone else,"** calling it **"our Country’s biggest and most dangerous enemy."**
+
+The sharpest rhetorical strike yet against Trump’s own handpicked central-bank chair, **Kevin Warsh**, followed the release of minutes from the **December 8–9 Federal Open Market Committee (FOMC)** meeting, where policymakers voted unanimously to raise the benchmark federal funds rate by 25 basis points to **4.00%–4.25%**.
+
+### Hawkish Fed Minutes Defy White House Rate-Cut Demands
+
+According to *CBS News* and *The Hill*, the newly published FOMC record confirmed that **"almost all"** participants viewed **additional rate increases in 2027** as likely necessary if inflation remains stubbornly elevated above the central bank’s 2% target amid brisk AI-infrastructure investment.
+
+- **Further Hikes on the Table:** Median policymaker projections pointed toward a federal funds rate near **4.6% by late 2027**, signaling two to three potential quarter-point increases next year despite Trump demanding the lowest borrowing costs in the world.
+- **Sticky Inflation Drivers:** Committee officials pointed to inflation hovering near **3.8%** alongside resilient business capital spending, with a couple of participants open to steeper adjustments if price pressures refuse to cool.
+- **Cuba Fallout Hits Congress:** On Capitol Hill, monetary friction collided with foreign-policy backlash after U.S. airstrikes in Cuba prompted Havana to sever ties; incoming Senate and House Democratic leaders **Chuck Schumer** and **Hakeem Jeffries** vowed immediate **War Powers hearings** upon taking control in January, *The Hindu* and *Fortune* reported.
+
+### Institutional Standoff Heading Into January
+
+Warsh has insisted that interest-rate policy remains insulated from political pressure, setting up a rare two-front institutional clash for the White House in January—simultaneously confronting an independent central bank on inflation and a hostile incoming Congress on executive military authority.`,
+      category: 'Politics',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Washington D.C. Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 31, 2026',
+      publishedTime: '2026-12-31T05:15:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/trump-escalates-fed-attack-hawkish-minutes-2027-rates-dec-2026.webp',
+      imageCaption: 'Members of the Federal Open Market Committee meeting around the Board Room table in Washington; December FOMC minutes point toward additional rate hikes in 2027.',
+      imageCredit: 'Board of Governors of the Federal Reserve System / Public Domain via Wikimedia Commons',
+      sources: [
+        {
+          label: 'CBS News — Fed Officials Signal Potential 2027 Rate Hikes Amid Inflation Pressures',
+          url: 'https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/',
+          publisher: 'CBS News',
+          date: 'Dec 30, 2026'
+        },
+        {
+          label: 'The Hill — Fed Minutes Suggest Further Rate Hikes Ahead',
+          url: 'https://thehill.com/newsletters/business-economy/6308959-fed-minutes-suggest-rate-hikes/',
+          publisher: 'The Hill',
+          date: 'Dec 30, 2026'
+        },
+        {
+          label: 'Fortune — Trump Precision Strike on Cuba and Warsh Federal Reserve Clash',
+          url: 'https://fortune.com/2026/12/28/trump-precision-strike-cuba-warsh-federal-reserve-interest-rates/',
+          publisher: 'Fortune',
+          date: 'Dec 28, 2026'
+        },
+        {
+          label: 'The Hindu — Democrats Vow to Quickly Restrain Trump on Cuba Once They Take Power in Congress',
+          url: 'https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece',
+          publisher: 'The Hindu',
+          date: 'Dec 2026'
+        }
+      ],
+      bullets: [
+        'President Trump called the Federal Reserve the nation’s "biggest and most dangerous enemy" in an escalation against Fed Chair Kevin Warsh.',
+        'December 8–9 FOMC minutes showed nearly all officials expecting potential 2027 rate hikes after raising the benchmark range to 4.00%–4.25%.',
+        'Incoming Democratic congressional leaders Chuck Schumer and Hakeem Jeffries simultaneously pledged swift War Powers oversight on Cuba strikes.'
+      ],
+      tags: ['Federal Reserve', 'Kevin Warsh', 'Donald Trump', 'FOMC Minutes', 'Cuba', 'Politics']
+    },
     {
       id: 'us-cuba-clash-un-security-council-congress-war-powers-dec-2026',
       title: 'U.S. and Cuba Clash at Emergency UN Security Council Session as Congress Prepares War-Powers Votes',
@@ -7482,6 +7653,67 @@ In Washington, national security officials convened in the White House Situation
   ],
 
   'Business & Economy': [
+    {
+      id: 'dow-drops-493-below-50000-hawkish-fed-minutes-dec-2026',
+      title: 'Dow Tumbles 493 Points Back Below 50,000 as Hawkish Fed Minutes Trigger Third Straight Wall Street Loss',
+      kicker: 'MARKETS & ECONOMY • YEAR-END SELLOFF',
+      summary: 'U.S. equities dropped for a third consecutive session on December 30 after December FOMC minutes warned further interest-rate hikes remain on the table for 2027, pushing the Dow below 50,000 and sending the 10-year Treasury yield to 5.07%.',
+      body: `NEW YORK — Year-end profit-taking turned into a broad three-day retreat across Wall Street on December 30 after minutes from the Federal Reserve’s latest policy meeting dashed lingering hopes for monetary easing and signaled more rate hikes could arrive in 2027.
+
+By the closing bell at the New York Stock Exchange, the **Dow Jones Industrial Average dropped 493.43 points (-0.98%) to 49,962.51**, slipping back beneath the psychological **50,000** mark, *Los Angeles Times* and *Nasdaq* market reports showed.
+
+### Broad Selloff Across Mega-Cap Tech and Small Caps
+
+Losses accelerated after 2:00 p.m. EST when the FOMC minutes revealed almost every policymaker favored staying ready to tighten policy further rather than cutting borrowing costs.
+
+- **Major Indexes Slide:** The **S&P 500 fell 61.96 points (-0.84%) to 7,331.44**, with roughly **86% of constituent stocks finishing lower**, while the **Nasdaq Composite lost 206.51 points (-0.83%) to 24,729.82**. Rate-sensitive small caps suffered steeper pressure, with the **Russell 2000 declining 1.53% to 2,645.17**.
+- **Chip and AI Leaders Pull Back:** **Nvidia dropped 2.5%**, **Meta Platforms slipped 2.3%**, and **Alphabet fell 1.2%**, offsetting isolated pockets of resilience among select cybersecurity shares highlighted by *Nasdaq*.
+- **Yields and Safe Havens Climb:** The benchmark **10-year U.S. Treasury yield pushed up to 5.07%**, tightening valuation multiples across growth equities, while spot **gold edged toward $3,522.70 an ounce** amid year-end caution over rates and geopolitical friction following the U.S. strike in Cuba.
+
+### Housing and Final Session Outlook
+
+Rate-sensitive housing and fintech names also stumbled alongside real-estate platforms as mortgage-rate sensitivity returned to focus ahead of New Year’s Eve’s final trading session of 2026.`,
+      category: 'Business',
+      edition: ['Global', 'US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Markets & Economy Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Dec 31, 2026',
+      publishedTime: '2026-12-31T03:55:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/dow-drops-493-below-50000-hawkish-fed-minutes-dec-2026.webp',
+      imageCaption: 'Traders on the floor of the New York Stock Exchange beneath Citadel Securities and ICE digital market displays.',
+      imageCredit: 'Bear Bull Traders / CC BY 2.0 via Wikimedia Commons',
+      sources: [
+        {
+          label: 'Los Angeles Times — Wall Street’s Losses Mount in Final Stretch of 2026 as U.S. Stocks Fall for Third Straight Day',
+          url: 'https://www.latimes.com/business/story/2026-12-30/wall-streets-losses-mount-in-final-stretch-of-2026-as-u-s-stocks-fall-for-third-straight-day',
+          publisher: 'Los Angeles Times',
+          date: 'Dec 30, 2026'
+        },
+        {
+          label: 'Nasdaq — Stock Market Today, Dec. 30: Markets Slide, Cybersecurity Stocks Gain',
+          url: 'https://www.nasdaq.com/articles/stock-market-today-dec-30-markets-slide-cybersecurity-stocks-gain',
+          publisher: 'Nasdaq',
+          date: 'Dec 30, 2026'
+        },
+        {
+          label: 'Nasdaq — Stock Market Today, Dec. 30: Opendoor Slides as Rate Concerns Cloud Housing Outlook',
+          url: 'https://www.nasdaq.com/articles/stock-market-today-dec-30-opendoor-slides-rate-concerns-cloud-housing-outlook',
+          publisher: 'Nasdaq',
+          date: 'Dec 30, 2026'
+        }
+      ],
+      bullets: [
+        'The Dow fell 493.43 points (-0.98%) to 49,962.51 on December 30, slipping back below 50,000 for a third straight daily loss.',
+        'The S&P 500 shed 0.84% to 7,331.44 with roughly 86% of components lower; Nasdaq dropped 0.83% to 24,729.82 and Russell 2000 lost 1.53%.',
+        'Hawkish FOMC minutes lifted the 10-year Treasury yield to 5.07% while Nvidia (-2.5%), Meta (-2.3%), and Alphabet (-1.2%) declined.'
+      ],
+      tags: ['Wall Street', 'Dow Jones', 'S&P 500', 'Nasdaq', 'Federal Reserve', 'Business']
+    },
     {
       id: 'nasdaq-slips-24936-10-year-yield-5-06-chipmakers-retreat-dec-2026',
       title: 'Nasdaq Slips 0.61% to 24,936 as 10-Year Yield Climbs Toward 5.06% and Chipmakers Retreat',
