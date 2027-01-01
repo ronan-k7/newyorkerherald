@@ -21,33 +21,33 @@ import { EDITORIAL4_ARTICLE } from '@/data/editorial4CourtRecordArticle';
 export const BREAKING_NEWS_ITEMS = [
   {
     "id": "brk-1",
-    "kicker": "FED & POLITICS",
-    "headline": "Trump calls Federal Reserve “biggest and most dangerous enemy” as hawkish FOMC minutes signal potential 2027 hikes",
-    "time": "Dec 31",
-    "url": "/politics/trump-escalates-fed-attack-hawkish-minutes-2027-rates-dec-2026"
+    "kicker": "WHITE HOUSE & TRADE",
+    "headline": "Trump imposes 15% refined copper tariffs starting January 1 alongside Executive Order 14438 contractor rules ahead of new Congress",
+    "time": "Jan 1",
+    "url": "/politics/trump-15-percent-copper-tariffs-eo-14438-new-year-2027"
   },
   {
     "id": "brk-2",
     "kicker": "NEW YORK",
-    "headline": "Mayor Mamdani and NYPD Commissioner Tisch detail security perimeter for one million Times Square New Year’s Eve revelers",
-    "time": "Dec 31",
-    "url": "/us/nyc-nye-times-square-security-1-million-revelers-dec-2026"
+    "headline": "Times Square ushers in 2027 as Paid Family Leave updates, minimum wage freeze, and AI transparency rules take effect",
+    "time": "Jan 1",
+    "url": "/us/times-square-ball-drop-mamdani-new-year-laws-jan-2027"
   },
   {
     "id": "brk-3",
     "kicker": "COURTS",
-    "headline": "Federal judge permanently blocks Trump citizenship-proof mandate for overseas and military ballot applications",
-    "time": "Dec 31",
-    "url": "/courts/federal-judge-chun-blocks-overseas-voter-citizenship-proof-dec-2026"
+    "headline": "Federal judge rejects Google, Meta, and TikTok bid to halt California under-16 addictive feed ban taking effect Jan. 1",
+    "time": "Jan 1",
+    "url": "/courts/judge-davila-california-under-16-social-media-ban-jan-2027"
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#TimesSquareNYE',
-  '#FedMinutes2027',
-  '#DowUnder50K',
-  '#OverseasVotersRuling',
-  '#WarPowersCuba'
+  '#NewYear2027',
+  '#CopperTariffs',
+  '#SP500Close',
+  '#CaliforniaAB1709',
+  '#EO14438'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -2600,6 +2600,64 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
   ],
   'US': [
     {
+      id: 'times-square-ball-drop-mamdani-new-year-laws-jan-2027',
+      title: 'New York Ushers In 2027 Under Tight Times Square Security as AI Disclosure Rules, Leave Rates, and Wage Freeze Take Effect',
+      kicker: 'NEW YORK • NEW YEAR 2027',
+      summary: 'Massive crowds welcomed 2027 in Times Square where Mayor Zohran Mamdani spotlighted first-year affordability efforts even as January 1 ushered in New York’s AI Training Data Transparency Act, revised Paid Family Leave caps, a statutory minimum wage freeze, and looming PATH fare hikes.',
+      body: `NEW YORK — Packed crowds filled Midtown Manhattan’s barricaded plazas as the Times Square ball dropped to welcome **2027**, capping a heavily policed New Year’s Eve celebration while triggering a slate of January 1 workplace, transit, and technology changes across New York.
+
+Addressing revelers and cameras in Times Square on December 31 alongside year-end coverage by *ANI News* and *Al Jazeera*, **Mayor Zohran Kwame Mamdani** looked back on his first year at City Hall—citing expanded universal childcare for two-year-olds and celebrating the New York Knicks championship—while pledging to keep urban affordability at the center of his second-year agenda.
+
+### What Changed for New Yorkers on January 1
+
+Even as fireworks cleared over the Hudson and East rivers, households, commuters, and tech companies across the tri-state region woke up to shifting statutory baselines detailed in New York State and Port Authority notices tracked by *Secret NYC*:
+
+- **Minimum Wage Off-Ramp Freeze:** Contrary to scheduled inflation indexing, New York’s general minimum wage **held steady on January 1, 2027**, at **$17.00 per hour** in New York City, Long Island, and Westchester County—and **$16.00 per hour** across the rest of the state—after recent employment trends triggered a statutory economic off-ramp.
+- **Paid Family Leave Adjustments:** For 2027, workers contribute **0.452%** of gross wages per pay period up to a **$451.81** annual cap, while maximum weekly benefits reach **$1,287.91** (67% of the updated state average weekly wage of $1,922.25).
+- **AI Transparency Mandate Begins:** Signed by Governor Kathy Hochul on December 19, New York’s **AI Training Data Transparency Act** (A6578B) hit its **January 1 compliance deadline**, requiring developers offering generative AI systems to New Yorkers to publish high-level dataset documentation.
+- **Commuter Fare Bump Ahead:** Across the river, Port Authority PATH riders face a single-ride base fare increase from $3.25 to **$3.50** taking effect **January 3, 2027**, following the full retirement of MetroCard and SmartLink passes in favor of TAPP contactless payments.`,
+      category: 'US',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'New York Metro Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Jan 1, 2027',
+      publishedTime: '2027-01-01T06:40:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/times-square-ball-drop-mamdani-new-year-laws-jan-2027.webp',
+      imageCaption: 'FILE PHOTO: Crowds gathered beneath Midtown’s illuminated screens in Times Square; massive celebrations welcomed 2027 as new New York workplace and AI disclosure rules took effect.',
+      imageCredit: 'NASA / Public Domain via Wikimedia Commons',
+      sources: [
+        {
+          label: 'ANI News — From Imagine to New York, New York: How Times Square Sang Its Way Into 2027',
+          url: 'https://www.aninews.in/news/entertainment/out-of-box/from-imagine-to-new-york-new-york-how-times-square-sang-its-way-into-202720270101110205/',
+          publisher: 'ANI News',
+          date: 'Jan 1, 2027'
+        },
+        {
+          label: 'Al Jazeera — World Welcomes 2027 With Fireworks, Music, and Traditional Ceremonies',
+          url: 'https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies',
+          publisher: 'Al Jazeera',
+          date: 'Dec 31, 2026'
+        },
+        {
+          label: 'Secret NYC — New York City Laws Changing for Drivers, Shoppers, and Renters',
+          url: 'https://secretnyc.co/new-york-city-laws-drivers-shoppers-renters/',
+          publisher: 'Secret NYC',
+          date: 'Dec 2026'
+        }
+      ],
+      bullets: [
+        'Mayor Zohran Mamdani marked Times Square’s countdown to 2027 by highlighting universal 2-K childcare and ongoing affordability goals.',
+        'New York’s minimum wage held at $17.00/hour downstate and $16.00/hour upstate after a statutory employment off-ramp paused automatic increases.',
+        'Paid Family Leave contribution rates shifted to 0.452% ($451.81 cap), AI training transparency rules hit their Jan. 1 deadline, and PATH fares climb to $3.50 on Jan. 3.'
+      ],
+      tags: ['New York City', 'New Year 2027', 'Times Square', 'Zohran Mamdani', 'Minimum Wage', 'US']
+    },
+    {
       id: 'nyc-nye-times-square-security-1-million-revelers-dec-2026',
       title: 'NYC Deploys Thousands of NYPD Officers and Drone Interceptors Ahead of One-Million-Person Times Square New Year’s Eve',
       kicker: 'NEW YORK • PUBLIC SAFETY',
@@ -4469,6 +4527,61 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
   ],
   'Courts & Accountability': [
     {
+      id: 'judge-davila-california-under-16-social-media-ban-jan-2027',
+      title: 'Federal Judge Denies Google, Meta, and TikTok Bid to Block California Under-16 Addictive Feed Ban Effective Jan. 1',
+      kicker: 'FEDERAL COURTS • TECH REGULATION',
+      summary: 'U.S. District Judge Edward J. Davila refused to halt California’s Assembly Bill 1709 in a 61-page ruling, allowing strict restrictions on endless scrolling and algorithmic recommendations for minors under 16 to take legal effect on January 1, 2027.',
+      body: `SAN JOSE, Calif. — Major social-media platforms failed to win a last-minute federal court reprieve before **January 1, 2027**, leaving **California Assembly Bill 1709 (AB 1709)** free to take effect statewide against features accused of fueling compulsive youth screen use.
+
+In a 61-page order issued on December 30, **U.S. District Judge Edward J. Davila** of the Northern District of California denied a joint preliminary-injunction request brought by **Google, Meta, and TikTok**, concluding the companies were unlikely to succeed on constitutional or statutory claims aimed at halting enforcement.
+
+### Algorithmic Feeds Do Not Shield Platforms Under First Amendment
+
+Judge Davila rejected arguments from the platforms that **AB 1709**—signed by California Governor Gavin Newsom—violated either the **First Amendment** or **Section 230** of the Communications Decency Act, *TechSpot* and *Gizmodo* reported.
+
+- **Conduct vs. Speech Distinction:** The court determined that automated, engagement-maximizing interface mechanics—including **infinite scrolling**, **auto-playing video**, and **personalized algorithmic feed recommendations**—constitute regulable design features rather than protected expressive activity.
+- **Protections for Under-16 Accounts:** Under AB 1709, platforms are prohibited from knowingly serving those psychologically exploitative mechanisms to California users under age 16 without complying with statutory safeguards.
+- **Tech Giants Signal Appeals:** Spokespeople for Google and Meta expressed disagreement with Davila’s reasoning and signaled plans to challenge the order before the U.S. Court of Appeals for the Ninth Circuit while adjusting product defaults for California’s January 1 effective date.
+
+### National Ripple Effects for Youth Safety Suits
+
+Legal analysts say Davila’s refusal to freeze California’s statute gives state attorneys general and statehouses nationwide fresh legal ammunition as legislatures weigh age-verification, feed-design, and default-chronological rules entering 2027.`,
+      category: 'Courts & Accountability',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Courts & Legal Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Jan 1, 2027',
+      publishedTime: '2027-01-01T06:05:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/judge-davila-california-under-16-social-media-ban-jan-2027.webp',
+      imageCaption: 'En banc portrait of judges of the U.S. District Court for the Northern District of California; Judge Edward J. Davila (middle row, second from right) declined to block California AB 1709.',
+      imageCredit: 'U.S. District Court for the Northern District of California / Public Domain via Wikimedia Commons',
+      sources: [
+        {
+          label: 'TechSpot — Judge Denies Google, Meta, TikTok Request to Block California Social Media Law',
+          url: 'https://www.techspot.com/news/115188-judge-denies-google-meta-tiktok-request-block-california.html',
+          publisher: 'TechSpot',
+          date: 'Dec 31, 2026'
+        },
+        {
+          label: 'Gizmodo — Google, Meta, and TikTok Fail to Block California Law Banning Addictive Social Media Features for Kids Under 16',
+          url: 'https://gizmodo.com/google-meta-and-tiktok-fail-to-block-california-law-banning-addictive-social-media-features-for-kids-under-16-2000859195',
+          publisher: 'Gizmodo',
+          date: 'Dec 31, 2026'
+        }
+      ],
+      bullets: [
+        'U.S. District Judge Edward J. Davila issued a 61-page ruling denying an injunction sought by Google, Meta, and TikTok against California AB 1709.',
+        'The court held algorithmic feed personalization and endless scroll defaults for minors are unlikely to qualify for First Amendment or Section 230 immunity.',
+        'Signed by Gov. Gavin Newsom, AB 1709 took effect January 1, 2027, banning exploitative engagement features for users under 16 while companies weigh appeals.'
+      ],
+      tags: ['California AB 1709', 'Edward J. Davila', 'Social Media', 'First Amendment', 'Courts']
+    },
+    {
       id: 'federal-judge-chun-blocks-overseas-voter-citizenship-proof-dec-2026',
       title: 'Federal Judge Permanently Blocks Trump Citizenship-Proof Mandate for Overseas and Military Voters',
       kicker: 'FEDERAL COURTS • VOTING RIGHTS',
@@ -5396,6 +5509,67 @@ Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SD
     }
   ],
   'Politics': [
+    {
+      id: 'trump-15-percent-copper-tariffs-eo-14438-new-year-2027',
+      title: 'Trump Imposes 15% Refined Copper Tariffs Starting Jan. 1 and Tightens Contractor Oversight Rules Ahead of New Congress',
+      kicker: 'WHITE HOUSE • TRADE & EXECUTIVE POWER',
+      summary: 'President Donald Trump ring-fenced the New Year with a Section 232 proclamation slapping 15% duties on refined copper imports effective January 1, 2027, alongside Executive Order 14438 ordering federal contractors to clear congressional inquiries through the White House.',
+      body: `WASHINGTON — The White House entered **January 1, 2027**, using sweeping executive trade and privilege powers just days before a newly elected Democratic congressional majority prepares to convene on Capitol Hill.
+
+Effective at the stroke of the New Year under a **Section 232** national-security proclamation signed by President **Donald Trump**, the United States imposed a **15% import tariff on refined copper**—with a scheduled step-up to **30% on January 1, 2028**, according to a White House fact sheet.
+
+### Copper Supply-Chain Tariffs Escalate Into 2028
+
+Administration trade officials framed the tariff schedule as an emergency effort to reverse long-term shrinkage in domestic copper refining and safeguard industrial supply lines critical for **defense systems, electrical grids, and artificial-intelligence data centers**.
+
+- **Tariff Phase-In Structure:** The 15% duty hits imports beginning January 1, 2027, before doubling to 30% in 2028 unless modified for partner nations that finalize bilateral supply-chain agreements with Washington before next January.
+- **White House Subpoena Buffer (EO 14438):** Separately, *Legal 500* reported that Trump signed **Executive Order 14438**, directing federal contractors to route congressional document requests and communications tied to executive-branch work through White House counsel—invoking executive privilege ahead of anticipated oversight probes.
+- **Collision Course With Incoming Majority:** As *PBS NewsHour* outlined, incoming House and Senate Democrats are readying committee subpoenas covering White House procurement, energy policy, and military strikes, setting up immediate separation-of-powers disputes over whether executive privilege can shield third-party government vendors.
+
+### High-Stakes Separation-of-Powers Battle in January
+
+Trade lawyers expect both domestic smelters and downstream electronics and construction manufacturers to press the U.S. Trade Representative for product exclusions or bilateral carve-outs even as Capitol Hill prepares its first wave of oversight hearings.`,
+      category: 'Politics',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Washington D.C. Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Jan 1, 2027',
+      publishedTime: '2027-01-01T07:05:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/trump-15-percent-copper-tariffs-eo-14438-new-year-2027.webp',
+      imageCaption: 'President Donald Trump signing an executive order at the Resolute Desk in the Oval Office; Section 232 refined copper tariffs took effect January 1, 2027 alongside new White House contractor review rules.',
+      imageCredit: 'The White House / Public Domain via Wikimedia Commons',
+      sources: [
+        {
+          label: 'The White House — Fact Sheet: Protecting the American Copper Refining Industry',
+          url: 'https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/',
+          publisher: 'The White House',
+          date: 'Dec 2026'
+        },
+        {
+          label: 'Legal 500 — Executive Order 14438: Routing Congressional Requests From Federal Contractors Through the White House',
+          url: 'https://www.legal500.com/intelligence/united-states/government-public-sector/president-trump-orders-federal-contractors-to-route-congressional-requests-through-the-white-house-what-contractors-need-to-know-about-executive-order-14438',
+          publisher: 'Legal 500',
+          date: 'Dec 2026'
+        },
+        {
+          label: 'PBS NewsHour — As Democrats Vow to Investigate Trump, Here’s What Congress Can and Can’t Do',
+          url: 'https://www.pbs.org/newshour/politics/as-democrats-vow-to-investigate-trump-heres-what-congress-can-and-cant-do',
+          publisher: 'PBS NewsHour',
+          date: 'Dec 2026'
+        }
+      ],
+      bullets: [
+        'A Section 232 proclamation imposed a 15% import tariff on refined copper starting January 1, 2027, rising to 30% on January 1, 2028 absent bilateral trade deals.',
+        'White House officials cited domestic refining bottlenecks and copper demand across defense, power grids, and AI infrastructure.',
+        'Executive Order 14438 directs federal contractors to route congressional oversight inquiries through the White House ahead of the incoming Democratic majority.'
+      ],
+      tags: ['Copper Tariffs', 'Section 232', 'Executive Order 14438', 'Donald Trump', 'Congress', 'Politics']
+    },
     {
       id: 'trump-escalates-fed-attack-hawkish-minutes-2027-rates-dec-2026',
       title: 'Trump Brands Fed “Biggest and Most Dangerous Enemy” as FOMC Minutes Signal Possible 2027 Rate Hikes',
@@ -7653,6 +7827,70 @@ In Washington, national security officials convened in the White House Situation
   ],
 
   'Business & Economy': [
+    {
+      id: 'sp-500-ends-2026-up-six-percent-oil-surge-copper-tariffs-jan-2027',
+      title: 'S&P 500 Finishes 2026 Up 6.1% Despite Final-Day Slide as Iran Strike Fears Push Crude Past $90 and Copper Tariffs Hit',
+      kicker: 'MARKETS & COMMODITIES • YEAR-END WRAP',
+      summary: 'With U.S. exchanges closed for New Year’s Day, investors digested a turbulent final December 31 session where Brent crude jumped past $90 on Iran escalation fears and a new 15% copper tariff shook industrial names—capping Wall Street’s fourth consecutive positive year.',
+      body: `NEW YORK — Wall Street paused for New Year’s Day on Friday after wrapping up a bruising fourth-straight daily drop to close **2026**, leaving investors weighing **$90+ oil**, fresh **January 1 copper duties**, and fewer Federal Reserve rate cuts entering **2027**.
+
+Although major U.S. stock exchanges remain closed for the January 1 holiday, final closing tallies from **December 31** underscored a defensive finish to an otherwise winning calendar year, according to *Nasdaq* and *CNN Business* year-end market reports:
+
+- **Dow Jones Industrial Average:** Dropped **441.73 points (-0.88%)** on Dec. 31 to **49,520.78**, finishing full-year 2026 up roughly **3.03%**.
+- **S&P 500:** Slipped **65.83 points (-0.90%)** to **7,265.61**, closing 2026 up roughly **6.1%** and locking in its fourth straight annual advance despite posting the index’s narrowest yearly gain since 2022.
+- **Nasdaq Composite:** Fell **236.65 points (-0.96%)** to **24,493.17**, concluding 2026 ahead roughly **5.38%**.
+
+### Oil Spike and Jan. 1 Copper Tariffs Drive Rotation
+
+Two year-end catalysts dominated institutional desk positioning heading into January 2’s opening session:
+
+- **Iran Risk Jolts Crude:** Global benchmark Brent crude surged **5% to 6% above $90 per barrel** on reports the White House is weighing potential strikes against Iran, hammering airline stocks under higher jet-fuel cost projections while lifting traditional energy producers.
+- **Miners Surge Ahead of Copper Tariff:** Shares of domestic copper miners—led by **Freeport-McMoRan** and **Southern Copper**—rallied sharply as markets priced in the administration’s **15% refined copper import tariff** taking effect on January 1, even as manufacturing and technology shares slid on input-cost and inflation worries.
+
+### Entering 2027 With Sticky Rates
+
+Between resurgent crude prices, fresh metal duties, and December FOMC minutes hinting at possible 2027 Fed tightening, strategists say Wall Street’s first full trading week will test whether corporate earnings can outweigh stubborn macro headwinds.`,
+      category: 'Business',
+      edition: ['Global', 'US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Markets & Economy Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Jan 1, 2027',
+      publishedTime: '2027-01-01T05:30:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/sp-500-ends-2026-up-six-percent-oil-surge-copper-tariffs-jan-2027.webp',
+      imageCaption: 'Crude oil carrier Yasa Vega moored at an oil marine terminal at dawn; geopolitical risks around Iran lifted Brent crude past $90 as U.S. equities closed out 2026.',
+      imageCredit: 'Quintin Soloviev / CC BY 4.0 via Wikimedia Commons',
+      sources: [
+        {
+          label: 'Nasdaq — Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Markets',
+          url: 'https://www.nasdaq.com/articles/stock-market-today-dec-31-dow-sp-500-and-nasdaq-tumble-oil-surges-and-copper-tariffs-shake',
+          publisher: 'Nasdaq',
+          date: 'Dec 31, 2026'
+        },
+        {
+          label: 'Nasdaq — U.S. Stocks Finish 2026 on Four-Day Losing Streak, Post Strong Yearly Gains',
+          url: 'https://www.nasdaq.com/articles/us-stocks-finish-2026-four-day-losing-streak-post-strong-yearly-gains',
+          publisher: 'Nasdaq',
+          date: 'Dec 31, 2026'
+        },
+        {
+          label: 'CNN — U.S. Stock Market Ends 2026 Up After Wild Swings',
+          url: 'https://www.cnn.com/2026/12/31/investing/us-stock-market-2026',
+          publisher: 'CNN Business',
+          date: 'Dec 31, 2026'
+        }
+      ],
+      bullets: [
+        'U.S. markets are closed Friday for New Year’s Day after closing 2026 on Dec. 31 with the S&P 500 up 6.1%, Nasdaq up 5.38%, and Dow up 3.03% for the year.',
+        'Year-end losses deepened as reports of potential U.S. action against Iran sent crude oil 5%–6% higher and lifted Brent above $90/bbl.',
+        'Freeport-McMoRan and Southern Copper rallied ahead of January 1’s 15% refined copper import tariff, while airlines and tech lagged.'
+      ],
+      tags: ['Stock Market', 'S&P 500', 'Crude Oil', 'Copper Tariffs', 'Wall Street', 'Business']
+    },
     {
       id: 'dow-drops-493-below-50000-hawkish-fed-minutes-dec-2026',
       title: 'Dow Tumbles 493 Points Back Below 50,000 as Hawkish Fed Minutes Trigger Third Straight Wall Street Loss',
