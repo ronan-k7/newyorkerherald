@@ -21,33 +21,33 @@ import { EDITORIAL4_ARTICLE } from '@/data/editorial4CourtRecordArticle';
 export const BREAKING_NEWS_ITEMS = [
   {
     "id": "brk-1",
-    "kicker": "WHITE HOUSE & TRADE",
-    "headline": "Trump imposes 15% refined copper tariffs starting January 1 alongside Executive Order 14438 contractor rules ahead of new Congress",
-    "time": "Jan 1",
-    "url": "/politics/trump-15-percent-copper-tariffs-eo-14438-new-year-2027"
+    "kicker": "WASHINGTON • WAR POWERS",
+    "headline": "Joint U.S.-Israeli strikes hit Tehran, Isfahan, and Mashhad as incoming Democratic Congress vows binding vote next week",
+    "time": "Jan 2",
+    "url": "/politics/us-israel-iran-strikes-incoming-democratic-congress-war-powers-jan-2027"
   },
   {
     "id": "brk-2",
     "kicker": "NEW YORK",
-    "headline": "Times Square ushers in 2027 as Paid Family Leave updates, minimum wage freeze, and AI transparency rules take effect",
-    "time": "Jan 1",
-    "url": "/us/times-square-ball-drop-mamdani-new-year-laws-jan-2027"
+    "headline": "Large New York retailers required to equip staff with silent emergency panic buttons under Labor Law Section 27-e",
+    "time": "Jan 2",
+    "url": "/us/ny-retail-worker-safety-silent-panic-buttons-jan-2027"
   },
   {
     "id": "brk-3",
-    "kicker": "COURTS",
-    "headline": "Federal judge rejects Google, Meta, and TikTok bid to halt California under-16 addictive feed ban taking effect Jan. 1",
-    "time": "Jan 1",
-    "url": "/courts/judge-davila-california-under-16-social-media-ban-jan-2027"
+    "kicker": "FEDERAL COURTS",
+    "headline": "Judge Emmet G. Sullivan slashes DOJ deadline to Jan. 20 in Epstein survivor’s accelerated EFTA II disclosure lawsuit",
+    "time": "Jan 2",
+    "url": "/courts/judge-sullivan-rejects-doj-delay-epstein-files-act-ii-suit"
   }
 ];
 
 export const TRENDING_TAGS = [
-  '#NewYear2027',
-  '#CopperTariffs',
-  '#SP500Close',
-  '#CaliforniaAB1709',
-  '#EO14438'
+  '#IranStrikes',
+  '#WarPowers',
+  '#RetailWorkerSafety',
+  '#FedRatePath',
+  '#EFTAII'
 ];
 
 export const LEAD_ARTICLE: Article = {
@@ -2600,6 +2600,70 @@ In Albany, Governor Kathy Hochul convened an emergency public health cabinet mee
   ],
   'US': [
     {
+      id: 'ny-retail-worker-safety-silent-panic-buttons-jan-2027',
+      title: 'New York Mandate Requiring Silent Panic Buttons for Retail Workers Takes Effect at Major Chains Statewide',
+      kicker: 'NEW YORK • WORKPLACE SAFETY',
+      summary: 'Private retailers employing 500 or more workers across New York State are now legally required under Labor Law Section 27-e to supply silent emergency response buttons and training, tightening store-floor security rules while banning routine employee location tracking.',
+      body: `NEW YORK — Storefront cashiers, stock clerks, and floor associates at New York’s largest retail chains entered the new year under a first-in-the-nation workplace protection rule requiring employers to furnish **silent response buttons** for reporting emergencies without alerting nearby assailants.
+
+Enforcement of the mandate under New York’s **Retail Worker Safety Act** (**NYS Labor Law, Section 27-e**) began at the start of **January 1, 2027**, applying to every private retail employer with **500 or more retail employees** statewide, according to the **New York State Department of Labor (NYSDOL)**.
+
+### How the Silent Response Mandate Works
+
+Unlike automated alarms that dial 911 directly, state labor regulations specify that a retail silent response button must summon rapid internal assistance—routing alerts to a **security officer, store manager, or on-duty supervisor**—and must be accompanied by mandatory hands-on staff training:
+
+- **Three Approved Hardware Options:** *Insurance Journal* and NYSDOL compliance guidance note that large chains may satisfy Section 27-e through a fixed physical button mounted in an accessible work area, a dedicated wearable device, or a smartphone application—provided any mobile app is installed strictly on **employer-provided devices**, never personal phones.
+- **Strict Privacy Guardrails:** State rules expressly bar employers from using wearable or mobile silent-response technology to monitor or track a worker’s whereabouts outside an active emergency after a distress alert has been triggered.
+- **Building on Workplace Training Rules:** Earlier provisions of the law, enacted under legislation championed by **Governor Kathy Hochul**, already obliged retail establishments with **10 or more employees** (excluding sit-down restaurants) to adopt formal violence-prevention policies and annual training covering physical assaults, threats, and stalking.
+
+### State Enforcement and Worker Protections
+
+Highlighting the final compliance milestone, Governor Hochul said, “No one should have to fear for their safety while trying to earn a living. Requiring employers to provide silent response buttons to employees is the next step we are taking to protect New York’s workforce from threats.”
+
+NYSDOL confirmed that workers who encounter noncompliance—such as missing alert devices, inadequate training, or unauthorized tracking—can submit confidential complaints through the state’s online labor enforcement portal as New York stores adjust operating procedures for 2027.`,
+      category: 'US',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'New York Metro Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Jan 2, 2027',
+      publishedTime: '2027-01-02T05:15:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/ny-retail-worker-safety-silent-panic-buttons-jan-2027.webp',
+      imageCaption: 'FILE PHOTO: New York Governor Kathy Hochul speaking behind a "Keeping New Yorkers Safe" podium in New York; New York Labor Law Section 27-e requires large retail chains to provide silent emergency buttons starting January 1, 2027.',
+      imageCredit: 'Marc A. Hermann / Metropolitan Transportation Authority / CC BY 4.0 via Wikimedia Commons',
+      sources: [
+        {
+          label: 'New York State Department of Labor — Retail Worker Safety Act (NYS Labor Law, Section 27-e)',
+          url: 'https://dol.ny.gov/retail-worker-safety',
+          publisher: 'New York State Department of Labor',
+          date: 'Jan 2027'
+        },
+        {
+          label: 'Insurance Journal — NY State’s Silent Response Button Requirement for Retailers Takes Effect',
+          url: 'https://www.insurancejournal.com/news/east/2026/12/31/897638.htm',
+          publisher: 'Insurance Journal',
+          date: 'Dec 31, 2026'
+        },
+        {
+          label: 'Bushwick Daily — Large New York Retailers Must Give Workers Silent Panic Buttons Starting Jan. 1',
+          url: 'https://bushwickdaily.com/news/large-new-york-retailers-must-give-workers-silent-panic-buttons-starting-jan-1/',
+          publisher: 'Bushwick Daily',
+          date: 'Dec 31, 2026'
+        }
+      ],
+      tags: ['New York', 'Retail Worker Safety Act', 'Kathy Hochul', 'Labor Law'],
+      bullets: [
+        'Private New York retailers with 500 or more workers must now supply silent response buttons and training under Labor Law Section 27-e.',
+        'Alerts route internally to managers or security guards via fixed devices, wearables, or apps restricted to employer-issued hardware.',
+        'Wearable and phone-based systems are barred from tracking employee locations except during an active emergency after a button is triggered.'
+      ],
+      commentCount: 0
+    },
+    {
       id: 'times-square-ball-drop-mamdani-new-year-laws-jan-2027',
       title: 'New York Ushers In 2027 Under Tight Times Square Security as AI Disclosure Rules, Leave Rates, and Wage Freeze Take Effect',
       kicker: 'NEW YORK • NEW YEAR 2027',
@@ -4527,6 +4591,64 @@ As the clocks reset, congressional leaders confirmed that bipartisan committee s
   ],
   'Courts & Accountability': [
     {
+      id: 'judge-sullivan-rejects-doj-delay-epstein-files-act-ii-suit',
+      title: 'Federal Judge Cuts DOJ Response Window in Half, Refusing to Slow-Walk Survivor’s Epstein Disclosure Suit',
+      kicker: 'FEDERAL COURTS • DISCLOSURE LITIGATION',
+      summary: 'U.S. District Judge Emmet G. Sullivan rejected Justice Department requests for a standard 60-day schedule, ordering federal prosecutors to answer survivor Lara Blume McGee’s Epstein Files Transparency Act II lawsuit by January 20, 2027.',
+      body: `WASHINGTON — A federal judge has blocked the Trump Justice Department’s attempt to slow-walk one of the first disclosure lawsuits brought under the **Epstein Files Transparency Act II (EFTA II)**, enforcing Congress’s post-veto mandate for expedited court review.
+
+In a ruling reported by *WhoWhatWhy* and *Raw Story*, **U.S. District Judge Emmet G. Sullivan** in Washington granted an acceleration motion filed by Epstein abuse survivor **Lara Blume McGee**, cutting the government’s usual **60-day** civil response window in half and ordering the Department of Justice to answer or move to dismiss by **January 20, 2027**.
+
+### Court Enforces Post-Veto Expedition Mandate
+
+McGee sued the Justice Department and Attorney General **Todd Blanche** on December 17—the day Congress overwhelmingly overrode President Donald Trump’s veto of EFTA II—alleging officials unlawfully withheld co-conspirators’ names while mishandling survivors’ identifying records:
+
+- **Statutory Command to Expedite:** Although Justice Department lawyers argued EFTA II lacked an explicit 30-day response trigger, Judge Sullivan pointed to the statute’s instruction that courts “advance on the docket and expedite the disposition” of such actions “to the greatest extent practicable.”
+- **Precedent Rejects Delay Claims:** Citing the 1998 immigration precedent *American Immigration Lawyers Association v. Reno*, Sullivan wrote that DOJ’s argument “raises novel statutory and constitutional issues” did not justify slowing the schedule, adding: “Defendants provide no reason why the Court should reach a different result here.”
+- **Coordinated Lawsuits Irrelevant:** The court likewise dismissed DOJ claims that parallel EFTA II litigation elsewhere—including a suit brought by Oklahoma Attorney General **Gentner Drummond**—required granting the government until February 19, noting DOJ never showed it was incapable of filing by January 20.
+
+### Wider Test for Veto-Override Transparency
+
+Brushing aside government complaints that McGee offered no individualized hardship showing, Sullivan ruled that “EFTA II does not require Plaintiff to do so.”
+
+“Transparency cannot undo the harm, but it can help prevent political officials from using obfuscation and excuses to protect the powerful,” McGee said upon filing suit, setting up a high-stakes January 20 showdown over how far the administration can contest Congress’s disclosure law.`,
+      category: 'Courts & Accountability',
+      edition: ['US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Courts & Legal Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Jan 2, 2027',
+      publishedTime: '2027-01-02T05:35:00.000Z',
+      reportingType: 'Document Analysis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/judge-sullivan-rejects-doj-delay-epstein-files-act-ii-suit.webp',
+      imageCaption: 'FILE PHOTO: Todd Blanche speaking at a White House briefing in Washington; U.S. District Judge Emmet G. Sullivan rejected a Justice Department bid to delay its response in survivor Lara Blume McGee’s EFTA II disclosure suit until February 19.',
+      imageCredit: 'The White House / Public Domain via Wikimedia Commons',
+      sources: [
+        {
+          label: 'WhoWhatWhy — Federal Judge Rejects DOJ’s Bid to Slow Walk First Epstein Disclosure Case',
+          url: 'https://whowhatwhy.org/justice/epstein/federal-judge-rejects-dojs-bid-to-slow-walk-first-epstein-disclosure-case/',
+          publisher: 'WhoWhatWhy',
+          date: 'Jan 1, 2027'
+        },
+        {
+          label: 'Raw Story — Trump DOJ’s Bid to Slow-Walk Epstein Files Lawsuit Torn to Shreds by Judge',
+          url: 'https://www.rawstory.com/doj-epstein-2678908191/',
+          publisher: 'Raw Story',
+          date: 'Dec 31, 2026'
+        }
+      ],
+      tags: ['EFTA II', 'Emmet Sullivan', 'DOJ', 'Federal Courts'],
+      bullets: [
+        'U.S. District Judge Emmet G. Sullivan shortened DOJ’s response window from 60 days to 30 days, setting a January 20, 2027 filing deadline.',
+        'The court enforced the Epstein Files Transparency Act II clause directing judges to expedite disclosure lawsuits to the greatest extent practicable.',
+        'Sullivan rejected DOJ claims that coordinating parallel state suits or constitutional challenges justified delaying Lara Blume McGee’s case.'
+      ],
+      commentCount: 0
+    },
+    {
       id: 'judge-davila-california-under-16-social-media-ban-jan-2027',
       title: 'Federal Judge Denies Google, Meta, and TikTok Bid to Block California Under-16 Addictive Feed Ban Effective Jan. 1',
       kicker: 'FEDERAL COURTS • TECH REGULATION',
@@ -5509,6 +5631,64 @@ Primary Source: [U.S. Department of Justice — Health Care Fraud Section and SD
     }
   ],
   'Politics': [
+    {
+      id: 'us-israel-iran-strikes-incoming-democratic-congress-war-powers-jan-2027',
+      title: 'U.S. and Israel Resume Strikes on Iran Hours Before Democratic Congress Convenes, Igniting War-Powers Clash',
+      kicker: 'WASHINGTON • WAR POWERS & FOREIGN POLICY',
+      summary: 'Renewed joint U.S.-Israeli airstrikes hit Tehran, Isfahan, and Mashhad just ahead of Sunday’s swearing-in of the 120th Congress, prompting incoming Speaker Hakeem Jeffries and Senate leader Chuck Schumer to pledge immediate binding legislation to curb hostilities.',
+      body: `WASHINGTON — President **Donald Trump** ordered a fresh wave of joint **U.S.-Israeli military strikes against Iran** less than 48 hours before a newly elected Democratic congressional majority takes control on Sunday, setting up an immediate constitutional clash over war powers on Capitol Hill.
+
+Strikes hit targets in **Tehran, Isfahan, and Mashhad** late Friday and Saturday, *VOA News* and *The Indian Express* reported, prompting Iran to fire retaliatory missiles toward **Israel, Saudi Arabia, the United Arab Emirates, and Qatar**. Explaining the operation, Trump cited collapsed diplomacy, Iran’s alleged “rapid development of chemical weapons,” and claimed plots to assassinate U.S. officials and lawmakers.
+
+### Incoming Majority Prepares War-Powers Rebuke
+
+The military escalation landed as Democrats prepare to take over both chambers on January 3 with a **260–175 House majority** and a **56–44 Senate caucus** (counting two independents) forged during November’s midterms:
+
+- **Jeffries Pledges Immediate Floor Action:** Incoming House Speaker **Hakeem Jeffries** declared on social media: “House Democrats will advance binding legislation to end the reckless and costly war of choice in Iran. Early. Next. Week.”
+- **Schumer Calls Rubio Directly:** Incoming Senate Majority Leader **Chuck Schumer**, who said he spoke directly with Secretary of State **Marco Rubio** to urge an end to the conflict, added: “The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.”
+- **Senate Foreign Relations Escalation:** Incoming Senate Foreign Relations Chair **Chris Coons** warned that “with tonight’s airstrikes, President Trump once again betrays the will of the people and of Congress,” while congressional aides noted lawmakers are eyeing the **1973 War Powers Resolution**, funding restrictions, and oversight subpoenas.
+
+### GOP Leaders Back Presidential Action
+
+Senior Republicans swiftly rallied behind the strikes. Outgoing Senate Majority Leader **John Thune** wrote that Iran’s “reign of terror” against U.S. and regional allies “must end,” praising Trump’s defense posture.
+
+Senator **Tom Cotton** echoed that backing, asserting Trump “has a duty to confront this threat” so Tehran cannot acquire nuclear, biological, or chemical arms—foreshadowing sharp partisan clashes as the 120th Congress opens.`,
+      category: 'Politics',
+      edition: ['US & Americas', 'Global'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Washington D.C. Bureau',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Jan 2, 2027',
+      publishedTime: '2027-01-02T06:00:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/us-israel-iran-strikes-incoming-democratic-congress-war-powers-jan-2027.webp',
+      imageCaption: 'FILE PHOTO: Democratic Senate leader Chuck Schumer meets with incoming senators-elect on Capitol Hill in Washington ahead of the 120th Congress, where Democrats vowed immediate war-powers legislation following renewed U.S.-Israeli strikes on Iran.',
+      imageCredit: 'U.S. Senate / Public Domain via Wikimedia Commons',
+      sources: [
+        {
+          label: 'VOA News — U.S. Lawmakers, Officials React to Relaunch of Joint U.S.-Israeli Strikes on Iran',
+          url: 'https://www.voanews.com/a/us-lawmakers-officials-react-to-relaunch-of-joint-us-israeli-strikes-on-iran/8243006.html',
+          publisher: 'VOA News',
+          date: 'Jan 2, 2027'
+        },
+        {
+          label: 'The Indian Express — Trump Reignites Iran War: What Can a Democrat-Controlled Congress Do to Stop Him?',
+          url: 'https://indianexpress.com/article/explained/explained-global/trump-iran-war-democrats-us-congress-war-powers-impeachment-explained-11030430/',
+          publisher: 'The Indian Express',
+          date: 'Jan 2, 2027'
+        }
+      ],
+      tags: ['Iran Strikes', '120th Congress', 'War Powers', 'Chuck Schumer', 'Hakeem Jeffries'],
+      bullets: [
+        'Joint U.S.-Israeli airstrikes hit Tehran, Isfahan, and Mashhad late Friday and Saturday, drawing retaliatory missile launches across the Gulf.',
+        'Incoming House Speaker Hakeem Jeffries and Senate leader Chuck Schumer pledged binding War Powers legislation when the 120th Congress convenes Sunday.',
+        'Outgoing Senate Majority Leader John Thune and Sen. Tom Cotton backed President Trump’s decision to confront Iranian weapons threats.'
+      ],
+      commentCount: 0
+    },
     {
       id: 'trump-15-percent-copper-tariffs-eo-14438-new-year-2027',
       title: 'Trump Imposes 15% Refined Copper Tariffs Starting Jan. 1 and Tightens Contractor Oversight Rules Ahead of New Congress',
@@ -7827,6 +8007,70 @@ In Washington, national security officials convened in the White House Situation
   ],
 
   'Business & Economy': [
+    {
+      id: 'wall-street-2027-warsh-fed-tightening-goldman-recession-jpmorgan-oil',
+      title: 'Wall Street Enters 2027 Divided Over Warsh-Led Fed Hikes, Raised Recession Odds, and JPMorgan’s Sub-$60 Oil Shock',
+      kicker: 'MARKETS & MACRO • 2027 OUTLOOK',
+      summary: 'Major U.S. banks opened January with sharply competing scenarios after Fed Chair Kevin Warsh’s hawkish pivot—with Goldman Sachs lifting 12-month recession odds to 20% while JPMorgan flags a 1-in-3 chance of surprise disinflation and sub-$60 crude.',
+      body: `NEW YORK — As institutional trading desks prepare for the first full trading week of **2027**, Wall Street’s biggest banks are split over whether **Federal Reserve Chair Kevin Warsh**’s aggressive inflation fight will tip the U.S. economy toward slowdown or give way to a surprise disinflationary pivot.
+
+Despite President Donald Trump appointing Warsh amid White House expectations for easier credit, the Federal Open Market Committee surprised bond and equity markets by resuming rate increases in 2026, putting markets on alert for additional hikes at the **January and March 2027** policy meetings, according to *Fortune* and *Business Insider*.
+
+### Goldman Lifts Recession Odds While Questioning Hike Pace
+
+In year-opening client notes, **Goldman Sachs** chief U.S. economist **David Mericle** nudged the bank’s 12-month U.S. recession probability from its **15%** historical baseline to a “still-low **20%**,” citing tighter financial conditions and the risk of a pullback in artificial-intelligence capital expenditure:
+
+- **One Hike, Then a Pivot:** While futures markets price two early-2027 Fed hikes, Goldman anticipates just one increase in January before cooling core PCE inflation—projected to ease from **3.4%** toward **2.4%** by late 2027—allows up to four cuts starting around November toward a **3.25%–3.50%** target band.
+- **White House Friction Backfires:** Renaissance Macro’s **Neil Dutta** cautioned that Trump labeling the central bank the nation’s “most dangerous enemy” could reinforce Warsh’s resolve to lean hawkish rather than risk credibility among FOMC colleagues.
+- **Gold Snapback Debate:** After spot gold slid roughly **16%** across 2026 to **$3,566.65 per ounce** on December 31 under higher real yields and dollar strength, *TradingKey* noted institutional desks still project a rebound toward **$4,500–$5,250** if policy inflects.
+
+### JPMorgan’s Surprise Call: Disinflation and Sub-$60 Crude
+
+Meanwhile, **JPMorgan Asset Management** fixed-income chief **Bob Michele** outlined a “realistic surprise” case carrying at least a **1-in-3 probability**: that tariffs, AI hardware costs, and oil switch from inflationary engines into disinflationary forces.
+
+With expanding UAE pipeline capacity and roughly **1.5 million barrels per day** of new Americas supply across the U.S., Canada, Brazil, Guyana, and Argentina, Michele warned U.S. crude could shock consensus by dipping **below $60 a barrel**—even amid Middle East flashpoints.`,
+      category: 'Business',
+      edition: ['Global', 'US & Americas'],
+      author: {
+        name: 'Newyorkerherald Staff',
+        role: 'Markets & Economy Desk',
+        avatar: '/images/authors/newyorkerherald_staff.jpg'
+      },
+      publishedAt: 'Jan 2, 2027',
+      publishedTime: '2027-01-02T06:25:00.000Z',
+      reportingType: 'Wire & News Synthesis',
+      readTime: '4 min read',
+      imageUrl: '/images/news/wall-street-2027-warsh-fed-tightening-goldman-recession-jpmorgan-oil.webp',
+      imageCaption: 'FILE PHOTO: Federal Reserve Chair Kevin Warsh fielding reporters’ questions at an FOMC press conference in Washington; Wall Street banks opened 2027 split between further rate hikes and potential disinflationary surprises.',
+      imageCredit: 'Board of Governors of the Federal Reserve System / Public Domain via Wikimedia Commons',
+      sources: [
+        {
+          label: 'Fortune — Goldman Sachs & JPMorgan on Oil, Fed, and Recession in 2027',
+          url: 'https://fortune.com/2027/01/01/wall-street-2027-surprise-predictions-oil-recession-fed/',
+          publisher: 'Fortune',
+          date: 'Jan 1, 2027'
+        },
+        {
+          label: 'Business Insider — Why Goldman Isn’t Sweating One of Stocks’ Biggest Hurdles Heading Into 2027',
+          url: 'https://www.businessinsider.com/fed-rate-hikes-stock-market-biggest-hurdles-2027-inflation-warsh-2026-12',
+          publisher: 'Business Insider',
+          date: 'Dec 28, 2026'
+        },
+        {
+          label: 'TradingKey — Gold May Post Biggest Annual Drop in 13 Years in 2026, But Wall Street Bets on 2027 Rebound',
+          url: 'https://www.tradingkey.com/analysis/commodities/metal/262366334-gold-poised-annual-slide-13-years-wall-street-bets-2027-rebound-tradingkey',
+          publisher: 'TradingKey',
+          date: 'Dec 31, 2026'
+        }
+      ],
+      tags: ['Federal Reserve', 'Kevin Warsh', 'Goldman Sachs', 'JPMorgan', 'Crude Oil'],
+      bullets: [
+        'Goldman Sachs raised its 12-month U.S. recession probability from 15% to 20% while forecasting only one more Fed hike before late-2027 easing.',
+        'JPMorgan Asset Management’s Bob Michele assigns a 1-in-3 chance to disinflation pushing U.S. crude below $60 a barrel on rising Americas output.',
+        'Spot gold closed 2026 down about 16% at $3,566.65/oz under Warsh-era tightening, though institutional 2027 forecasts target $4,500–$5,250.'
+      ],
+      commentCount: 0
+    },
     {
       id: 'sp-500-ends-2026-up-six-percent-oil-surge-copper-tariffs-jan-2027',
       title: 'S&P 500 Finishes 2026 Up 6.1% Despite Final-Day Slide as Iran Strike Fears Push Crude Past $90 and Copper Tariffs Hit',
